@@ -1,0 +1,38 @@
+name: Refresh CWO Threat Intelligence
+on:
+  schedule:
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/update_threat_news.py"
+      - ".github/workflows/threat-intel.yml"
+permissions:
+  contents: write
+concurrency:
+  group: cwo-threat-intelligence-refresh
+  cancel-in-progress: false
+jobs:
+  refresh-feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch and curate public cyber news RSS feeds
+        run: python scripts/update_threat_news.py
+      - name: Commit feed only when content changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/threat-news.json
+          if git diff --cached --quiet; then
+            echo "No feed changes to publish."
+          else
+            git commit -m "chore: refresh daily cyber threat intelligence"
+            git push
+          fi
