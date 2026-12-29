@@ -147,13 +147,21 @@ INSERT OR IGNORE INTO partners (slug, name, description, website_url, display_or
   ('msme', 'Ministry of MSME', 'Enterprise and MSME ecosystem resources. Listing does not imply endorsement.', 'https://msme.gov.in/', 3),
   ('startup-india', 'Startup India / DPIIT', 'Startup and innovation ecosystem resources. Listing does not imply endorsement.', 'https://www.startupindia.gov.in/', 4);
 
-INSERT OR IGNORE INTO events (id, slug, title, summary, event_date, timezone, status, is_featured, is_published)
-VALUES ('cwo-workshop-2027-01-14', 'cwo-workshop-2027-01-14', 'Upcoming CWO Workshop', 'Workshop scheduled for 14 January 2027. Topic, venue, session timing and registration details are awaiting confirmation.', '2027-01-14', 'Asia/Kolkata', 'draft', 1, 0);
+INSERT OR IGNORE INTO events (id, slug, title, summary, details, event_date, timezone, registration_url, status, is_featured, is_published)
+VALUES ('cwonexus-workshop-2027-01-14', 'cybernexus-2027', 'CYBERNEXUS | Cybersecurity Workshop 2027', 'A focused cybersecurity session exploring Breaking into AI Security, Bug Bounty Hunting and Penetration Testing. Open to beginners and cybersecurity enthusiasts.', 'Registration fee: ₹99. Please refer to the official workshop poster and registration form for seat availability and final session details.', '2027-01-14', 'Asia/Kolkata', 'https://docs.google.com/forms/d/1TB0kObg_n6lJCjvxOUzY4wIumM192huamZFO2YkbMdM/edit', 'published', 1, 1);
 
 INSERT OR IGNORE INTO resource_links (id, category, label, description, url, display_order, is_published) VALUES
   ('national-cybercrime-portal', 'REPORTING', 'National Cyber Crime Reporting Portal', 'Official Government of India cybercrime reporting portal.', 'https://www.cybercrime.gov.in/', 1, 1),
   ('financial-cyber-fraud-helpline', 'REPORTING', 'Helpline 1930', 'Official helpline for reporting financial cyber fraud in India.', 'tel:1930', 2, 1),
-  ('aicte-internship-application', 'APPLICATION', 'AICTE Internship Application', 'Application link to be added after CWO provides the verified URL.', NULL, 1, 0);
+  ('aicte-internship-application', 'APPLICATION', 'JOINT INTERNSHIP PROGRAM 2027 — Cyber World Organization', 'Apply through the AICTE National Internship Portal.', 'https://internship.aicte-india.org/internships/1-INTERNSHIP_17981937116b2e422f80ea5', 1, 1);
+
+INSERT OR IGNORE INTO social_links (id, platform, label, url, display_order, is_published) VALUES
+  ('instagram-cybercrimeagency', 'Instagram', 'Cyber Crime Agency', 'https://www.instagram.com/cybercrimeagency?gwpx=bWFobWJrZGxpYTh6', 1, 1),
+  ('instagram-cwo', 'Instagram', 'Cyber World Organization', 'https://www.instagram.com/cyberworldorganization?jplx=MWZiYnMwM2FwMHVxbA==', 2, 1),
+  ('linkedin-cyber-crime-agency', 'LinkedIn', 'Cyber Crime Agency', 'https://www.linkedin.com/company/cyber-crime-agency/', 3, 1),
+  ('linkedin-cwo', 'LinkedIn', 'Cyber World Organization', 'https://www.linkedin.com/company/cyber-world-org/', 4, 1),
+  ('linkedin-noob-hacker-community', 'LinkedIn', 'N00B Hacker Community', 'https://www.linkedin.com/company/n00b-hacker-community/', 5, 1),
+  ('linkedin-cyber-suraksha-wing', 'LinkedIn', 'Cyber Suraksha Wing', 'https://www.linkedin.com/company/cyber-suraksha-wing/', 6, 1);
 
 INSERT OR IGNORE INTO faqs (id, question, answer, display_order) VALUES
   ('faq-what-is-cwo', 'What is CWO?', 'Cyber World Organization is a community-oriented initiative focused on cybersecurity awareness, responsible learning, collaboration and practical exploration.', 1),
