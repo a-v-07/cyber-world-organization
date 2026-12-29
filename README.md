@@ -4,7 +4,8 @@ The public-facing CWO website. This is a lightweight static frontend; Moodle rem
 
 ## Architecture
 
-- Public website: this repository, deployed with Cloudflare Pages.
+- Primary public website: this repository, intended for Cloudflare Pages.
+- Backup static hosting: GitHub Pages, deployed automatically by `.github/workflows/deploy-pages.yml` when GitHub Pages is enabled for this repository.
 - Source control: GitHub.
 - Student portal: https://cwo.gnomio.com/
 - Student login: https://cwo.gnomio.com/login/index.php
@@ -19,6 +20,17 @@ This website does not collect Moodle passwords or store student information. Stu
 - js/effects.js — Three.js-powered 3D scene, camera navigation, drag controls, procedural world texture, starfield, scroll reveal and mobile navigation.
 - assets/cwo-symbol.svg — original vector mark and favicon.
 - _headers — baseline static response security headers.
+
+## Backup hosting with GitHub Pages
+
+The repository includes a GitHub Actions workflow for deploying the static site to GitHub Pages on every push to `main`.
+
+To activate the backup host once:
+1. Open the repository Settings → Pages.
+2. Under Build and deployment, choose **GitHub Actions** as the source.
+3. The existing workflow will run and publish the site. The resulting address is usually `https://a-v-07.github.io/cyber-world-organization/`.
+
+GitHub Pages is a backup hosting destination; Cloudflare Pages remains the intended primary host. GitHub Pages requires the Pages source to be enabled in repository settings before the workflow can publish.
 
 ## Interactive 3D navigation
 
