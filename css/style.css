@@ -550,3 +550,13 @@ body:before{
 .threat-feed-foot{padding-top:8px;color:#6d86a7;font-size:6px;letter-spacing:.45px}
 @keyframes alertPulse{50%{opacity:.35;transform:scale(.7)}}
 @media(max-width:650px){.threat-feed{top:auto;right:10px;bottom:68px;width:155px;padding:8px 9px;opacity:.92}.threat-feed-head{font-size:7px}.threat-feed-row{padding:6px 0}.threat-feed-row strong{font-size:6px}.threat-feed-row small{font-size:6px}.threat-feed-foot{font-size:5px}.scene-hud{max-width:calc(100vw - 18px)}}
+
+/* Premium blue/red palette and visible Matrix layer (behind the 3D universe). */
+:root{--cyan:#5aa5ff;--mint:#5aa5ff;--rose:#ff5964;--violet:#ff7189}
+#starfield{z-index:0!important;opacity:.58!important;mix-blend-mode:screen}
+#cyberverse-canvas{z-index:1!important}
+#experience{z-index:2}
+.scene-hud,.scene-navigation,.site-header,.threat-feed,.cwo-directory{z-index:30}
+.gradient-text{background:linear-gradient(105deg,#fff 0%,#9ccaff 27%,#4b8dff 48%,#ff5964 76%,#ffd5dd 100%);background-size:220% 100%;animation:cwo-chromatic-sheen 8s ease-in-out infinite;-webkit-background-clip:text;background-clip:text;color:transparent}
+.ambient-b{background:#ff405f!important}
+.threat-console,.glass-panel{border-color:rgba(110,166,255,.22)}
