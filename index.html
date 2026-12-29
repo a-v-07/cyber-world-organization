@@ -7,7 +7,7 @@
 <link rel="icon" href="https://cwo.pages.dev/assets/cwo-logo.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=cwo-cosmic-nebula-binary-matrix-20261230">
+<link rel="stylesheet" href="css/style.css?v=cwo-threat-investigation-briefing-20261230">
 </head>
 <body class="cinematic-mode">
 <canvas id="starfield" aria-hidden="true"></canvas><canvas id="cyberverse-canvas" aria-hidden="true"></canvas>
@@ -96,6 +96,32 @@
   </section>
 </div>
 
+
+<div class="investigation-overlay" id="investigation-overlay" aria-hidden="true">
+  <section class="investigation-shell glass-panel" role="dialog" aria-modal="true" aria-labelledby="investigation-title">
+    <header class="investigation-header">
+      <div><div class="eyebrow red"><i></i> CWO / DEFENSIVE THREAT BRIEFING</div><h2 id="investigation-title">Threat <span class="gradient-text">Investigation.</span></h2><p id="investigation-intro">Explore how a threat works, what it looks like, and how defenders reduce risk.</p></div>
+      <button type="button" class="investigation-close" id="close-investigation" aria-label="Close threat briefing">×</button>
+    </header>
+    <div class="investigation-body">
+      <div class="investigation-side">
+        <div class="investigation-label">SELECT A FRONTIER</div>
+        <button type="button" data-investigation="web" class="is-active">01 <span>Web application security</span></button>
+        <button type="button" data-investigation="forensics">02 <span>Digital forensics</span></button>
+        <button type="button" data-investigation="osint">03 <span>OSINT & investigation</span></button>
+        <button type="button" data-investigation="ctf">04 <span>CTF & practical labs</span></button>
+        <button type="button" data-investigation="ai">05 <span>AI & emerging security</span></button>
+      </div>
+      <div class="investigation-content" id="investigation-content" tabindex="-1">
+        <div class="investigation-kicker">FRONTIER / WEB APPLICATION SECURITY</div>
+        <h3>Map the attack surface.</h3>
+        <p>Understand common web risks from a defender's perspective, then practise in intentionally vulnerable labs—not on public systems.</p>
+      </div>
+    </div>
+    <footer class="investigation-footer"><span>ETHICAL PRACTICE ONLY</span><span>Training examples are educational simulations, not live incidents.</span></footer>
+  </section>
+</div>
+
 <div class="cwo-directory" id="cwo-directory" aria-hidden="true">
   <div class="directory-shell glass-panel" role="dialog" aria-modal="true" aria-labelledby="directory-title">
     <header class="directory-header">
@@ -132,6 +158,6 @@
     <footer class="directory-footer"><span>ETHICS FIRST · PRIVACY MINDED</span><span>Original CWO brand assets · no learner data stored here</span></footer>
   </div>
 </div>
-<script src="js/effects.js?v=cwo-cosmic-nebula-binary-matrix-20261230"></script>
+<script src="js/effects.js?v=cwo-threat-investigation-briefing-20261230"></script>
 <script src="js/threat-intel.js?v=cwo-live-threat-intel-20261230" defer></script>
 </body></html>
