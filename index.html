@@ -74,7 +74,8 @@
     <a class="partner-card glass-panel" href="https://msme.gov.in/" target="_blank" rel="noopener noreferrer"><img src="https://cwo.pages.dev/assets/msme-logo.jpg" alt="Ministry of MSME logo"><strong>Ministry of MSME</strong><small>Enterprise ecosystem</small></a>
     <a class="partner-card glass-panel" href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer"><img src="https://cwo.pages.dev/assets/dpiit-logo.png" alt="DPIIT / Startup India logo"><strong>Startup India</strong><small>Innovation ecosystem</small></a>
   </div>
-  <div class="network-links glass-panel"><div><small>LEARN · BUILD · PROTECT</small><strong>Find your place in the network.</strong><span>Volunteering, events, FAQs, contact, and cybercrime-reporting resources remain available through the original CWO pages.</span></div><div class="network-link-list"><a href="https://cwo.pages.dev/about.html" target="_blank" rel="noopener noreferrer">About CWO ↗</a><a href="https://cwo.pages.dev/partners.html" target="_blank" rel="noopener noreferrer">Partners ↗</a><a href="https://cwo.pages.dev/volunteer.html" target="_blank" rel="noopener noreferrer">Volunteer ↗</a><a href="https://cwo.pages.dev/events.html" target="_blank" rel="noopener noreferrer">Events ↗</a><a href="https://cwo.pages.dev/faq.html" target="_blank" rel="noopener noreferrer">FAQ ↗</a><a href="https://cwo.pages.dev/contact.html" target="_blank" rel="noopener noreferrer">Contact ↗</a><a href="https://cwo.pages.dev/report-cyber-crime.html" target="_blank" rel="noopener noreferrer">Report cybercrime ↗</a><a href="https://www.cybercrime.gov.in/" target="_blank" rel="noopener noreferrer">National Cyber Crime Portal ↗</a></div></div>
+  <div class="network-links glass-panel"><div><small>LEARN · BUILD · PROTECT</small><strong>Find your place in the network.</strong><span>Volunteering, events, FAQs, contact, and cybercrime-reporting resources remain available through the original CWO pages.</span></div><button class="btn ghost directory-open" id="open-cwo-directory" type="button">Open CWO directory ↗</button>
+  <div class="network-link-list"><a href="https://cwo.pages.dev/about.html" target="_blank" rel="noopener noreferrer">About CWO ↗</a><a href="https://cwo.pages.dev/partners.html" target="_blank" rel="noopener noreferrer">Partners ↗</a><a href="https://cwo.pages.dev/volunteer.html" target="_blank" rel="noopener noreferrer">Volunteer ↗</a><a href="https://cwo.pages.dev/events.html" target="_blank" rel="noopener noreferrer">Events ↗</a><a href="https://cwo.pages.dev/faq.html" target="_blank" rel="noopener noreferrer">FAQ ↗</a><a href="https://cwo.pages.dev/contact.html" target="_blank" rel="noopener noreferrer">Contact ↗</a><a href="https://cwo.pages.dev/report-cyber-crime.html" target="_blank" rel="noopener noreferrer">Report cybercrime ↗</a><a href="https://www.cybercrime.gov.in/" target="_blank" rel="noopener noreferrer">National Cyber Crime Portal ↗</a></div></div>
   <div class="social-links" aria-label="CWO social channels"><a href="https://www.facebook.com/Cyber-World-Organisation-105132394747608" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://instagram.com/cyberworldorg" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://in.linkedin.com/company/cyber-world-org" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="http://bit.ly/cyberpwned" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://twitter.com/CyberWorldOrg" target="_blank" rel="noopener noreferrer">X</a></div>
   <div class="scene-foot"><span>05 <i>/</i> 06</span><span class="foot-line"></span><span>VOLUNTEER · COLLABORATE · CONTRIBUTE</span></div>
 </section>
@@ -83,5 +84,42 @@
 <div class="scene-navigation" aria-label="Scene navigation"><button type="button" id="scene-prev" aria-label="Previous scene">←</button><div class="scene-dots"><button type="button" data-scene-destination="home" class="is-active" aria-label="Go to scene 1"></button><button type="button" data-scene-destination="domains" aria-label="Go to scene 2"></button><button type="button" data-scene-destination="programs" aria-label="Go to scene 3"></button><button type="button" data-scene-destination="divisions" aria-label="Go to scene 4"></button><button type="button" data-scene-destination="network" aria-label="Go to scene 5"></button><button type="button" data-scene-destination="about" aria-label="Go to scene 6"></button></div><button type="button" id="scene-next" aria-label="Next scene">→</button></div>
 <div class="scene-hud glass-panel"><span class="scene-live"><i></i> 3D ENVIRONMENT</span><span id="scene-location">HOME WORLD · CWO CORE</span><button type="button" id="scene-motion" aria-pressed="true">Motion on</button><button type="button" id="scene-reset" aria-label="Reset 3D view">◎</button></div>
 <div class="scene-toast glass-panel" id="scene-toast" role="status" aria-live="polite"></div>
+
+<div class="cwo-directory" id="cwo-directory" aria-hidden="true">
+  <div class="directory-shell glass-panel" role="dialog" aria-modal="true" aria-labelledby="directory-title">
+    <header class="directory-header">
+      <div class="directory-brand"><img src="https://cwo.pages.dev/assets/cwo-logo.png" alt="Original CWO logo"><div><small>CWO NETWORK / KNOWLEDGE HUB</small><h2 id="directory-title">The CWO Directory</h2></div></div>
+      <button type="button" class="directory-close" id="close-cwo-directory" aria-label="Close CWO directory">×</button>
+    </header>
+    <div class="directory-body">
+      <nav class="directory-menu" aria-label="CWO pages">
+        <button type="button" data-directory-page="home" class="is-active">Home & overview</button>
+        <button type="button" data-directory-page="about">About CWO</button>
+        <button type="button" data-directory-page="faq">FAQ</button>
+        <button type="button" data-directory-page="divisions">Divisions</button>
+        <button type="button" data-directory-page="report">Report cybercrime</button>
+        <button type="button" data-directory-page="events">Events</button>
+        <button type="button" data-directory-page="partners">Our partners</button>
+        <button type="button" data-directory-page="volunteer">Volunteer</button>
+        <button type="button" data-directory-page="contact">Contact us</button>
+        <button type="button" data-directory-page="services">Projects & services</button>
+        <button type="button" data-directory-page="cca">Cyber Crime Agency</button>
+        <button type="button" data-directory-page="suraksha">Cyber Suraksha</button>
+        <button type="button" data-directory-page="csci">Cyber Security Council of India</button>
+        <button type="button" data-directory-page="nhc">N00B Hack3r Community</button>
+        <button type="button" data-directory-page="coders">Coders Flow AI</button>
+        <button type="button" data-directory-page="dfot">Digital Forensic Operations & Training Lab</button>
+      </nav>
+      <main class="directory-content" id="directory-content" tabindex="-1">
+        <div class="directory-kicker">SECURE · EDUCATE · EMPOWER</div>
+        <h3>One community. Many ways to contribute.</h3>
+        <p>Explore CWO's divisions, learning pathways, events, volunteering, safety resources, and ways to connect. This hub keeps every page inside the cinematic, full-screen experience.</p>
+        <div class="directory-feature-grid"><div><strong>LEARN</strong><span>Cyber safety, security engineering, digital forensics</span></div><div><strong>BUILD</strong><span>Authorised practice, software and AI exploration</span></div><div><strong>PROTECT</strong><span>Evidence-aware investigation and responsible reporting</span></div></div>
+        <a class="directory-original-link" href="https://cwo.pages.dev/" target="_blank" rel="noopener noreferrer">Open original CWO website ↗</a>
+      </main>
+    </div>
+    <footer class="directory-footer"><span>ETHICS FIRST · PRIVACY MINDED</span><span>Original CWO brand assets · no learner data stored here</span></footer>
+  </div>
+</div>
 <script src="js/effects.js?v=cwo-network-20261230b"></script>
 </body></html>
