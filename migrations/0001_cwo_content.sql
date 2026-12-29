@@ -1,8 +1,6 @@
 -- Cyber World Organization public content database
 -- Moodle remains separate and continues to own learner accounts, courses and enrolments.
 
-PRAGMA foreign_keys = ON;
-
 CREATE TABLE IF NOT EXISTS site_settings (
   key TEXT PRIMARY KEY,
   value TEXT NOT NULL,
