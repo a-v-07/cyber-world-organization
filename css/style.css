@@ -734,3 +734,8 @@ body.intel-open .threat-intel-overlay{touch-action:pan-y}
  .nav-intel{font-size:10px!important}
 }
 @media(prefers-reduced-motion:reduce){.threat-intel-shell,.threat-intel-overlay{transition:none}.intel-live-dot,.intel-status i{animation:none}}
+
+/* LIVE ATTACKS navigation alert */
+.nav-intel{color:#ff646e!important;border:1px solid rgba(255,65,83,.5)!important;background:linear-gradient(135deg,rgba(106,12,28,.42),rgba(33,8,19,.68))!important;box-shadow:inset 0 0 14px rgba(255,42,62,.08),0 0 16px rgba(255,36,56,.1);text-shadow:0 0 12px rgba(255,66,82,.3);letter-spacing:.08em;font-weight:700!important}
+.nav-intel:hover{border-color:rgba(255,85,99,.9)!important;background:linear-gradient(135deg,rgba(140,13,33,.62),rgba(48,8,20,.8))!important;box-shadow:0 0 20px rgba(255,36,56,.2)}
+.nav-intel .intel-live-dot{background:#ff354b!important;box-shadow:0 0 6px #ff354b,0 0 14px rgba(255,35,61,.85)!important}
