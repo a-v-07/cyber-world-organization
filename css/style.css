@@ -752,3 +752,67 @@ body:before{background:radial-gradient(ellipse at 15% 20%,rgba(26,91,199,.2),tra
 }
 body:after{animation:cwo-nebula-drift 58s linear infinite,cwo-galaxy-colour-shift 24s ease-in-out infinite}
 @media(prefers-reduced-motion:reduce){body:after{animation:none!important}#starfield{mix-blend-mode:normal}}
+
+
+/* CYBERVERSE UPGRADE: INTERACTIVE THREAT INVESTIGATION BRIEFINGS */
+.investigation-overlay{position:fixed;inset:0;z-index:120;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(1,4,12,.88);backdrop-filter:blur(22px);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .24s ease,visibility .24s ease}
+.investigation-overlay.is-open{opacity:1;visibility:visible;pointer-events:auto}
+.investigation-shell{width:min(1050px,100%);height:min(86vh,780px);display:flex;flex-direction:column;overflow:hidden;border:1px solid rgba(77,208,255,.28);border-radius:22px;background:radial-gradient(ellipse at 85% 0%,rgba(22,105,173,.2),transparent 42%),linear-gradient(145deg,rgba(5,14,30,.99),rgba(4,7,18,.99));box-shadow:0 30px 120px rgba(0,0,0,.65),inset 0 1px rgba(255,255,255,.08);transform:translateY(14px) scale(.985);transition:transform .28s ease}
+.investigation-overlay.is-open .investigation-shell{transform:translateY(0) scale(1)}
+.investigation-header{display:flex;justify-content:space-between;gap:20px;padding:25px 28px 18px;border-bottom:1px solid rgba(127,176,219,.14)}
+.investigation-header h2{font-size:clamp(27px,4vw,42px);letter-spacing:-1.5px;margin:10px 0 5px}
+.investigation-header p{margin:0;color:#9cb2c9;font-size:12px;line-height:1.65}
+.investigation-close{flex:0 0 42px;width:42px;height:42px;border:1px solid rgba(139,184,224,.25);border-radius:12px;background:rgba(11,25,44,.85);color:#f1f9ff;font-size:27px;cursor:pointer}
+.investigation-body{display:grid;grid-template-columns:255px minmax(0,1fr);gap:22px;min-height:0;flex:1;padding:22px 28px;overflow:hidden}
+.investigation-side{display:flex;flex-direction:column;gap:7px;padding-right:16px;border-right:1px solid rgba(127,176,219,.13)}
+.investigation-label,.investigation-kicker{font:9px var(--mono);letter-spacing:1.3px;color:#69d9ff}
+.investigation-label{padding:5px 8px 10px;color:#809ab3}
+.investigation-side button{display:flex;align-items:center;gap:10px;text-align:left;padding:12px 10px;border:1px solid transparent;border-radius:10px;background:rgba(255,255,255,.018);color:#8fa7be;font:9px var(--mono);cursor:pointer}
+.investigation-side button span{font:11px var(--font);line-height:1.35}
+.investigation-side button.is-active,.investigation-side button:hover{border-color:rgba(76,209,255,.35);background:linear-gradient(110deg,rgba(29,116,175,.2),rgba(255,255,255,.025));color:#e7f9ff;box-shadow:inset 2px 0 #53d9ff}
+.investigation-content{overflow:auto;overscroll-behavior:contain;padding:5px 8px 18px 2px;color:#dceaf6}
+.investigation-content h3{font-size:clamp(22px,3vw,34px);letter-spacing:-.8px;margin:12px 0}
+.investigation-content>p{font-size:12px;line-height:1.8;color:#9eb2c7;max-width:720px}
+.investigation-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:19px 0}
+.investigation-metric{padding:12px;border:1px solid rgba(111,167,210,.17);border-radius:11px;background:rgba(255,255,255,.025)}
+.investigation-metric small{display:block;color:#7e9bb6;font:8px var(--mono);letter-spacing:.7px;margin-bottom:7px}
+.investigation-metric strong{font-size:11px;font-weight:500;color:#d9f7ff}
+.investigation-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:17px}
+.investigation-card{padding:15px;border:1px solid rgba(111,167,210,.15);border-radius:13px;background:rgba(255,255,255,.022)}
+.investigation-card h4{margin:0 0 10px;font:10px var(--mono);letter-spacing:.8px;color:#62e0c2}
+.investigation-card ul{padding-left:17px;margin:0;color:#a8bacb;font-size:11px;line-height:1.8}
+.investigation-card li+li{margin-top:4px}
+.investigation-challenge{margin-top:13px;padding:15px;border:1px solid rgba(255,83,100,.22);border-radius:12px;background:linear-gradient(110deg,rgba(104,15,35,.13),rgba(255,255,255,.018))}
+.investigation-challenge strong{display:block;color:#ff8994;font:9px var(--mono);letter-spacing:.8px;margin-bottom:7px}
+.investigation-challenge p{margin:0;color:#b2c2d1;font-size:11px;line-height:1.75}
+.investigation-footer{display:flex;justify-content:space-between;gap:12px;padding:12px 28px;border-top:1px solid rgba(127,176,219,.13);color:#708ba5;font:8px var(--mono);letter-spacing:.4px}
+body.investigation-open{overflow:hidden}
+@media(max-width:700px){
+ .investigation-overlay{padding:0;align-items:stretch}
+ .investigation-shell{height:100dvh;max-height:100dvh;border-radius:0;border-left:0;border-right:0}
+ .investigation-header{padding:16px;gap:10px}
+ .investigation-header h2{font-size:27px}
+ .investigation-header p{font-size:10px}
+ .investigation-close{flex-basis:36px;width:36px;height:36px}
+ .investigation-body{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);gap:12px;padding:12px 15px;overflow:hidden}
+ .investigation-side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;padding:0 0 10px;border-right:0;border-bottom:1px solid rgba(127,176,219,.13)}
+ .investigation-label{grid-column:1/-1;padding:2px 4px 5px}
+ .investigation-side button{padding:8px 7px;gap:6px;font-size:7px}
+ .investigation-side button span{font-size:9px}
+ .investigation-content{padding:2px 1px 18px}
+ .investigation-content h3{font-size:23px}
+ .investigation-content>p{font-size:10px;line-height:1.7}
+ .investigation-metrics{gap:5px;margin:12px 0}
+ .investigation-metric{padding:8px}
+ .investigation-metric small{font-size:6px;line-height:1.4}
+ .investigation-metric strong{font-size:9px}
+ .investigation-columns{gap:7px;margin-top:10px}
+ .investigation-card{padding:10px}
+ .investigation-card h4{font-size:8px}
+ .investigation-card ul{font-size:9px;line-height:1.65;padding-left:14px}
+ .investigation-challenge{padding:10px;margin-top:8px}
+ .investigation-challenge strong{font-size:8px}
+ .investigation-challenge p{font-size:9px;line-height:1.6}
+ .investigation-footer{padding:8px 12px;font-size:6px;line-height:1.5}
+}
+@media(prefers-reduced-motion:reduce){.investigation-overlay,.investigation-shell{transition:none!important}}
