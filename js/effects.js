@@ -316,15 +316,25 @@
         ctx.fillRect(x, y, 2, 2);
       }
       ctx.globalAlpha = 1;
-      // Keep the central world visually Earth-like; CWO branding stays in the interface, not stamped across the map.
-      // A restrained prismatic aurora adds a polished atmosphere without obscuring continents.
+      // Preserve the Earth-like map and restore a restrained CWO identity plaque on the central world.
       const aurora = ctx.createLinearGradient(0, 80, 1024, 420);
-      aurora.addColorStop(0, 'rgba(255,70,130,.08)');
-      aurora.addColorStop(.28, 'rgba(255,190,95,.06)');
-      aurora.addColorStop(.52, 'rgba(90,220,255,.09)');
-      aurora.addColorStop(.76, 'rgba(160,110,255,.08)');
-      aurora.addColorStop(1, 'rgba(255,90,130,.07)');
+      aurora.addColorStop(0, 'rgba(12,40,34,.07)');
+      aurora.addColorStop(.28, 'rgba(35,160,120,.08)');
+      aurora.addColorStop(.52, 'rgba(65,170,255,.09)');
+      aurora.addColorStop(.76, 'rgba(115,145,255,.07)');
+      aurora.addColorStop(1, 'rgba(150,20,45,.08)');
       ctx.fillStyle = aurora; ctx.fillRect(0, 0, 1024, 512);
+      ctx.save();
+      ctx.textAlign = 'center';
+      ctx.fillStyle = 'rgba(2,10,20,.68)';
+      ctx.beginPath(); ctx.ellipse(512, 268, 190, 35, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.strokeStyle = 'rgba(77,210,177,.72)'; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.ellipse(512, 268, 190, 35, 0, 0, Math.PI * 2); ctx.stroke();
+      ctx.fillStyle = '#f1fbff'; ctx.font = 'bold 24px system-ui, sans-serif';
+      ctx.fillText('CYBER WORLD ORGANIZATION', 512, 264);
+      ctx.fillStyle = '#65e5c0'; ctx.font = 'bold 12px monospace';
+      ctx.fillText('SECURE / EDUCATE / EMPOWER', 512, 283);
+      ctx.restore();
       const texture = new THREE.CanvasTexture(mapCanvas);
       texture.colorSpace = THREE.SRGBColorSpace;
       texture.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 8);
@@ -382,12 +392,12 @@
     // Six named division worlds orbit the central CWO world; each is a real 3D planet, not a flat decoration.
     const divisionWorlds = [];
     const divisionSpecs = [
-      {name:'CCA', sub:'CYBER CRIME AGENCY', color:0xff405f, land:'#8f2948', radius:5.9, angle:-.15, y:1.35, size:.48},
-      {name:'DFOT LAB', sub:'DIGITAL FORENSICS', color:0x5aa5ff, land:'#275a9e', radius:6.7, angle:1.0, y:-1.45, size:.43},
-      {name:'N00B HACK3R', sub:'COMMUNITY', color:0xff8a9a, land:'#8e435d', radius:6.3, angle:2.15, y:1.05, size:.46},
-      {name:'CODERS FLOW AI', sub:'AI / ENGINEERING', color:0x8db8ff, land:'#385c9d', radius:7.0, angle:3.2, y:-1.2, size:.47},
-      {name:'CYBER SURAKSHA', sub:'SAFETY / AWARENESS', color:0xff5964, land:'#742b42', radius:6.2, angle:4.25, y:1.4, size:.45},
-      {name:'CSCI', sub:'SECURITY COUNCIL', color:0xb4c9ff, land:'#42537e', radius:6.8, angle:5.25, y:-1.0, size:.4}
+      {name:'CCA', sub:'CYBER CRIME AGENCY', color:0x8d1028, land:'#56101d', radius:5.9, angle:-.15, y:1.35, size:.48},
+      {name:'DFOT LAB', sub:'DIGITAL FORENSICS', color:0x2f9fff, land:'#173d6c', radius:6.7, angle:1.0, y:-1.45, size:.43},
+      {name:'N00B HACK3R', sub:'COMMUNITY', color:0x2ce0b0, land:'#125b4d', radius:6.3, angle:2.15, y:1.05, size:.46},
+      {name:'CODERS FLOW AI', sub:'AI / ENGINEERING', color:0x67c9ff, land:'#174b72', radius:7.0, angle:3.2, y:-1.2, size:.47},
+      {name:'CYBER SURAKSHA', sub:'SAFETY / AWARENESS', color:0xb01830, land:'#4c0c1b', radius:6.2, angle:4.25, y:1.4, size:.45},
+      {name:'CSCI', sub:'SECURITY COUNCIL', color:0x69d6c5, land:'#184d4c', radius:6.8, angle:5.25, y:-1.0, size:.4}
     ];
     divisionSpecs.forEach((spec, i) => {
       const group = new THREE.Group();
@@ -397,20 +407,20 @@
       const c = canvas.getContext('2d');
       const g = c.createLinearGradient(0, 0, 512, 256);
       g.addColorStop(0, spec.land);
-      g.addColorStop(.18, '#ff6d9b');
-      g.addColorStop(.31, '#ffc66e');
-      g.addColorStop(.43, '#fff1b0');
-      g.addColorStop(.55, '#78eaff');
-      g.addColorStop(.68, '#8d8bff');
-      g.addColorStop(.81, '#f28bff');
+      g.addColorStop(.18, '#7b1728');
+      g.addColorStop(.31, '#1f7f65');
+      g.addColorStop(.43, '#b9f8e8');
+      g.addColorStop(.55, '#55c7ff');
+      g.addColorStop(.68, '#456bce');
+      g.addColorStop(.81, '#8e1730');
       g.addColorStop(1, '#080d22');
       c.fillStyle = g; c.fillRect(0, 0, 512, 256);
       c.globalCompositeOperation = 'screen';
       const sheen = c.createLinearGradient(0, 0, 512, 256);
       sheen.addColorStop(0, 'rgba(255,255,255,.28)');
-      sheen.addColorStop(.28, 'rgba(255,80,150,.12)');
+      sheen.addColorStop(.28, 'rgba(35,220,160,.12)');
       sheen.addColorStop(.52, 'rgba(75,220,255,.16)');
-      sheen.addColorStop(.78, 'rgba(174,125,255,.18)');
+      sheen.addColorStop(.78, 'rgba(170,25,50,.16)');
       sheen.addColorStop(1, 'rgba(255,255,255,.05)');
       c.fillStyle = sheen; c.fillRect(0,0,512,256);
       c.globalCompositeOperation = 'source-over';
