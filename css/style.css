@@ -1051,3 +1051,19 @@ body.investigation-open{overflow:hidden}
 .main-nav .nav-cybernexus{padding:10px 13px;border:1px solid rgba(255,89,104,.48);border-radius:5px;color:#f0dce2;background:linear-gradient(100deg,rgba(82,152,255,.08),rgba(255,89,104,.07));font:10px 'DM Mono',monospace;letter-spacing:.35px;white-space:nowrap;transition:border-color .2s,color .2s,box-shadow .2s}
 .main-nav .nav-cybernexus:hover{color:#fff;border-color:rgba(255,89,104,.8);box-shadow:0 0 18px rgba(255,89,104,.12)}
 @media(max-width:1050px){.main-nav{gap:16px}.main-nav .nav-cybernexus{padding:8px 9px}}
+
+/* FINAL POLISH: contained official marks, single-logo presentation, prism glass and readable neon typography */
+.division-card,.partner-card{min-width:0;max-width:100%;overflow:hidden;isolation:isolate}
+.division-card>* ,.partner-card>*{min-width:0;max-width:100%}
+.division-card strong,.division-card>span:not(.division-mark),.partner-card strong,.partner-card small{overflow-wrap:anywhere;word-break:normal}
+.division-card img.division-db-logo{width:48px;height:48px;max-width:100%;min-width:0;object-fit:contain;grid-column:1;grid-row:1/4;padding:4px;border:1px solid rgba(125,177,255,.32);box-shadow:0 0 22px rgba(68,139,255,.15),0 0 18px rgba(255,65,92,.08);}
+.partner-card img.partner-db-logo{width:min(100%,130px);height:48px;max-width:100%;object-fit:contain;padding:4px;flex:0 1 auto}
+.division-mark[hidden],.partner-mark[hidden]{display:none!important}
+.brand,.brand-name,.brand-name small,.gradient-text,.catalog-heading h2,.scene-copy h1,.scene-copy h2{min-width:0;max-width:100%}
+.gradient-text{background-image:linear-gradient(105deg,#fff 0%,#8dc0ff 18%,#ff8798 36%,#fff0fa 48%,#70aaff 64%,#ff647d 82%,#e9f4ff 100%);background-size:240% 100%;animation:prismInk 9s ease-in-out infinite alternate;text-shadow:0 0 24px rgba(91,151,255,.13);-webkit-text-fill-color:transparent}
+.brand-name>span{color:#9bc5ff;text-shadow:0 0 9px rgba(85,156,255,.7),0 0 22px rgba(255,74,99,.18)}
+.brand img{flex:0 0 42px;object-fit:contain;max-width:42px;max-height:42px}
+.glass-panel,.division-card,.partner-card{border-image:linear-gradient(135deg,rgba(103,168,255,.62),rgba(255,93,119,.38),rgba(226,241,255,.25),rgba(75,142,255,.42)) 1}
+@keyframes prismInk{0%{background-position:0% 50%;filter:drop-shadow(0 0 5px rgba(86,155,255,.2))}100%{background-position:100% 50%;filter:drop-shadow(0 0 11px rgba(255,84,119,.2))}}
+@media(prefers-reduced-motion:reduce){.gradient-text{animation:none;background-position:50% 50%}}
+@media(max-width:700px){.division-card{grid-template-columns:42px minmax(0,1fr);padding:11px;column-gap:10px}.division-card img.division-db-logo{width:40px;height:40px}.division-card strong{font-size:12px;overflow-wrap:anywhere}.partner-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.brand-name{letter-spacing:1.2px}}
