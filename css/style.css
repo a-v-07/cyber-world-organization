@@ -674,3 +674,63 @@ body.scene-domains .threat-feed{display:block!important;visibility:visible!impor
     animation:none!important;filter:none!important;transition:none!important
   }
 }
+
+/* CWO LIVE THREAT INTELLIGENCE PORTAL */
+.nav-intel{display:flex;align-items:center;gap:8px!important;color:#b8f7e7!important}
+.intel-live-dot,.intel-status i{width:7px;height:7px;display:inline-block;border-radius:50%;background:#43d8b0;box-shadow:0 0 11px rgba(67,216,176,.7);animation:intel-pulse 1.8s ease-in-out infinite}
+@keyframes intel-pulse{50%{opacity:.45;box-shadow:0 0 3px rgba(67,216,176,.35)}}
+.threat-intel-overlay{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(2,6,14,.84);backdrop-filter:blur(18px);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .22s ease,visibility .22s ease}
+.threat-intel-overlay.is-open{opacity:1;visibility:visible;pointer-events:auto}
+.threat-intel-shell{width:min(1080px,100%);height:min(90vh,900px);display:flex;flex-direction:column;overflow:hidden;border:1px solid rgba(67,216,176,.25);border-radius:20px;background:radial-gradient(ellipse at 85% 0%,rgba(28,105,142,.2),transparent 42%),linear-gradient(145deg,rgba(5,15,29,.98),rgba(5,9,20,.98));box-shadow:0 25px 100px rgba(0,0,0,.55),inset 0 1px rgba(255,255,255,.08);transform:translateY(10px) scale(.99);transition:transform .25s ease}
+.threat-intel-overlay.is-open .threat-intel-shell{transform:translateY(0) scale(1)}
+.intel-header{display:flex;justify-content:space-between;gap:22px;padding:25px 28px 18px;border-bottom:1px solid rgba(116,166,206,.13)}
+.intel-header h2{font-size:clamp(27px,4vw,43px);letter-spacing:-1.6px;margin:10px 0 5px}
+.intel-header p{margin:0;color:#9aafc5;font-size:12px;line-height:1.6}
+.intel-close{flex:0 0 40px;width:40px;height:40px;border:1px solid rgba(144,186,220,.2);border-radius:12px;background:rgba(12,27,44,.8);color:#e8f8ff;font-size:26px;cursor:pointer}
+.intel-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 28px}
+.intel-status{display:flex;align-items:center;gap:9px;color:#9bb7c9;font:10px var(--mono)}
+.intel-status i{flex:0 0 7px}
+#intel-refresh{padding:10px 13px;font-size:10px}
+#intel-refresh:disabled{opacity:.5;cursor:wait}
+.intel-filters{display:flex;gap:7px;flex-wrap:wrap;padding:0 28px 13px}
+.intel-filters button{border:1px solid rgba(130,171,211,.16);border-radius:999px;padding:8px 11px;background:rgba(15,29,47,.72);color:#a9bdd0;font:9px var(--mono);cursor:pointer}
+.intel-filters button.is-active,.intel-filters button:hover{color:#dffcf5;border-color:rgba(67,216,176,.45);background:rgba(28,110,91,.2)}
+.intel-search{display:flex;align-items:center;gap:10px;margin:0 28px 13px;padding:0 14px;height:42px;border:1px solid rgba(116,166,206,.18);border-radius:11px;background:rgba(5,13,25,.8);color:#72e3c6}
+.intel-search input{width:100%;border:0;outline:0;background:transparent;color:#eef9ff;font:11px var(--font)}
+.intel-summary{display:flex;justify-content:space-between;gap:12px;padding:0 28px 10px;color:#718ba5;font:8px var(--mono);letter-spacing:.45px}
+.intel-stories{min-height:0;overflow:auto;padding:0 28px 20px;overscroll-behavior:contain}
+.intel-story{padding:17px 0;border-top:1px solid rgba(116,166,206,.13)}
+.intel-story-meta{display:flex;justify-content:space-between;gap:12px;color:#7e9ab3;font:8px var(--mono)}
+.intel-source{color:#59dabb;letter-spacing:.7px;text-transform:uppercase}
+.intel-story h3{font-size:clamp(14px,2vw,18px);line-height:1.45;font-weight:500;margin:8px 0}
+.intel-story h3 a:hover,.intel-read:hover{color:#6fe6cb}
+.intel-story p{margin:0;color:#9bafc4;font-size:11px;line-height:1.7;max-width:900px}
+.intel-story-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}
+.intel-tags{display:flex;gap:6px;flex-wrap:wrap}
+.intel-tag{border:1px solid rgba(91,158,209,.17);border-radius:4px;padding:4px 6px;color:#a7bdd1;font:7px var(--mono)}
+.intel-read{white-space:nowrap;color:#79caff;font:9px var(--mono)}
+.intel-empty{padding:30px 0;color:#91a8bf;font-size:12px;line-height:1.7}
+.intel-footer{display:flex;justify-content:space-between;gap:14px;padding:12px 28px;border-top:1px solid rgba(116,166,206,.13);color:#7189a3;font-size:9px;line-height:1.6}
+body.intel-open{overflow:hidden}
+body.intel-open .threat-intel-overlay{touch-action:pan-y}
+@media(max-width:650px){
+ .threat-intel-overlay{padding:0;align-items:stretch}
+ .threat-intel-shell{height:100dvh;max-height:100dvh;border-radius:0;border-left:0;border-right:0}
+ .intel-header{padding:18px 16px 14px;gap:12px}
+ .intel-header h2{font-size:29px}
+ .intel-header p{font-size:11px;max-width:280px}
+ .intel-toolbar{padding:12px 16px}
+ .intel-status{font-size:8px;max-width:65%}
+ #intel-refresh{padding:9px;font-size:9px}
+ .intel-filters{padding:0 16px 12px;gap:6px}
+ .intel-filters button{font-size:8px;padding:8px 9px}
+ .intel-search{margin:0 16px 12px}
+ .intel-summary{padding:0 16px 9px;font-size:7px}
+ .intel-stories{padding:0 16px 18px}
+ .intel-story{padding:15px 0}
+ .intel-story-meta{font-size:7px}
+ .intel-story p{font-size:11px}
+ .intel-footer{padding:10px 16px;font-size:8px;flex-direction:column;gap:4px}
+ .nav-intel{font-size:10px!important}
+}
+@media(prefers-reduced-motion:reduce){.threat-intel-shell,.threat-intel-overlay{transition:none}.intel-live-dot,.intel-status i{animation:none}}
