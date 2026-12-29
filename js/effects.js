@@ -408,9 +408,24 @@
       tx.fillText(emblems[index % emblems.length], 512, 270);
       tx.font = 'bold 25px system-ui, sans-serif'; tx.fillStyle = glow;
       tx.fillText('CWO // CYBER DEFENCE NODE ' + String(index + 1).padStart(2, '0'), 512, 320);
+      // Visualise real cybersecurity concepts on the planet itself: incident
+      // alerts, hostile traffic vectors, exposed nodes and defensive telemetry.
+      const threatLabels = ['PHISHING', 'MALWARE', 'DDoS', 'BREACH', 'RANSOMWARE'];
+      tx.globalAlpha = .95; tx.font = 'bold 20px monospace'; tx.textAlign = 'left';
+      tx.fillStyle = '#ff5964'; tx.fillText('! ' + threatLabels[index % threatLabels.length] + ' SIGNAL', 74, 82);
+      tx.strokeStyle = '#ff5964'; tx.lineWidth = 4;
+      for (let n = 0; n < 5; n++) {
+        const y = 118 + n * 67;
+        const startX = 90 + ((n * 113 + index * 47) % 280);
+        tx.beginPath(); tx.moveTo(startX, y); tx.lineTo(startX + 85, y);
+        tx.lineTo(startX + 110, y + 18); tx.lineTo(startX + 230, y + 18); tx.stroke();
+        tx.beginPath(); tx.arc(startX + 230, y + 18, 7, 0, Math.PI * 2); tx.fillStyle = n % 2 ? '#ff5964' : glow; tx.fill();
+      }
+      tx.fillStyle = '#ff5964'; tx.font = 'bold 17px monospace';
+      tx.fillText('THREAT VECTOR // TRACE ACTIVE', 74, 450);
       tx.strokeStyle = glow; tx.lineWidth = 4; tx.globalAlpha = .8;
       tx.beginPath(); tx.ellipse(512, 256, 260, 160, 0, 0, Math.PI * 2); tx.stroke();
-      tx.globalAlpha = 1;
+      tx.globalAlpha = 1; tx.textAlign = 'center';
       const planetTexture = new THREE.CanvasTexture(textureCanvas);
       planetTexture.colorSpace = THREE.SRGBColorSpace;
       planetTexture.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 8);
