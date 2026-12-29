@@ -485,6 +485,8 @@
       station.position.copy(position);
       world.add(station);
       stationGroups.push(station);
+      station.userData.basePosition = position.clone();
+      station.userData.orbitPhase = index * (Math.PI * 2 / stationDefinitions.length);
       // Cyber planets: layered procedural surface, luminous network traces,
       // a rotating scan shell, orbital rings, and tiny data satellites.
       const textureCanvas = document.createElement('canvas');
@@ -580,6 +582,8 @@
       station.userData.rotationSpeed = .12 + index * .035;
       station.userData.scanShell = scanShell;
       station.userData.dataOrbit = dataOrbit;
+      station.userData.sphere = sphere;
+      station.userData.halos = [halo, outerHalo];
       const light = new THREE.PointLight(definition.color, 20, 7, 2);
       light.position.set(0, 0, 1); station.add(light);
       station.userData.rotationSpeed = .12 + index * .035;
@@ -756,13 +760,31 @@
         orbitC.rotation.z += delta * .014;
         orbitD.rotation.z -= delta * .018;
         particleField.rotation.y += delta * .002;
-        stationGroups.forEach(station => { if (station.userData.rotationSpeed) station.rotation.y += delta * station.userData.rotationSpeed; if (station.userData.scanShell) station.userData.scanShell.rotation.y -= delta * .22; if (station.userData.dataOrbit) station.userData.dataOrbit.rotation.z += delta * .34; });
+        stationGroups.forEach((station, i) => {
+          const d = station.userData;
+          if (d.rotationSpeed) station.rotation.y += delta * d.rotationSpeed;
+          if (d.sphere) d.sphere.rotation.y += delta * (.12 + i * .018);
+          if (d.scanShell) d.scanShell.rotation.y -= delta * .22;
+          if (d.dataOrbit) d.dataOrbit.rotation.z += delta * .34;
+          if (d.basePosition) {
+            const phase = clock.elapsedTime * (.34 + i * .025) + d.orbitPhase;
+            station.position.set(d.basePosition.x + Math.cos(phase) * .11, d.basePosition.y + Math.sin(phase) * .16, d.basePosition.z + Math.sin(phase) * .09);
+          }
+          if (d.halos) d.halos.forEach((halo, h) => { halo.rotation.z += delta * (h ? -.18 : .23); });
+        });
         divisionWorlds.forEach((group, i) => {
-          const a = group.userData.angle + clock.elapsedTime * .055;
-          group.position.set(1.4 + Math.cos(a) * group.userData.radius, group.userData.baseY + Math.sin(clock.elapsedTime * .7 + i) * .12, Math.sin(a) * group.userData.radius - 1.1);
-          group.children[0].rotation.y += delta * .16;
-          group.userData.shell.rotation.y -= delta * .12;
-          group.userData.ring.rotation.z += delta * .24;
+          const d = group.userData;
+          const a = d.angle + clock.elapsedTime * (.055 + i * .002);
+          group.position.set(1.4 + Math.cos(a) * d.radius, d.baseY + Math.sin(clock.elapsedTime * .7 + i) * .16, Math.sin(a) * d.radius - 1.1);
+          d.planet.rotation.y += delta * (.19 + i * .025);
+          d.planet.rotation.x = Math.sin(clock.elapsedTime * .22 + i) * .08;
+          d.shell.rotation.y -= delta * (.12 + i * .012);
+          d.ring.rotation.z += delta * (.24 + i * .018);
+          const hue = (d.spectralPhase + clock.elapsedTime * .035) % 1;
+          d.planetMaterial.emissive.setHSL(hue, .92, .28);
+          d.shellMaterial.color.setHSL((hue + .12) % 1, .96, .68);
+          d.ringMaterial.color.setHSL((hue + .58) % 1, .98, .7);
+          d.ringMaterial.opacity = .66 + .2 * (0.5 + .5 * Math.sin(clock.elapsedTime * 1.6 + i));
         });
         alertBeacons.forEach(beacon => { beacon.material.opacity = .25 + .65 * (0.5 + 0.5 * Math.sin(clock.elapsedTime * 2.1 + beacon.userData.phase)); beacon.rotation.x += delta * .4; beacon.rotation.y += delta * .7; });
         divisionOrbit.rotation.z += delta * .012;
