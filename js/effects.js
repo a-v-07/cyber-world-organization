@@ -290,6 +290,20 @@
         ctx.fillRect(x, y, 2, 2);
       }
       ctx.globalAlpha = 1;
+      // Brand the central planet itself as CWO: the organisation is the core world.
+      ctx.save();
+      ctx.textAlign = 'center';
+      ctx.fillStyle = 'rgba(4,12,27,.72)';
+      ctx.beginPath(); ctx.ellipse(512, 256, 235, 64, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.strokeStyle = 'rgba(75,141,255,.9)'; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.ellipse(512, 256, 235, 64, 0, 0, Math.PI * 2); ctx.stroke();
+      ctx.fillStyle = '#f1f7ff'; ctx.font = 'bold 46px monospace';
+      ctx.fillText('CYBER WORLD', 512, 250);
+      ctx.fillStyle = '#ff5964'; ctx.font = 'bold 30px monospace';
+      ctx.fillText('ORGANIZATION', 512, 291);
+      ctx.fillStyle = 'rgba(215,232,255,.8)'; ctx.font = '15px monospace';
+      ctx.fillText('SECURE  /  EDUCATE  /  EMPOWER', 512, 334);
+      ctx.restore();
       const texture = new THREE.CanvasTexture(mapCanvas);
       texture.colorSpace = THREE.SRGBColorSpace;
       texture.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 8);
