@@ -225,11 +225,11 @@
     renderer.toneMappingExposure = 1.18;
 
     scene.add(new THREE.AmbientLight(0x7394bc, 1.25));
-    const keyLight = new THREE.PointLight(0xa5ff68, 165, 55, 1.65);
+    const keyLight = new THREE.PointLight(0x75d9ff, 165, 55, 1.65);
     keyLight.position.set(-4, 7, 10); scene.add(keyLight);
-    const rimLight = new THREE.PointLight(0x3cae67, 145, 65, 1.65);
+    const rimLight = new THREE.PointLight(0x9c8bff, 145, 65, 1.65);
     rimLight.position.set(8, -3, -6); scene.add(rimLight);
-    const mintLight = new THREE.PointLight(0x9bff7b, 88, 48, 1.8);
+    const mintLight = new THREE.PointLight(0x75d9ff, 88, 48, 1.8);
     mintLight.position.set(-11, -5, 3); scene.add(mintLight);
     const roseLight = new THREE.PointLight(0xff5964, 52, 42, 2);
     roseLight.position.set(10, 7, -8); scene.add(roseLight);
@@ -243,7 +243,7 @@
       mapCanvas.width = 1024; mapCanvas.height = 512;
       const ctx = mapCanvas.getContext('2d');
       const ocean = ctx.createLinearGradient(0, 0, 1024, 512);
-      ocean.addColorStop(0, '#174d2b'); ocean.addColorStop(.48, '#0c2e1c'); ocean.addColorStop(1, '#06150d');
+      ocean.addColorStop(0, '#174d86'); ocean.addColorStop(.48, '#0a2c4c'); ocean.addColorStop(1, '#07172f');
       ctx.fillStyle = ocean; ctx.fillRect(0, 0, 1024, 512);
       const shapes = [
         [[65,115],[115,74],[175,82],[207,126],[192,158],[220,184],[184,215],[151,203],[128,247],[95,216],[73,168]],
@@ -254,19 +254,19 @@
         [[755,273],[808,245],[866,270],[886,315],[849,354],[803,341],[779,306]],
         [[927,130],[970,108],[1000,139],[983,180],[952,173]]
       ];
-      ctx.fillStyle = '#347d43'; ctx.strokeStyle = 'rgba(180,255,133,.56)'; ctx.lineWidth = 2;
+      ctx.fillStyle = '#246d80'; ctx.strokeStyle = 'rgba(117,217,255,.56)'; ctx.lineWidth = 2;
       shapes.forEach(points => {
         ctx.beginPath(); points.forEach((point, index) => index ? ctx.lineTo(point[0], point[1]) : ctx.moveTo(point[0], point[1]));
         ctx.closePath(); ctx.fill(); ctx.stroke();
       });
-      ctx.strokeStyle = 'rgba(165,255,120,.18)'; ctx.lineWidth = 1;
+      ctx.strokeStyle = 'rgba(117,217,255,.18)'; ctx.lineWidth = 1;
       for (let y = 32; y < 512; y += 32) {
         ctx.beginPath(); ctx.ellipse(512, y, 510, 23, 0, 0, Math.PI * 2); ctx.stroke();
       }
       for (let x = 0; x < 1024; x += 64) {
         ctx.beginPath(); ctx.ellipse(x, 256, 20, 256, 0, 0, Math.PI * 2); ctx.stroke();
       }
-      ctx.fillStyle = '#c8ffad';
+      ctx.fillStyle = '#8bf4f2';
       for (let i = 0; i < 90; i++) {
         const x = (i * 137) % 1024, y = (i * 73) % 512;
         ctx.globalAlpha = .2 + (i % 5) * .1;
@@ -291,7 +291,7 @@
     core.add(globe);
     const wireGlobe = new THREE.Mesh(
       new THREE.SphereGeometry(3.09, 28, 20),
-      new THREE.MeshBasicMaterial({color: 0xa5ff68, wireframe: true, transparent: true, opacity: .075})
+      new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .075})
     );
     core.add(wireGlobe);
     const atmosphere = new THREE.Mesh(
@@ -330,12 +330,12 @@
     // Living cyber systems: rotating shield field, scan sweep, and a perimeter of moving satellites.
     const shieldField = new THREE.Mesh(
       new THREE.SphereGeometry(3.48, 64, 48),
-      new THREE.MeshBasicMaterial({color: 0x8cff75, wireframe: true, transparent: true, opacity: .065, blending: THREE.AdditiveBlending, depthWrite: false})
+      new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .065, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(shieldField);
     const scanRing = new THREE.Mesh(
       new THREE.TorusGeometry(3.32, .025, 8, 220),
-      new THREE.MeshBasicMaterial({color: 0xbaff83, transparent: true, opacity: .8, blending: THREE.AdditiveBlending})
+      new THREE.MeshBasicMaterial({color: 0x75d9ff, transparent: true, opacity: .8, blending: THREE.AdditiveBlending})
     );
     scanRing.rotation.set(.7, .15, .2);
     core.add(scanRing);
@@ -347,7 +347,7 @@
       const radius = 4.25 + (i % 3) * .24;
       const satellite = new THREE.Mesh(
         new THREE.IcosahedronGeometry(i % 5 === 0 ? .105 : .055, 1),
-        new THREE.MeshBasicMaterial({color: i % 7 === 0 ? 0xff5964 : 0xbaff83})
+        new THREE.MeshBasicMaterial({color: i % 7 === 0 ? 0xff5964 : 0x75d9ff})
       );
       satellite.userData = {angle, radius, speed: .12 + (i % 4) * .025, lift: (i % 3 - 1) * .38};
       perimeter.add(satellite);
@@ -361,7 +361,7 @@
 
     const stationDefinitions = [
       {key: 'domains', position: [-7, 1.4, -2], color: 0xff5964, size: .68},
-      {key: 'programs', position: [1.4, -6.5, -2], color: 0xa5ff68, size: .74},
+      {key: 'programs', position: [1.4, -6.5, -2], color: 0x75d9ff, size: .74},
       {key: 'about', position: [9, 1.6, -2], color: 0x52d77c, size: .62}
     ];
     const stationObjects = [];
@@ -428,7 +428,7 @@
     particleGeometry.setAttribute('position', new THREE.BufferAttribute(particlePositions, 3));
     const particleField = new THREE.Points(
       particleGeometry,
-      new THREE.PointsMaterial({color: 0xc0ffab, size: .06, transparent: true, opacity: .78, sizeAttenuation: true})
+      new THREE.PointsMaterial({color: 0x9bdcff, size: .06, transparent: true, opacity: .78, sizeAttenuation: true})
     );
     scene.add(particleField);
 
