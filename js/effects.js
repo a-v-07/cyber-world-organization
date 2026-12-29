@@ -5,6 +5,7 @@
   const starCanvas = document.getElementById('starfield');
   const starContext = starCanvas && starCanvas.getContext('2d');
   let stars = [], starWidth = 0, starHeight = 0, starFrame = 0, matrixColumns = [], matrixFont = 12;
+  const matrixGlyphs = '01アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
   function resizeStars() {
     if (!starCanvas || !starContext) return;
     const ratio = Math.min(window.devicePixelRatio || 1, 1.7);
@@ -16,7 +17,7 @@
     starContext.setTransform(ratio, 0, 0, ratio, 0, 0);
     const count = Math.min(150, Math.floor(starWidth * starHeight / 8500));
     matrixFont = starWidth < 600 ? 10 : 12;
-    matrixColumns = Array.from({length: Math.ceil(starWidth / matrixFont)}, () => ({y: Math.random() * starHeight, speed: 1.2 + Math.random() * 2.2, chars: Array.from({length: 8}, () => Math.random() > .5 ? '1' : '0')}));
+    matrixColumns = Array.from({length: Math.ceil(starWidth / matrixFont)}, () => ({y: Math.random() * starHeight, speed: 1.35 + Math.random() * 2.8, chars: Array.from({length: 13 + Math.floor(Math.random() * 8)}, () => matrixGlyphs[Math.floor(Math.random() * matrixGlyphs.length)])}));
     stars = Array.from({length: count}, () => ({
       x: Math.random() * starWidth, y: Math.random() * starHeight,
       r: Math.random() * 1.45 + .2, a: Math.random() * .66 + .14,
@@ -34,19 +35,31 @@
       starContext.fillStyle = 'hsla(' + star.hue + ',100%,82%,' + (star.a * (.68 + .32 * Math.sin(star.phase))).toFixed(3) + ')';
       starContext.fill();
     }
-    starContext.font = '10px monospace';
+    // Prismatic Matrix rain: visible binary/katakana columns, with spectral neon heads and fading trails.
+    starContext.font = '11px monospace';
+    const matrixPalette = ['#ff4d6d','#ff9e4a','#ffe66d','#70f0c0','#58dcff','#7798ff','#d28bff','#ff7bd5'];
     for (let i = 0; i < matrixColumns.length; i++) {
       const column = matrixColumns[i];
       column.y += column.speed;
-      if (column.y > starHeight + 80) { column.y = -Math.random() * 180; column.speed = 1.2 + Math.random() * 2.2; }
+      if (column.y > starHeight + 160) {
+        column.y = -Math.random() * 260;
+        column.speed = 1.35 + Math.random() * 2.8;
+        column.chars = Array.from({length: 13 + Math.floor(Math.random() * 8)}, () => matrixGlyphs[Math.floor(Math.random() * matrixGlyphs.length)]);
+      }
+      const hue = matrixPalette[i % matrixPalette.length];
       for (let j = 0; j < column.chars.length; j++) {
-        const y = column.y - j * 12;
+        const y = column.y - j * 13;
         if (y < 0 || y > starHeight) continue;
-        const head = j === 0;
-        starContext.fillStyle = head ? 'rgba(255,89,100,.7)' : (i % 7 === 0 ? 'rgba(90,155,255,' : 'rgba(45,112,205,') + (0.025 + (1 - j / column.chars.length) * .13).toFixed(3) + ')';
+        const fade = 1 - j / column.chars.length;
+        starContext.shadowBlur = j === 0 ? 10 : 2;
+        starContext.shadowColor = hue;
+        starContext.fillStyle = j === 0 ? '#ffffff' : hue;
+        starContext.globalAlpha = j === 0 ? .96 : .06 + fade * .28;
         starContext.fillText(column.chars[j], i * matrixFont, y);
       }
     }
+    starContext.globalAlpha = 1;
+    starContext.shadowBlur = 0;
     starFrame = requestAnimationFrame(drawStars);
   }
   if (starCanvas && starContext) {
@@ -302,20 +315,15 @@
         ctx.fillRect(x, y, 2, 2);
       }
       ctx.globalAlpha = 1;
-      // Brand the central planet itself as CWO: the organisation is the core world.
-      ctx.save();
-      ctx.textAlign = 'center';
-      ctx.fillStyle = 'rgba(4,12,27,.72)';
-      ctx.beginPath(); ctx.ellipse(512, 256, 235, 64, 0, 0, Math.PI * 2); ctx.fill();
-      ctx.strokeStyle = 'rgba(75,141,255,.9)'; ctx.lineWidth = 3;
-      ctx.beginPath(); ctx.ellipse(512, 256, 235, 64, 0, 0, Math.PI * 2); ctx.stroke();
-      ctx.fillStyle = '#f1f7ff'; ctx.font = 'bold 46px monospace';
-      ctx.fillText('CYBER WORLD', 512, 250);
-      ctx.fillStyle = '#ff5964'; ctx.font = 'bold 30px monospace';
-      ctx.fillText('ORGANIZATION', 512, 291);
-      ctx.fillStyle = 'rgba(215,232,255,.8)'; ctx.font = '15px monospace';
-      ctx.fillText('SECURE  /  EDUCATE  /  EMPOWER', 512, 334);
-      ctx.restore();
+      // Keep the central world visually Earth-like; CWO branding stays in the interface, not stamped across the map.
+      // A restrained prismatic aurora adds a polished atmosphere without obscuring continents.
+      const aurora = ctx.createLinearGradient(0, 80, 1024, 420);
+      aurora.addColorStop(0, 'rgba(255,70,130,.08)');
+      aurora.addColorStop(.28, 'rgba(255,190,95,.06)');
+      aurora.addColorStop(.52, 'rgba(90,220,255,.09)');
+      aurora.addColorStop(.76, 'rgba(160,110,255,.08)');
+      aurora.addColorStop(1, 'rgba(255,90,130,.07)');
+      ctx.fillStyle = aurora; ctx.fillRect(0, 0, 1024, 512);
       const texture = new THREE.CanvasTexture(mapCanvas);
       texture.colorSpace = THREE.SRGBColorSpace;
       texture.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 8);
@@ -387,9 +395,25 @@
       const canvas = document.createElement('canvas'); canvas.width = 512; canvas.height = 256;
       const c = canvas.getContext('2d');
       const g = c.createLinearGradient(0, 0, 512, 256);
-      g.addColorStop(0, spec.land); g.addColorStop(.42, '#101a31'); g.addColorStop(1, '#050713');
+      g.addColorStop(0, spec.land);
+      g.addColorStop(.18, '#ff6d9b');
+      g.addColorStop(.31, '#ffc66e');
+      g.addColorStop(.43, '#fff1b0');
+      g.addColorStop(.55, '#78eaff');
+      g.addColorStop(.68, '#8d8bff');
+      g.addColorStop(.81, '#f28bff');
+      g.addColorStop(1, '#080d22');
       c.fillStyle = g; c.fillRect(0, 0, 512, 256);
-      c.strokeStyle = spec.color === 0xff5964 ? 'rgba(255,89,100,.62)' : 'rgba(62,155,255,.62)';
+      c.globalCompositeOperation = 'screen';
+      const sheen = c.createLinearGradient(0, 0, 512, 256);
+      sheen.addColorStop(0, 'rgba(255,255,255,.28)');
+      sheen.addColorStop(.28, 'rgba(255,80,150,.12)');
+      sheen.addColorStop(.52, 'rgba(75,220,255,.16)');
+      sheen.addColorStop(.78, 'rgba(174,125,255,.18)');
+      sheen.addColorStop(1, 'rgba(255,255,255,.05)');
+      c.fillStyle = sheen; c.fillRect(0,0,512,256);
+      c.globalCompositeOperation = 'source-over';
+      c.strokeStyle = spec.color === 0xff5964 ? 'rgba(255,89,100,.82)' : 'rgba(105,190,255,.82)';
       c.lineWidth = 2;
       for (let x=0; x<512; x+=28) { c.beginPath(); c.moveTo(x,0); c.lineTo(x,256); c.stroke(); }
       for (let y=0; y<256; y+=24) { c.beginPath(); c.moveTo(0,y); c.lineTo(512,y); c.stroke(); }
@@ -397,13 +421,17 @@
       c.fillStyle = spec.color === 0xff5964 ? '#ff5964' : '#5a9bff'; c.font = 'bold 15px monospace'; c.fillText(spec.sub,256,157);
       c.fillStyle = 'rgba(240,247,255,.7)'; c.font = '12px monospace'; c.fillText('CWO DIVISION WORLD / 0'+(i+1),256,207);
       const texture = new THREE.CanvasTexture(canvas); texture.colorSpace = THREE.SRGBColorSpace;
-      const planet = new THREE.Mesh(new THREE.SphereGeometry(spec.size, 48, 36), new THREE.MeshStandardMaterial({map:texture, color:0xffffff, emissive:spec.color, emissiveIntensity:.34, roughness:.19, metalness:.72}));
+      const planetMaterial = new THREE.MeshStandardMaterial({map:texture, color:0xffffff, emissive:spec.color, emissiveIntensity:.5, roughness:.13, metalness:.88});
+      const planet = new THREE.Mesh(new THREE.SphereGeometry(spec.size, 56, 40), planetMaterial);
       group.add(planet);
-      const shell = new THREE.Mesh(new THREE.SphereGeometry(spec.size*1.08,24,18),new THREE.MeshBasicMaterial({color:spec.color,wireframe:true,transparent:true,opacity:.22,depthWrite:false}));
+      const shellMaterial = new THREE.MeshBasicMaterial({color:spec.color,wireframe:true,transparent:true,opacity:.28,depthWrite:false});
+      const shell = new THREE.Mesh(new THREE.SphereGeometry(spec.size*1.1,32,24),shellMaterial);
       group.add(shell);
-      const ring = new THREE.Mesh(new THREE.TorusGeometry(spec.size*1.48,.009,6,80),new THREE.MeshBasicMaterial({color:spec.color,transparent:true,opacity:.75}));
+      const ringMaterial = new THREE.MeshBasicMaterial({color:spec.color,transparent:true,opacity:.88,blending:THREE.AdditiveBlending});
+      const ring = new THREE.Mesh(new THREE.TorusGeometry(spec.size*1.52,.012,8,100),ringMaterial);
       ring.rotation.set(.8, .25, -.3); group.add(ring);
-      group.userData = {speed:.12 + i*.012, shell, ring, angle:spec.angle, radius:spec.radius, baseY:spec.y};
+      const spectralPhase = i / divisionSpecs.length;
+      group.userData = {speed:.12 + i*.012, shell, ring, planet, planetMaterial, shellMaterial, ringMaterial, spectralPhase, angle:spec.angle, radius:spec.radius, baseY:spec.y};
       divisionWorlds.push(group);
     });
     const divisionOrbit = new THREE.Mesh(new THREE.TorusGeometry(6.55,.012,6,180),new THREE.MeshBasicMaterial({color:0x3e9bff,transparent:true,opacity:.18}));
