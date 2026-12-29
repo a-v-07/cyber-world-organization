@@ -225,13 +225,13 @@
     renderer.toneMappingExposure = 1.18;
 
     scene.add(new THREE.AmbientLight(0x7394bc, 1.25));
-    const keyLight = new THREE.PointLight(0x72efff, 145, 55, 1.65);
+    const keyLight = new THREE.PointLight(0xa5ff68, 165, 55, 1.65);
     keyLight.position.set(-4, 7, 10); scene.add(keyLight);
-    const rimLight = new THREE.PointLight(0x9875ff, 155, 65, 1.65);
+    const rimLight = new THREE.PointLight(0x3cae67, 145, 65, 1.65);
     rimLight.position.set(8, -3, -6); scene.add(rimLight);
-    const mintLight = new THREE.PointLight(0x62ffc7, 72, 48, 1.8);
+    const mintLight = new THREE.PointLight(0x9bff7b, 88, 48, 1.8);
     mintLight.position.set(-11, -5, 3); scene.add(mintLight);
-    const roseLight = new THREE.PointLight(0xff5e91, 38, 42, 2);
+    const roseLight = new THREE.PointLight(0xff5964, 52, 42, 2);
     roseLight.position.set(10, 7, -8); scene.add(roseLight);
 
     const world = new THREE.Group();
@@ -282,7 +282,7 @@
     const core = new THREE.Group();
     core.position.set(1.4, 0, 0);
     world.add(core);
-    const globeGeometry = new THREE.SphereGeometry(3.05, 96, 72);
+    const globeGeometry = new THREE.SphereGeometry(3.05, 112, 84);
     const globeMaterial = new THREE.MeshStandardMaterial({
       map: createWorldTexture(), color: 0xb4e8ff,
       roughness: .34, metalness: .42, emissive: 0x0a3650, emissiveIntensity: .48
@@ -291,17 +291,17 @@
     core.add(globe);
     const wireGlobe = new THREE.Mesh(
       new THREE.SphereGeometry(3.09, 28, 20),
-      new THREE.MeshBasicMaterial({color: 0x76eaff, wireframe: true, transparent: true, opacity: .055})
+      new THREE.MeshBasicMaterial({color: 0xa5ff68, wireframe: true, transparent: true, opacity: .075})
     );
     core.add(wireGlobe);
     const atmosphere = new THREE.Mesh(
       new THREE.SphereGeometry(3.22, 64, 48),
-      new THREE.MeshBasicMaterial({color: 0x42cfff, side: THREE.BackSide, transparent: true, opacity: .16, blending: THREE.AdditiveBlending, depthWrite: false})
+      new THREE.MeshBasicMaterial({color: 0x76ff75, side: THREE.BackSide, transparent: true, opacity: .2, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(atmosphere);
     const cloudShell = new THREE.Mesh(
       new THREE.SphereGeometry(3.13, 48, 36),
-      new THREE.MeshBasicMaterial({color: 0x8fdbff, wireframe: true, transparent: true, opacity: .055, blending: THREE.AdditiveBlending, depthWrite: false})
+      new THREE.MeshBasicMaterial({color: 0xc4ffb5, wireframe: true, transparent: true, opacity: .075, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(cloudShell);
 
@@ -312,25 +312,57 @@
     orbitA.rotation.set(.95, .15, -.35); core.add(orbitA);
     const orbitB = new THREE.Mesh(
       new THREE.TorusGeometry(4.55, .009, 6, 180),
-      new THREE.MeshBasicMaterial({color: 0x997dff, transparent: true, opacity: .4})
+      new THREE.MeshBasicMaterial({color: 0x52d77c, transparent: true, opacity: .46})
     );
     orbitB.rotation.set(1.28, -.3, .2); core.add(orbitB);
 
     const orbitC = new THREE.Mesh(
       new THREE.TorusGeometry(5.05, .012, 6, 220),
-      new THREE.MeshBasicMaterial({color: 0x73ffc8, transparent: true, opacity: .27, blending: THREE.AdditiveBlending})
+      new THREE.MeshBasicMaterial({color: 0xb8ff88, transparent: true, opacity: .36, blending: THREE.AdditiveBlending})
     );
     orbitC.rotation.set(.72, .6, .65); core.add(orbitC);
     const orbitD = new THREE.Mesh(
       new THREE.TorusGeometry(3.72, .007, 6, 220),
-      new THREE.MeshBasicMaterial({color: 0xff759c, transparent: true, opacity: .22, blending: THREE.AdditiveBlending})
+      new THREE.MeshBasicMaterial({color: 0xff5964, transparent: true, opacity: .29, blending: THREE.AdditiveBlending})
     );
     orbitD.rotation.set(1.42, .1, -.52); core.add(orbitD);
 
+    // Living cyber systems: rotating shield field, scan sweep, and a perimeter of moving satellites.
+    const shieldField = new THREE.Mesh(
+      new THREE.SphereGeometry(3.48, 64, 48),
+      new THREE.MeshBasicMaterial({color: 0x8cff75, wireframe: true, transparent: true, opacity: .065, blending: THREE.AdditiveBlending, depthWrite: false})
+    );
+    core.add(shieldField);
+    const scanRing = new THREE.Mesh(
+      new THREE.TorusGeometry(3.32, .025, 8, 220),
+      new THREE.MeshBasicMaterial({color: 0xbaff83, transparent: true, opacity: .8, blending: THREE.AdditiveBlending})
+    );
+    scanRing.rotation.set(.7, .15, .2);
+    core.add(scanRing);
+    const perimeter = new THREE.Group();
+    core.add(perimeter);
+    const satelliteMeshes = [];
+    for (let i = 0; i < 18; i++) {
+      const angle = (i / 18) * Math.PI * 2;
+      const radius = 4.25 + (i % 3) * .24;
+      const satellite = new THREE.Mesh(
+        new THREE.IcosahedronGeometry(i % 5 === 0 ? .105 : .055, 1),
+        new THREE.MeshBasicMaterial({color: i % 7 === 0 ? 0xff5964 : 0xbaff83})
+      );
+      satellite.userData = {angle, radius, speed: .12 + (i % 4) * .025, lift: (i % 3 - 1) * .38};
+      perimeter.add(satellite);
+      satelliteMeshes.push(satellite);
+    }
+    const breachPulse = new THREE.Mesh(
+      new THREE.SphereGeometry(3.25, 32, 24),
+      new THREE.MeshBasicMaterial({color: 0xff5964, side: THREE.BackSide, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false})
+    );
+    core.add(breachPulse);
+
     const stationDefinitions = [
-      {key: 'domains', position: [-7, 1.4, -2], color: 0x4be6ff, size: .68},
-      {key: 'programs', position: [1.4, -6.5, -2], color: 0xa88aff, size: .74},
-      {key: 'about', position: [9, 1.6, -2], color: 0x75f5cc, size: .62}
+      {key: 'domains', position: [-7, 1.4, -2], color: 0xff5964, size: .68},
+      {key: 'programs', position: [1.4, -6.5, -2], color: 0xa5ff68, size: .74},
+      {key: 'about', position: [9, 1.6, -2], color: 0x52d77c, size: .62}
     ];
     const stationObjects = [];
     const stationGroups = [];
@@ -396,7 +428,7 @@
     particleGeometry.setAttribute('position', new THREE.BufferAttribute(particlePositions, 3));
     const particleField = new THREE.Points(
       particleGeometry,
-      new THREE.PointsMaterial({color: 0x8ddfff, size: .055, transparent: true, opacity: .72, sizeAttenuation: true})
+      new THREE.PointsMaterial({color: 0xc0ffab, size: .06, transparent: true, opacity: .78, sizeAttenuation: true})
     );
     scene.add(particleField);
 
@@ -511,7 +543,7 @@
       if (autoMotion && !reduceMotion) {
         core.rotation.y += delta * .075;
         wireGlobe.rotation.y -= delta * .018;
-        cloudShell.rotation.y += delta * .035;
+        cloudShell.rotation.y += delta * .035;\n        shieldField.rotation.y -= delta * .026;\n        shieldField.rotation.x += delta * .009;\n        scanRing.rotation.z += delta * .19;\n        breachPulse.scale.setScalar(1 + .06 * (0.5 + 0.5 * Math.sin(clock.elapsedTime * 1.2)));\n        breachPulse.material.opacity = .018 + .018 * (0.5 + 0.5 * Math.sin(clock.elapsedTime * 1.2));\n        satelliteMeshes.forEach(node => { const d = node.userData; const a = d.angle + clock.elapsedTime * d.speed; node.position.set(Math.cos(a) * d.radius, Math.sin(a * 1.7) * .35 + d.lift, Math.sin(a) * d.radius); node.rotation.x += delta * .4; node.rotation.y += delta * .6; });
         orbitA.rotation.z += delta * .035;
         orbitB.rotation.z -= delta * .022;
         orbitC.rotation.z += delta * .014;
