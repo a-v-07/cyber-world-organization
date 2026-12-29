@@ -57,9 +57,9 @@ body:before{z-index:-5;background:
  radial-gradient(ellipse at 78% 72%,rgba(0,255,163,.085),transparent 32%),
  radial-gradient(ellipse at 8% 82%,rgba(255,65,112,.075),transparent 28%),
  linear-gradient(135deg,#02040c 0%,#071326 40%,#08091b 70%,#030611 100%)}
-body:after{content:"";position:fixed;inset:-20%;z-index:-4;pointer-events:none;opacity:.42;
- background:conic-gradient(from 0deg at 50% 50%,transparent 0 15%,rgba(57,190,255,.10) 20%,transparent 29% 45%,rgba(147,96,255,.12) 51%,transparent 60% 72%,rgba(61,255,192,.07) 79%,transparent 88%);
- filter:blur(72px);animation:cwo-nebula-drift 46s linear infinite;transform-origin:center}
+body:after{content:"";position:fixed;inset:-24%;z-index:-4;pointer-events:none;opacity:.66;
+ background:radial-gradient(ellipse at 26% 36%,rgba(31,117,255,.25),transparent 31%),radial-gradient(ellipse at 72% 58%,rgba(153,67,255,.23),transparent 35%),radial-gradient(ellipse at 56% 20%,rgba(255,65,127,.13),transparent 27%),radial-gradient(ellipse at 18% 78%,rgba(28,255,200,.11),transparent 30%),conic-gradient(from 0deg at 50% 50%,transparent 0 12%,rgba(57,190,255,.16) 19%,transparent 28% 42%,rgba(147,96,255,.19) 50%,transparent 59% 72%,rgba(61,255,192,.12) 80%,transparent 89%);
+ filter:blur(78px) saturate(145%);animation:cwo-nebula-drift 46s linear infinite;transform-origin:center}
 #starfield{z-index:-3;opacity:.9}
 #cyberverse-canvas{z-index:-2;opacity:1;filter:saturate(1.25) contrast(1.04)}
 .ambient{z-index:-2;opacity:.19;filter:blur(115px);animation:cwo-ambient-float 22s ease-in-out infinite alternate}
