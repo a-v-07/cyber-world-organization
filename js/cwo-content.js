@@ -15,7 +15,7 @@
     if (typeof value !== "string" || !value.trim()) return "";
     try {
       const url = new URL(value, window.location.origin);
-      if (url.origin !== window.location.origin || !/\.(?:png|jpe?g|webp|svg)$/i.test(url.pathname)) return "";
+      if ((url.origin !== window.location.origin && url.origin !== "https://cwo.pages.dev") || !/\.(?:png|jpe?g|webp|svg)$/i.test(url.pathname)) return "";
       return url.href;
     } catch (_) {
       return "";
