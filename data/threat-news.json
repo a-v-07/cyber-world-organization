@@ -1,5 +1,877 @@
 {
-  "generatedAt": null,
-  "nextScheduledUpdate": null,
-  "stories": []
+  "generatedAt": "2026-12-29T22:09:13.114980Z",
+  "nextScheduledUpdate": "2026-12-30T01:30:00Z",
+  "updateFrequency": "daily",
+  "sourcesChecked": [
+    {
+      "name": "BleepingComputer",
+      "status": "ok",
+      "items": 11
+    },
+    {
+      "name": "The Hacker News",
+      "status": "ok",
+      "items": 48
+    },
+    {
+      "name": "SecurityWeek",
+      "status": "ok",
+      "items": 10
+    },
+    {
+      "name": "Google News · India & banking",
+      "status": "ok",
+      "items": 98
+    },
+    {
+      "name": "Google News · incidents",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "name": "Google News · vulnerabilities",
+      "status": "ok",
+      "items": 2
+    }
+  ],
+  "stories": [
+    {
+      "title": "At least 9 banks report cyber incidents in December; 6 temporarily suspend digital services - bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSXd6RzRDS3lBRl9lUnI4bEFWOGZSNEpxbk5laVVTZm9SQ2JuaExDSmRaYnVnSjNKOExiR3ZNODJXQ0JWMzczenRybmtpV2loTm5YNl9RUFE2VElUQ2hzZmNGWUVyc3NxOXNjakFYNW91dEtrUG5JOTYycWdMYjMwSGJIa1VlU0MzZzc5V1VUYU5HU204QlZKUmZ0QmJYVG1keUNidjJHUy1HN2pvTzl6enA1cVdkRnRjZ1kyUWRWRkttd2l4V2piTWYwdFpXeHZ3dHpURURMVUtQM05pM2ZIZnZib09zZ9IB6wFBVV95cUxNd01qdnRCdThjQkNFN0tfbzVjdXVLc0J5UHZ5S1I2YWpOc2JyRm1VQnJMV1U3NExEUHE0YnRKZzNOejZkQzdSQXY1a09FZVQ1blRTb1d4LTBGcHd4djlCMFhKNXM4cU9qTGVIc3VTZy1ydVFxbXFCbFE0RmNBRFNwdFpzdzVUME1oTjBlMERndER0eGVDdC1yd2FMb0ltcmNxdFFMdlFETHpjb2dRcFROS0JtWEtPZDlaTEtxYnhJcXg2clhlbGVYVl9md3JLVlZJOUtQcG9LZ25CeG8wckZvNmZmdkdsT2YyR1Bj?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "At least 9 banks report cyber incidents in December; 6 temporarily suspend digital services bfsi.economictimes.indiatimes.com",
+      "published": "2026-12-29T22:01:18Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "published": "2026-12-29T20:36:45Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "source": "BleepingComputer",
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "published": "2026-12-29T19:17:32Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Bank of India detects Rs 5.22-crore cyber fraud, lodges complaint with Maharashtra Cyber police - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbEZDMFFkNWZXWTBIcVlIeXRQSFIxVm02OEtTWlFzME9BYndINjB1amZGM3AyanlEaHJZR21MOU13cGRaRXFKT1N3bXUtQUtaMFJQNjV5MFA5LUtpRDZYVkprTW53ZzNiNWk3emE5anZlRHhFR203NGlMR3owTnI1RWdVMFVhVDVLQ1haNUNaOUFLN2diYVd3MUdpVkx2RnJTck9DSU9jaVVfaXczcXFNZzVqSUJBdGRqZGQweDBTYWFaQngyQ2dyQzhsX3ZqRTBXY3BZRXlGMWJCcmk0anhkT0FPMVZiUy10cGFBWjQ2MzU5Vmo5RXh0dUU0YzfSAYICQVVfeXFMTWlzRVdCSFFyVXVFSTl1UlA1RzBCcHRrak11Z2IxdUVhZDFNSHNfa1U0MTdtVjZJQktOWHhHZmJnTW9PVk8yT2VsQnRoMjA5ZGIwRThVUXl0NGdyeEdlcFJQNFU5b19HSzhsblc5OXZrOUlNeGprVldOQ2FFcW1RSUl5N1Vjd3FPYmh6TFJnaHFCR2Y2UHJ6MVBRRjZROFZTQVZ1R0lLWldtVkhKZ1dOOTVvYU1STkRBYUlqSWYzU0lpa1hycGlDUi15THRhSG9wR2hqTnRFOVFVZXltOENfR0dHQ0VrTVhvVUd1MVZMcmJiNDZ5UTVXUkRNaWxNVHlwenpn?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Bank of India detects Rs 5.22-crore cyber fraud, lodges complaint with Maharashtra Cyber police The Times of India",
+      "published": "2026-12-29T19:09:00Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud",
+        "Investigations"
+      ]
+    },
+    {
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "source": "SecurityWeek",
+      "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
+      "published": "2026-12-29T17:58:28Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "source": "BleepingComputer",
+      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+      "published": "2026-12-29T16:32:43Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "source": "The Hacker News",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
+      "published": "2026-12-29T16:11:48Z",
+      "categories": [
+        "Cyber fraud",
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "source": "The Hacker News",
+      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
+      "published": "2026-12-29T16:11:45Z",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "source": "The Hacker News",
+      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
+      "published": "2026-12-29T16:07:53Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "'Real Challenge Of Cyberattacks Yet To Come In 2027, We Need To Prepare For Significant Increase In AI-powered Attacks' - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOTlZSQW9HeHRBUFg3aXFvYThUVzFOc1Y3dG5tZXdlaWRlbjRQQUpsZ3JXVk9LTDdsMTFybk5tQWFFU2J0TTVXTUo4MENwS0RTR2g1QktheUs0LWVmdE5pYk1lQ2ludGllM3hmeGhOVm8xM3FFVTRnTndPOXplRG9RYVFsV1RLM20xMXMyeVFYMkNkN2ZzOXJNenZuNmZ4LU9iVGtXS3FsS3RkcTBmQTVLNTBpdFo0aUI4dllmcGtISHprSGd5X3A4YmpYME05RTB6UU5YNXhwYXFOR01WcUhVM1M0dU5GVUU1eDl2Y05Nb012WnZoN0JhTlBfclZBbzQ1cGR6OXg1RVpaLW9jVGRZYTd6TWbSAZoCQVVfeXFMTktudU1oTFB6bm85cHpzSC0zcVhUMERFQU1LdWZUUWxNNndjdkhmbzd2VnFaWVM0aXN1ZzU1cFYtUW15ZnFkS1E0ZTVqRnZyQUNaUDNwaFlDTHJHOFhoTXloTk5ZdldyeXpQYTUtUV9TV1hCcjFpeUpEZEpyOXNqY2Y5eDZuaXp0YUp3clhkMndPTHRDMF9PaGpqMlpXaU1PUVFRSUFyNjNCd3ptU3NKZ3hwQ1pmdkVOQ0s1NXNkdllVN2Z2UGxqTWNna3lnVUhyQ2Vvc3FnWkVVbzRidjlnVEhnZzlEMnhkS0tzelJDX2tUTUxPbWc5YmtHaXd5WG9FdXU4UlRRZlFBeUdmNDNwQWRlSnAtQ09VcHpR?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "'Real Challenge Of Cyberattacks Yet To Come In 2027, We Need To Prepare For Significant Increase In AI-powered Attacks' ETV Bharat",
+      "published": "2026-12-29T15:25:50Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "source": "BleepingComputer",
+      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+      "published": "2026-12-29T15:00:16Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "CISO Conversations: James Blake, CISO of CISOs",
+      "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+      "source": "SecurityWeek",
+      "summary": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
+      "published": "2026-12-29T13:02:30Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "Red Hat Investigating Ansible Galaxy Hack",
+      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+      "source": "SecurityWeek",
+      "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
+      "published": "2026-12-29T13:00:19Z",
+      "categories": [
+        "Cyber fraud",
+        "Vulnerabilities",
+        "Investigations"
+      ]
+    },
+    {
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "source": "The Hacker News",
+      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
+      "published": "2026-12-29T12:46:39Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "source": "The Hacker News",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
+      "published": "2026-12-29T12:31:15Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "source": "BleepingComputer",
+      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+      "published": "2026-12-29T12:28:42Z",
+      "categories": [
+        "Investigations"
+      ]
+    },
+    {
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "source": "The Hacker News",
+      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
+      "published": "2026-12-29T12:15:11Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "India’s financial services face an average of 3,697 cyberattacks per organisation each week: Check Point Research - varindia",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZlhPMGJ0ZWUwdTBLRHBJcnVrOFR0T0hQNnBjXzNQWG96dEk0RHlkbVpiQV9zNl8zR2VaNEhHZ3ctLW01UGlxM0lENDF4THMzemhMTmYwUS1DQUFFZV9Oeko5X3AwQ3NORzJRY3dLeHB0bjExV0RIRDRnY014WEtoZGJiMVhPSjlWeWZKQVZzTmNjclFBa1NtNm0zVDNMZUhZbEY4VWNFZlM1YkFFbC1BTHVFUnd6eHFsa2tCbW5lbzJRTmhEWG9QMjU2SkJTdk5pNVFrcUMtODRXREk2M3p4b0RCM1gyQQ?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "India’s financial services face an average of 3,697 cyberattacks per organisation each week: Check Point Research varindia",
+      "published": "2026-12-29T12:08:27Z",
+      "categories": [
+        "India & banking"
+      ]
+    },
+    {
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "source": "The Hacker News",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
+      "published": "2026-12-29T12:03:05Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "SBI Digital Services Disrupted For Over 5 Hours Amid Cyber Incidents In Indian Banking - Outlook India",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUTRiLVF4WW9fQ2txenI3bndaRFBrY2Mwc3JuVHJ5UGJsby1PTXZ4LXE0ajdaNDViMTE1cDcydXB3R0pUaTE3UW4yYWNvd2JOcDlOZHdnRmlEbjFYeUNQZUVNYXdXRTdRTjZkTnlNTEFCbndWSENiLXR3MV9mX2hvMVVwTWtYQ1ZuT3hSRGZ2bHJXWFltckMzWldJOWNUb3FrdmhJQ05vMjlRLTI2TWVDNzUwSkV5UUROaUxWRmUzM0hnUdIBzwFBVV95cUxQZ2VlQ0xhZEVNdk80cjJteUpNbHRQMU5OWjBfRHNqSm92aTM0YkZpSEw3VW1mamN6TUFvcmw3NllUa045WTJBZENHNUhkTDJ6a3ctbnd0MWhPZ3lCQ3pBZUJZdjM4dDhWQjhNdFdqN3BmNEl1S0txTUNrY1pzMnZ0YzlmZmlUdDNXUzVnN3FuMXBCQWxOamNlMWNlbmxoWFpyUEZjcl9FT0lnUWFmOUM4cktnVFJQcDczQkU1VTNfS3hKMUxxUjItR2pvRG5ybE0?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "SBI Digital Services Disrupted For Over 5 Hours Amid Cyber Incidents In Indian Banking Outlook India",
+      "published": "2026-12-29T11:41:50Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Cyber incidents at RBI-regulated entities more than double in 2026, financial losses surge fivefold: Govt - bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPLWpkWDZibjVESUhHMTg0UDhrdTdoVXpiR0ZPQUN1V08zQjhoMzFvRk5tend4S3JOVVdyWWFOZDNVazM3dTJQVU9fNDIwemFlUU1qWm96R2VLWmpXOE5pQlNHUWsxaFlyNHBGUVJPVVF5MUlkd0tNX2NQVlBQWktaN2dyemdWa3I2X2J4bHY4WEI1UnBXM2FVYzdUZC0yU2twTDM3WXNUMzZya0pFZEszaWhvT08wWFBQaTVvQ2FqdVVZZ2pWZmlWT2Uxbm5UV3VleTJPUVF4djlMN3dma1gwUmVQaUJFcjVMMDJBQ0lBTHluS2xweG1OOC04X07SAfwBQVVfeXFMTy1qZFg2Ym41RElIRzE4NFA4a3U3aFV6YkdGT0FDdVdPM0I4aDMxb0ZObXp3eEtyTlVXcllhTmQzVWszN3UyUFVPXzQyMHphZVFNalpvekdlS1pqVzhOaUJTR1FrMWhZcjRwRlFST1VReTFJZHdLTV9jUFZQUFpLWjdncnpnVmtyNl9ieGx2OFhCNVJwVzNhVWM3VGQtMlNrcEwzN1lzVDM2cmtKRWRLM2lob09PMFhQUGk1b0NhanVVWWdqVmZpVk9lMW5uVFd1ZXkyT1FReHY5TDd3ZmtYMFJlUGlCRXI1TDAyQUNJQUx5bktscHhtTjgtOF9O?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Cyber incidents at RBI-regulated entities more than double in 2026, financial losses surge fivefold: Govt bfsi.economictimes.indiatimes.com",
+      "published": "2026-12-29T11:19:24Z",
+      "categories": [
+        "India & banking"
+      ]
+    },
+    {
+      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+      "source": "SecurityWeek",
+      "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
+      "published": "2026-12-29T10:50:00Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+      "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+      "source": "SecurityWeek",
+      "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
+      "published": "2026-12-29T10:25:43Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+      "published": "2026-12-29T09:16:32Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Cyber attacks hit Indian banking sector - News Today",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOajRHY2h6T1RzS19RSWh0Y0pqQ2wzUm8ycl9EYTdRckJqdzZJdmRQVzZCbWJLMmtFUjZhUDRaYWRhSkVNcjJxVmRSZFdHQUIxVW1hT1prMlp6OUtSLVdIcy11b2M3aDFRR19ZZGpWRGpkcTktNjNCRUt6ZDZlNWxmOWxR?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Cyber attacks hit Indian banking sector News Today",
+      "published": "2026-12-29T09:09:58Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+      "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+      "source": "SecurityWeek",
+      "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
+      "published": "2026-12-29T08:42:00Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Bandhan Bank Reports Cybersecurity Incident Amid Digital Security Issues At Indian Banks - Outlook Money",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZHhjSnFCMnNfdnBKU05TN3pYRjZETUpNQTZnWUtnWjlqbElHdlptemFtTUNGaEpoS2k3MGJOaEZ1YjF4Y0MycHZmdWp0SzRqOS02SHNoWVlWaEdHM2d6WllyZVNqRHo2aFk4OWE0REdYdDYtY3ZSdXB2LW1KdnZRV19tR0ZMekNiV0I0dWk3N1Awa2xZdFd6N01JRml2MzBuTFFyaGo5NXpvNlNidXp6Nk13ZVQ4SlZsTWNUMzlxaXhrZnfSAdABQVVfeXFMTnBPWk1CQWI0b2RXRGQ1NXNDdGFKQjhRVTZKcUZjTlo3cEowT1FPQUI1cDRkb3Qtc05UV0FTa2ZTUlRHY0Q5dlpYSDZESG5zSHdic0Z2bmYxRTlkV0FYcmFMTlBHS2k5V0dQcmo1WTZST01ZNDRZSDlSZVI2STZqUEVWLUd0cUQzSHo3MW1NamtldXVSZVRCVmJuRXc3WEdtVDFKcnJXLVlYX3BiQ1B2OGphSXliUU1aLVc5N2JFOTFxSE9FNlVDNU41QkJuakZMaQ?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Bandhan Bank Reports Cybersecurity Incident Amid Digital Security Issues At Indian Banks Outlook Money",
+      "published": "2026-12-29T08:40:43Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Cyberattack on Phoenix Contact: Data Theft, IT Shutdowns and Investigation Into Possible Ransomware Activity - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZjVHQk1DcHRqNlBKbUJZaXZGTmxTRWd2QWNIb3FJSFJJQlo3UnJCSGkyMUlaVGVQeS1EUmRwX2JRMGhJVllYaHUzUnhpUXJWWWNELUFKRjJyWnhMNk0wT19DYVRySElrZklXRUh1UWxkYUd1TlUyZXBmTmMwWHQzMEhZeml5blFHUDhURmZwYktqUVRxN1ZjT2xMYXh4WDFVODV2dlNmYU9id1RBR3ZiQjg4aHhCM1lFNEIzNDNB?oc=5",
+      "source": "Google News · incidents",
+      "summary": "Cyberattack on Phoenix Contact: Data Theft, IT Shutdowns and Investigation Into Possible Ransomware Activity KarloBag.eu",
+      "published": "2026-12-29T08:32:44Z",
+      "categories": [
+        "Ransomware",
+        "Investigations"
+      ]
+    },
+    {
+      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+      "source": "SecurityWeek",
+      "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
+      "published": "2026-12-29T08:22:46Z",
+      "categories": [
+        "Ransomware"
+      ]
+    },
+    {
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "source": "BleepingComputer",
+      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+      "published": "2026-12-29T08:14:58Z",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Burger, Sanitiser, Tissues: Maharashtra Bank Fraud Accused's Demands In Police Custody - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaUx4Z2loS05jTVAzMnduNkZKOGo4RTNPcDFjUjV1UGV3b2dKejZjZURlb0xPalJfZ0VNejNCRHRlbmpiRzVwdWJpNUV4dGxyYUo0M09VWHBBbzVVUmpLMUtTSjNsVG9VZTNiRTNvT0x1Mmt1UV81Sk5wdmUzMmRQVVdmX0VHbXpXVHkzWTV4YUdSYmUtQUo1d09IVTIwSUd6cFZ3Y2JmVHIwZ2ZOdjdmcUpRdERIR0d3WEJ5RmYtYWHSAcgBQVVfeXFMTXBhZzdLM0g3eFVwTnR0UHhTNVJEMHU4Mll0WXpsUXpRZkg0OEVPQmpaUl9wd1pLMFl1d0NvQUY0dWhQS1dtakYybGszTDdIWE50am1WZmZNQ1J6c2NuTWFnWWljSVBERF96YUNWYkgxYTdkdHRtRFZGOHhlaEZxYkFjRXEzUEZoNFYtbGQtd0diNmN0dFpjcEZGRHl5WVJ4RllrQmpjRk1BdC0wOEgzMC1sRzhrWUFsVERFbWF6eWxxQlh4aW9zTDU?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Burger, Sanitiser, Tissues: Maharashtra Bank Fraud Accused's Demands In Police Custody NDTV",
+      "published": "2026-12-29T08:07:20Z",
+      "categories": [
+        "Cyber fraud",
+        "Investigations"
+      ]
+    },
+    {
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "source": "The Hacker News",
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
+      "published": "2026-12-29T07:50:25Z",
+      "categories": [
+        "India & banking",
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Decoding India's Banking Cyber Siege: AI Bots, Stolen Credentials And A Rs 92.54-Crore Heist - News18",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVkJld1pzeGdHM2pqNU81ZFZ4R1ZLS2J0ZU9LWHpEdkpoWEN3N0dYelE0Tmt5Z2x3ejhZUWliY0ZKU3hjUldMc1VjZWdMTjVBSFpfRmZqQjJHd0FSR3N4VW8teWtvV201RENSSEpuRG5tZ2pVU0tKZjNnZHMwYUhtZXY3Q1RNNVlSR3FZdnBtSGhBX200amhnSy1ncnpzdjgwR3NDZW03bDEzLXZDSnNUbDBYbU55bU1wMFdPZ1Azb2k3SmRKZG9pV3JBUVVPMXlyYjFKdtIB2gFBVV95cUxPLVhocXgzc29OYnJUMk1RWW9OczczdV81bDlHcmNJR2ptVHpGT0J3Vnk3UTViR0I3UHNXWi1OVDNiS25lcUt1MGR4X2hXbVBjM2FlMXdHZnhWdUpnQUFnbnlOR2RydUhuaEJfWlloZWlidG82elExZmh3WUpKc04yVDFQN3FqTnl2dTF2OVpwRWdnXzZiT2ZoY2ZINWFHMVpBSjNXbXR6OXNFYWducldFZnh0d1BLdTB5cWQ4V1FMWWpwemlLbHpOb05YdTQ2bjZwS2I4UjdMVjhYUQ?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Decoding India's Banking Cyber Siege: AI Bots, Stolen Credentials And A Rs 92.54-Crore Heist News18",
+      "published": "2026-12-29T06:34:57Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Is your money safe? The growing cyber threat to Indian banks - Fortune India",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaGM3M2ZmMmdnemxUVEE5UkNzd2p6ZFQzUE1GMFo0MXNTVWUwXzNuUkRnQzdhTEcyT1plZ3ZUVkRISnpBRUo4ZG1HdFJGWFZkSzdWQU54Zl9HdUxKMXNhUXByZ01SWHBVU3FJQmdNTjh3bzhRcjhTSVJZeTRyNUFKVmpIa0lFWUY0X0JrMWNHRl9kMG1xTW5ibm5abDlnWGlwcG9NS0tGUHNld255TVlDUmFtWmdaTVppSkJSZtIBygFBVV95cUxNV2Fzdi1YTHd6T1NOMXJhQnhpMWtVdHljNEVVYU1zbklQZExiT213c1h0bFhYbEhIN3hoVy01SkY2dHZ4RzhaZTREeGhtUE1uLUdpMHcwOENWWkp6YUFjMzZXNlJwOHBTXzdwdFdpZTdybnZ3MVpIVDNSUklDZEMzVkhZNkRtZloyQUZ2bHV4Y202VFRWa0FUelNEVDYxMG1sZXVyLTVvcTh5M2gzR2lqd0VOdW55Y1dVSDZtcm1kV0o2M0t4YTdTeW5B?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Is your money safe? The growing cyber threat to Indian banks Fortune India",
+      "published": "2026-12-29T06:16:16Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "India's Banking Cybersecurity Risks, Online Fraud And Growing Threat Of Cyberattacks Explained - Business Today",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSGpGaS1BM3RPeVRUTTFVc3V4b1hCTUFJU1lfNjZwODV5Z1ZsNUtEVTRsMzhIUDVlNW4tOEhZV2ZNWlExYWJsc2dENS00d2VXeGs4UUNZNEVtZ2JMalZNUDhsay1RanJPLXRHZk5sS2kyclhMOE9udDNxWWl6b2ctb1ZrdVgyWWw5TElwNk9WUWQ3dlZuMm5EWWpYWXBNMXdzS2F3R18taUpseHJ3RldSM1F6b2lhSTczLTVxUzQ1N21BWlpsZ1hwblE1U05zSmt3aU1PTW56MTZUc3RIdTY3WUdvTGFDRUxqYl9KRGducFFiUFU?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "India's Banking Cybersecurity Risks, Online Fraud And Growing Threat Of Cyberattacks Explained Business Today",
+      "published": "2026-12-29T06:11:46Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Bandhan Bank joins list of banks reporting cyber incidents, says services unaffected - The Week",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2FBR3FBekhJNUNHWGVrZGJOQVRMLUVvelB4aklfR2ttRno1RW5sY25sT25zMExjMWoxVjl5ZnN1NnBpS0tPS3E1bXNqM1pWaEE2TlJWT3J0b0s5bmZSb2Nra0dPcGdWSXR0aHlKbVo4SkZtUERzQzlCSHhMa0ZTSHdRNFpjbmvSAYwBQVVfeXFMT2MxeW51UjVRc2J1NzA1UE9GM3FNcjFTajJRdF90NkxLNW4wZHU0bFFDZGJ3MWZaOTA3Z1FkVm1BZmpDMVBQbTNNa2wwU0x5bjYxZ2NkQkh3YjZRTGRqS1oxbFNzRU5CeU5lYjBNU3NZVmxwVmI5Z3BDb1BnSm9NNFBtX1RuT3h4VFFiLW8?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Bandhan Bank joins list of banks reporting cyber incidents, says services unaffected The Week",
+      "published": "2026-12-29T05:38:54Z",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Bandhan Bank joins list of lenders reporting ‘cyber incidents’ after Axis, Bank of India, others | India News - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZ1kzbXFTMVVNV3BJS0IxbnpUaDJ4NF95dWJmZDNMMEFXYjZUTnN5NXROQk1NaC1aeDdjTVFfUkRWUlJyYmVoOWtxaWpyd21XR2FzXzlOV2dPRVo5QmEtcVJCY19CRm1xXzhSYWp5RlU3aEhZMFlQQVFpams3YWFXalN2TlVPTXdTbXpOcGo3NldXX25sM0dMZnNUVi0zRmxHR0xXRkdlRE1OYXlOcEhsY1puYVBZNy13a3VIYUYzOEJ5Z0xpX3VfdmJSRHRaOExwU3ROdXh6TUFPTkV5SWRMZzlZUdIB6AFBVV95cUxNcVRMNVgwM0trbjllVy1sb2tycXBGMFRfMlJCVXFrbEZmRmdvWHFrOVRXMk55cHZIajhjTWxSTi0yRGRFMmJfTU1mNTJTNGJNMG9yanV4Nk1Ucl9SVXZIZ2hYY2Z5Y2dVZnpjelhRYmt1N1VPMmx3a2VvRFhOYkIxLS1nd3lEMFNreVJmcFpaUUpfdGtEXzZsM1dfU2tiSHRxXzd0TzZqcDdrenhPVTBNRzhxZHJBbDNqS0F0SHp3ZWRVV0tkb0NVRzE3VmNKbmtyY3dMT0lHS0Z5RU9CWm1MeENkZnhCa0pX?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Bandhan Bank joins list of lenders reporting ‘cyber incidents’ after Axis, Bank of India, others | India News Hindustan Times",
+      "published": "2026-12-29T05:05:26Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Bank outages: Should Indian expats in UAE worry about their account security? - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTXZrVzZvSU5OcXMweTF2N1ZnR0FWZWVoVXNpZHFKLVJpMS1nc19JelZMR3ZTSXhqVmdHNnE1MWVmSXZkdVl5MjBoN2RDeVBsUUZaX0gxZTduYnE1MVhUQVFiZGw1MVhYTnVhWVI3RzFJUWd2VWJkVlpoemlibE51NGx0c1NyY01LUDR3UXUzRVpDeVl3VlkyRG9JaWRHT2JZaFNXNElzNGNnOTNRY2lXX05Zb3BGa1lwZkhnMl9LVUI3aTjSAdYBQVVfeXFMT25NTF9VcTBUeEtjM1dxY1ZsNHFCaE8wcDRMSnhjSkNVRnJkNDA5T3RzTEtjdllITVVIUENCUERJWmtQNkNPSlNsZUNIRVFpTFYycENiZDNsdEdRb3dyWXdadzkzUTNFUmdXVnpLNERBbjFfTVZtS2FvbGtRenRaY0NERnplRkZoYUFWT3dnTGNIaDlIdENUXy11RU5tV2c5OGhfZFAxU3RyZVVTUHh2bkczLUFKVDlNamIxRzJ6MGU0aW52V2dNcWFOTjNSclpMZV9rRlowdw?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Bank outages: Should Indian expats in UAE worry about their account security? Gulf News",
+      "published": "2026-12-29T04:31:43Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Cyberattack strikes again! Bandhan Bank shares in focus after private lender detects cybersecurity inciden - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNN3pUeEd0NkxaX09sUUtGQm04bTJoYjVVM3BYRG5URU9BUlFRWUYtQXdUeWxuV25xLWZUV3lsdFNQNnRfcXdoeml0REZBQ0ZlX2F3UzlXZG1vaUZmM3BqQ0JwRUdpc0lGaF9GblJodFR0ZFIwRzlnbWVqY013NWlHZ1hxMTZHZzFVamRwQUVTR0lVVTl0dkZaQ3p0UUdzREVmalZqZ1FDYV96SmZkVkIxdTBMSXRmc205dTRSMWt1ZHVvalBsankxQkNtOUplYXdRSFRma1dZQnROWmhnRkwxVjc3Rm1GMXhGblNPZWlZQ2o0MllPaEI2SHZvVkFmZGFYY0t3bWhORkJiQTdT0gGSAkFVX3lxTE1KMG5fcUNSSThuRnJTemtwaFVfSVJNX050bmhKbjAta1NzT2FhWE4tS3k2dS0zd1ZsdlJWdW9OT3hrOWlpaFgzX0J3dUc4djh1ZVgxN2pIcWQ1TnN2VUVCQnFSb2dBY3pzZkEwUGNVTUNDSS01ODYxZ2NUWDJrNjhIWUhybnFQQ280VFl1c2pSdlNSX1JPalBrQm9xMWpJWF9XZElLUWpucTQwb2pKTWVURUJXMDVPMGw4NHFvZXBXNXZVWTlWNlNOWkVnSF9PYUhIdDRhQmFDZTk1MUxoRzdoVkNIR01NMDd0ZDhPUDVBb0xnYVBwZWJ1UTZhOHg4OWhWVVhyUGVJR3lncjdTT2xFekE?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Cyberattack strikes again! Bandhan Bank shares in focus after private lender detects cybersecurity inciden The Economic Times",
+      "published": "2026-12-29T04:20:38Z",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "source": "The Hacker News",
+      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+      "published": "2026-12-29T04:18:04Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "source": "The Hacker News",
+      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
+      "published": "2026-12-29T04:07:44Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "Three held in Rs 2.41-crore investment fraud, links emerge to Bank of Maharashtra cyber heist - Telegraph India",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOGd5c25IYlhfV1dRMV80RF9SOVBVb1E3dXdWbW5hLUdQckZFS1Z6Yl9Qa1FQNHlhLW56N1JseUl1cXNDVkd3OUZPRXByd3RTWjZuX1NaVTA3S2VfM0RQM2U1cEtmTDJsLWdvTDZhTF9MR3ZKODI3WXdkcU1vdHlUTHI4eHdXTlFyZHZydVRraGpidkxZLTROaEhfMlBjMWxXZTBITlVYMmtZQS1iLWxYSkZXaDZTUW9uN1RYaEpCN25IWU5hV1I3b0FGSnR6cGdSb1o4OGdiSFjSAd4BQVVfeXFMT1dDRFRNUmxTSHFyWXlYX0hzXzlhUEw5VFF0WDc4NFBVWGE5Z3o3dGx1VHJGQVJpek9PQnB0QU1hY2xBa3JMLUFtLXdQdWZrdVlna3B4dFE4NDVSSnRyZ3dXamNvbDZNejVnOGlIZ05RN0hUeE1iWlIzc0NmRXI4ajJtVU54bnVvbkFONjhzZWxOUlpxOXNPdVZvOE5xd296ZlNmWkFOMWFqRF9CaFEwUnBqMndERUVFLWM1VzdoQzRRV1M1VGNLNW1qOTNkQXpfaEF2VDRUemhyUnhidTdn?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Three held in Rs 2.41-crore investment fraud, links emerge to Bank of Maharashtra cyber heist Telegraph India",
+      "published": "2026-12-29T03:58:53Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "source": "The Hacker News",
+      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that",
+      "published": "2026-12-29T03:48:40Z",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "source": "The Hacker News",
+      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not",
+      "published": "2026-12-29T03:36:54Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Gwalior businessman sells bank account for ₹10,000 to scammers for cyber fraud; arrested: Police | India News - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZlB2cWc5ZlRwNlRLWlhhS3ZtLWZ2SkZyczJJbGY1S0k0UDBkak13V3FqUjdxLXNnMHNBdDdqMXNiUl82NFVqako0OGdMaHBkQkQwUERTRTVKcVd1RlhoVm1YdWFoTmNqZ1lXVlNYZkJidHpEcUFNVzRiMDRyb0N2MFZjM0RCVDk0ckFxcWZkbFJPbkVwLVk5X3g5VTI0YmhnbnJFMVZMMG5aVzJwQTBuSkFEbW4tYWp1WnFjQS1WWnduVEFCUUFKQVVxWDE0MFJUem9aenhudXVXZU05N3NDcnJuZnhuUGF0N3poTC1MYVbSAfYBQVVfeXFMTTJSajNCbUIzeUVMV1daeTRFZzF5b0F0Ulc3TG5Va1d6WHpSRldYSnFVd2lxYklheVRuQURyVm96c2o2Z0NkaG1nTlRJSkR5cGdFVEVTd25WSWRvMTNoNjZJUjdYVFVzalFvYUtFWWtqVnUwYUlsYzBEZDdCdTlhUEpNUXVOeUlaS3JoWFJGN3BBQVMxWWVWRG1wR3pEaTF4SkUtOGZUQ2NTR01MOHRrdHNoNUp4Z3hSb1JfaWlsY3BlSElHVXdKZ2dPM05tQjlhMnZvT3FGTUxVTTQ0cmpHTW9Fb3pSc3lWT0xOSUJ2QS00eWgwR2F3?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Gwalior businessman sells bank account for ₹10,000 to scammers for cyber fraud; arrested: Police | India News Hindustan Times",
+      "published": "2026-12-29T03:28:03Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud",
+        "Investigations"
+      ]
+    },
+    {
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "source": "The Hacker News",
+      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
+      "published": "2026-12-29T03:18:00Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "source": "The Hacker News",
+      "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
+      "published": "2026-12-29T03:17:05Z",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "source": "The Hacker News",
+      "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with",
+      "published": "2026-12-29T03:01:25Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Bandhan Bank reports cybersecurity incident, says digital banking and payments are unaffected - Gizmo Times",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUGY1UUc2UXJObktDaEhmRmlyWExMM3BEMVg5Wld2aDRhLWhzNExDalhWYnh6M2h1YjFKczJPSkYxR05qdE13YzNIWVFIeFFLclFUZHpCQUtJa09lQnhRb0NPVUFwMUNWUUxwZjlEMGszTk9DRWxWMFJ6WTZHVUo3Nzhlc25YLWpZQ0lLQWVVSWE?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Bandhan Bank reports cybersecurity incident, says digital banking and payments are unaffected Gizmo Times",
+      "published": "2026-12-29T02:35:25Z",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Nine banks hit by cyber attacks in December, digital services and customer data at risk - Telegraph India",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb2o4Rk9vMWxmekV4cEFlNEVIQU1ubVo5cDVWVTZNbGNXbHVsMlhxdWJKRkZBYXl3dTctTk9ZdEliQlJQWWFJTmdXTUNQRVJvWk1hVGJoYWI4aUoxUlRGdXdrTnBkQ3RxZE9nWDhZaWxhUFBya05BTTNwMzZyaWY2U25XSUk2N0U5dXFQSUVqOW5ockZwU1Z3ZnBUZEZISlNaeGxQVFNoNGZ6VzRyN0toWVEyb2dGcThhdGRXdTVudmxlTjktWWNlT3hqVUQ1b1BtNWtEakt2ZW9GQdIB3wFBVV95cUxNc2NucDA3N3NFbkpCQ0V6RW1UYkZ6T0t0U1dHZ3h5eTNMN1dQLW43UGdFZTFrRHRuWDY2NU1CQ1IzMGh1XzU4WklkTDRBNjdTdmxEeFowc0gydlJkVThaeGZrYy04aWNEbnJRclJkcE1LdzZ6MWxvSGgyOHdpSWlvYUVWQU02RE9UdnpjNTlOUG96bkVOUGFVQ2pPb090OWNidWtVT05GM2NvN2hZYTRSaW9aYnl2NnAzdjJtM25kLWlOQUl5S18tdGhxaTI3NGU3RlJUNkFncUc1dUp2c0o4?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Nine banks hit by cyber attacks in December, digital services and customer data at risk Telegraph India",
+      "published": "2026-12-29T01:16:25Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Axis Bank reports cybersecurity incident, says no impact on operations - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONXR5eF92ZzI2UVY3QXVDaTBsZmN3eldLMTNDMU1OeHhQTTBZUU8zcnFEdzZLdHpnRzhuTDlzTzFBM0tVdk9HMWtxN2ZDNGd0UlhrblV0aVhSUDJ6bVdIZXF4ZVR4YnRMcGpQR0ZBMWRNbjFIbmlSQnQ0dVFlLVE3eE95Qk5sY3FfRF9SVWZqb29jc3RoNFV6UWk2bUxacENhTkJmanFid3o1YWpZejdIaGwtVTFsWnpWN2lCUUFTbzBCSER6dXd5bEVhemFKeW8yZHpOYWotUW96ZHPSAeABQVVfeXFMT1RyMUg1SW00c2lsdFJFakFIWU5NQXRraFZ5OURYMHJGdFlpY1ZzcVk2VzBHY0IyYTZ6Vm84S0JQZ3Fqb21rUjBIcnRad2dCc0piRVlHeGpJUDE0ZWs1SXRWYmJReTNUdlpYMzJieDhMN2pTempiUExaX19NVklhVzdEQXZJeG8wdE1DM1dkSkdoMndUZmQ1RlhRaTN3OEFfWEFMc2ZjQUlYVEpGN1pST3JlTmxnNW1EWmxPcm5LUlhEb3RtMVlmek84c1VZVW9RU3VUdEtrV3JkQTZIWnFEWUQ?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Axis Bank reports cybersecurity incident, says no impact on operations The Economic Times",
+      "published": "2026-12-29T01:01:55Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud",
+        "Investigations"
+      ]
+    },
+    {
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "source": "BleepingComputer",
+      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+      "published": "2026-12-28T22:51:08Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "Pune police arrest 2 more in Rs 92.5-crore Bank of Maharashtra cyber heist - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTzBReFZUX3M4N1NHa2hobHBVNjBYajA3cmdzakRBRHpyMzg2MDJhamVFdVFQeFh1aThkZFA3MUxNdkJWZDVvaER3VXBWV2U1dVNUbHpSQTVIRFZPQmVJcVBmOGxDSHlNSVF2eWJicDJOSFVHVGsyWDFjQXgwRXM3TG9PMDNyVTJ2M0tCUzJSMWY0bjhGQS1PYmw5TEJ5eEVYSkJSdko4ampKeTNWUV8yNmFaM2ktSm_SAb4BQVVfeXFMUGlES2VhQk1qaDJlTHk3amVrbC1Xb29jM2hwX2diUVA5aUh2aTNnU2drVXc4RzFDOWRsc240T0dKR2Z3aHFLd0ozdjRjbGQ0eXpHaXBWVk85WGd1TEZvT2QtQkVGSlk4QTBGamRlUXV2SmpESmlaZzAzb1Y5b2I5akVnQVpYb2NRLVFBTVFfX3VLVDUtUHF5Y0NGRTJSUEZtVEJaMWlrTDk3Yjg2Z2ktSUJIOXpDMWFnM0RiVFBxdw?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Pune police arrest 2 more in Rs 92.5-crore Bank of Maharashtra cyber heist The Indian Express",
+      "published": "2026-12-28T22:39:00Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud",
+        "Investigations"
+      ]
+    },
+    {
+      "title": "Indian banks face cyberattacks as fraudsters target digital systems - Mumbai Mirror",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPekFIZzhnZk80R3RrOVowX1Aya2E5VEdlSHlOQzV1cl9xVDREUmZnM01haDFoOXhtcmszMk1DX1p1WndHWkZ1ZnFQejRobkpjd0Exbml2aGRaVXFrbmtYNFpBNVZodkh6SEhsRFVQWWxWVk5YNFg4aXlYYS1QNDNDdFp2anBiTUpHbzNZNjFuNXhGaktTVFJvVW5BOXJBSmVHN1dWb0dGM0hCUHQ0dzlBMQ?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Indian banks face cyberattacks as fraudsters target digital systems Mumbai Mirror",
+      "published": "2026-12-28T22:30:00Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "source": "BleepingComputer",
+      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+      "published": "2026-12-28T21:37:41Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+      "published": "2026-12-28T19:59:35Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Jio Payments Bank cyber fraud: ₹3.63 crore siphoned off in 17 minutes; are India's banks prepared for rising threats? - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOeUtDMUZYeGoxc0lsb25qSm14ZGxlWGlucFdGZnNscDZ0TlNtTEN0a0MxeE05WTFOMl82U29MLTJvelNBU0d3Q3g4VVFVOUFLeE9BdmdIMFl2Wm84eFlubmExXzhSNFVjSEJ2bktNZnZ2MHR1dDU4Z1N0VUEzUENwdFEwRWx2RndOQzN2WDhtVkIxQ2NoMDgyVlZoSDFST3FILWJyb292UU91YXdXek1tT3ZaRmFhdDRQalBzYWx5VjRGenN5Y2pvME0zbFhGcDlFVVQtOThvbkMzTEpnT1JXMkVQNVhLZVVxYXVTaW16aEg4dHczMlFsNXJIUjJJNlJ5OEl3WnA4cUxWTUxh0gGSAkFVX3lxTFAybXpZTEFLVy1ndHE4R1dJQ2E3V2FkSk9SNWtXdUdaOHNjTk1nMDdJZkxUOTJJeVNDOHhJX3FEWmdxVC1TZmpjYTNlN1UwZS1ZMkUzWWd4UFRNWmx2YlFaclZ3TVRlXzJUUU80ZXc3c0c5UkJZTV9JVVROM1Nxb0NUWWlZMUU1SC1aSlJndUg3WFJwcVZ5TnkyaU5VdlpGRTBJSHZNaXEzeWdqOF9LRFVWdVhMNzdic0VPMG5uMXF0OWhuRUREVzUzLWlqN2N6UVVQNTFkZ3RzNDJubHVHT0s3UU53ZEVjSHRBZTEtMTdSWTZYM2Q2U3g0UmNPVjJ1ck5oZ25LVHV5ck1kb3NzRG5TTGc?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Jio Payments Bank cyber fraud: ₹3.63 crore siphoned off in 17 minutes; are India's banks prepared for rising threats? Livemint",
+      "published": "2026-12-28T17:04:14Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "source": "The Hacker News",
+      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
+      "published": "2026-12-28T17:00:39Z",
+      "categories": [
+        "Cyber fraud",
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "source": "The Hacker News",
+      "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes. \"One reached a company's",
+      "published": "2026-12-28T16:27:40Z",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "source": "The Hacker News",
+      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
+      "published": "2026-12-28T16:09:24Z",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Axis Bank Hit By Cyber Incident, So Far 11 Lenders Affected - Deccan Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNlR3QkplUFNLZGpWemhQSlZSY1pRbERFU3hJanNwTHAyU0syOEdvQkxRNEQ0Tm1vcXpMUFgwVEh4bzZsdmd0bi16RGZaSGIyYlk1aEdZYW91bkRDeDFoc0NOb0xzTTJRQ2FSQkNObG84ZUdEZ3lSclRUeGVHLVJ0YTdTdFYzbVVjVnRnQzhrM1pjQWJBRkxUdmdBcFZPR0s3ZE04QmVqQkZnSHPSAbABQVVfeXFMTi1HWkttYmtOZHpLa1JQd0t0b2EtVnlxNkZxclZMaUNxQ1BtaFhKNlEyaUMzcWhuVThqQnRWZXpRd2d0dlhiUHM4VnU2Z0NpVWxBNTRnRVFiRVA0Z1BmLWdJWTM3TzdyQ1ZYWHJpRHVjVUNZTjJFeVpjRXNSbVJ6ZDNhOUFzb0hBWnBYOVRCS1NXNGhxNEoxOWZPLXh3STlaLVBucjJYYkt4Q3NoZVNXay0?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Axis Bank Hit By Cyber Incident, So Far 11 Lenders Affected Deccan Chronicle",
+      "published": "2026-12-28T16:08:59Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "source": "The Hacker News",
+      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
+      "published": "2026-12-28T16:04:50Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source": "BleepingComputer",
+      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+      "published": "2026-12-28T15:45:22Z",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Cyberattacks expose growing vulnerabilities for India - ET Entrepreneur",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWEhwb29tS0otTUs1eXdhZXJnOGxjVl9JYlRJcW95Z0lNWHlTeEV6WmJsZXhPV0xUcUdQZEJtLWNPWTFJSnNZeDhqSTV2VkNCR0ZtRnhNSFVwcW9xaS14Yy1jUFhod3hCU2JQOHlQTnlXOEpQZ3MxWXRhcTRKaWFhREQxYmRwVllKRWVZNEZVZklxSGNGNnRDUTBfSU43U2hsRkZldmROVHY0Mjd3VEZYWExTV0M1TWJBTkHSAb8BQVVfeXFMTzM0NVZxVjdtUVlwTktmX29pSGtuWlVXR01HU1oyNEp0LUlrSzZMUjBzblhsN2VyY09BeE4xbGpsZ2JrMzhvcTIwT3F1SGo4RDVzTDhqbV9BWTN6aHp6QnBBMll1Q1FSZ2Mtb243Z3VrUm5vQmVHNTZ6eFhVQmdmZnFsdjJHZG1BQ19XZXBRUFFrcHBNaEZaVzFlMTZ6UHhBczFKOVJSTUIxSzlVRE5iNlRHUHJMdHNqR0g3TW13cDg?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Cyberattacks expose growing vulnerabilities for India ET Entrepreneur",
+      "published": "2026-12-28T15:08:54Z",
+      "categories": [
+        "India & banking",
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Bank of Maharashtra cyber fraud: 4 arrested in ₹92.54 cr case; What Ashwini Vaishnaw had warned about - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbTUxSVFUNUtJcjV2YnppQlh0MWNXR1p4d1pBYzlFbDlGSzliRlhZYW1LNFFSYmFSX2hHdmZCZW9ibEZMWnFZOHRFaTFLcDZqYWUyMkRiUERGSXl4R0VOTzNfLUNySnJOOWdPOWdRb0Y1R0RPcGNzRHNoUWRNanQtTmQ5cWFiRm1HbFJqT3hnQkFBWm1rbk5pdWY3VmR2NDdFeklTRF9jRFVmUDZsVkZER1FEREd2MF9fVUFYcENpNU1pOThpSlJxc2FwYlgxT1dNUE8zNFlwUQ?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Bank of Maharashtra cyber fraud: 4 arrested in ₹92.54 cr case; What Ashwini Vaishnaw had warned about CNBC TV18",
+      "published": "2026-12-28T14:53:18Z",
+      "categories": [
+        "Cyber fraud",
+        "Investigations"
+      ]
+    },
+    {
+      "title": "CreditAccess Grameen reports cyber incident as cybersecurity concerns mount across India's financial sector - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcTZKUklwVlBQZEQ0SlFVSnY4STNfelN0SEZCN3laYXZCU2I1bDFWNzEtMmVaS0RWZzhmN0xGQl83LTZmUGozbVdQXzV0c0pEeFZHN240MkZ1bGUwaGRFR2lUaWJrbzgyVnI2MGY5SG9hSjR1SjR1S1pWeVZrWnNwYjRONW1BT2YtRzdLRDJiMTFCdUV2ZnNjUzk0d1JKdVZEQ2piMnNydnJzOGNGTnVUaTFGWHBaMHNOX005WWt6MGwtd3B4NXZ4UXpRcUVUc0ZDYzVLS1VHSGFwRFRnQkxFRnlPTndxaGt2NVNKSXRncw?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "CreditAccess Grameen reports cyber incident as cybersecurity concerns mount across India's financial sector ANI News",
+      "published": "2026-12-28T14:16:00Z",
+      "categories": [
+        "India & banking"
+      ]
+    },
+    {
+      "title": "One Wrong Click Can Cost You Your Savings: 49 Arrested in Cybercrime Crackdown Across 8 States - DD News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRWtXbmpDYjFWZWpqTVhQZk9BSjNsX3dIX2piMUplbE91WTUwMk1KYURqbWIxYTFZQlNZVXRWSW1MSEh5V0RFRVJCWnZONFBWb0l4eUtBOUxwM05oSWh5c084MnR4bHlKWlJQVERETWtLQUpYUTdPZVEwMjR2RU9mQUZYRDFOYVczeS1FVTNxRnpRQ3BQZ282WENWUUlOT2oyYTZLQ0dMcVd2cnZpcWM1WTdRNUJEcnk2YU5j?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "One Wrong Click Can Cost You Your Savings: 49 Arrested in Cybercrime Crackdown Across 8 States DD News",
+      "published": "2026-12-28T13:16:48Z",
+      "categories": [
+        "Investigations"
+      ]
+    },
+    {
+      "title": "Jio Payments Bank vendor hit by cyber fraud of ₹3.63 crore - TechGig",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGgtNmdlVld5YzBBZEZuSEZrMUxFcElPdVNmdy1oWVFxSnNUN3lSZWpVc0xOX1NfdmFFSkI3SjdyMnF1VGxTbXNHVUs4WG5UQjdxaktMRTRKQld2LWxiS2VzQ0JXeGNHZkNJN193TllsYW9aenNpNHk1RHU5VVQ0cHM5aFpFNEFDS1BxRks0d3V1TXZtUkdfNU0takZ3OUNPazlJLVZ1RzFGQdIBrwFBVV95cUxNckl5SUYzaXExXzRBZ01BQUhHNG5BSk9sSHJzVE83cXVLZVljVlYzM2hFcF9vQjlIcGFYOEpSc2U4MEd1bnplWVZfWHB5bS1YMWEzVjNJZjZ0aXVDOEdpdnA4LVNXQVZxNmNmaWV6Mk9INWVGTkc1NGxUbTVNbVZXbl9WSmszX3dwZFp0b25rTkxJM3YwZ00tRDFmOVBJNGRNYjFGa01OSmsxS2R2MVRN?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Jio Payments Bank vendor hit by cyber fraud of ₹3.63 crore TechGig",
+      "published": "2026-12-28T12:59:11Z",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "ASSOCHAM urges RBI, govt, banks to unite on banking cybersecurity - Asia Insurance Post",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53OG5wSGlTMzNSVGUzT2lSSDNxUlY3bF9MZElSc2M4bDFGT0s2d0tEdEcyTUFFNk1EMFB2YjUzVVlMUDUtd0JJUGlkQWFQekdhUnF3Rl9IMA?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "ASSOCHAM urges RBI, govt, banks to unite on banking cybersecurity Asia Insurance Post",
+      "published": "2026-12-28T12:33:53Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "source": "SecurityWeek",
+      "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
+      "published": "2026-12-28T12:15:22Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "SBI, Axis Bank among banks hit by cyberattacks: 6 ways customers can keep their money safe - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRmx6aHp6TmhVbGdmYUNWS2k0Z292SmNobG16WS1YWl9XV0pnSnRSSzRoSFNldnFxUVVlVW5SeTVST0o2WG16UnhUOVI1TzZWQWExVV9IaXRiWVpkVVl1V0FwQ1RKUkxyQWw0a1lKZWZSM3NQemFsT3R3TWVZY2Jkd1VoTUhTMFZQdlBLME1ncmtqeFpTYXJMV01pTDNOcVU3S3E4WnpsWURjWlpDZ0VOdjZkS092YU95dnV4aDBTejQzTElIZ0ZZWGdIZjNFdENXemNZMlNn0gHbAUFVX3lxTFBCRVRhZmQyTVZsT0xMQ1Z1TzF1X2RzcU8wa0JWUGVXaFY5SURzUTM4TzFaODRtY2MtYUdqM1pQQjV2Vm9QbUUwbVZ2R3Bfd3g5R2Q1R0EzMEN2MTh0QUw3VzdIUHdyZVQxMUx4eHlWa1M3NTFKcEVYejg1eTdwVHBJWU1LdEVpdjh4WXRSMjU0bkxVQkViczJfTWdsNnFOZ0Q1Z0sybFlldjh6UFpXelRLcUlSUjI1QVJtZGxVZG01NVlRTVd4QjNWMVZHcHlWOUdINXQzd2lLX1QzVQ?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "SBI, Axis Bank among banks hit by cyberattacks: 6 ways customers can keep their money safe Livemint",
+      "published": "2026-12-28T12:03:51Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "EXPLAINED | Axis Bank Reports Cyberattack. Why Are Indian Banks Shutting Down Digital Banking Services? - Open Magazine",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUFhUTEkxZ0Izemg1S2t3ZlZidDhTRHotWTlNWWkycmFuZWlkZlFua19fc1lMNExKOW1UeFAtUU1kUWU2d2lqU3plREI2a2NaczVFWlp1cU1mTERpQVZQSEw2Y29yVTJDVDVDZGR6bnhoVFV1VVBvU2djU2x4RmlwRUR0MDViR2g4LURUUDFwcHZKeThGbkZpODVmY3llLUg5dFBCaXV5dkhWUEl2OG5HcmZsR0Ffb3E5NkJTckc3dVV6djY2LVFmMnR4Z3Rpbmw2Wmc?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "EXPLAINED | Axis Bank Reports Cyberattack. Why Are Indian Banks Shutting Down Digital Banking Services? Open Magazine",
+      "published": "2026-12-28T10:39:35Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Nine Indian banks report cyber incidents since Dec 14; Assocham calls for coordinated action - Fortune India",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZkE1TmFHQ1pfaWNlRDh5R24xNlpCSXpSLVVib0p2cld0TVllZGhuZ0lmS0UzVFdyRXJDR095Y3FJQnJKaXIzYjZkNUZyWnY3ZjFQYUlDM0QzNDJzQzBfaDNOTERuMWJYWHFjeVhPX0xhLWJhVWdwV2lWeVJRU29GUjlMZ3d0SGdFT01xLWdWSTNoZmRtektzQ0NYTUFRTGk1blkxZU1XN0s3VVZWSERSbThXQVV4aWM5aGprVUlDanJPTzB4SURyd2l1bW82RWdyb01YNjlsUW7SAeYBQVVfeXFMTUJ1Z0s1ZWRhSWloYmwtSHJ5RnBNdXFfY2tJak9VRWhQUVpkOFg0UnVBOWw3VWJkVER0VW5qWGYtbDgzM1JqaHZWZlV3a0JqMTlxczh5LThzaG45TUpROGtqdmxpeDFpUllrY3BSNms2NllWS0QxN2hzNlIwanN3a0VUUVRUODJmS29VNEc1TUZ6R2oyU05maVdzWmkwOTQ3YklNUXVHcmFXYUFtOGNESkNzRTFYTHNGN0hFTTJZd1hHZ3NtZU5JaGJHT0tXekZkemM0YUdyUDYwQVhadHNZLUsyVEZFVUE?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Nine Indian banks report cyber incidents since Dec 14; Assocham calls for coordinated action Fortune India",
+      "published": "2026-12-28T10:22:21Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Cybersecurity in the Banking Sector - INSIGHTS IAS",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYmpMVW9aeEcyRTVDYTYyNjl0TEt4ZDdtck5GbmlpVmpWYl9sdTJuOVFhQkVJbV9PV21hQkp4MEY1ZG9yOEIxVnFyZVlEQ2hFS29JWTIxQkcxTHc4OHhSQnBrRDRVOEJldnVhNVpTV2p1UU5Dcy04dDR0cFBpdUVpRjlWT0UyQQ?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Cybersecurity in the Banking Sector INSIGHTS IAS",
+      "published": "2026-12-28T10:04:16Z",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Cyberattacks hit 8 Indian banks in 14 days: What happened at Axis, Saraswat, BOI and others? - Business Today",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYlJNUklaSTgxeUlNR1FkWUVKVjU0alJiZGhGLXBBVWhScExuRkRsTDk5T3ZuaE84UFgxZHRQb1BDOTZXWE0wcUw2aVlKaUljTVNUZFN0TkIzY2M3a3NRa2tRamZYMkpxSlBacXFtbi10ZjNVZG1NZW9odHJsX0pFT1k5TlJlVVF5NXh0Z0xsSUVsZS1qeTlwUnJiaHpYYXByLUpIOTBDYTUzeEQ3R2c1OGp5QUl2RGdmQVZqeTNkbnFVWURDU2FOQm15WWd3TjFKOUgwVDNGeWxVN2VWdjhPRzNZSVE3U1IzRm5oUVhB0gHzAUFVX3lxTE5BQUVVcHkxZDg3bGg1dUZDQlkxMzhFeE9YOE9VSUNzdGJnY3FZMEZ3NGswZXpvbzVWRFgyR1VvZ0gzb3gtLTlPR3NnendYa1pDVU4tdnV1ZEkzYllXOHVfTUN4aFhvVFBvWUo5cW9QbW43WXc0djZjYnpGNF9aVGxUNkp2UjJkQmZxRmZtMUc3OWhhcTBDYUNCQTEzSUdIc01iMGU1aFJWYVhPYUVtNWVIMnV6SXFqV0JpRExWT1Z3X1hTbDdES1V3cGU0ZGwwS2RtYW5CUHplbUY0WTZ1eDY3eVFFWnZwZjltVDRMa0MxM0ItYw?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Cyberattacks hit 8 Indian banks in 14 days: What happened at Axis, Saraswat, BOI and others? Business Today",
+      "published": "2026-12-28T09:58:08Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+      "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+      "source": "SecurityWeek",
+      "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
+      "published": "2026-12-28T09:57:23Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "ASSOCHAM urges RBI, govt, banks to unite on banking cybersecurity - bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcEFzWVQ3MEpHeU0tNHVGRjJybmFFZk1KOURzZ1Z1YzUxYTk5SUE0SnRtNlliTk83WmJNRFJUWWhaeURZckkzS3YtenlzQ3QyNVZEV1JlaWQtTlpEU3JqZVhVWl9tVlU3Y0IwWWFXaDd5LUhmcjhZblp0dHRYWS1IWGszNmdqU280Rml3SFJuaG90ZXYzNnRlLXRHd0l1ZEM0alVrazROVHVHU0RPaFhHSjM4bXNfTUh3eGFXOEFSWEloQdIBxwFBVV95cUxQSWVxY1JEdlEwanpuaUNDNkZ3dTA2UklCVzc3VThHeXBNWUc0eUxoVUlsc2QtMkZzSjZFNWVOVGVSb3hOMFFCRV81d244SFEtMW1LMndzZlBmRjFuNGNqcEVqeTdWN0RnWnNaX2JiNlYwQnB0dnY2azg1LWlMN3lhc0xnLUhCZnBRMnVJeVZuLWJtd2Z1SzMwUmFxajY4cjJJQlNSZ2QyOUhnbm40Q0hYWndqOWowOU8zMEo5dlNJVTRHNHJMQlZR?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "ASSOCHAM urges RBI, govt, banks to unite on banking cybersecurity bfsi.economictimes.indiatimes.com",
+      "published": "2026-12-28T09:56:15Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Cyber fraud compensation from 1 January: When do customers get full refund, and who can claim ₹25,000? | Explained - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZHJONnFOZzlZSllUS2NaV3p2VWxhdzBSSkYyYVFPQzc4ZXpqV2VPZExHTDE2V0wtRlJtenVaamo3QmdJQWM1MzhtS01kUlNHaHFaa2R1cFhoV1gxUS1IZDNVU2g2UEZNd2xRWUpOV0h0UEsxUXVWc0VkcGVtV2VmenlHU0REbFg4TUU5UzVrc0tlbms5aTBzTFJIbm1XUEs3cTcwRC1FdFV5Q3h4TjI1Q25IU1ZJdU9UMHZlUmk4THpXNlkxN2k2aHBDOVVndTJTZjJGOEppQVJZekViRTluTXlrLUV0Qm9IWG1OTlp2MTY4RTVfYjVYcXU5UUNsQ2NZXzVQdU91RdIBjAJBVV95cUxQWC12UWhFTUZqelgwOFRjd09ydjhBZW8xQnJYMVV5dWFMQXdUSmtYMF8xdVcyX0pVZU1rZkhnT2xxRE5Tc2c4UTRfV3dPT2hQT0tTLUswaEJNWUQ4UC1hbkJRZWJJUDJXTWh0Nlh2akN0SmM5M3pmcFlaSW8xRzlYc3Bpd0wzTGxwT0xxZUF6bmNCaDdYaVNhWmpOSnlUSEliR21Qd20tdjBibU11NlRBOURGcG1UU3NVSmpOSFNPWG5UZkZHNGU0QTFBRnJPTFFZaVVkNVhhRkwyWnNxel9kcS0za25pclo1MVFsaGktNUhUWmMxZVBMcVhNcFk4bUtkajgzdklLZWJRSGIw?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Cyber fraud compensation from 1 January: When do customers get full refund, and who can claim ₹25,000? | Explained Livemint",
+      "published": "2026-12-28T09:45:33Z",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+      "source": "SecurityWeek",
+      "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
+      "published": "2026-12-28T09:04:53Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "Cyberattacks hit SBI, BoI, 6 other Indian banks: Is your bank on the list? What happened? How to keep your money safe - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWkVMVUpoY3cxdkZvemNmWElvVUNreWsyalBDa2NHSFRYQjk3eEZVd2RxM3AtekR4bVNRanh5Y0hrVFEzd2xlMmJGcV9Ec1dDOTg4a2RkcDVnOU9WN1NtdURRcm83MmxkeFBXN3M4Vl9QeW9sNGNlcG1fSzBTVmxyRG5wLWtkcGdFMWhfWnRLUTNxQ3dRZlJDaVZia2F6WWJMa0xVbjBiN3BjZy1DVWppdlh6S1VvLXZmTnVCaDQ1UVFKMU14djhBV1BLTmNfU2Zwc3N2N0pDdEgtR293T1AtZzhQWmZaSkRPR19FWHJCS2Y1ajY4am5lN2daQkxvVGFna0xYNdIBigJBVV95cUxPbTlKUTNBV1hVTmlmSzlZcEg2NzdRcG03Tm4yZFJMbVZkU2hYQS1GOGoxSnN6VzZpYzE1UlI3YTRwX3ROeTFfdHdVY0VmMzd4WmFhRWlpdDFrNG5CQUJ0MTJ6ZjNVYkVCTHdINmZJeVp0bHU4a0hra0JOMkhCOENyTnVwdXY3NG9TY2o5Wm55R21FVXNFZ1ZrUkpyUk9tTzlqUmgxRk14Tk9PbnExeXpuLVJ0bWlWMzlJaHlNVE1YR2U4cFgtbl95WTBlZ1FKenNvbGx3NWR0cHFDNFNvUy1LQkJqMEs2TmNtQXhycXFzZXRCYnA1dXpXNkt0Z3BCeVVnU2xjNU5YSnIwQQ?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Cyberattacks hit SBI, BoI, 6 other Indian banks: Is your bank on the list? What happened? How to keep your money safe Livemint",
+      "published": "2026-12-28T08:00:00Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    }
+  ]
 }
