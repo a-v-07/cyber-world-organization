@@ -593,3 +593,19 @@ body:before{
   #starfield{display:block!important;opacity:.48!important}
   .gradient-text{animation:none!important}
 }
+
+/* CWO colour identity and scene-scoped telemetry */
+:root{--mint:#43d8b0;--cyan:#64c9ff;--rose:#a8142d;--violet:#153b65}
+body:not(.scene-domains) .threat-feed{display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important}
+body.scene-domains .threat-feed{display:block!important;visibility:visible!important;opacity:.82!important;pointer-events:none!important;top:108px;right:18px;width:190px;max-height:calc(100vh - 190px);overflow:hidden}
+.threat-feed{border-color:rgba(40,205,160,.24)!important;background:linear-gradient(145deg,rgba(2,10,18,.86),rgba(8,16,29,.72))!important;box-shadow:0 10px 36px rgba(0,0,0,.22),inset 0 1px rgba(110,240,205,.09)!important}
+.threat-feed-head{color:#50d9b1!important}
+.threat-feed-row>b{color:#b01830!important;text-shadow:0 0 9px rgba(176,24,48,.45)!important}
+.alert-pulse{background:#b01830!important;box-shadow:0 0 9px #b01830!important}
+.gradient-text{
+ background-image:linear-gradient(105deg,#f4fbff 0%,#57dabb 19%,#58bfff 38%,#173d78 56%,#8b142b 76%,#f1fbff 100%)!important;
+ background-size:300% 100%!important;
+}
+.orbit-card:hover,.division-card:hover,.partner-card:hover{
+ box-shadow:0 0 26px rgba(58,220,178,.15),0 0 25px rgba(65,151,255,.13),inset 0 1px rgba(255,255,255,.2)!important;
+}
