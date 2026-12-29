@@ -73,10 +73,10 @@
 
   // Three.js is loaded from a pinned CDN version; the rest of the site remains static.
   const sceneCanvas = document.getElementById('cyberverse-canvas');
-  const interactionArea = document.getElementById('scene-interaction');
+  const interactionArea = document.getElementById('experience') || document.body;
   const locationLabel = document.getElementById('scene-location');
   const motionButton = document.getElementById('scene-motion');
-  const activeDestinationButtons = document.querySelectorAll('.scene-destination-shortcuts [data-scene-destination]');
+  const activeDestinationButtons = document.querySelectorAll('[data-scene-destination]');
   const destinations = {
     home: {label: 'HOME WORLD · CWO CORE', target: [0, 0, 0], camera: [0, .8, 18]},
     domains: {label: '01 · SECURITY DOMAINS', target: [-7, 1.4, -2], camera: [-7, 2, 10.5]},
@@ -118,7 +118,7 @@
     window.dispatchEvent(new CustomEvent('cwo:scene-destination', {detail: {key}}));
   }
 
-  // Navigation links and section scrolling both drive the virtual camera.
+  // Navigation swaps full-screen scenes; the document itself never scrolls.
   document.querySelectorAll('a[href^="#"]').forEach(link => {
     link.addEventListener('click', event => {
       const key = link.getAttribute('href').slice(1);
