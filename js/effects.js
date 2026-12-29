@@ -1,41 +1,472 @@
 (() => {
-  const canvas = document.getElementById('starfield');
-  const ctx = canvas && canvas.getContext('2d');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let stars = [], width = 0, height = 0, frame = 0;
-  function resize() {
-    if (!canvas || !ctx) return;
-    const dpr = Math.min(window.devicePixelRatio || 1, 1.7);
-    width = window.innerWidth; height = window.innerHeight;
-    canvas.width = Math.floor(width * dpr); canvas.height = Math.floor(height * dpr);
-    canvas.style.width = width + 'px'; canvas.style.height = height + 'px';
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const count = Math.min(150, Math.floor(width * height / 8500));
-    stars = Array.from({length: count}, () => ({x: Math.random()*width,y:Math.random()*height,r:Math.random()*1.25+.25,a:Math.random()*.6+.15,p:Math.random()*Math.PI*2,s:Math.random()*.008+.002}));
+
+  // Lightweight starfield remains available if WebGL or the 3D CDN is unavailable.
+  const starCanvas = document.getElementById('starfield');
+  const starContext = starCanvas && starCanvas.getContext('2d');
+  let stars = [], starWidth = 0, starHeight = 0, starFrame = 0;
+  function resizeStars() {
+    if (!starCanvas || !starContext) return;
+    const ratio = Math.min(window.devicePixelRatio || 1, 1.7);
+    starWidth = window.innerWidth; starHeight = window.innerHeight;
+    starCanvas.width = Math.floor(starWidth * ratio);
+    starCanvas.height = Math.floor(starHeight * ratio);
+    starCanvas.style.width = starWidth + 'px';
+    starCanvas.style.height = starHeight + 'px';
+    starContext.setTransform(ratio, 0, 0, ratio, 0, 0);
+    const count = Math.min(150, Math.floor(starWidth * starHeight / 8500));
+    stars = Array.from({length: count}, () => ({
+      x: Math.random() * starWidth, y: Math.random() * starHeight,
+      r: Math.random() * 1.25 + .25, a: Math.random() * .6 + .15,
+      phase: Math.random() * Math.PI * 2, speed: Math.random() * .008 + .002
+    }));
   }
-  function draw() {
-    if (!ctx || reduceMotion) return;
-    ctx.clearRect(0,0,width,height);
+  function drawStars() {
+    if (!starContext || reduceMotion) return;
+    starContext.clearRect(0, 0, starWidth, starHeight);
     for (const star of stars) {
-      star.p += star.s;
-      const alpha = star.a * (.7 + .3 * Math.sin(star.p));
-      ctx.beginPath(); ctx.arc(star.x,star.y,star.r,0,Math.PI*2);
-      ctx.fillStyle = 'rgba(170,224,255,' + alpha.toFixed(3) + ')'; ctx.fill();
+      star.phase += star.speed;
+      starContext.beginPath();
+      starContext.arc(star.x, star.y, star.r, 0, Math.PI * 2);
+      starContext.fillStyle = 'rgba(170,224,255,' + (star.a * (.7 + .3 * Math.sin(star.phase))).toFixed(3) + ')';
+      starContext.fill();
     }
-    frame = requestAnimationFrame(draw);
+    starFrame = requestAnimationFrame(drawStars);
   }
-  if (canvas && ctx) { resize(); if (!reduceMotion) draw(); window.addEventListener('resize', () => { cancelAnimationFrame(frame); resize(); draw(); }, {passive:true}); }
-  const toggle = document.querySelector('.menu-toggle');
-  const nav = document.getElementById('main-nav');
-  if (toggle && nav) {
-    toggle.addEventListener('click', () => { const open = nav.classList.toggle('open'); toggle.setAttribute('aria-expanded', String(open)); });
-    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => { nav.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); }));
+  if (starCanvas && starContext) {
+    resizeStars();
+    if (!reduceMotion) drawStars();
+    window.addEventListener('resize', () => {
+      cancelAnimationFrame(starFrame);
+      resizeStars();
+      drawStars();
+    }, {passive: true});
+  }
+
+  // Mobile navigation and reveal-on-scroll.
+  const menuButton = document.querySelector('.menu-toggle');
+  const navigation = document.getElementById('main-nav');
+  if (menuButton && navigation) {
+    menuButton.addEventListener('click', () => {
+      const opened = navigation.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(opened));
+    });
+    navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navigation.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+    }));
   }
   const revealItems = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && !reduceMotion) {
-    const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); } }), {threshold:.12});
-    revealItems.forEach(item => observer.observe(item));
+    const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        revealObserver.unobserve(entry.target);
+      }
+    }), {threshold: .12});
+    revealItems.forEach(item => revealObserver.observe(item));
   } else revealItems.forEach(item => item.classList.add('is-visible'));
+
   const year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
+
+  // Three.js is loaded from a pinned CDN version; the rest of the site remains static.
+  const sceneCanvas = document.getElementById('cyberverse-canvas');
+  const interactionArea = document.getElementById('scene-interaction');
+  const locationLabel = document.getElementById('scene-location');
+  const motionButton = document.getElementById('scene-motion');
+  const activeDestinationButtons = document.querySelectorAll('.scene-destination-shortcuts [data-scene-destination]');
+  const destinations = {
+    home: {label: 'HOME WORLD · CWO CORE', target: [1.4, 0, 0], camera: [1.4, .8, 18]},
+    domains: {label: '01 · SECURITY DOMAINS', target: [-7, 1.4, -2], camera: [-7, 2, 10.5]},
+    programs: {label: '02 · LEARNING PROGRAMS', target: [1.4, -6.5, -2], camera: [1.4, -5.8, 10]},
+    about: {label: '03 · THE CWO COMMUNITY', target: [9, 1.6, -2], camera: [9, 2.2, 10.5]}
+  };
+  const destinationOrder = ['home', 'domains', 'programs', 'about'];
+  let selectedDestination = 'home';
+  function updateDestinationLabel(key) {
+    selectedDestination = destinations[key] ? key : 'home';
+    if (locationLabel) locationLabel.textContent = destinations[selectedDestination].label;
+    activeDestinationButtons.forEach(button => {
+      const selected = button.dataset.sceneDestination === selectedDestination;
+      button.classList.toggle('is-active', selected);
+      button.setAttribute('aria-pressed', String(selected));
+    });
+  }
+  function scrollToDestination(key) {
+    const section = document.getElementById(key);
+    if (section) section.scrollIntoView({behavior: reduceMotion ? 'auto' : 'smooth', block: 'start'});
+  }
+
+  // Navigation links and section scrolling both drive the virtual camera.
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', () => {
+      const key = link.getAttribute('href').slice(1);
+      if (destinations[key]) updateDestinationLabel(key);
+    });
+  });
+  activeDestinationButtons.forEach(button => button.addEventListener('click', () => {
+    const key = button.dataset.sceneDestination;
+    updateDestinationLabel(key);
+    scrollToDestination(key);
+  }));
+  const sceneStepButtons = document.querySelectorAll('[data-scene-step]');
+  sceneStepButtons.forEach(button => button.addEventListener('click', () => {
+    const current = destinationOrder.indexOf(selectedDestination);
+    const delta = Number(button.dataset.sceneStep) || 0;
+    const next = (current + delta + destinationOrder.length) % destinationOrder.length;
+    updateDestinationLabel(destinationOrder[next]);
+    scrollToDestination(destinationOrder[next]);
+  }));
+  const resetButton = document.getElementById('scene-reset');
+  if (resetButton) resetButton.addEventListener('click', () => {
+    updateDestinationLabel(selectedDestination);
+    window.dispatchEvent(new CustomEvent('cwo:scene-reset'));
+  });
+  if (motionButton) motionButton.addEventListener('click', () => {
+    const enabled = motionButton.getAttribute('aria-pressed') !== 'true';
+    motionButton.setAttribute('aria-pressed', String(enabled));
+    motionButton.textContent = enabled ? 'Motion on' : 'Motion off';
+    window.dispatchEvent(new CustomEvent('cwo:scene-motion', {detail: {enabled}}));
+  });
+
+  if ('IntersectionObserver' in window) {
+    const sectionObserver = new IntersectionObserver(entries => {
+      const visible = entries.filter(entry => entry.isIntersecting)
+        .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+      if (visible && destinations[visible.target.id]) updateDestinationLabel(visible.target.id);
+    }, {rootMargin: '-28% 0px -48% 0px', threshold: [0, .15, .35, .6]});
+    document.querySelectorAll('main > section[data-scene-destination]').forEach(section => sectionObserver.observe(section));
+  }
+
+  import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js')
+    .then(THREE => initCyberverse(THREE))
+    .catch(error => {
+      console.warn('CWO 3D scene could not be loaded; basic site navigation remains available.', error);
+      const live = document.querySelector('.scene-live');
+      if (live) live.innerHTML = '<i></i> 3D MODULE OFFLINE · WEB MODE';
+      if (sceneCanvas) sceneCanvas.style.display = 'none';
+    });
+
+  function initCyberverse(THREE) {
+    if (!sceneCanvas || !interactionArea) return;
+    let renderer;
+    try {
+      renderer = new THREE.WebGLRenderer({
+        canvas: sceneCanvas, alpha: true, antialias: true,
+        powerPreference: 'low-power', stencil: false, depth: true
+      });
+    } catch (error) {
+      console.warn('WebGL is not available in this browser.', error);
+      const live = document.querySelector('.scene-live');
+      if (live) live.innerHTML = '<i></i> WEBGL UNAVAILABLE · WEB MODE';
+      sceneCanvas.style.display = 'none';
+      return;
+    }
+
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.FogExp2(0x050914, .0085);
+    const camera = new THREE.PerspectiveCamera(48, window.innerWidth / window.innerHeight, .1, 180);
+    renderer.setClearColor(0x050914, 0);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.65));
+    renderer.setSize(window.innerWidth, window.innerHeight, false);
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.18;
+
+    scene.add(new THREE.AmbientLight(0x7394bc, 1.25));
+    const keyLight = new THREE.PointLight(0x65e9ff, 95, 45, 1.8);
+    keyLight.position.set(-4, 7, 10); scene.add(keyLight);
+    const rimLight = new THREE.PointLight(0x8b73ff, 110, 55, 1.8);
+    rimLight.position.set(8, -3, -6); scene.add(rimLight);
+
+    const world = new THREE.Group();
+    scene.add(world);
+
+    // Procedural equirectangular map: no external image assets needed.
+    function createWorldTexture() {
+      const mapCanvas = document.createElement('canvas');
+      mapCanvas.width = 1024; mapCanvas.height = 512;
+      const ctx = mapCanvas.getContext('2d');
+      const ocean = ctx.createLinearGradient(0, 0, 1024, 512);
+      ocean.addColorStop(0, '#174c72'); ocean.addColorStop(.48, '#0a2c4c'); ocean.addColorStop(1, '#07172f');
+      ctx.fillStyle = ocean; ctx.fillRect(0, 0, 1024, 512);
+      const shapes = [
+        [[65,115],[115,74],[175,82],[207,126],[192,158],[220,184],[184,215],[151,203],[128,247],[95,216],[73,168]],
+        [[206,254],[248,273],[263,323],[245,375],[225,429],[203,386],[192,329]],
+        [[405,105],[455,77],[501,93],[523,128],[499,154],[470,147],[445,173],[420,145]],
+        [[450,180],[490,173],[527,211],[519,273],[485,336],[453,302],[438,240]],
+        [[542,104],[602,71],[678,86],[718,124],[777,117],[833,152],[809,184],[755,170],[710,211],[661,188],[626,218],[583,177],[550,151]],
+        [[755,273],[808,245],[866,270],[886,315],[849,354],[803,341],[779,306]],
+        [[927,130],[970,108],[1000,139],[983,180],[952,173]]
+      ];
+      ctx.fillStyle = '#246d80'; ctx.strokeStyle = 'rgba(111,238,223,.46)'; ctx.lineWidth = 2;
+      shapes.forEach(points => {
+        ctx.beginPath(); points.forEach((point, index) => index ? ctx.lineTo(point[0], point[1]) : ctx.moveTo(point[0], point[1]));
+        ctx.closePath(); ctx.fill(); ctx.stroke();
+      });
+      ctx.strokeStyle = 'rgba(100,218,255,.15)'; ctx.lineWidth = 1;
+      for (let y = 32; y < 512; y += 32) {
+        ctx.beginPath(); ctx.ellipse(512, y, 510, 23, 0, 0, Math.PI * 2); ctx.stroke();
+      }
+      for (let x = 0; x < 1024; x += 64) {
+        ctx.beginPath(); ctx.ellipse(x, 256, 20, 256, 0, 0, Math.PI * 2); ctx.stroke();
+      }
+      ctx.fillStyle = '#8bf4f2';
+      for (let i = 0; i < 90; i++) {
+        const x = (i * 137) % 1024, y = (i * 73) % 512;
+        ctx.globalAlpha = .2 + (i % 5) * .1;
+        ctx.fillRect(x, y, 2, 2);
+      }
+      ctx.globalAlpha = 1;
+      const texture = new THREE.CanvasTexture(mapCanvas);
+      texture.colorSpace = THREE.SRGBColorSpace;
+      texture.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 8);
+      return texture;
+    }
+
+    const core = new THREE.Group();
+    core.position.set(1.4, 0, 0);
+    world.add(core);
+    const globeGeometry = new THREE.SphereGeometry(3.05, 96, 72);
+    const globeMaterial = new THREE.MeshStandardMaterial({
+      map: createWorldTexture(), color: 0xb4e8ff,
+      roughness: .72, metalness: .22, emissive: 0x0a3650, emissiveIntensity: .38
+    });
+    const globe = new THREE.Mesh(globeGeometry, globeMaterial);
+    core.add(globe);
+    const wireGlobe = new THREE.Mesh(
+      new THREE.SphereGeometry(3.09, 28, 20),
+      new THREE.MeshBasicMaterial({color: 0x76eaff, wireframe: true, transparent: true, opacity: .055})
+    );
+    core.add(wireGlobe);
+    const atmosphere = new THREE.Mesh(
+      new THREE.SphereGeometry(3.22, 64, 48),
+      new THREE.MeshBasicMaterial({color: 0x42cfff, side: THREE.BackSide, transparent: true, opacity: .105})
+    );
+    core.add(atmosphere);
+    const cloudShell = new THREE.Mesh(
+      new THREE.SphereGeometry(3.13, 48, 36),
+      new THREE.MeshBasicMaterial({color: 0x8fdbff, wireframe: true, transparent: true, opacity: .035})
+    );
+    core.add(cloudShell);
+
+    const orbitA = new THREE.Mesh(
+      new THREE.TorusGeometry(4.05, .018, 8, 180),
+      new THREE.MeshBasicMaterial({color: 0x58eaff, transparent: true, opacity: .58})
+    );
+    orbitA.rotation.set(.95, .15, -.35); core.add(orbitA);
+    const orbitB = new THREE.Mesh(
+      new THREE.TorusGeometry(4.55, .009, 6, 180),
+      new THREE.MeshBasicMaterial({color: 0x997dff, transparent: true, opacity: .4})
+    );
+    orbitB.rotation.set(1.28, -.3, .2); core.add(orbitB);
+
+    const stationDefinitions = [
+      {key: 'domains', position: [-7, 1.4, -2], color: 0x4be6ff, size: .68},
+      {key: 'programs', position: [1.4, -6.5, -2], color: 0xa88aff, size: .74},
+      {key: 'about', position: [9, 1.6, -2], color: 0x75f5cc, size: .62}
+    ];
+    const stationObjects = [];
+    const travelCurves = [];
+    stationDefinitions.forEach((definition, index) => {
+      const position = new THREE.Vector3(...definition.position);
+      const station = new THREE.Group();
+      station.position.copy(position);
+      world.add(station);
+      const sphere = new THREE.Mesh(
+        new THREE.IcosahedronGeometry(definition.size, 3),
+        new THREE.MeshStandardMaterial({
+          color: definition.color, emissive: definition.color,
+          emissiveIntensity: .38, roughness: .33, metalness: .4
+        })
+      );
+      sphere.userData.destination = definition.key;
+      station.add(sphere);
+      stationObjects.push(sphere);
+      const halo = new THREE.Mesh(
+        new THREE.TorusGeometry(definition.size * 1.55, .018, 8, 72),
+        new THREE.MeshBasicMaterial({color: definition.color, transparent: true, opacity: .68})
+      );
+      halo.rotation.set(.8 + index * .18, .35, -.3);
+      station.add(halo);
+      const outerHalo = new THREE.Mesh(
+        new THREE.TorusGeometry(definition.size * 1.95, .009, 6, 72),
+        new THREE.MeshBasicMaterial({color: definition.color, transparent: true, opacity: .25})
+      );
+      outerHalo.rotation.set(1.25, -.4 + index * .2, .25);
+      station.add(outerHalo);
+      const light = new THREE.PointLight(definition.color, 20, 7, 2);
+      light.position.set(0, 0, 1); station.add(light);
+      station.userData.rotationSpeed = .12 + index * .035;
+
+      const start = new THREE.Vector3(1.4, 0, 0);
+      const curve = new THREE.CatmullRomCurve3([
+        start,
+        new THREE.Vector3((start.x + position.x) / 2, Math.max(start.y, position.y) + 2.1, (start.z + position.z) / 2 - 1.4),
+        position
+      ]);
+      const line = new THREE.Line(
+        new THREE.BufferGeometry().setFromPoints(curve.getPoints(90)),
+        new THREE.LineDashedMaterial({color: definition.color, dashSize: .12, gapSize: .11, transparent: true, opacity: .34})
+      );
+      line.computeLineDistances(); world.add(line);
+      travelCurves.push({curve, color: definition.color, phase: index * .36});
+    });
+
+    // Floating particles are arranged in a spherical shell around the system.
+    const particleCount = 1350;
+    const particlePositions = new Float32Array(particleCount * 3);
+    for (let i = 0; i < particleCount; i++) {
+      const radius = 13 + Math.random() * 35;
+      const theta = Math.random() * Math.PI * 2;
+      const phi = Math.acos(2 * Math.random() - 1);
+      particlePositions[i * 3] = 1.4 + radius * Math.sin(phi) * Math.cos(theta);
+      particlePositions[i * 3 + 1] = radius * Math.cos(phi);
+      particlePositions[i * 3 + 2] = radius * Math.sin(phi) * Math.sin(theta);
+    }
+    const particleGeometry = new THREE.BufferGeometry();
+    particleGeometry.setAttribute('position', new THREE.BufferAttribute(particlePositions, 3));
+    const particleField = new THREE.Points(
+      particleGeometry,
+      new THREE.PointsMaterial({color: 0x8ddfff, size: .055, transparent: true, opacity: .72, sizeAttenuation: true})
+    );
+    scene.add(particleField);
+
+    const travelParticles = travelCurves.map(item => {
+      const particle = new THREE.Mesh(
+        new THREE.SphereGeometry(.055, 10, 8),
+        new THREE.MeshBasicMaterial({color: item.color})
+      );
+      world.add(particle);
+      return {...item, particle};
+    });
+
+    const target = new THREE.Vector3(...destinations.home.target);
+    const desiredTarget = target.clone();
+    const offset = new THREE.Vector3(...destinations.home.camera).sub(target);
+    const desiredSpherical = new THREE.Spherical().setFromVector3(offset);
+    const currentSpherical = desiredSpherical.clone();
+    let userYaw = 0, userPitch = 0, autoMotion = !reduceMotion;
+    let dragging = false, lastPointerX = 0, lastPointerY = 0, dragDistance = 0;
+    const pointer = new THREE.Vector2();
+    const raycaster = new THREE.Raycaster();
+    const scratchPosition = new THREE.Vector3();
+    const clock = new THREE.Clock();
+
+    function travelTo(key, resetOrbit = false) {
+      const destination = destinations[key];
+      if (!destination) return;
+      desiredTarget.set(...destination.target);
+      const nextOffset = new THREE.Vector3(...destination.camera).sub(desiredTarget);
+      const nextSpherical = new THREE.Spherical().setFromVector3(nextOffset);
+      desiredSpherical.radius = nextSpherical.radius;
+      desiredSpherical.phi = nextSpherical.phi;
+      // Preserve a smooth shortest path around the horizontal axis.
+      let thetaDifference = nextSpherical.theta - desiredSpherical.theta;
+      while (thetaDifference > Math.PI) thetaDifference -= Math.PI * 2;
+      while (thetaDifference < -Math.PI) thetaDifference += Math.PI * 2;
+      desiredSpherical.theta += thetaDifference;
+      if (resetOrbit) { userYaw = 0; userPitch = 0; }
+    }
+    window.addEventListener('cwo:scene-reset', () => travelTo(selectedDestination, true));
+    window.addEventListener('cwo:scene-motion', event => { autoMotion = Boolean(event.detail && event.detail.enabled); });
+
+    function onPointerDown(event) {
+      if (event.target.closest('button')) return;
+      dragging = true; dragDistance = 0;
+      lastPointerX = event.clientX; lastPointerY = event.clientY;
+      if (interactionArea.setPointerCapture) interactionArea.setPointerCapture(event.pointerId);
+    }
+    function onPointerMove(event) {
+      if (!dragging) return;
+      const deltaX = event.clientX - lastPointerX;
+      const deltaY = event.clientY - lastPointerY;
+      lastPointerX = event.clientX; lastPointerY = event.clientY;
+      dragDistance += Math.abs(deltaX) + Math.abs(deltaY);
+      userYaw -= deltaX * .006;
+      userPitch = THREE.MathUtils.clamp(userPitch + deltaY * .004, -.62, .62);
+    }
+    function onPointerUp(event) {
+      if (!dragging) return;
+      dragging = false;
+      if (interactionArea.releasePointerCapture && interactionArea.hasPointerCapture(event.pointerId)) {
+        interactionArea.releasePointerCapture(event.pointerId);
+      }
+      if (dragDistance < 7) {
+        pointer.set((event.clientX / window.innerWidth) * 2 - 1, -(event.clientY / window.innerHeight) * 2 + 1);
+        raycaster.setFromCamera(pointer, camera);
+        const hits = raycaster.intersectObjects(stationObjects, false);
+        if (hits.length) {
+          const key = hits[0].object.userData.destination;
+          updateDestinationLabel(key);
+          scrollToDestination(key);
+        }
+      }
+    }
+    interactionArea.addEventListener('pointerdown', onPointerDown);
+    interactionArea.addEventListener('pointermove', onPointerMove);
+    interactionArea.addEventListener('pointerup', onPointerUp);
+    interactionArea.addEventListener('pointercancel', () => { dragging = false; });
+
+    function resize() {
+      const width = window.innerWidth, height = window.innerHeight;
+      camera.aspect = width / height;
+      camera.updateProjectionMatrix();
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.65));
+      renderer.setSize(width, height, false);
+    }
+    window.addEventListener('resize', resize, {passive: true});
+
+    let animationFrame = 0;
+    function animate() {
+      animationFrame = requestAnimationFrame(animate);
+      const delta = Math.min(clock.getDelta(), .04);
+      const blend = 1 - Math.exp(-delta * 3.2);
+      target.lerp(desiredTarget, blend);
+      currentSpherical.radius += (desiredSpherical.radius - currentSpherical.radius) * blend;
+      currentSpherical.phi += (desiredSpherical.phi - currentSpherical.phi) * blend;
+      currentSpherical.theta += (desiredSpherical.theta - currentSpherical.theta) * blend;
+      if (!dragging) {
+        userYaw *= Math.pow(.965, delta * 60);
+        userPitch *= Math.pow(.965, delta * 60);
+      }
+      const viewSpherical = currentSpherical.clone();
+      viewSpherical.theta += userYaw;
+      viewSpherical.phi = THREE.MathUtils.clamp(viewSpherical.phi + userPitch, .22, Math.PI - .22);
+      scratchPosition.setFromSpherical(viewSpherical).add(target);
+      camera.position.copy(scratchPosition);
+      camera.lookAt(target);
+
+      if (autoMotion && !reduceMotion) {
+        core.rotation.y += delta * .075;
+        wireGlobe.rotation.y -= delta * .018;
+        cloudShell.rotation.y += delta * .035;
+        orbitA.rotation.z += delta * .035;
+        orbitB.rotation.z -= delta * .022;
+        particleField.rotation.y += delta * .002;
+        stationDefinitions.forEach((definition, index) => {
+          const station = world.children.find(child => child.position && Math.abs(child.position.x - definition.position[0]) < .001 && Math.abs(child.position.y - definition.position[1]) < .001);
+          if (station && station.userData.rotationSpeed) station.rotation.y += delta * station.userData.rotationSpeed;
+        });
+        travelParticles.forEach(item => {
+          item.phase = (item.phase + delta * .09) % 1;
+          item.particle.position.copy(item.curve.getPoint(item.phase));
+        });
+      }
+      renderer.render(scene, camera);
+    }
+    updateDestinationLabel(selectedDestination);
+    travelTo(selectedDestination, true);
+    if (reduceMotion) {
+      renderer.render(scene, camera);
+      // Keep camera navigation active even when decorative motion is reduced.
+      const motionEvents = ['cwo:scene-reset', 'cwo:scene-motion'];
+      motionEvents.forEach(name => window.addEventListener(name, () => renderer.render(scene, camera)));
+    } else animate();
+    if (motionButton) {
+      motionButton.setAttribute('aria-pressed', String(autoMotion));
+      motionButton.textContent = autoMotion ? 'Motion on' : 'Motion off';
+    }
+  }
 })();
