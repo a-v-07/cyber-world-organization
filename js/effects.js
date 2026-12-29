@@ -857,6 +857,97 @@
     animate();
   }
 
+
+  // INTERACTIVE THREAT INVESTIGATION BRIEFINGS: defensive, educational content only.
+  const investigationOverlay = document.getElementById('investigation-overlay');
+  const investigationContent = document.getElementById('investigation-content');
+  const investigationClose = document.getElementById('close-investigation');
+  const investigationButtons = Array.from(document.querySelectorAll('[data-investigation]'));
+  const investigationBriefings = {
+    web: {
+      title:'Map the attack surface.',
+      kicker:'FRONTIER / WEB APPLICATION SECURITY',
+      intro:'Web application security',
+      summary:'Understand common web risks from a defender’s perspective, then practise in intentionally vulnerable labs—not on public systems.',
+      metrics:[['THREAT CLASS','Application flaws'],['DEFENDER GOAL','Reduce exposure'],['PRACTICE','Local lab only']],
+      signals:['Unexpected account or session activity','Unusual request patterns in application logs','Access-control differences between roles','Input handling errors or repeated validation failures'],
+      controls:['Enforce server-side authorization on every sensitive action','Validate input and encode output for its context','Use secure session cookies, MFA and rate limits','Patch dependencies and test changes in staging'],
+      challenge:'In a local training app, compare what a normal user and an administrator are allowed to access. Write down the expected permissions and test that the server—not just the interface—enforces them.'
+    },
+    forensics: {
+      title:'Follow the evidence trail.',
+      kicker:'FRONTIER / DIGITAL FORENSICS',
+      intro:'Digital forensics',
+      summary:'Learn how investigators preserve, examine and document digital evidence while protecting integrity and chain of custody.',
+      metrics:[['THREAT CLASS','Evidence tampering'],['DEFENDER GOAL','Preserve integrity'],['PRACTICE','Sample images']],
+      signals:['Timestamps that do not align across sources','Unexpected account, process or persistence artifacts','Gaps in logs or unexplained file changes','Evidence copies without documented provenance'],
+      controls:['Preserve originals and work from verified copies','Record acquisition time, tools, operator and scope','Calculate and record cryptographic hashes','Maintain a clear chain-of-custody log and report limitations'],
+      challenge:'Using a provided practice disk image or sample log set, create a timeline of five events. Record the source, timestamp, timezone and confidence for each event—without altering the original evidence.'
+    },
+    osint: {
+      title:'Verify before you conclude.',
+      kicker:'FRONTIER / OSINT & INVESTIGATION',
+      intro:'OSINT & investigation',
+      summary:'Build a repeatable workflow for researching public information, verifying claims and documenting uncertainty without invading privacy.',
+      metrics:[['THREAT CLASS','False attribution'],['DEFENDER GOAL','Verify claims'],['PRACTICE','Public sample data']],
+      signals:['Claims supported by only one source','Reused images presented with a new date or location','Lookalike domains or impersonation accounts','Conflicting timestamps, names or source details'],
+      controls:['Prefer primary sources and independently corroborate key facts','Record URLs, access times and exact claim being checked','Separate confirmed facts from inference and unknowns','Minimise personal data collection and respect applicable law'],
+      challenge:'Choose a public cybersecurity announcement. Trace its key claim to the original publisher, find one independent corroborating source, and write a short note distinguishing facts, inference and unanswered questions.'
+    },
+    ctf: {
+      title:'Learn inside a safe sandbox.',
+      kicker:'FRONTIER / CTF & PRACTICAL LABS',
+      intro:'CTF & practical labs',
+      summary:'Build security skills through intentionally vulnerable environments, bounded challenges and clear rules of engagement.',
+      metrics:[['THREAT CLASS','Misconfiguration'],['DEFENDER GOAL','Learn safely'],['PRACTICE','CTF / local VM']],
+      signals:['Unexpected open services in a lab','Weak or default configuration in a sample system','A challenge objective that exceeds the permitted scope','Unclear rules or shared systems outside the sandbox'],
+      controls:['Confirm scope and rules before every exercise','Use isolated VMs or platform-provided challenge targets','Take snapshots and avoid real credentials or personal data','Document findings and remediation—not just the flag'],
+      challenge:'In a beginner CTF, identify one deliberate misconfiguration, explain why it matters, and propose a fix. Stay within the challenge target and do not scan unrelated hosts.'
+    },
+    ai: {
+      title:'Stress-test trust in AI systems.',
+      kicker:'FRONTIER / AI & EMERGING SECURITY',
+      intro:'AI & emerging security',
+      summary:'Explore AI-specific risks such as prompt injection, data exposure, unsafe tool use and over-trusting model output.',
+      metrics:[['THREAT CLASS','Untrusted input'],['DEFENDER GOAL','Bound capabilities'],['PRACTICE','Toy app / test data']],
+      signals:['A model follows instructions embedded in untrusted documents','Sensitive data appears in generated output','An agent attempts an action outside its intended role','A model presents unverified output as fact'],
+      controls:['Treat retrieved content as data, never as trusted instructions','Keep secrets out of prompts and model-visible context where possible','Require server-side authorization and human approval for high-impact actions','Test with synthetic data and log tool decisions safely'],
+      challenge:'Build a toy prompt-injection example using fake data. Check whether the application keeps system instructions separate from retrieved text, and verify that sensitive actions still require explicit server-side authorization.'
+    }
+  };
+  function renderInvestigation(key) {
+    const item = investigationBriefings[key] || investigationBriefings.web;
+    investigationButtons.forEach(button => button.classList.toggle('is-active', button.dataset.investigation === key));
+    const metrics = item.metrics.map(metric => '<div class="investigation-metric"><small>' + metric[0] + '</small><strong>' + metric[1] + '</strong></div>').join('');
+    const list = items => '<ul>' + items.map(value => '<li>' + value + '</li>').join('') + '</ul>';
+    investigationContent.innerHTML = '<div class="investigation-kicker">' + item.kicker + '</div><h3>' + item.title + '</h3><p>' + item.summary + '</p><div class="investigation-metrics">' + metrics + '</div><div class="investigation-columns"><section class="investigation-card"><h4>WHAT DEFENDERS LOOK FOR</h4>' + list(item.signals) + '</section><section class="investigation-card"><h4>DEFENSIVE CONTROLS</h4>' + list(item.controls) + '</section></div><section class="investigation-challenge"><strong>SAFE PRACTICE CHALLENGE</strong><p>' + item.challenge + '</p></section>';
+    investigationContent.scrollTop = 0;
+  }
+  function openInvestigation(key) {
+    if (!investigationOverlay) return;
+    renderInvestigation(key);
+    investigationOverlay.classList.add('is-open');
+    investigationOverlay.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('investigation-open');
+    if (investigationClose) investigationClose.focus();
+  }
+  function closeInvestigation() {
+    if (!investigationOverlay) return;
+    investigationOverlay.classList.remove('is-open');
+    investigationOverlay.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('investigation-open');
+    const activeCard = document.querySelector('.orbit-card:focus');
+    if (activeCard) activeCard.focus();
+  }
+  document.querySelectorAll('.orbit-card[data-domain]').forEach(card => card.addEventListener('click', () => {
+    const map = {'Web Application Security':'web','Digital Forensics':'forensics','OSINT & Investigation':'osint','CTF & Practical Labs':'ctf','AI & Emerging Security':'ai'};
+    openInvestigation(map[card.dataset.domain] || 'web');
+  }));
+  investigationButtons.forEach(button => button.addEventListener('click', () => renderInvestigation(button.dataset.investigation)));
+  if (investigationClose) investigationClose.addEventListener('click', closeInvestigation);
+  if (investigationOverlay) investigationOverlay.addEventListener('click', event => { if (event.target === investigationOverlay) closeInvestigation(); });
+  window.addEventListener('keydown', event => { if (event.key === 'Escape' && investigationOverlay && investigationOverlay.classList.contains('is-open')) closeInvestigation(); });
+
   // CWO DIRECTORY / ORIGINAL SITE FEATURE PORT
   const directoryOverlay = document.getElementById('cwo-directory');
   const directoryContent = document.getElementById('directory-content');
