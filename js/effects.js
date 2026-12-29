@@ -623,7 +623,7 @@
         orbitC.rotation.z += delta * .014;
         orbitD.rotation.z -= delta * .018;
         particleField.rotation.y += delta * .002;
-        stationGroups.forEach(station => { if (station.userData.rotationSpeed) station.rotation.y += delta * station.userData.rotationSpeed; });
+        stationGroups.forEach(station => { if (station.userData.rotationSpeed) station.rotation.y += delta * station.userData.rotationSpeed; if (station.userData.scanShell) station.userData.scanShell.rotation.y -= delta * .22; if (station.userData.dataOrbit) station.userData.dataOrbit.rotation.z += delta * .34; });
         travelParticles.forEach(item => {
           item.phase = (item.phase + delta * .09) % 1;
           item.particle.position.copy(item.curve.getPoint(item.phase));
