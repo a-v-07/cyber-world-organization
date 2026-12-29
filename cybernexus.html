@@ -4,73 +4,146 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#050713">
-<meta name="description" content="CYBERNEXUS 2027 by Cyber World Organization: a cybersecurity workshop on AI security, bug bounty hunting and penetration testing. 14 January 2027.">
-<title>CYBERNEXUS 2027 — Cyber World Organization</title>
-<link rel="icon" href="assets/cwo-symbol.svg" type="image/svg+xml">
+<meta name="description" content="CyberNexus is a startup initiative under Cyber World Organization, building cybersecurity workshops, internships, CTF challenges, learning resources and investigation story games.">
+<title>CyberNexus — Learn. Compete. Investigate.</title>
+<link rel="icon" href="https://cwo.pages.dev/assets/cwo-logo.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=cwo-cybernexus-page-20261230">
-<link rel="stylesheet" href="css/cybernexus.css?v=cybernexus-2027-r1">
+<link rel="stylesheet" href="css/cybernexus.css?v=cybernexus-platform-20261230-r2">
 </head>
-<body class="cybernexus-page">
-<canvas id="nexus-stars" aria-hidden="true"></canvas>
-<div class="nexus-nebula nebula-blue" aria-hidden="true"></div><div class="nexus-nebula nebula-red" aria-hidden="true"></div>
-<header class="site-header nexus-header">
-<a class="brand" href="index.html" aria-label="Cyber World Organization home"><img src="https://cwo.pages.dev/assets/cwo-logo.png" alt="Cyber World Organization official logo" width="42" height="42"><span class="brand-name">CYBER<span>WORLD</span><small>ORGANIZATION</small></span></a>
-<nav class="nexus-nav" aria-label="Page navigation"><a href="index.html">← CWO home</a><a href="#workshop">Workshop</a><a href="#topics">Topics</a><a href="#connect">Connect</a></nav>
-<a class="nexus-nav-cta" href="https://docs.google.com/forms/d/1TB0kObg_n6lJCjvxOUzY4wIumM192huamZFO2YkbMdM/viewform" target="_blank" rel="noopener noreferrer">Register · ₹99 ↗</a>
+<body class="nexus-site">
+<canvas class="nx-matrix" id="nexus-stars" aria-hidden="true"></canvas>
+<div class="nx-nebula nx-nebula-blue" aria-hidden="true"></div>
+<div class="nx-nebula nx-nebula-red" aria-hidden="true"></div>
+<header class="nx-header">
+  <a class="nx-brand" href="cybernexus.html" aria-label="CyberNexus home">
+    <span class="nx-brand-mark">CN<span>_</span></span>
+    <span class="nx-brand-copy">CYBER<span>NEXUS</span><small>A CWO STARTUP INITIATIVE</small></span>
+  </a>
+  <button class="nx-menu-toggle" type="button" aria-expanded="false" aria-controls="nx-nav" aria-label="Open navigation"><span></span><span></span></button>
+  <nav class="nx-nav" id="nx-nav" aria-label="Main navigation">
+    <a href="#programmes">Programmes</a>
+    <a href="cybernexus-ctf.html">CTF Arena</a>
+    <a href="#workshops">Workshops</a>
+    <a href="#internships">Internships</a>
+    <a href="#library">CTF Books</a>
+  </nav>
+  <a class="nx-header-cta" href="cybernexus-ctf.html">Explore CTF <span>↗</span></a>
 </header>
+
 <main>
-<section class="nexus-hero" id="workshop">
-<div class="nexus-hero-copy">
-<div class="nexus-eyebrow"><span class="status-pulse"></span> CYBER WORLD ORGANIZATION <i>/</i> WORKSHOP 2027</div>
-<p class="nexus-overline">CONNECT. COMPETE. CREATE. DEFEND.</p>
-<h1>CYBER<span>NEXUS</span><b>’27</b></h1>
-<p class="nexus-lede">Explore the offensive side of cybersecurity—and the next frontier of AI security—in a focused, practical learning session.</p>
-<div class="nexus-pills"><span>AI SECURITY</span><span>BUG BOUNTY</span><span>PENETRATION TESTING</span></div>
-<div class="nexus-hero-actions"><a class="nexus-button primary" href="https://docs.google.com/forms/d/1TB0kObg_n6lJCjvxOUzY4wIumM192huamZFO2YkbMdM/viewform" target="_blank" rel="noopener noreferrer">Reserve your place <span>↗</span></a><a class="nexus-button secondary" href="#topics">Explore session <span>↓</span></a></div>
-<p class="nexus-ethics">Learn responsibly · Practise only in authorised environments</p>
-</div>
-<div class="nexus-visual">
-<div class="nexus-orbit orbit-one"></div><div class="nexus-orbit orbit-two"></div><div class="nexus-orbit orbit-three"></div>
-<div class="nexus-core"><div class="core-cross"></div><div class="core-ring"></div><span class="core-label">NEXUS</span><small>SECURITY / 2027</small></div>
-<div class="nexus-float float-ai"><small>FRONTIER 01</small><strong>AI SECURITY</strong><span>Model risks · Defence</span></div>
-<div class="nexus-float float-bounty"><small>FRONTIER 02</small><strong>BUG BOUNTY</strong><span>Find · Validate · Report</span></div>
-<div class="nexus-float float-pentest"><small>FRONTIER 03</small><strong>PEN TESTING</strong><span>Assess · Strengthen</span></div>
-<div class="nexus-visual-caption">AUTHORISED SECURITY RESEARCH <i>●</i></div>
-</div>
-<div class="nexus-bottom-line"><span>01 / CYBERNEXUS</span><i></i><span>ONE SESSION. THREE FRONTIERS.</span></div>
+<section class="nx-hero" id="top">
+  <div class="nx-hero-copy nx-reveal">
+    <div class="nx-eyebrow"><i></i> AN INITIATIVE & STARTUP UNDER CYBER WORLD ORGANIZATION</div>
+    <p class="nx-overline">LEARN. COMPETE. INVESTIGATE.</p>
+    <h1>CYBER<span>NEXUS</span><b>↗</b></h1>
+    <p class="nx-hero-lede">A place to build practical cybersecurity skills through workshops, internships, capture-the-flag challenges, CTF learning resources and story-driven crime investigation games.</p>
+    <div class="nx-hero-tags"><span>HANDS-ON LEARNING</span><span>CTF PROGRAMMES</span><span>INVESTIGATION STORIES</span></div>
+    <div class="nx-actions">
+      <a class="nx-button nx-primary" href="cybernexus-ctf.html">Enter the CTF arena <span>↗</span></a>
+      <a class="nx-button nx-secondary" href="#programmes">Explore CyberNexus <span>↓</span></a>
+    </div>
+    <p class="nx-ethics">Practice in authorised environments · Learn responsibly · Investigate with care</p>
+  </div>
+  <div class="nx-hero-art nx-reveal" aria-label="CyberNexus visual identity">
+    <div class="nx-orbit nx-orbit-a"></div><div class="nx-orbit nx-orbit-b"></div><div class="nx-orbit nx-orbit-c"></div>
+    <div class="nx-core"><span class="nx-core-cross"></span><strong>CN<span>_</span></strong><small>THE NEXUS / CWO</small></div>
+    <div class="nx-float nx-float-one"><small>01 / DISCOVER</small><strong>CTF CHALLENGES</strong><span>Find the signal</span></div>
+    <div class="nx-float nx-float-two"><small>02 / INVESTIGATE</small><strong>STORY MODE</strong><span>Follow the evidence</span></div>
+    <div class="nx-float nx-float-three"><small>03 / DEVELOP</small><strong>SKILLS & PROJECTS</strong><span>Learn by doing</span></div>
+    <div class="nx-art-caption">CYBERSECURITY / LEARNING / PLAY</div>
+  </div>
+  <div class="nx-hero-foot"><span>CYBERNEXUS / 001</span><i></i><span>BUILT UNDER THE CWO NETWORK</span></div>
 </section>
-<section class="nexus-facts" aria-label="Workshop details">
-<div class="nexus-fact"><small>DATE</small><strong>14 JANUARY 2027</strong><span>Thursday</span></div>
-<div class="nexus-fact"><small>REGISTRATION</small><strong>₹99</strong><span>Registration fee</span></div>
-<div class="nexus-fact"><small>HOST</small><strong>CYBER WORLD</strong><span>Organization (CWO)</span></div>
-<div class="nexus-fact countdown-fact"><small>COUNTDOWN</small><strong id="nexus-countdown">Loading…</strong><span>Until workshop day</span></div>
+
+<section class="nx-parent-strip">
+  <img src="https://cwo.pages.dev/assets/cwo-logo.png" alt="Cyber World Organization logo">
+  <div><small>BACKED BY ITS PARENT ORGANIZATION</small><strong>CyberNexus is a dedicated startup initiative under Cyber World Organization (CWO).</strong></div>
+  <a href="index.html">Visit CWO <span>↗</span></a>
 </section>
-<section class="nexus-topics section" id="topics">
-<div class="nexus-section-heading"><div><p class="nexus-kicker">THE SESSION / 03 FRONTIERS</p><h2>THREE FIELDS.<br><span>ONE SECURITY MINDSET.</span></h2></div><p>Build a clearer picture of how modern security testing works—from emerging AI risks to finding and responsibly reporting weaknesses.</p></div>
-<div class="nexus-topic-grid">
-<article class="nexus-topic topic-ai"><div class="topic-index">01 <span>EXPLORE</span></div><div class="topic-icon">⟁</div><h3>Breaking into AI Security</h3><p>Explore AI-specific attack surfaces, common model and application risks, and the defensive mindset needed to assess AI systems responsibly.</p><div class="topic-tags"><span>AI RISK</span><span>MODEL SAFETY</span></div></article>
-<article class="nexus-topic topic-bounty"><div class="topic-index">02 <span>DISCOVER</span></div><div class="topic-icon">⌕</div><h3>Bug Bounty Hunting</h3><p>Understand vulnerability discovery, validation, impact assessment, and clear responsible disclosure within a programme’s scope.</p><div class="topic-tags"><span>VULNERABILITY</span><span>DISCLOSURE</span></div></article>
-<article class="nexus-topic topic-pentest"><div class="topic-index">03 <span>ASSESS</span></div><div class="topic-icon">⌘</div><h3>Penetration Testing</h3><p>Learn the purpose of scoped security assessments, methodical testing, evidence-led reporting, and practical remediation.</p><div class="topic-tags"><span>AUTHORISATION</span><span>ASSESSMENT</span></div></article>
-</div>
+
+<section class="nx-section nx-programmes" id="programmes">
+  <div class="nx-section-head nx-reveal">
+    <div><p class="nx-kicker">WHAT WE ARE BUILDING / 05 PATHWAYS</p><h2>ONE NEXUS.<br><span>MANY WAYS TO LEARN.</span></h2></div>
+    <p>CyberNexus brings structured learning and practical experiences together. Each programme will publish its own details, eligibility and participation requirements.</p>
+  </div>
+  <div class="nx-programme-grid">
+    <article class="nx-programme-card nx-reveal"><span class="nx-card-index">01 / LEARN</span><div class="nx-card-icon">⌁</div><h3>Workshops</h3><p>Focused sessions, demonstrations and guided activities across emerging and foundational cybersecurity topics.</p><a href="#workshops">Explore workshops <span>↗</span></a></article>
+    <article class="nx-programme-card nx-reveal"><span class="nx-card-index">02 / DEVELOP</span><div class="nx-card-icon">⌘</div><h3>Internships & projects</h3><p>Structured opportunities to practise skills, contribute to projects and build a stronger technical portfolio.</p><a href="#internships">Explore opportunities <span>↗</span></a></article>
+    <article class="nx-programme-card nx-reveal"><span class="nx-card-index">03 / COMPETE</span><div class="nx-card-icon">⌬</div><h3>CTF programme</h3><p>Capture-the-flag challenges designed around problem-solving, technical investigation and practical learning.</p><a href="cybernexus-ctf.html">Enter CTF Arena <span>↗</span></a></article>
+    <article class="nx-programme-card nx-reveal"><span class="nx-card-index">04 / INVESTIGATE</span><div class="nx-card-icon">⌕</div><h3>Crime investigation games</h3><p>Story-driven scenarios where players examine case material, connect clues and reason from evidence.</p><a href="cybernexus-story-mode.html">Open Story Mode <span>↗</span></a></article>
+    <article class="nx-programme-card nx-reveal"><span class="nx-card-index">05 / READ</span><div class="nx-card-icon">▤</div><h3>CTF books & resources</h3><p>A growing learning shelf for CTF preparation, security concepts, walkthroughs and reference material.</p><a href="#library">Visit the library <span>↗</span></a></article>
+  </div>
 </section>
-<section class="nexus-poster-section" id="poster">
-<div class="nexus-poster-copy"><p class="nexus-kicker">OFFICIAL EVENT ARTWORK</p><h2>THE DETAILS<br><span>IN ONE VIEW.</span></h2><p>View the supplied CyberNexus event artwork here. Refer to the official poster and registration form for any additional session details.</p><a class="nexus-text-link" href="https://drive.google.com/file/d/1OuWqcj_Uh3IM_KXl-GHbnd23LYklXOKB/view" target="_blank" rel="noopener noreferrer">Open original poster ↗</a></div>
-<div class="nexus-poster-frame"><div class="poster-frame-top"><span><i></i> CWO / EVENT ARTWORK</span><span>PNG · GOOGLE DRIVE</span></div><iframe title="CyberNexus official event poster" src="https://drive.google.com/file/d/1OuWqcj_Uh3IM_KXl-GHbnd23LYklXOKB/preview" loading="lazy" allow="autoplay" referrerpolicy="no-referrer"></iframe><div class="poster-frame-foot">If the preview does not load, use “Open original poster”.</div></div>
+
+<section class="nx-ctf-feature">
+  <div class="nx-ctf-visual nx-reveal">
+    <div class="nx-terminal">
+      <div class="nx-terminal-top"><span><i></i> NEXUS / CTF CONSOLE</span><span>TRAINING ENVIRONMENT</span></div>
+      <div class="nx-terminal-lines"><p><b>$</b> connect --arena cybernexus</p><p class="nx-blue-line">[+] connection prepared</p><p><b>$</b> inspect --evidence packet_01</p><p class="nx-red-line">[!] clue detected: follow_the_trace</p><p><b>$</b> solve --with logic</p><p class="nx-cursor">_</p></div>
+      <div class="nx-terminal-bottom"><span>SIMULATED INTERFACE</span><span>NO LIVE TARGETS</span></div>
+    </div>
+  </div>
+  <div class="nx-ctf-copy nx-reveal">
+    <p class="nx-kicker">THE CORE EXPERIENCE / CAPTURE THE FLAG</p>
+    <h2>THINK LIKE AN<br><span>INVESTIGATOR.</span></h2>
+    <p>The CyberNexus CTF space is planned as a home for challenge-based learning, practice tracks, CTF resources and a special crime-investigation story mode.</p>
+    <div class="nx-inline-points"><span>Challenge tracks</span><span>CTF books</span><span>Story Mode game</span></div>
+    <a class="nx-button nx-primary" href="cybernexus-ctf.html">Explore the CTF section <span>↗</span></a>
+  </div>
 </section>
-<section class="nexus-register" id="register"><div class="register-glow"></div><p class="nexus-kicker">YOUR NEXT FRONTIER STARTS HERE</p><h2>READY TO CONNECT<br><span>TO THE NEXUS?</span></h2><p>Register for CYBERNEXUS 2027 and join the conversation around AI security, bug bounty hunting, and penetration testing.</p><div class="nexus-hero-actions"><a class="nexus-button primary" href="https://docs.google.com/forms/d/1TB0kObg_n6lJCjvxOUzY4wIumM192huamZFO2YkbMdM/viewform" target="_blank" rel="noopener noreferrer">Register now · ₹99 ↗</a><a class="nexus-button secondary" href="https://internship.aicte-india.org/internships/1-INTERNSHIP_17981937116b2e422f80ea5" target="_blank" rel="noopener noreferrer">CWO internship listing ↗</a></div><small>14 January 2027 · Confirm additional details through the official poster and registration form.</small></section>
-<section class="nexus-connect" id="connect"><div><p class="nexus-kicker">STAY IN THE LOOP</p><h2>FOLLOW THE<br><span>CWO NETWORK.</span></h2></div><div class="nexus-social-grid">
-<a href="https://www.instagram.com/cyberworldorganization/?jplx=MWZiYnMwM2FwMHVxbA==" target="_blank" rel="noopener noreferrer"><small>INSTAGRAM / CWO</small><strong>Cyber World Organization ↗</strong></a>
-<a href="https://www.linkedin.com/company/cyber-world-org/" target="_blank" rel="noopener noreferrer"><small>LINKEDIN / CWO</small><strong>Cyber World Organization ↗</strong></a>
-<a href="https://www.instagram.com/cybercrimeagency/?gwpx=bWFobWJrZGxpYTh6" target="_blank" rel="noopener noreferrer"><small>INSTAGRAM / CCA</small><strong>Cyber Crime Agency ↗</strong></a>
-<a href="https://www.linkedin.com/company/cyber-crime-agency/" target="_blank" rel="noopener noreferrer"><small>LINKEDIN / CCA</small><strong>Cyber Crime Agency ↗</strong></a>
-<a href="https://www.linkedin.com/company/n00b-hacker-community/" target="_blank" rel="noopener noreferrer"><small>LINKEDIN / COMMUNITY</small><strong>N00B Hacker Community ↗</strong></a>
-<a href="https://www.linkedin.com/company/cyber-suraksha-wing/" target="_blank" rel="noopener noreferrer"><small>LINKEDIN / AWARENESS</small><strong>Cyber Suraksha Wing ↗</strong></a>
-</div></section>
+
+<section class="nx-section nx-story-feature">
+  <div class="nx-section-head nx-reveal">
+    <div><p class="nx-kicker">INSIDE THE CTF ARENA / STORY MODE</p><h2>EVERY CASE<br><span>LEAVES A TRAIL.</span></h2></div>
+    <p>A dedicated cybercrime investigation game page is being prepared. Its case files, PDF briefing and evidence index will be based on the material you provide.</p>
+  </div>
+  <a class="nx-story-card nx-reveal" href="cybernexus-story-mode.html">
+    <div class="nx-story-art"><span class="nx-case-stamp">CASE FILE<br>IN PREPARATION</span><div class="nx-evidence-orbit"><i></i><i></i><i></i><b></b></div><span class="nx-story-art-label">DIGITAL FORENSICS / STORY MODE</span></div>
+    <div class="nx-story-details"><small>CTF SUB-SECTION / INVESTIGATION GAME</small><h3>Cyber Crime Investigation<br><span>— Story Mode</span></h3><p>Review a briefing, inspect published evidence, build a timeline and connect the facts. The game content remains unpublished until the official case pack is supplied and reviewed.</p><strong>Enter the Story Mode page <span>↗</span></strong></div>
+  </a>
+</section>
+
+<section class="nx-section nx-workshops" id="workshops">
+  <div class="nx-section-head nx-reveal">
+    <div><p class="nx-kicker">LEARN TOGETHER / EVENTS & WORKSHOPS</p><h2>FROM CONCEPT<br><span>TO PRACTICE.</span></h2></div>
+    <p>Workshops will bring learners together around practical cybersecurity topics, guided demonstrations and responsible security research.</p>
+  </div>
+  <article class="nx-event-card nx-reveal">
+    <div class="nx-event-date"><small>UPCOMING CWO NETWORK EVENT</small><strong>14<span>JAN</span></strong><em>2027</em></div>
+    <div class="nx-event-info"><div class="nx-event-status">FEATURED WORKSHOP / REGISTRATION LISTING</div><h3>CYBERNEXUS ’27</h3><p>Breaking into AI Security · Bug Bounty Hunting · Penetration Testing</p><div class="nx-event-meta"><span>14 January 2027</span><span>Registration fee: ₹99</span><span>Hosted by Cyber World Organization</span></div></div>
+    <div class="nx-event-action"><a class="nx-button nx-primary" href="https://docs.google.com/forms/d/1TB0kObg_n6lJCjvxOUzY4wIumM192huamZFO2YkbMdM/viewform" target="_blank" rel="noopener noreferrer">Register <span>↗</span></a><a class="nx-text-link" href="https://drive.google.com/file/d/1OuWqcj_Uh3IM_KXl-GHbnd23LYklXOKB/view" target="_blank" rel="noopener noreferrer">View event poster</a></div>
+  </article>
+</section>
+
+<section class="nx-internships" id="internships">
+  <div class="nx-internship-copy nx-reveal"><p class="nx-kicker">BUILD EXPERIENCE / INTERNSHIPS & PROJECTS</p><h2>LEARN BY<br><span>CONTRIBUTING.</span></h2><p>CyberNexus plans to support hands-on learning through project work, guided tasks and internship opportunities announced with clear role descriptions, eligibility, timelines and expectations.</p><p class="nx-small-note">Specific CyberNexus intakes will be published here when confirmed. The link below is the existing CWO internship listing, not a claim that every listing is a CyberNexus programme.</p><a class="nx-button nx-secondary" href="https://internship.aicte-india.org/internships/1-INTERNSHIP_17981937116b2e422f80ea5" target="_blank" rel="noopener noreferrer">View CWO internship listing <span>↗</span></a></div>
+  <div class="nx-internship-stats nx-reveal"><div><small>LEARNING MODEL</small><strong>PROJECT-LED</strong><span>Build through practice</span></div><div><small>PROGRAMME DETAILS</small><strong>ROLE FIRST</strong><span>Clear scope and expectations</span></div><div><small>ANNOUNCEMENTS</small><strong>ON THIS HUB</strong><span>Confirmed opportunities only</span></div></div>
+</section>
+
+<section class="nx-section nx-library" id="library">
+  <div class="nx-section-head nx-reveal">
+    <div><p class="nx-kicker">THE LEARNING SHELF / CTF BOOKS</p><h2>READ. PRACTISE.<br><span>REPEAT.</span></h2></div>
+    <p>The CyberNexus CTF library will organise books, guides and learning references that help participants prepare for challenges and understand the underlying concepts.</p>
+  </div>
+  <div class="nx-library-row nx-reveal"><div class="nx-book-stack"><span>CTF</span><span>WEB</span><span>FORENSICS</span></div><div><small>CYBERNEXUS RESOURCE LIBRARY</small><h3>CTF Books & Learning Resources</h3><p>Titles, formats, availability and access links will appear here once the resource catalogue is ready.</p></div><span class="nx-library-status">CATALOGUE IN PREPARATION</span></div>
+</section>
+
+<section class="nx-join">
+  <div class="nx-join-glow"></div>
+  <p class="nx-kicker">YOUR NEXT CHALLENGE STARTS HERE</p>
+  <h2>FIND YOUR<br><span>PLACE IN THE NEXUS.</span></h2>
+  <p>Explore the CTF programme, follow workshop announcements and keep an eye on new learning opportunities.</p>
+  <div class="nx-actions"><a class="nx-button nx-primary" href="cybernexus-ctf.html">Go to CTF Arena <span>↗</span></a><a class="nx-button nx-secondary" href="index.html">Back to CWO <span>↗</span></a></div>
+</section>
 </main>
-<footer class="nexus-footer"><a class="brand" href="index.html"><img src="https://cwo.pages.dev/assets/cwo-logo.png" alt="" width="32" height="32"><span class="brand-name">CYBER<span>WORLD</span><small>ORGANIZATION</small></span></a><span>CYBERNEXUS 2027 <i>·</i> CONNECT. COMPETE. CREATE. DEFEND.</span><a href="index.html">Return to CWO home ↑</a></footer>
-<script src="js/cybernexus.js?v=cybernexus-2027-r1" defer></script>
+
+<footer class="nx-footer">
+  <a class="nx-brand" href="cybernexus.html"><span class="nx-brand-mark">CN<span>_</span></span><span class="nx-brand-copy">CYBER<span>NEXUS</span><small>A CWO STARTUP INITIATIVE</small></span></a>
+  <div class="nx-footer-mid">CYBERNEXUS <i>·</i> LEARN. COMPETE. INVESTIGATE.</div>
+  <a href="index.html">A startup initiative under Cyber World Organization ↗</a>
+</footer>
+<script src="js/cybernexus.js?v=cybernexus-platform-20261230-r2" defer></script>
 </body>
 </html>
