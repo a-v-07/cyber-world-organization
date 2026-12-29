@@ -377,28 +377,86 @@
       station.position.copy(position);
       world.add(station);
       stationGroups.push(station);
+      // Cyber planets: layered procedural surface, luminous network traces,
+      // a rotating scan shell, orbital rings, and tiny data satellites.
+      const textureCanvas = document.createElement('canvas');
+      textureCanvas.width = 1024; textureCanvas.height = 512;
+      const tx = textureCanvas.getContext('2d');
+      const base = definition.color === 0xff5964 ? '#240d1c' : '#071b3b';
+      const glow = definition.color === 0xff5964 ? '#ff5964' : '#3e9bff';
+      const gradient = tx.createLinearGradient(0, 0, 1024, 512);
+      gradient.addColorStop(0, base); gradient.addColorStop(.5, '#08152c'); gradient.addColorStop(1, '#020713');
+      tx.fillStyle = gradient; tx.fillRect(0, 0, 1024, 512);
+      tx.strokeStyle = glow; tx.lineWidth = 2; tx.globalAlpha = .55;
+      for (let y = 24; y < 512; y += 32) {
+        tx.beginPath(); tx.moveTo(0, y); tx.lineTo(1024, y); tx.stroke();
+      }
+      for (let x = 24; x < 1024; x += 40) {
+        tx.beginPath(); tx.moveTo(x, 0); tx.lineTo(x, 512); tx.stroke();
+      }
+      tx.globalAlpha = .9; tx.lineWidth = 5;
+      for (let n = 0; n < 17; n++) {
+        const x = (n * 137 + index * 71) % 950 + 35;
+        const y = (n * 83 + index * 43) % 440 + 36;
+        tx.beginPath(); tx.moveTo(x, y); tx.lineTo(x + 24, y);
+        tx.lineTo(x + 24, y + 18); tx.lineTo(x + 70, y + 18); tx.stroke();
+        tx.beginPath(); tx.arc(x + 70, y + 18, 5, 0, Math.PI * 2); tx.fillStyle = glow; tx.fill();
+      }
+      tx.globalAlpha = 1; tx.fillStyle = '#f2f7ff';
+      tx.font = 'bold 82px system-ui, sans-serif'; tx.textAlign = 'center';
+      const emblems = ['SHIELD', 'CODE', 'FORENSICS', 'THREAT', 'NETWORK'];
+      tx.fillText(emblems[index % emblems.length], 512, 270);
+      tx.font = 'bold 25px system-ui, sans-serif'; tx.fillStyle = glow;
+      tx.fillText('CWO // CYBER DEFENCE NODE ' + String(index + 1).padStart(2, '0'), 512, 320);
+      tx.strokeStyle = glow; tx.lineWidth = 4; tx.globalAlpha = .8;
+      tx.beginPath(); tx.ellipse(512, 256, 260, 160, 0, 0, Math.PI * 2); tx.stroke();
+      tx.globalAlpha = 1;
+      const planetTexture = new THREE.CanvasTexture(textureCanvas);
+      planetTexture.colorSpace = THREE.SRGBColorSpace;
+      planetTexture.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 8);
       const sphere = new THREE.Mesh(
-        new THREE.IcosahedronGeometry(definition.size, 3),
+        new THREE.SphereGeometry(definition.size, 64, 48),
         new THREE.MeshStandardMaterial({
-          color: definition.color, emissive: definition.color,
-          emissiveIntensity: .38, roughness: .33, metalness: .4
+          map: planetTexture, color: 0xffffff, emissive: definition.color,
+          emissiveIntensity: .22, roughness: .27, metalness: .62
         })
       );
       sphere.userData.destination = definition.key;
       station.add(sphere);
       stationObjects.push(sphere);
+      const scanShell = new THREE.Mesh(
+        new THREE.SphereGeometry(definition.size * 1.045, 28, 20),
+        new THREE.MeshBasicMaterial({color: definition.color, wireframe: true, transparent: true, opacity: .22, blending: THREE.AdditiveBlending, depthWrite: false})
+      );
+      station.add(scanShell);
       const halo = new THREE.Mesh(
-        new THREE.TorusGeometry(definition.size * 1.55, .018, 8, 72),
-        new THREE.MeshBasicMaterial({color: definition.color, transparent: true, opacity: .68})
+        new THREE.TorusGeometry(definition.size * 1.55, definition.size * .035, 10, 120),
+        new THREE.MeshBasicMaterial({color: definition.color, transparent: true, opacity: .82, blending: THREE.AdditiveBlending})
       );
       halo.rotation.set(.8 + index * .18, .35, -.3);
       station.add(halo);
       const outerHalo = new THREE.Mesh(
-        new THREE.TorusGeometry(definition.size * 1.95, .009, 6, 72),
-        new THREE.MeshBasicMaterial({color: definition.color, transparent: true, opacity: .25})
+        new THREE.TorusGeometry(definition.size * 1.95, definition.size * .018, 8, 120),
+        new THREE.MeshBasicMaterial({color: index % 2 ? 0x3e9bff : 0xff5964, transparent: true, opacity: .48, blending: THREE.AdditiveBlending})
       );
       outerHalo.rotation.set(1.25, -.4 + index * .2, .25);
       station.add(outerHalo);
+      const dataOrbit = new THREE.Group();
+      dataOrbit.rotation.set(.65 + index * .23, .3, .85 - index * .12);
+      station.add(dataOrbit);
+      for (let nodeIndex = 0; nodeIndex < 3; nodeIndex++) {
+        const node = new THREE.Mesh(
+          new THREE.OctahedronGeometry(definition.size * (nodeIndex === 0 ? .12 : .075), 1),
+          new THREE.MeshBasicMaterial({color: nodeIndex === 1 ? 0xff5964 : 0x3e9bff})
+        );
+        const nodeAngle = nodeIndex * Math.PI * 2 / 3;
+        const nodeRadius = definition.size * 1.72;
+        node.position.set(Math.cos(nodeAngle) * nodeRadius, Math.sin(nodeAngle) * nodeRadius * .42, Math.sin(nodeAngle) * nodeRadius);
+        dataOrbit.add(node);
+      }
+      station.userData.rotationSpeed = .12 + index * .035;
+      station.userData.scanShell = scanShell;
+      station.userData.dataOrbit = dataOrbit;
       const light = new THREE.PointLight(definition.color, 20, 7, 2);
       light.position.set(0, 0, 1); station.add(light);
       station.userData.rotationSpeed = .12 + index * .035;
