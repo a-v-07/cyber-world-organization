@@ -31,7 +31,7 @@ The repository includes Pages Functions routes at /api/health and /api/content. 
 2. Create a database named **cwo-public-content**.
 3. Open that database's **Console / SQL** area.
 4. Run the complete SQL migration from migrations/0001_cwo_content.sql.
-5. Open **Workers & Pages → Overview → cyber-world-organization → Settings → Functions**.
+5. Open **Workers & Pages → Overview → cyber-world-organization → Settings → Bindings**.
 6. Under **D1 database bindings**, choose **Add binding**.
 7. Set the variable name to exactly **CWO_DB**, select the cwo-public-content database, and save.
 8. Trigger a new deployment of the main branch so the Pages Functions receive the binding.
