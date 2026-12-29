@@ -76,7 +76,7 @@
   const interactionArea = document.getElementById('experience') || document.body;
   const locationLabel = document.getElementById('scene-location');
   const motionButton = document.getElementById('scene-motion');
-  const activeDestinationButtons = document.querySelectorAll('[data-scene-destination]');
+  const activeDestinationButtons = document.querySelectorAll('button[data-scene-destination], a[data-scene-destination]');
   const destinations = {
     home: {label: 'HOME WORLD · CWO CORE', target: [0, 0, 0], camera: [0, .8, 18]},
     domains: {label: '01 · SECURITY DOMAINS', target: [-7, 1.4, -2], camera: [-7, 2, 10.5]},
