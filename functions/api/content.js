@@ -35,7 +35,7 @@ export async function onRequestGet({ env }) {
       db.prepare("SELECT slug, title, category, description, display_order FROM learning_paths WHERE is_published = 1 ORDER BY display_order, title").all(),
       db.prepare("SELECT slug, name, description, website_url, logo_path, display_order FROM partners WHERE is_published = 1 ORDER BY display_order, name").all(),
       db.prepare("SELECT id, name, role_title, bio, photo_path, linkedin_url, instagram_url, contact_url, email, display_order FROM admin_profiles WHERE is_published = 1 ORDER BY display_order, name").all(),
-      db.prepare("SELECT id, slug, title, summary, details, event_date, event_time, timezone, venue, format, registration_url, application_url, poster_path, is_featured FROM events WHERE is_published = 1 AND status = 'published' ORDER BY event_date, event_time").all(),
+      db.prepare("SELECT id, slug, title, summary, details, event_date AS starts_at, event_time, timezone, venue, format, registration_url, application_url, poster_path, is_featured FROM events WHERE is_published = 1 AND status = 'published' ORDER BY event_date, event_time").all(),
       db.prepare("SELECT id, platform, label, url, display_order FROM social_links WHERE is_published = 1 ORDER BY display_order, label").all(),
       db.prepare("SELECT id, category, label, description, url, display_order FROM resource_links WHERE is_published = 1 ORDER BY category, display_order, label").all(),
       db.prepare("SELECT id, question, answer, display_order FROM faqs WHERE is_published = 1 ORDER BY display_order, id").all(),
