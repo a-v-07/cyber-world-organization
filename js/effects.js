@@ -278,7 +278,7 @@
     try {
       renderer = new THREE.WebGLRenderer({
         canvas: sceneCanvas, alpha: true, antialias: true,
-        powerPreference: 'low-power', stencil: false, depth: true
+        powerPreference: 'high-performance', stencil: false, depth: true
       });
     } catch (error) {
       console.warn('WebGL is not available in this browser.', error);
@@ -292,7 +292,7 @@
     scene.fog = new THREE.FogExp2(0x050914, .0085);
     const camera = new THREE.PerspectiveCamera(48, window.innerWidth / window.innerHeight, .1, 180);
     renderer.setClearColor(0x050914, 0);
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.65));
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.9));
     renderer.setSize(window.innerWidth, window.innerHeight, false);
     renderer.outputColorSpace = THREE.SRGBColorSpace;
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
@@ -314,8 +314,9 @@
     // Procedural equirectangular map: no external image assets needed.
     function createWorldTexture() {
       const mapCanvas = document.createElement('canvas');
-      mapCanvas.width = 1024; mapCanvas.height = 512;
+      mapCanvas.width = 2048; mapCanvas.height = 1024;
       const ctx = mapCanvas.getContext('2d');
+      ctx.scale(2, 2); // 2x texture resolution; all existing map coordinates remain unchanged.
       const ocean = ctx.createLinearGradient(0, 0, 1024, 512);
       ocean.addColorStop(0, '#174d86'); ocean.addColorStop(.48, '#0a2c4c'); ocean.addColorStop(1, '#07172f');
       ctx.fillStyle = ocean; ctx.fillRect(0, 0, 1024, 512);
@@ -352,7 +353,7 @@
       for (let x = 0; x < 1024; x += 64) {
         ctx.beginPath(); ctx.ellipse(x, 256, 20, 256, 0, 0, Math.PI * 2); ctx.stroke();
       }
-      ctx.fillStyle = '#8bf4f2';
+      ctx.fillStyle = '#75d9ff';
       for (let i = 0; i < 90; i++) {
         const x = (i * 137) % 1024, y = (i * 73) % 512;
         ctx.globalAlpha = .2 + (i % 5) * .1;
@@ -361,33 +362,38 @@
       ctx.globalAlpha = 1;
       // Preserve the Earth-like map and restore a restrained CWO identity plaque on the central world.
       const aurora = ctx.createLinearGradient(0, 80, 1024, 420);
-      aurora.addColorStop(0, 'rgba(12,40,34,.07)');
-      aurora.addColorStop(.28, 'rgba(35,160,120,.08)');
-      aurora.addColorStop(.52, 'rgba(65,170,255,.09)');
-      aurora.addColorStop(.76, 'rgba(115,145,255,.07)');
-      aurora.addColorStop(1, 'rgba(150,20,45,.08)');
+      aurora.addColorStop(0, 'rgba(20,58,112,.12)');
+      aurora.addColorStop(.28, 'rgba(35,96,190,.12)');
+      aurora.addColorStop(.52, 'rgba(65,150,255,.10)');
+      aurora.addColorStop(.76, 'rgba(255,89,100,.08)');
+      aurora.addColorStop(1, 'rgba(100,20,45,.10)');
       ctx.fillStyle = aurora; ctx.fillRect(0, 0, 1024, 512);
       ctx.save();
       ctx.textAlign = 'center';
       ctx.fillStyle = 'rgba(2,10,20,.68)';
       ctx.beginPath(); ctx.ellipse(512, 268, 190, 35, 0, 0, Math.PI * 2); ctx.fill();
-      ctx.strokeStyle = 'rgba(77,210,177,.72)'; ctx.lineWidth = 2;
+      ctx.shadowColor = 'rgba(82,165,255,.92)'; ctx.shadowBlur = 28;
+      ctx.strokeStyle = 'rgba(117,217,255,.98)'; ctx.lineWidth = 2.5;
       ctx.beginPath(); ctx.ellipse(512, 268, 190, 35, 0, 0, Math.PI * 2); ctx.stroke();
-      ctx.fillStyle = '#f1fbff'; ctx.font = 'bold 24px system-ui, sans-serif';
-      ctx.fillText('CYBER WORLD ORGANIZATION', 512, 264);
-      ctx.fillStyle = '#65e5c0'; ctx.font = 'bold 12px monospace';
-      ctx.fillText('SECURE / EDUCATE / EMPOWER', 512, 283);
+      ctx.shadowBlur = 0;
+      ctx.font = '700 27px "Space Grotesk", Arial, sans-serif';
+      ctx.fillStyle = '#f5fbff'; ctx.shadowColor = 'rgba(92,174,255,.98)'; ctx.shadowBlur = 24;
+      ctx.fillText('Cyber World Organization', 512, 263, 352);
+      ctx.font = 'bold 12px monospace'; ctx.fillStyle = '#ff7580';
+      ctx.shadowColor = 'rgba(255,75,95,.95)'; ctx.shadowBlur = 15;
+      ctx.fillText('SECURE  /  EDUCATE  /  EMPOWER', 512, 284);
+      ctx.shadowBlur = 0;
       ctx.restore();
       const texture = new THREE.CanvasTexture(mapCanvas);
       texture.colorSpace = THREE.SRGBColorSpace;
-      texture.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 8);
+      texture.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 16);
       return texture;
     }
 
     const core = new THREE.Group();
     core.position.set(1.4, 0, 0);
     world.add(core);
-    const globeGeometry = new THREE.SphereGeometry(3.05, 112, 84);
+    const globeGeometry = new THREE.SphereGeometry(3.05, 160, 128);
     const globeMaterial = new THREE.MeshStandardMaterial({
       map: createWorldTexture(), color: 0xb4e8ff,
       roughness: .34, metalness: .42, emissive: 0x0a3650, emissiveIntensity: .48
@@ -395,17 +401,17 @@
     const globe = new THREE.Mesh(globeGeometry, globeMaterial);
     core.add(globe);
     const wireGlobe = new THREE.Mesh(
-      new THREE.SphereGeometry(3.09, 28, 20),
+      new THREE.SphereGeometry(3.09, 48, 32),
       new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .075})
     );
     core.add(wireGlobe);
     const atmosphere = new THREE.Mesh(
-      new THREE.SphereGeometry(3.22, 64, 48),
+      new THREE.SphereGeometry(3.22, 96, 64),
       new THREE.MeshBasicMaterial({color: 0x75d9ff, side: THREE.BackSide, transparent: true, opacity: .2, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(atmosphere);
     const cloudShell = new THREE.Mesh(
-      new THREE.SphereGeometry(3.13, 48, 36),
+      new THREE.SphereGeometry(3.13, 96, 64),
       new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .075, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(cloudShell);
@@ -435,25 +441,26 @@
     // Six named division worlds orbit the central CWO world; each is a real 3D planet, not a flat decoration.
     const divisionWorlds = [];
     const divisionSpecs = [
-      {name:'CCA', sub:'CYBER CRIME AGENCY', color:0x8d1028, land:'#56101d', radius:5.9, angle:-.15, y:1.35, size:.48},
-      {name:'DFOT LAB', sub:'DIGITAL FORENSICS', color:0x2f9fff, land:'#173d6c', radius:6.7, angle:1.0, y:-1.45, size:.43},
-      {name:'N00B HACK3R', sub:'COMMUNITY', color:0x2ce0b0, land:'#125b4d', radius:6.3, angle:2.15, y:1.05, size:.46},
-      {name:'CODERS FLOW AI', sub:'AI / ENGINEERING', color:0x67c9ff, land:'#174b72', radius:7.0, angle:3.2, y:-1.2, size:.47},
-      {name:'CYBER SURAKSHA', sub:'SAFETY / AWARENESS', color:0xb01830, land:'#4c0c1b', radius:6.2, angle:4.25, y:1.4, size:.45},
-      {name:'CSCI', sub:'SECURITY COUNCIL', color:0x69d6c5, land:'#184d4c', radius:6.8, angle:5.25, y:-1.0, size:.4}
+      {name:'CCA', sub:'CYBER CRIME AGENCY', color:0xff5964, land:'#56101d', radius:5.9, angle:-.15, y:1.35, size:.48},
+      {name:'DFOT LAB', sub:'DIGITAL FORENSICS', color:0x75d9ff, land:'#173d6c', radius:6.7, angle:1.0, y:-1.45, size:.43},
+      {name:'N00B HACK3R', sub:'COMMUNITY', color:0x4b8dff, land:'#15386a', radius:6.3, angle:2.15, y:1.05, size:.46},
+      {name:'CODERS FLOW AI', sub:'AI / ENGINEERING', color:0x67b8ff, land:'#174b72', radius:7.0, angle:3.2, y:-1.2, size:.47},
+      {name:'CYBER SURAKSHA', sub:'SAFETY / AWARENESS', color:0xff405f, land:'#4c0c1b', radius:6.2, angle:4.25, y:1.4, size:.45},
+      {name:'CSCI', sub:'SECURITY COUNCIL', color:0x4a92ff, land:'#153a64', radius:6.8, angle:5.25, y:-1.0, size:.4}
     ];
     divisionSpecs.forEach((spec, i) => {
       const group = new THREE.Group();
       group.position.set(1.4 + Math.cos(spec.angle) * spec.radius, spec.y, Math.sin(spec.angle) * spec.radius - 1.1);
       core.add(group);
-      const canvas = document.createElement('canvas'); canvas.width = 512; canvas.height = 256;
+      const canvas = document.createElement('canvas'); canvas.width = 1024; canvas.height = 512;
       const c = canvas.getContext('2d');
+      c.scale(2, 2); // Render division labels at 2x without changing their layout.
       const g = c.createLinearGradient(0, 0, 512, 256);
       g.addColorStop(0, spec.land);
-      g.addColorStop(.18, '#7b1728');
-      g.addColorStop(.31, '#1f7f65');
-      g.addColorStop(.43, '#b9f8e8');
-      g.addColorStop(.55, '#55c7ff');
+      g.addColorStop(.18, '#234d82');
+      g.addColorStop(.31, '#173c6a');
+      g.addColorStop(.43, '#96cfff');
+      g.addColorStop(.55, '#ff5964');
       g.addColorStop(.68, '#456bce');
       g.addColorStop(.81, '#8e1730');
       g.addColorStop(1, '#080d22');
@@ -461,8 +468,8 @@
       c.globalCompositeOperation = 'screen';
       const sheen = c.createLinearGradient(0, 0, 512, 256);
       sheen.addColorStop(0, 'rgba(255,255,255,.28)');
-      sheen.addColorStop(.28, 'rgba(35,220,160,.12)');
-      sheen.addColorStop(.52, 'rgba(75,220,255,.16)');
+      sheen.addColorStop(.28, 'rgba(75,145,255,.18)');
+      sheen.addColorStop(.52, 'rgba(75,155,255,.16)');
       sheen.addColorStop(.78, 'rgba(170,25,50,.16)');
       sheen.addColorStop(1, 'rgba(255,255,255,.05)');
       c.fillStyle = sheen; c.fillRect(0,0,512,256);
@@ -474,7 +481,7 @@
       c.fillStyle = '#ffffff'; c.shadowColor = spec.color === 0xff405f || spec.color === 0xff8a9a || spec.color === 0xff5964 ? 'rgba(255,89,100,.75)' : 'rgba(90,165,255,.8)'; c.shadowBlur = 14; c.textAlign = 'center'; c.font = 'bold 35px monospace'; c.fillText(spec.name,256,122); c.shadowBlur = 0;
       c.fillStyle = spec.color === 0xff5964 ? '#ff5964' : '#5a9bff'; c.font = 'bold 15px monospace'; c.fillText(spec.sub,256,157);
       c.fillStyle = 'rgba(240,247,255,.7)'; c.font = '12px monospace'; c.fillText('CWO DIVISION WORLD / 0'+(i+1),256,207);
-      const texture = new THREE.CanvasTexture(canvas); texture.colorSpace = THREE.SRGBColorSpace;
+      const texture = new THREE.CanvasTexture(canvas); texture.colorSpace = THREE.SRGBColorSpace; texture.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 16);
       const planetMaterial = new THREE.MeshStandardMaterial({map:texture, color:0xffffff, emissive:spec.color, emissiveIntensity:.5, roughness:.13, metalness:.88});
       const planet = new THREE.Mesh(new THREE.SphereGeometry(spec.size, 56, 40), planetMaterial);
       group.add(planet);
@@ -484,8 +491,7 @@
       const ringMaterial = new THREE.MeshBasicMaterial({color:spec.color,transparent:true,opacity:.88,blending:THREE.AdditiveBlending});
       const ring = new THREE.Mesh(new THREE.TorusGeometry(spec.size*1.52,.012,8,100),ringMaterial);
       ring.rotation.set(.8, .25, -.3); group.add(ring);
-      const spectralPhase = i / divisionSpecs.length;
-      group.userData = {speed:.12 + i*.012, shell, ring, planet, planetMaterial, shellMaterial, ringMaterial, spectralPhase, angle:spec.angle, radius:spec.radius, baseY:spec.y};
+      group.userData = {speed:.12 + i*.012, shell, ring, planet, planetMaterial, shellMaterial, ringMaterial, color:spec.color, angle:spec.angle, radius:spec.radius, baseY:spec.y};
       divisionWorlds.push(group);
     });
     const divisionOrbit = new THREE.Mesh(new THREE.TorusGeometry(6.55,.012,6,180),new THREE.MeshBasicMaterial({color:0x3e9bff,transparent:true,opacity:.18}));
@@ -776,7 +782,7 @@
       const width = window.innerWidth, height = window.innerHeight;
       camera.aspect = width / height;
       camera.updateProjectionMatrix();
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.65));
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.9));
       renderer.setSize(width, height, false);
     }
     window.addEventListener('resize', resize, {passive: true});
@@ -836,10 +842,9 @@
           d.planet.rotation.x = Math.sin(clock.elapsedTime * .22 + i) * .08;
           d.shell.rotation.y -= delta * (.12 + i * .012);
           d.ring.rotation.z += delta * (.24 + i * .018);
-          const hue = (d.spectralPhase + clock.elapsedTime * .035) % 1;
-          d.planetMaterial.emissive.setHSL(hue, .92, .28);
-          d.shellMaterial.color.setHSL((hue + .12) % 1, .96, .68);
-          d.ringMaterial.color.setHSL((hue + .58) % 1, .98, .7);
+          d.planetMaterial.emissive.setHex(d.color);
+          d.shellMaterial.color.setHex(d.color);
+          d.ringMaterial.color.setHex(d.color === 0xff5964 || d.color === 0xff405f ? 0x75d9ff : 0xff5964);
           d.ringMaterial.opacity = .66 + .2 * (0.5 + .5 * Math.sin(clock.elapsedTime * 1.6 + i));
         });
         alertBeacons.forEach(beacon => { beacon.material.opacity = .25 + .65 * (0.5 + 0.5 * Math.sin(clock.elapsedTime * 2.1 + beacon.userData.phase)); beacon.rotation.x += delta * .4; beacon.rotation.y += delta * .7; });
