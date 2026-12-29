@@ -138,8 +138,8 @@ def main():
     stories = stories[:80]
     payload = {
         "generatedAt": NOW.isoformat().replace("+00:00", "Z"),
-        "nextScheduledUpdate": (NOW + timedelta(days=1)).replace(hour=1, minute=30, second=0, microsecond=0).isoformat().replace("+00:00", "Z"),
-        "updateFrequency": "daily",
+        "nextScheduledUpdate": (NOW.replace(minute=0, second=0, microsecond=0) + timedelta(hours=6 - NOW.hour % 6)).isoformat().replace("+00:00", "Z"),
+        "updateFrequency": "every 6 hours",
         "sourcesChecked": source_health,
         "stories": stories,
     }
