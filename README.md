@@ -1,0 +1,44 @@
+# Cyber World Organization — Public Website
+
+The public-facing CWO website. This is a lightweight static frontend; Moodle remains the learning management system.
+
+## Architecture
+
+- Public website: this repository, deployed with Cloudflare Pages.
+- Source control: GitHub.
+- Student portal: https://cwo.gnomio.com/
+- Student login: https://cwo.gnomio.com/login/index.php
+- Courses, enrolments, assessments and learner progress: managed in Moodle.
+
+This website does not collect Moodle passwords or store student information. Student portal links send learners to Moodle.
+
+## Project structure
+
+- index.html — public landing page and content sections.
+- css/style.css — visual system, responsive layout, glass effects, planetary illustration and animations.
+- js/effects.js — animated starfield, scroll reveal, mobile navigation and footer year.
+- assets/cwo-symbol.svg — original vector mark and favicon.
+- _headers — baseline static response security headers.
+
+## Cloudflare Pages deployment
+
+1. In Cloudflare, open Workers & Pages and create a Pages project.
+2. Connect the GitHub repository a-v-07/cyber-world-organization.
+3. Select the main branch.
+4. Choose None for the framework preset.
+5. Leave the build command empty.
+6. Set the build output directory to / (repository root).
+7. Deploy and test the generated pages.dev URL.
+
+## Before public launch
+
+- Confirm final CWO wording, official contact details and social links.
+- Confirm advertised programs are active and approved.
+- Test desktop and mobile layouts after deployment.
+- Verify student portal links.
+- Keep Moodle access controls separate; do not expose admin pages or credentials here.
+- Never commit API keys, passwords or private student records.
+
+## Local preview
+
+Open index.html in a browser, or run a local static HTTP server from the repository root.
