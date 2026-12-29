@@ -126,27 +126,47 @@
     });
     window.dispatchEvent(new CustomEvent('cwo:scene-destination', {detail: {key: selectedDestination}}));
   }
+  let mobileSceneTransitionToken = 0;
   function scrollToDestination(key) {
     const scene = document.getElementById(key);
     if (!scene || !scene.classList.contains('experience-scene')) return;
-    document.querySelectorAll('.experience-scene').forEach(item => {
-      const active = item.id === key;
-      item.classList.toggle('is-active', active);
-      item.classList.remove('leaving');
-      item.setAttribute('aria-hidden', String(!active));
-    });
-    selectedDestination = key;
-    updateDestinationLabel(key);
-    document.querySelectorAll('.scene-dots [data-scene-destination]').forEach(dot => dot.classList.toggle('is-active', dot.dataset.sceneDestination === key));
-    document.querySelectorAll('.main-nav [data-scene-destination]').forEach(link => link.classList.toggle('is-active', link.dataset.sceneDestination === key));
-    const activeScene = document.getElementById(key);
-    if (activeScene) {
-      activeScene.classList.remove('scene-enter');
-      void activeScene.offsetWidth;
-      activeScene.classList.add('scene-enter');
+
+    const mobile = window.matchMedia('(max-width: 650px)').matches;
+    const currentScene = document.querySelector('.experience-scene.is-active');
+    const applyDestination = () => {
+      document.querySelectorAll('.experience-scene').forEach(item => {
+        const active = item.id === key;
+        item.classList.toggle('is-active', active);
+        item.classList.remove('leaving', 'scene-exit');
+        item.setAttribute('aria-hidden', String(!active));
+      });
+      selectedDestination = key;
+      updateDestinationLabel(key);
+      document.querySelectorAll('.scene-dots [data-scene-destination]').forEach(dot => dot.classList.toggle('is-active', dot.dataset.sceneDestination === key));
+      document.querySelectorAll('.main-nav [data-scene-destination]').forEach(link => link.classList.toggle('is-active', link.dataset.sceneDestination === key));
+      scene.classList.remove('scene-enter');
+      void scene.offsetWidth;
+      scene.classList.add('scene-enter');
+      history.replaceState(null, '', '#' + key);
+      window.dispatchEvent(new CustomEvent('cwo:scene-destination', {detail: {key}}));
+    };
+
+    // On phones, fully clear the old scene before revealing the next one.
+    // This prevents two sets of animated headings from briefly drawing over each other.
+    if (mobile && currentScene && currentScene !== scene) {
+      const token = ++mobileSceneTransitionToken;
+      document.body.classList.add('mobile-scene-transition');
+      currentScene.classList.add('scene-exit');
+      window.setTimeout(() => {
+        if (token !== mobileSceneTransitionToken) return;
+        applyDestination();
+        window.setTimeout(() => {
+          if (token === mobileSceneTransitionToken) document.body.classList.remove('mobile-scene-transition');
+        }, 520);
+      }, 120);
+      return;
     }
-    history.replaceState(null, '', '#' + key);
-    window.dispatchEvent(new CustomEvent('cwo:scene-destination', {detail: {key}}));
+    applyDestination();
   }
 
   // Navigation swaps full-screen scenes; the document itself never scrolls.
