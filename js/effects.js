@@ -959,22 +959,19 @@
   const directoryOpenButton = document.getElementById('open-cwo-directory');
   const directoryCloseButton = document.getElementById('close-cwo-directory');
   const directoryPageButtons = Array.from(document.querySelectorAll('[data-directory-page]'));
-  const originalBase = 'https://cwo.pages.dev/';
-  const divisionLogo = {
-    cca: 'assets/cca-logo.png', suraksha: 'assets/cs-logo.png',
-    csci: 'assets/csci-logo.png', nhc: 'assets/nhc-logo.png',
-    coders: 'assets/coders-flow-ai.jpg', dfot: 'assets/dfot-logo.jpg'
-  };
+  // Official division image files will be mapped to local assets when imported.
+  const divisionLogo = {cca:'', suraksha:'', csci:'', nhc:'', coders:'', dfot:''};
   const directoryPages = {
     home: {title:'Secure · Educate · Empower',kicker:'CWO / NETWORK OVERVIEW',body:'The original CWO public-site experience is now gathered inside the Cyberverse: divisions, learning paths, events, safety resources, contact, volunteering, and community links.',points:['Cyber awareness and responsible security education','Digital forensics, investigation, software and AI exploration','A community-first approach with ethics and privacy in focus'],url:'index.html'},
     about: {title:'A community built around responsible cyber knowledge.',kicker:'ABOUT CWO',body:'Cyber World Organization is presented as a community concept for cybersecurity awareness, ethical learning, collaboration, and practical exploration.',points:['Ethics first','Learn by doing in authorised environments','Community impact and responsible knowledge-sharing'],url:'about.html'},
     faq: {title:'Frequently asked questions',kicker:'CWO / FAQ',body:'Quick answers about CWO participation, learning, safety and community activity.',faqs:[['What is CWO?','A cybersecurity awareness and community initiative focused on learning, responsible practice and collaboration.'],['Are all courses running now?','No. Course topics are proposed learning pathways unless a course is explicitly announced.'],['Can I test a real website?','Only when you have explicit permission and a clearly defined scope. Use labs or systems you own otherwise.'],['How do I volunteer?','Send a volunteer enquiry to support@cyberworldorg.tech.'],['How do I report cybercrime in India?','Use the National Cyber Crime Reporting Portal or call 1930 for financial cyber fraud assistance.'],['Are listed partners formal endorsements?','No. Listing engagement or linking to an institution does not imply sponsorship, accreditation or endorsement.']],url:'faq.html'},
     divisions: {title:'Six divisions. One community.',kicker:'CWO / DIVISIONS',body:'Explore the organisation’s six specialist communities and their stated focus areas.',points:['Cyber Crime Agency — investigation and digital evidence','Cyber Suraksha — public cyber safety and fraud prevention','Cyber Security Council of India — security collaboration','N00B Hack3r Community — peer learning and practical challenges','Coders Flow AI — software and AI exploration','DFOT — digital forensics and evidence handling'],url:'divisions.html'},
     report: {title:'Report cybercrime safely',kicker:'SAFETY / INDIA',body:'If you are reporting an incident, preserve relevant evidence, avoid engaging with suspected offenders, and use official reporting channels.',points:['National Cyber Crime Reporting Portal: cybercrime.gov.in','Helpline 1930 for reporting financial cyber fraud in India','Keep transaction IDs, screenshots, dates and relevant messages available for official investigators'],url:'report-cyber-crime.html',actionLabel:'Open National Cyber Crime Portal',actionUrl:'https://www.cybercrime.gov.in/'},
-    events: {title:'Events and learning tracks',kicker:'CWO / EVENTS',body:'The original site lists event tracks as planned topics. Dates and registrations are not confirmed unless announced separately.',points:['Awareness and cyber safety','Security engineering and ethical practice','Innovation and AI','Digital forensics','Community forums and sessions','Host a session: contact CWO to discuss an idea'],url:'events.html'},
+    events: {title:'Events and learning tracks',kicker:'CWO / EVENTS',body:'CWO is maintaining an active programme of workshops and community learning events. The next workshop is scheduled for 14 January 2027; session details and registration will be published after confirmation.',points:['Cyber safety and awareness','Security engineering and ethical practice','AI and emerging security','Digital forensics','Community forums and workshops'],url:'events.html'},
     partners: {title:'Engagement and partner network',kicker:'CWO / PARTNERS',body:'The original site references institutional engagement areas and public resources. These listings are not a claim of formal partnership or endorsement.',points:['National Career Service — career resources','AICTE — technical education resources','Ministry of MSME — enterprise ecosystem','Startup India / DPIIT — innovation ecosystem'],url:'partners.html'},
     volunteer: {title:'Contribute to the CWO community',kicker:'CWO / VOLUNTEER',body:'Volunteer interest areas include awareness, community support, content, technical projects, event support and research. Send an enquiry to discuss availability and fit.',points:['Awareness and educational content','Community and event support','Technical projects and research','Digital forensics and responsible security education'],url:'volunteer.html',actionLabel:'Email volunteer enquiry',actionUrl:'mailto:support@cyberworldorg.tech?subject=CWO%20Volunteer%20Enquiry'},
     contact: {title:'Contact Cyber World Organization',kicker:'CWO / CONTACT',body:'The contact form prepares an email in your email application. This static hub does not transmit or store enquiry data.',points:['Email: support@cyberworldorg.tech'],url:'contact.html',contactForm:true},
+    admins: {title:'Meet the leadership team',kicker:'CWO / LEADERSHIP',body:'Meet the three principal administrators of Cyber World Organization and find their official contact channels.',points:['Verified leadership profiles and contact links will appear here after details are supplied.']},
     services: {title:'Projects and services',kicker:'CWO / PROJECTS & SERVICES',body:'The original catalogue maps proposed service areas to CWO divisions. Listings do not imply a service is currently available, certified, contracted or guaranteed.',points:['Cybercrime awareness and education','Security learning pathways and authorised practice','Digital forensic learning and evidence-handling awareness','Software and AI exploration','Community challenges and technical projects','Research, collaboration and responsible disclosure education'],url:'projects-services.html'},
     cca: {title:'Cyber Crime Agency',kicker:'DIVISION / INVESTIGATE',body:'A proposed learning and community pathway around cybercrime investigation, digital evidence, incident understanding and responsible reporting.',points:['Foundations and guided learning','Digital evidence and artifact awareness','Investigation concepts and reporting','Proposed course topics are not a promise of scheduled training'],url:'cyber-crime-agency.html',logo:divisionLogo.cca,logoAlt:'Cyber Crime Agency logo'},
     suraksha: {title:'Cyber Suraksha',kicker:'DIVISION / AWARENESS',body:'A proposed public cyber-safety pathway focused on safer digital habits, scam awareness, fraud prevention and community education.',points:['Cyber safety awareness','Fraud and phishing prevention','Safer accounts and privacy habits','Community education'],url:'cyber-suraksha.html',logo:divisionLogo.suraksha,logoAlt:'Cyber Suraksha logo'},
@@ -987,17 +984,45 @@
     return String(value).replace(/[&<>"]/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[char]));
   }
   function renderDirectoryPage(key) {
-    const page = directoryPages[key] || directoryPages.home;
-    directoryPageButtons.forEach(button => button.classList.toggle('is-active', button.dataset.directoryPage === key));
+    activeDirectoryPage = key || 'home';
+    const page = directoryPages[activeDirectoryPage] || directoryPages.home;
+    directoryPageButtons.forEach(button => button.classList.toggle('is-active', button.dataset.directoryPage === activeDirectoryPage));
     let markup = '';
-    if (page.logo) markup += '<div class="directory-logo-row"><img src="' + originalBase + page.logo + '" alt="' + directoryEsc(page.logoAlt || '') + '"><span class="directory-kicker">' + directoryEsc(page.kicker) + '</span></div>';
+    if (page.logo) markup += '<div class="directory-logo-row"><img src="' + page.logo + '" alt="' + directoryEsc(page.logoAlt || '') + '"><span class="directory-kicker">' + directoryEsc(page.kicker) + '</span></div>';
     else markup += '<div class="directory-kicker">' + directoryEsc(page.kicker) + '</div>';
     markup += '<h3>' + directoryEsc(page.title) + '</h3><p>' + directoryEsc(page.body) + '</p>';
+    const publicContent = window.CWO_CONTENT || {};
+    if (activeDirectoryPage === 'events') {
+      const events = Array.isArray(publicContent.events) ? publicContent.events : [];
+      if (events.length) {
+        markup += '<div class="directory-db-list">' + events.map(item => {
+          const date = item.starts_at ? new Date(item.starts_at).toLocaleString('en-IN', {dateStyle:'long', timeStyle:'short', timeZone:item.timezone || 'Asia/Kolkata'}) : 'Date to be announced';
+          const registration = item.registration_url && /^https:\/\//i.test(item.registration_url)
+            ? '<a class="directory-action" href="' + directoryEsc(item.registration_url) + '" target="_blank" rel="noopener noreferrer">Register ↗</a>' : '';
+          return '<article class="directory-db-card"><small>' + directoryEsc(date) + '</small><h4>' + directoryEsc(item.title) + '</h4><p>' + directoryEsc(item.summary || '') + '</p>' + registration + '</article>';
+        }).join('') + '</div>';
+      } else {
+        markup += '<div class="directory-db-card"><small>UPCOMING · 14 JANUARY 2027</small><h4>Upcoming CWO workshop</h4><p>The workshop date is scheduled. Topic, session format, venue and registration details will be published here once confirmed.</p></div>';
+      }
+    }
+    if (activeDirectoryPage === 'admins') {
+      const profiles = Array.isArray(publicContent.admins) ? publicContent.admins : [];
+      if (profiles.length) {
+        markup += '<div class="directory-admin-grid">' + profiles.map(person => {
+          const linkPairs = [['LinkedIn', person.linkedin_url], ['Instagram', person.instagram_url], ['Contact', person.contact_url || (person.email ? 'mailto:' + person.email : '')]];
+          const links = linkPairs.filter(entry => entry[1] && /^(https:\/\/|mailto:|tel:)/i.test(entry[1]))
+            .map(entry => '<a href="' + directoryEsc(entry[1]) + '" ' + (entry[1].startsWith('https://') ? 'target="_blank" rel="noopener noreferrer"' : '') + '>' + entry[0] + ' ↗</a>').join('');
+          return '<article class="directory-db-card"><small>CYBER WORLD ORGANIZATION</small><h4>' + directoryEsc(person.name) + '</h4><strong>' + directoryEsc(person.role_title || 'Administrator') + '</strong><p>' + directoryEsc(person.bio || '') + '</p><div class="directory-db-links">' + links + '</div></article>';
+        }).join('') + '</div>';
+      } else {
+        markup += '<div class="directory-db-card"><small>LEADERSHIP / 03 ADMINISTRATORS</small><h4>Leadership profiles are being prepared</h4><p>The three administrator profiles and their verified contact channels will appear here after the details are supplied.</p></div>';
+      }
+    }
     if (page.points) markup += '<ul>' + page.points.map(point => '<li>' + directoryEsc(point) + '</li>').join('') + '</ul>';
     if (page.faqs) markup += '<div class="directory-faq">' + page.faqs.map(item => '<details><summary>' + directoryEsc(item[0]) + '</summary><p>' + directoryEsc(item[1]) + '</p></details>').join('') + '</div>';
     if (page.contactForm) markup += '<form class="directory-contact-form" id="directory-contact-form"><input name="name" placeholder="Your name" aria-label="Your name" required><input name="email" type="email" placeholder="Your email" aria-label="Your email" required><select name="type" aria-label="Enquiry type"><option>Course enquiry</option><option>Volunteer</option><option>Event or workshop</option><option>Project or service</option><option>Partnership or engagement</option><option>Other</option></select><textarea name="message" placeholder="Your message" aria-label="Your message" required></textarea><button class="directory-action" type="submit">Prepare email ↗</button></form>';
     if (page.actionUrl) markup += '<a class="directory-action" href="' + directoryEsc(page.actionUrl) + '" ' + (page.actionUrl.startsWith('http') ? 'target="_blank" rel="noopener noreferrer"' : '') + '>' + directoryEsc(page.actionLabel || 'Continue') + ' ↗</a>';
-    markup += '<a class="directory-original-link" href="' + originalBase + directoryEsc(page.url || 'index.html') + '" target="_blank" rel="noopener noreferrer">Open original page ↗</a>';
+    markup += '<div class="directory-original-link">This section is hosted directly inside the independent CWO Cyberverse.</div>';
     directoryContent.innerHTML = markup;
     const form = document.getElementById('directory-contact-form');
     if (form) form.addEventListener('submit', event => {
@@ -1023,9 +1048,14 @@
     document.body.classList.remove('directory-open');
     if (directoryOpenButton) directoryOpenButton.focus();
   }
+  let activeDirectoryPage = 'home';
   if (directoryOpenButton) directoryOpenButton.addEventListener('click', () => openDirectory('home'));
   if (directoryCloseButton) directoryCloseButton.addEventListener('click', closeDirectory);
   directoryPageButtons.forEach(button => button.addEventListener('click', () => renderDirectoryPage(button.dataset.directoryPage)));
+  document.querySelectorAll('[data-directory-open]').forEach(button => button.addEventListener('click', () => openDirectory(button.dataset.directoryOpen)));
+  window.addEventListener('cwo:content-ready', () => {
+    if (directoryOverlay && directoryOverlay.classList.contains('is-open')) renderDirectoryPage(activeDirectoryPage);
+  });
   if (directoryOverlay) directoryOverlay.addEventListener('click', event => { if (event.target === directoryOverlay) closeDirectory(); });
   window.addEventListener('keydown', event => { if (event.key === 'Escape' && directoryOverlay && directoryOverlay.classList.contains('is-open')) closeDirectory(); });
   // Do not let keyboard scene shortcuts move the background while the directory is open.
