@@ -987,10 +987,6 @@
     activeDirectoryPage = key || 'home';
     const page = directoryPages[activeDirectoryPage] || directoryPages.home;
     directoryPageButtons.forEach(button => button.classList.toggle('is-active', button.dataset.directoryPage === activeDirectoryPage));
-    let markup = '';
-    if (page.logo) markup += '<div class="directory-logo-row"><img src="' + page.logo + '" alt="' + directoryEsc(page.logoAlt || '') + '"><span class="directory-kicker">' + directoryEsc(page.kicker) + '</span></div>';
-    else markup += '<div class="directory-kicker">' + directoryEsc(page.kicker) + '</div>';
-    markup += '<h3>' + directoryEsc(page.title) + '</h3><p>' + directoryEsc(page.body) + '</p>';
     const publicContent = window.CWO_CONTENT || {};
     const dbPage = Array.isArray(publicContent.pages)
       ? publicContent.pages.find(item => item.slug === activeDirectoryPage)
@@ -1000,6 +996,10 @@
       if (dbPage.kicker) page.kicker = dbPage.kicker;
       if (dbPage.body) page.body = dbPage.body;
     }
+    let markup = '';
+    if (page.logo) markup += '<div class="directory-logo-row"><img src="' + page.logo + '" alt="' + directoryEsc(page.logoAlt || '') + '"><span class="directory-kicker">' + directoryEsc(page.kicker) + '</span></div>';
+    else markup += '<div class="directory-kicker">' + directoryEsc(page.kicker) + '</div>';
+    markup += '<h3>' + directoryEsc(page.title) + '</h3><p>' + directoryEsc(page.body) + '</p>';
     if (activeDirectoryPage === 'events') {
       const events = Array.isArray(publicContent.events) ? publicContent.events : [];
       if (events.length) {
