@@ -81,9 +81,11 @@
     home: {label: 'HOME WORLD · CWO CORE', target: [0, 0, 0], camera: [0, .8, 18]},
     domains: {label: '01 · SECURITY DOMAINS', target: [-7, 1.4, -2], camera: [-7, 2, 10.5]},
     programs: {label: '02 · LEARNING PROGRAMS', target: [1.4, -6.5, -2], camera: [1.4, -5.8, 10]},
-    about: {label: '03 · THE CWO COMMUNITY', target: [9, 1.6, -2], camera: [9, 2.2, 10.5]}
+    divisions: {label: '03 · CWO DIVISIONS', target: [-7, -6.5, -2], camera: [-7, -5.8, 10]},
+    network: {label: '04 · PARTNERS & COMMUNITY', target: [9, -6.5, -2], camera: [9, -5.8, 10]},
+    about: {label: '05 · THE CWO COMMUNITY', target: [9, 1.6, -2], camera: [9, 2.2, 10.5]}
   };
-  const destinationOrder = ['home', 'domains', 'programs', 'about'];
+  const destinationOrder = ['home', 'domains', 'programs', 'divisions', 'network', 'about'];
   let selectedDestination = 'home';
   function updateDestinationLabel(key) {
     selectedDestination = destinations[key] ? key : 'home';
@@ -155,7 +157,7 @@
     scene.style.setProperty('--scene-index', index);
   });
 
-  const sceneOrder = ['home', 'domains', 'programs', 'about'];
+  const sceneOrder = ['home', 'domains', 'programs', 'divisions', 'network', 'about'];
   function stepScene(direction) {
     const index = sceneOrder.indexOf(selectedDestination);
     scrollToDestination(sceneOrder[(index + direction + sceneOrder.length) % sceneOrder.length]);
@@ -362,6 +364,8 @@
     const stationDefinitions = [
       {key: 'domains', position: [-7, 1.4, -2], color: 0xff5964, size: .68},
       {key: 'programs', position: [1.4, -6.5, -2], color: 0x75d9ff, size: .74},
+      {key: 'divisions', position: [-7, -6.5, -2], color: 0x75d9ff, size: .66},
+      {key: 'network', position: [9, -6.5, -2], color: 0xff5964, size: .64},
       {key: 'about', position: [9, 1.6, -2], color: 0xff5964, size: .62}
     ];
     const stationObjects = [];
