@@ -293,3 +293,81 @@ body:before{
 @media(prefers-reduced-motion:reduce){
   .starfield,.cyberverse-canvas{display:none!important}
 }
+
+
+/* CWO palette correction: blue + red only; preserve the original cool cyber look */
+:root{
+  --bg:#050712;
+  --line:rgba(145,190,255,.16);
+  --text:#f3f7ff;
+  --muted:#9aabc5;
+  --cyan:#75d9ff;
+  --violet:#9c8bff;
+  --mint:#73d7ff;
+  --rose:#ff5878;
+}
+body:before{
+  background:
+    radial-gradient(ellipse at 72% 34%,rgba(45,120,255,.15),transparent 39%),
+    radial-gradient(ellipse at 20% 78%,rgba(255,54,94,.09),transparent 42%),
+    radial-gradient(ellipse at 52% 12%,rgba(255,255,255,.035),transparent 35%),
+    linear-gradient(145deg,#03050d,#090d1b 58%,#03040b);
+}
+.ambient-a{background:#348bff;opacity:.14}
+.ambient-b{background:#ff365f;opacity:.09}
+.brand-name>span{color:#75d9ff}
+.main-nav>a:hover,.main-nav>button:hover,.main-nav>button.is-active{color:#75d9ff}
+.main-nav .nav-portal{border-color:rgba(117,217,255,.42);color:#75d9ff;background:rgba(117,217,255,.055)}
+.header-status i,.eyebrow i,.live-dot{background:#75d9ff;box-shadow:0 0 12px #75d9ff}
+.gradient-text{
+ background:linear-gradient(100deg,#f7faff 0%,#75d9ff 38%,#9c8bff 68%,#ff5878 100%);
+ -webkit-background-clip:text;background-clip:text;
+}
+.btn.primary{background:linear-gradient(110deg,#bcecff,#75d9ff 58%,#9c8bff);color:#07101d;box-shadow:0 0 30px rgba(80,155,255,.16)}
+.btn.primary:hover{box-shadow:0 0 42px rgba(80,155,255,.26)}
+.btn.ghost{border-color:rgba(145,190,255,.22);background:rgba(255,255,255,.025)}
+.btn.ghost:hover{border-color:rgba(117,217,255,.6)}
+.glass-panel,.float-card{
+ border-color:rgba(145,190,255,.17);
+ background:linear-gradient(145deg,rgba(16,25,48,.77),rgba(5,8,19,.76));
+ box-shadow:0 18px 60px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.055);
+}
+.core-pulse,.scene-live i{background:#75d9ff;box-shadow:0 0 16px #75d9ff}
+.scene-navigation{border-color:rgba(145,190,255,.14);background:rgba(7,12,28,.65)}
+.scene-navigation>button{color:#eaf4ff}
+.scene-navigation>button:hover,.scene-dots button.is-active{border-color:#75d9ff;background:rgba(117,217,255,.13);color:#75d9ff}
+.scene-dots button.is-active{box-shadow:0 0 12px rgba(117,217,255,.28)}
+.scene-hud{border-color:rgba(145,190,255,.14);background:rgba(5,9,22,.76)}
+.cyber-grid{
+ background-image:linear-gradient(rgba(117,217,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(117,217,255,.035) 1px,transparent 1px);
+}
+.light-streak{background:linear-gradient(90deg,transparent,rgba(117,217,255,.22),transparent)}
+.threat-console{border-color:rgba(255,88,120,.2)}
+.signal-map{
+ border-color:rgba(117,217,255,.15);
+ background:radial-gradient(ellipse,rgba(38,101,190,.2),rgba(4,9,20,.12)),linear-gradient(rgba(117,217,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(117,217,255,.045) 1px,transparent 1px);
+ background-size:auto,22px 22px,22px 22px;
+}
+.signal-core{border-color:rgba(117,217,255,.85);box-shadow:0 0 0 10px rgba(117,217,255,.06),0 0 40px rgba(117,217,255,.36)}
+.signal-core:after{border-color:rgba(117,217,255,.24)}
+.signal-node{background:#75d9ff}
+.n1,.n4{background:#ff5878;color:#ff5878}
+.n3{background:#ff5878;color:#ff5878}
+.signal-line{background:linear-gradient(90deg,rgba(117,217,255,.8),rgba(255,88,120,.3),transparent)}
+.threat-tags span{border-color:rgba(255,88,120,.22);background:rgba(255,88,120,.045);color:#ffb4c2}
+.domain-orbit-menu:before{border-color:rgba(117,217,255,.2)}
+.domain-orbit-menu:after{border-color:rgba(156,139,255,.16)}
+.domain-orbit-core{
+ background:radial-gradient(circle at 30% 25%,rgba(117,217,255,.25),rgba(18,28,56,.88) 55%,rgba(5,8,20,.95));
+ border-color:rgba(117,217,255,.4);box-shadow:0 0 40px rgba(117,217,255,.13),inset 0 0 25px rgba(117,217,255,.12);
+}
+.orbit-card:hover{border-color:rgba(117,217,255,.5);background:linear-gradient(135deg,rgba(117,217,255,.1),rgba(255,255,255,.025));box-shadow:0 18px 45px rgba(73,145,220,.12)}
+.domain-symbol{color:#75d9ff}
+.about-globe{
+ background:radial-gradient(circle at 30% 25%,rgba(117,217,255,.3),rgba(19,30,60,.8) 48%,rgba(4,7,16,.96));
+ border-color:rgba(117,217,255,.28);box-shadow:inset -30px -20px 55px rgba(0,0,0,.7),inset 15px 10px 25px rgba(117,217,255,.12),0 0 90px rgba(83,130,230,.15);
+}
+.about-ring{border-color:rgba(117,217,255,.24)}
+.ring-b{border-color:rgba(156,139,255,.16)}
+.ring-c{border-color:rgba(255,88,120,.2)}
+.orbital-label{border-color:rgba(145,190,255,.15);background:rgba(8,12,28,.72)}
