@@ -18,7 +18,7 @@
     stars = Array.from({length: count}, () => ({
       x: Math.random() * starWidth, y: Math.random() * starHeight,
       r: Math.random() * 1.45 + .2, a: Math.random() * .66 + .14,
-      hue: [188, 207, 254, 151, 344][Math.floor(Math.random() * 5)],
+      hue: [190, 207, 220, 350, 0][Math.floor(Math.random() * 5)],
       phase: Math.random() * Math.PI * 2, speed: Math.random() * .009 + .002
     }));
   }
@@ -543,7 +543,13 @@
       if (autoMotion && !reduceMotion) {
         core.rotation.y += delta * .075;
         wireGlobe.rotation.y -= delta * .018;
-        cloudShell.rotation.y += delta * .035;\n        shieldField.rotation.y -= delta * .026;\n        shieldField.rotation.x += delta * .009;\n        scanRing.rotation.z += delta * .19;\n        breachPulse.scale.setScalar(1 + .06 * (0.5 + 0.5 * Math.sin(clock.elapsedTime * 1.2)));\n        breachPulse.material.opacity = .018 + .018 * (0.5 + 0.5 * Math.sin(clock.elapsedTime * 1.2));\n        satelliteMeshes.forEach(node => { const d = node.userData; const a = d.angle + clock.elapsedTime * d.speed; node.position.set(Math.cos(a) * d.radius, Math.sin(a * 1.7) * .35 + d.lift, Math.sin(a) * d.radius); node.rotation.x += delta * .4; node.rotation.y += delta * .6; });
+        cloudShell.rotation.y += delta * .035;
+        shieldField.rotation.y -= delta * .026;
+        shieldField.rotation.x += delta * .009;
+        scanRing.rotation.z += delta * .19;
+        breachPulse.scale.setScalar(1 + .06 * (0.5 + 0.5 * Math.sin(clock.elapsedTime * 1.2)));
+        breachPulse.material.opacity = .018 + .018 * (0.5 + 0.5 * Math.sin(clock.elapsedTime * 1.2));
+        satelliteMeshes.forEach(node => { const d = node.userData; const a = d.angle + clock.elapsedTime * d.speed; node.position.set(Math.cos(a) * d.radius, Math.sin(a * 1.7) * .35 + d.lift, Math.sin(a) * d.radius); node.rotation.x += delta * .4; node.rotation.y += delta * .6; });
         orbitA.rotation.z += delta * .035;
         orbitB.rotation.z -= delta * .022;
         orbitC.rotation.z += delta * .014;
