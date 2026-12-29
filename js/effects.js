@@ -77,7 +77,7 @@
   const motionButton = document.getElementById('scene-motion');
   const activeDestinationButtons = document.querySelectorAll('.scene-destination-shortcuts [data-scene-destination]');
   const destinations = {
-    home: {label: 'HOME WORLD · CWO CORE', target: [1.4, 0, 0], camera: [1.4, .8, 18]},
+    home: {label: 'HOME WORLD · CWO CORE', target: [0, 0, 0], camera: [0, .8, 18]},
     domains: {label: '01 · SECURITY DOMAINS', target: [-7, 1.4, -2], camera: [-7, 2, 10.5]},
     programs: {label: '02 · LEARNING PROGRAMS', target: [1.4, -6.5, -2], camera: [1.4, -5.8, 10]},
     about: {label: '03 · THE CWO COMMUNITY', target: [9, 1.6, -2], camera: [9, 2.2, 10.5]}
@@ -466,8 +466,10 @@
     // snaps the camera to destinations and disables decorative scene animation.
     animate();
     if (motionButton) {
+      motionButton.disabled = reduceMotion;
       motionButton.setAttribute('aria-pressed', String(autoMotion));
-      motionButton.textContent = autoMotion ? 'Motion on' : 'Motion off';
+      motionButton.textContent = reduceMotion ? 'Reduced motion' : (autoMotion ? 'Motion on' : 'Motion off');
+      if (reduceMotion) motionButton.title = 'Decorative motion is disabled by your system accessibility setting.';
     }
   }
 })();
