@@ -17,8 +17,9 @@
     const count = Math.min(150, Math.floor(starWidth * starHeight / 8500));
     stars = Array.from({length: count}, () => ({
       x: Math.random() * starWidth, y: Math.random() * starHeight,
-      r: Math.random() * 1.25 + .25, a: Math.random() * .6 + .15,
-      phase: Math.random() * Math.PI * 2, speed: Math.random() * .008 + .002
+      r: Math.random() * 1.45 + .2, a: Math.random() * .66 + .14,
+      hue: [188, 207, 254, 151, 344][Math.floor(Math.random() * 5)],
+      phase: Math.random() * Math.PI * 2, speed: Math.random() * .009 + .002
     }));
   }
   function drawStars() {
@@ -28,7 +29,7 @@
       star.phase += star.speed;
       starContext.beginPath();
       starContext.arc(star.x, star.y, star.r, 0, Math.PI * 2);
-      starContext.fillStyle = 'rgba(170,224,255,' + (star.a * (.7 + .3 * Math.sin(star.phase))).toFixed(3) + ')';
+      starContext.fillStyle = 'hsla(' + star.hue + ',100%,82%,' + (star.a * (.68 + .32 * Math.sin(star.phase))).toFixed(3) + ')';
       starContext.fill();
     }
     starFrame = requestAnimationFrame(drawStars);
@@ -176,10 +177,14 @@
     renderer.toneMappingExposure = 1.18;
 
     scene.add(new THREE.AmbientLight(0x7394bc, 1.25));
-    const keyLight = new THREE.PointLight(0x65e9ff, 95, 45, 1.8);
+    const keyLight = new THREE.PointLight(0x72efff, 145, 55, 1.65);
     keyLight.position.set(-4, 7, 10); scene.add(keyLight);
-    const rimLight = new THREE.PointLight(0x8b73ff, 110, 55, 1.8);
+    const rimLight = new THREE.PointLight(0x9875ff, 155, 65, 1.65);
     rimLight.position.set(8, -3, -6); scene.add(rimLight);
+    const mintLight = new THREE.PointLight(0x62ffc7, 72, 48, 1.8);
+    mintLight.position.set(-11, -5, 3); scene.add(mintLight);
+    const roseLight = new THREE.PointLight(0xff5e91, 38, 42, 2);
+    roseLight.position.set(10, 7, -8); scene.add(roseLight);
 
     const world = new THREE.Group();
     scene.add(world);
@@ -232,7 +237,7 @@
     const globeGeometry = new THREE.SphereGeometry(3.05, 96, 72);
     const globeMaterial = new THREE.MeshStandardMaterial({
       map: createWorldTexture(), color: 0xb4e8ff,
-      roughness: .72, metalness: .22, emissive: 0x0a3650, emissiveIntensity: .38
+      roughness: .34, metalness: .42, emissive: 0x0a3650, emissiveIntensity: .48
     });
     const globe = new THREE.Mesh(globeGeometry, globeMaterial);
     core.add(globe);
@@ -243,12 +248,12 @@
     core.add(wireGlobe);
     const atmosphere = new THREE.Mesh(
       new THREE.SphereGeometry(3.22, 64, 48),
-      new THREE.MeshBasicMaterial({color: 0x42cfff, side: THREE.BackSide, transparent: true, opacity: .105})
+      new THREE.MeshBasicMaterial({color: 0x42cfff, side: THREE.BackSide, transparent: true, opacity: .16, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(atmosphere);
     const cloudShell = new THREE.Mesh(
       new THREE.SphereGeometry(3.13, 48, 36),
-      new THREE.MeshBasicMaterial({color: 0x8fdbff, wireframe: true, transparent: true, opacity: .035})
+      new THREE.MeshBasicMaterial({color: 0x8fdbff, wireframe: true, transparent: true, opacity: .055, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(cloudShell);
 
@@ -263,18 +268,31 @@
     );
     orbitB.rotation.set(1.28, -.3, .2); core.add(orbitB);
 
+    const orbitC = new THREE.Mesh(
+      new THREE.TorusGeometry(5.05, .012, 6, 220),
+      new THREE.MeshBasicMaterial({color: 0x73ffc8, transparent: true, opacity: .27, blending: THREE.AdditiveBlending})
+    );
+    orbitC.rotation.set(.72, .6, .65); core.add(orbitC);
+    const orbitD = new THREE.Mesh(
+      new THREE.TorusGeometry(3.72, .007, 6, 220),
+      new THREE.MeshBasicMaterial({color: 0xff759c, transparent: true, opacity: .22, blending: THREE.AdditiveBlending})
+    );
+    orbitD.rotation.set(1.42, .1, -.52); core.add(orbitD);
+
     const stationDefinitions = [
       {key: 'domains', position: [-7, 1.4, -2], color: 0x4be6ff, size: .68},
       {key: 'programs', position: [1.4, -6.5, -2], color: 0xa88aff, size: .74},
       {key: 'about', position: [9, 1.6, -2], color: 0x75f5cc, size: .62}
     ];
     const stationObjects = [];
+    const stationGroups = [];
     const travelCurves = [];
     stationDefinitions.forEach((definition, index) => {
       const position = new THREE.Vector3(...definition.position);
       const station = new THREE.Group();
       station.position.copy(position);
       world.add(station);
+      stationGroups.push(station);
       const sphere = new THREE.Mesh(
         new THREE.IcosahedronGeometry(definition.size, 3),
         new THREE.MeshStandardMaterial({
@@ -448,11 +466,10 @@
         cloudShell.rotation.y += delta * .035;
         orbitA.rotation.z += delta * .035;
         orbitB.rotation.z -= delta * .022;
+        orbitC.rotation.z += delta * .014;
+        orbitD.rotation.z -= delta * .018;
         particleField.rotation.y += delta * .002;
-        stationDefinitions.forEach((definition, index) => {
-          const station = world.children.find(child => child.position && Math.abs(child.position.x - definition.position[0]) < .001 && Math.abs(child.position.y - definition.position[1]) < .001);
-          if (station && station.userData.rotationSpeed) station.rotation.y += delta * station.userData.rotationSpeed;
-        });
+        stationGroups.forEach(station => { if (station.userData.rotationSpeed) station.rotation.y += delta * station.userData.rotationSpeed; });
         travelParticles.forEach(item => {
           item.phase = (item.phase + delta * .09) % 1;
           item.particle.position.copy(item.curve.getPoint(item.phase));
