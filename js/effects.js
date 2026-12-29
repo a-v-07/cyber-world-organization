@@ -4,8 +4,8 @@
   // Lightweight starfield remains available if WebGL or the 3D CDN is unavailable.
   const starCanvas = document.getElementById('starfield');
   const starContext = starCanvas && starCanvas.getContext('2d');
-  let stars = [], starWidth = 0, starHeight = 0, starFrame = 0, matrixColumns = [], matrixFont = 12;
-  const matrixGlyphs = '01アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+  let stars = [], starWidth = 0, starHeight = 0, starFrame = 0, matrixColumns = [], matrixFont = 12, shootingStars = [];
+  const matrixGlyphs = '0123'.split('');
   function resizeStars() {
     if (!starCanvas || !starContext) return;
     const ratio = Math.min(window.devicePixelRatio || 1, 1.7);
