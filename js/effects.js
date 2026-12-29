@@ -451,6 +451,12 @@
     const desiredSpherical = new THREE.Spherical().setFromVector3(offset);
     const currentSpherical = desiredSpherical.clone();
     let userYaw = 0, userPitch = 0, autoMotion = !reduceMotion;
+    // Keep the control honest when the OS/browser requests reduced motion.
+    // An explicit click on Motion on is allowed to override that preference for this 3D scene.
+    if (motionButton) {
+      motionButton.setAttribute('aria-pressed', String(autoMotion));
+      motionButton.textContent = autoMotion ? 'Motion on' : 'Motion off';
+    }
     let dragging = false, lastPointerX = 0, lastPointerY = 0, dragDistance = 0;
     const pointer = new THREE.Vector2();
     const raycaster = new THREE.Raycaster();
@@ -544,7 +550,7 @@
       camera.position.copy(scratchPosition);
       camera.lookAt(target);
 
-      if (autoMotion && !reduceMotion) {
+      if (autoMotion) {
         core.rotation.y += delta * .075;
         wireGlobe.rotation.y -= delta * .018;
         cloudShell.rotation.y += delta * .035;
