@@ -117,6 +117,7 @@
   let selectedDestination = 'home';
   function updateDestinationLabel(key) {
     selectedDestination = destinations[key] ? key : 'home';
+    document.body.classList.toggle('scene-domains', selectedDestination === 'domains');
     if (locationLabel) locationLabel.textContent = destinations[selectedDestination].label;
     activeDestinationButtons.forEach(button => {
       const selected = button.dataset.sceneDestination === selectedDestination;
@@ -486,7 +487,9 @@
       world.add(station);
       stationGroups.push(station);
       station.userData.basePosition = position.clone();
-      station.userData.orbitPhase = index * (Math.PI * 2 / stationDefinitions.length);
+      const orbitDx = position.x - 1.4, orbitDz = position.z + 1.1;
+      station.userData.orbitRadius = Math.sqrt(orbitDx * orbitDx + orbitDz * orbitDz);
+      station.userData.orbitPhase = Math.atan2(orbitDz, orbitDx);
       // Cyber planets: layered procedural surface, luminous network traces,
       // a rotating scan shell, orbital rings, and tiny data satellites.
       const textureCanvas = document.createElement('canvas');
@@ -767,8 +770,8 @@
           if (d.scanShell) d.scanShell.rotation.y -= delta * .22;
           if (d.dataOrbit) d.dataOrbit.rotation.z += delta * .34;
           if (d.basePosition) {
-            const phase = clock.elapsedTime * (.34 + i * .025) + d.orbitPhase;
-            station.position.set(d.basePosition.x + Math.cos(phase) * .11, d.basePosition.y + Math.sin(phase) * .16, d.basePosition.z + Math.sin(phase) * .09);
+            const phase = d.orbitPhase + clock.elapsedTime * (.035 + i * .003);
+            station.position.set(1.4 + Math.cos(phase) * d.orbitRadius, d.basePosition.y + Math.sin(clock.elapsedTime * .42 + i) * .22, -1.1 + Math.sin(phase) * d.orbitRadius);
           }
           if (d.halos) d.halos.forEach((halo, h) => { halo.rotation.z += delta * (h ? -.18 : .23); });
         });
