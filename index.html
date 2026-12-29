@@ -7,7 +7,7 @@
 <link rel="icon" href="https://cwo.pages.dev/assets/cwo-logo.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=cyberverse-mobile-transition-sequence-20261230">
+<link rel="stylesheet" href="css/style.css?v=cwo-live-threat-intel-20261230">
 </head>
 <body class="cinematic-mode">
 <canvas id="starfield" aria-hidden="true"></canvas><canvas id="cyberverse-canvas" aria-hidden="true"></canvas>
@@ -17,7 +17,7 @@
 <a class="brand" href="#home" aria-label="CWO home"><img src="https://cwo.pages.dev/assets/cwo-logo.png" alt="Cyber World Organization official logo" width="42" height="42"><span class="brand-name">CYBER<span>WORLD</span><small>ORGANIZATION</small></span></a>
 <div class="header-status"><i></i><span>CYBERVERSE ONLINE</span></div>
 <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
-<nav id="main-nav" class="main-nav"><button type="button" data-scene-destination="home">Core</button><button type="button" data-scene-destination="domains">Threatscape</button><button type="button" data-scene-destination="programs">Explore</button><button type="button" data-scene-destination="divisions">Divisions</button><button type="button" data-scene-destination="network">Network</button><button type="button" data-scene-destination="about">CWO</button><a class="nav-portal" href="https://cwo.gnomio.com/login/index.php" target="_blank" rel="noopener noreferrer">Student portal ↗</a></nav>
+<nav id="main-nav" class="main-nav"><button type="button" data-scene-destination="home">Core</button><button type="button" data-scene-destination="domains">Threatscape</button><button type="button" data-scene-destination="programs">Explore</button><button type="button" data-scene-destination="divisions">Divisions</button><button type="button" data-scene-destination="network">Network</button><button type="button" data-scene-destination="about">CWO</button><button type="button" class="nav-intel" id="open-threat-intel" aria-haspopup="dialog">Live Intel <span class="intel-live-dot"></span></button><a class="nav-portal" href="https://cwo.gnomio.com/login/index.php" target="_blank" rel="noopener noreferrer">Student portal ↗</a></nav>
 </header>
 <main id="experience" aria-label="Interactive Cyberverse">
 <section id="home" class="experience-scene is-active" data-scene-destination="home" aria-label="Cyberverse core">
@@ -84,7 +84,17 @@
 <div class="scene-navigation" aria-label="Scene navigation"><button type="button" id="scene-prev" aria-label="Previous scene">←</button><div class="scene-dots"><button type="button" data-scene-destination="home" class="is-active" aria-label="Go to scene 1"></button><button type="button" data-scene-destination="domains" aria-label="Go to scene 2"></button><button type="button" data-scene-destination="programs" aria-label="Go to scene 3"></button><button type="button" data-scene-destination="divisions" aria-label="Go to scene 4"></button><button type="button" data-scene-destination="network" aria-label="Go to scene 5"></button><button type="button" data-scene-destination="about" aria-label="Go to scene 6"></button></div><button type="button" id="scene-next" aria-label="Next scene">→</button></div>
 <div class="scene-hud glass-panel"><span class="scene-live"><i></i> 3D ENVIRONMENT</span><span id="scene-location">HOME WORLD · CWO CORE</span><button type="button" id="scene-reset" aria-label="Reset 3D view">◎</button></div>
 <div class="scene-toast glass-panel" id="scene-toast" role="status" aria-live="polite"></div>
-<div class="threat-feed" aria-label="Illustrative cyber threat feed"><div class="threat-feed-head"><span class="alert-pulse"></span> THREAT FEED <small>SIMULATED</small></div><div class="threat-feed-row"><b>!</b><span><strong>PHISHING WAVE</strong><small>Credential lure · trace active</small></span></div><div class="threat-feed-row"><b>!</b><span><strong>RANSOMWARE SIGNAL</strong><small>Endpoint anomaly · monitoring</small></span></div><div class="threat-feed-row"><b>↗</b><span><strong>FRAUD LOSS REPORT</strong><small>₹ 2.4L illustrative case value</small></span></div><div class="threat-feed-foot">FICTIONAL TELEMETRY · NOT LIVE INCIDENTS</div></div>
+<div class="threat-intel-overlay" id="threat-intel-overlay" aria-hidden="true">
+  <section class="threat-intel-shell glass-panel" role="dialog" aria-modal="true" aria-labelledby="intel-title">
+    <header class="intel-header"><div><div class="eyebrow mint"><i></i> CWO / OPEN-SOURCE INTELLIGENCE</div><h2 id="intel-title">Threat <span class="gradient-text">Intelligence.</span></h2><p>Verified-source reporting on cyber incidents, fraud, vulnerabilities and investigations.</p></div><button type="button" class="intel-close" id="close-threat-intel" aria-label="Close threat intelligence">×</button></header>
+    <div class="intel-toolbar"><div class="intel-status"><i></i><span id="intel-updated">Loading latest feed…</span></div><button type="button" id="intel-refresh" class="btn ghost">Refresh feed ↻</button></div>
+    <div class="intel-filters" role="group" aria-label="Filter news by category"><button type="button" class="is-active" data-intel-filter="all">All updates</button><button type="button" data-intel-filter="India &amp; banking">India &amp; banking</button><button type="button" data-intel-filter="Cyber fraud">Cyber fraud</button><button type="button" data-intel-filter="Ransomware">Ransomware</button><button type="button" data-intel-filter="Vulnerabilities">Vulnerabilities</button><button type="button" data-intel-filter="Investigations">Investigations</button></div>
+    <label class="intel-search"><span>⌕</span><input id="intel-search" type="search" placeholder="Search headlines, sources, topics…" autocomplete="off"></label>
+    <div class="intel-summary"><span id="intel-story-count">0 STORIES</span><span>External reporting · source links open original articles</span></div>
+    <div class="intel-stories" id="intel-stories" aria-live="polite"><div class="intel-empty">Connecting to trusted news sources…</div></div>
+    <footer class="intel-footer"><span>Open-source reporting is not confirmation of every allegation. Follow the original source for updates.</span><span id="intel-generated">Feed generation time unavailable</span></footer>
+  </section>
+</div>
 
 <div class="cwo-directory" id="cwo-directory" aria-hidden="true">
   <div class="directory-shell glass-panel" role="dialog" aria-modal="true" aria-labelledby="directory-title">
@@ -123,4 +133,5 @@
   </div>
 </div>
 <script src="js/effects.js?v=cyberverse-mobile-transition-sequence-20261230"></script>
+<script src="js/threat-intel.js?v=cwo-live-threat-intel-20261230" defer></script>
 </body></html>
