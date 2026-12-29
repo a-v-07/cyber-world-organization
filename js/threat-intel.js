@@ -55,6 +55,10 @@
   }
   function openPortal() {
     lastFocus = document.activeElement;
+    const nav = document.getElementById('main-nav');
+    const menu = document.querySelector('.menu-toggle');
+    if (nav) nav.classList.remove('open');
+    if (menu) menu.setAttribute('aria-expanded', 'false');
     overlay.classList.add('is-open');
     overlay.setAttribute('aria-hidden','false');
     document.body.classList.add('intel-open');
