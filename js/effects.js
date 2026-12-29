@@ -4,7 +4,7 @@
   // Lightweight starfield remains available if WebGL or the 3D CDN is unavailable.
   const starCanvas = document.getElementById('starfield');
   const starContext = starCanvas && starCanvas.getContext('2d');
-  let stars = [], starWidth = 0, starHeight = 0, starFrame = 0;
+  let stars = [], starWidth = 0, starHeight = 0, starFrame = 0, matrixColumns = [], matrixFont = 12;
   function resizeStars() {
     if (!starCanvas || !starContext) return;
     const ratio = Math.min(window.devicePixelRatio || 1, 1.7);
@@ -15,6 +15,8 @@
     starCanvas.style.height = starHeight + 'px';
     starContext.setTransform(ratio, 0, 0, ratio, 0, 0);
     const count = Math.min(150, Math.floor(starWidth * starHeight / 8500));
+    matrixFont = starWidth < 600 ? 10 : 12;
+    matrixColumns = Array.from({length: Math.ceil(starWidth / matrixFont)}, () => ({y: Math.random() * starHeight, speed: 1.2 + Math.random() * 2.2, chars: Array.from({length: 8}, () => Math.random() > .5 ? '1' : '0')}));
     stars = Array.from({length: count}, () => ({
       x: Math.random() * starWidth, y: Math.random() * starHeight,
       r: Math.random() * 1.45 + .2, a: Math.random() * .66 + .14,
@@ -31,6 +33,19 @@
       starContext.arc(star.x, star.y, star.r, 0, Math.PI * 2);
       starContext.fillStyle = 'hsla(' + star.hue + ',100%,82%,' + (star.a * (.68 + .32 * Math.sin(star.phase))).toFixed(3) + ')';
       starContext.fill();
+    }
+    starContext.font = '10px monospace';
+    for (let i = 0; i < matrixColumns.length; i++) {
+      const column = matrixColumns[i];
+      column.y += column.speed;
+      if (column.y > starHeight + 80) { column.y = -Math.random() * 180; column.speed = 1.2 + Math.random() * 2.2; }
+      for (let j = 0; j < column.chars.length; j++) {
+        const y = column.y - j * 12;
+        if (y < 0 || y > starHeight) continue;
+        const head = j === 0;
+        starContext.fillStyle = head ? 'rgba(255,89,100,.7)' : (i % 7 === 0 ? 'rgba(90,155,255,' : 'rgba(45,112,205,') + (0.025 + (1 - j / column.chars.length) * .13).toFixed(3) + ')';
+        starContext.fillText(column.chars[j], i * matrixFont, y);
+      }
     }
     starFrame = requestAnimationFrame(drawStars);
   }
@@ -75,7 +90,7 @@
   const sceneCanvas = document.getElementById('cyberverse-canvas');
   const interactionArea = document.getElementById('experience') || document.body;
   const locationLabel = document.getElementById('scene-location');
-  const motionButton = document.getElementById('scene-motion');
+  const motionButton = null;
   const activeDestinationButtons = document.querySelectorAll('button[data-scene-destination], a[data-scene-destination]');
   const destinations = {
     home: {label: 'HOME WORLD · CWO CORE', target: [0, 0, 0], camera: [0, .8, 18]},
@@ -329,6 +344,45 @@
     );
     orbitD.rotation.set(1.42, .1, -.52); core.add(orbitD);
 
+    // Six named division worlds orbit the central CWO world; each is a real 3D planet, not a flat decoration.
+    const divisionWorlds = [];
+    const divisionSpecs = [
+      {name:'CCA', sub:'CYBER CRIME AGENCY', color:0xff5964, radius:5.9, angle:-.15, y:1.35, size:.48},
+      {name:'DFOT LAB', sub:'DIGITAL FORENSICS', color:0x3e9bff, radius:6.7, angle:1.0, y:-1.45, size:.43},
+      {name:'N00B HACK3R', sub:'COMMUNITY', color:0xff5964, radius:6.3, angle:2.15, y:1.05, size:.46},
+      {name:'CODERS FLOW AI', sub:'AI / ENGINEERING', color:0x3e9bff, radius:7.0, angle:3.2, y:-1.2, size:.47},
+      {name:'CYBER SURAKSHA', sub:'SAFETY / AWARENESS', color:0xff5964, radius:6.2, angle:4.25, y:1.4, size:.45},
+      {name:'CSCI', sub:'SECURITY COUNCIL', color:0x3e9bff, radius:6.8, angle:5.25, y:-1.0, size:.4}
+    ];
+    divisionSpecs.forEach((spec, i) => {
+      const group = new THREE.Group();
+      group.position.set(1.4 + Math.cos(spec.angle) * spec.radius, spec.y, Math.sin(spec.angle) * spec.radius - 1.1);
+      core.add(group);
+      const canvas = document.createElement('canvas'); canvas.width = 512; canvas.height = 256;
+      const c = canvas.getContext('2d');
+      const g = c.createLinearGradient(0, 0, 512, 256);
+      g.addColorStop(0, '#0b1b38'); g.addColorStop(.6, '#071021'); g.addColorStop(1, '#170914');
+      c.fillStyle = g; c.fillRect(0, 0, 512, 256);
+      c.strokeStyle = spec.color === 0xff5964 ? 'rgba(255,89,100,.62)' : 'rgba(62,155,255,.62)';
+      c.lineWidth = 2;
+      for (let x=0; x<512; x+=28) { c.beginPath(); c.moveTo(x,0); c.lineTo(x,256); c.stroke(); }
+      for (let y=0; y<256; y+=24) { c.beginPath(); c.moveTo(0,y); c.lineTo(512,y); c.stroke(); }
+      c.fillStyle = '#f1f7ff'; c.textAlign = 'center'; c.font = 'bold 35px monospace'; c.fillText(spec.name,256,122);
+      c.fillStyle = spec.color === 0xff5964 ? '#ff5964' : '#5a9bff'; c.font = 'bold 15px monospace'; c.fillText(spec.sub,256,157);
+      c.fillStyle = 'rgba(240,247,255,.7)'; c.font = '12px monospace'; c.fillText('CWO DIVISION WORLD / 0'+(i+1),256,207);
+      const texture = new THREE.CanvasTexture(canvas); texture.colorSpace = THREE.SRGBColorSpace;
+      const planet = new THREE.Mesh(new THREE.SphereGeometry(spec.size, 40, 32), new THREE.MeshStandardMaterial({map:texture, emissive:spec.color, emissiveIntensity:.24, roughness:.3, metalness:.55}));
+      group.add(planet);
+      const shell = new THREE.Mesh(new THREE.SphereGeometry(spec.size*1.08,24,18),new THREE.MeshBasicMaterial({color:spec.color,wireframe:true,transparent:true,opacity:.22,depthWrite:false}));
+      group.add(shell);
+      const ring = new THREE.Mesh(new THREE.TorusGeometry(spec.size*1.48,.009,6,80),new THREE.MeshBasicMaterial({color:spec.color,transparent:true,opacity:.75}));
+      ring.rotation.set(.8, .25, -.3); group.add(ring);
+      group.userData = {speed:.12 + i*.012, shell, ring, angle:spec.angle, radius:spec.radius, baseY:spec.y};
+      divisionWorlds.push(group);
+    });
+    const divisionOrbit = new THREE.Mesh(new THREE.TorusGeometry(6.55,.012,6,180),new THREE.MeshBasicMaterial({color:0x3e9bff,transparent:true,opacity:.18}));
+    divisionOrbit.rotation.set(1.15,.1,.2); core.add(divisionOrbit);
+
     // Living cyber systems: rotating shield field, scan sweep, and a perimeter of moving satellites.
     const shieldField = new THREE.Mesh(
       new THREE.SphereGeometry(3.48, 64, 48),
@@ -490,6 +544,16 @@
       travelCurves.push({curve, color: definition.color, phase: index * .36});
     });
 
+    // Small red alert beacons and thin attack vectors add a readable threat-intelligence layer.
+    const alertBeacons = [];
+    for (let i=0;i<9;i++) {
+      const angle = i * Math.PI * 2 / 9;
+      const beacon = new THREE.Mesh(new THREE.OctahedronGeometry(.095,1),new THREE.MeshBasicMaterial({color:0xff5964,transparent:true,opacity:.75}));
+      beacon.position.set(Math.cos(angle)*(12.5+(i%3)), Math.sin(angle*1.7)*5.4, -4-Math.sin(angle)*3);
+      beacon.userData.phase = i*.7; scene.add(beacon); alertBeacons.push(beacon);
+      const trace = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(beacon.position.x*.7,beacon.position.y*.65,beacon.position.z),beacon.position.clone()]),new THREE.LineBasicMaterial({color:0xff5964,transparent:true,opacity:.13}));
+      scene.add(trace);
+    }
     // Floating particles are arranged in a spherical shell around the system.
     const particleCount = 1350;
     const particlePositions = new Float32Array(particleCount * 3);
@@ -639,6 +703,15 @@
         orbitD.rotation.z -= delta * .018;
         particleField.rotation.y += delta * .002;
         stationGroups.forEach(station => { if (station.userData.rotationSpeed) station.rotation.y += delta * station.userData.rotationSpeed; if (station.userData.scanShell) station.userData.scanShell.rotation.y -= delta * .22; if (station.userData.dataOrbit) station.userData.dataOrbit.rotation.z += delta * .34; });
+        divisionWorlds.forEach((group, i) => {
+          const a = group.userData.angle + clock.elapsedTime * .055;
+          group.position.set(1.4 + Math.cos(a) * group.userData.radius, group.userData.baseY + Math.sin(clock.elapsedTime * .7 + i) * .12, Math.sin(a) * group.userData.radius - 1.1);
+          group.children[0].rotation.y += delta * .16;
+          group.userData.shell.rotation.y -= delta * .12;
+          group.userData.ring.rotation.z += delta * .24;
+        });
+        alertBeacons.forEach(beacon => { beacon.material.opacity = .25 + .65 * (0.5 + 0.5 * Math.sin(clock.elapsedTime * 2.1 + beacon.userData.phase)); beacon.rotation.x += delta * .4; beacon.rotation.y += delta * .7; });
+        divisionOrbit.rotation.z += delta * .012;
         travelParticles.forEach(item => {
           item.phase = (item.phase + delta * .09) % 1;
           item.particle.position.copy(item.curve.getPoint(item.phase));
@@ -648,15 +721,8 @@
     }
     updateDestinationLabel(selectedDestination);
     travelTo(selectedDestination, true);
-    // Keep the render loop active for drag/camera controls. The motion toggle is
-    // user-controlled and starts enabled, regardless of the OS reduced-motion preference.
+    // Cinematic motion is always enabled by default; there is deliberately no motion toggle.
     animate();
-    if (motionButton) {
-      motionButton.disabled = false;
-      motionButton.removeAttribute('title');
-      motionButton.setAttribute('aria-pressed', String(autoMotion));
-      motionButton.textContent = autoMotion ? 'Motion on' : 'Motion off';
-    }
   }
 
   // CWO DIRECTORY / ORIGINAL SITE FEATURE PORT
