@@ -42,7 +42,7 @@
     image.loading = "lazy";
     image.decoding = "async";
     const mark = card.querySelector(".division-mark, .partner-mark");
-    if (mark) mark.hidden = true;
+    if (mark) mark.hidden = true;\n    card.querySelectorAll("img." + className).forEach((node, index) => { if (index > 0) node.remove(); });
   };
 
   function hydrateDivisions(items) {
