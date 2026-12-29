@@ -508,3 +508,28 @@ body:before{
 @keyframes directory-content-in{from{opacity:0;transform:translateY(7px);filter:blur(4px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
 @media(max-width:720px){.directory-shell{height:calc(100dvh - 12px);border-radius:12px}.directory-header{padding:10px}.directory-body{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);gap:8px;padding:8px}.directory-menu{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr));gap:4px}.directory-menu button{padding:4px 3px;text-align:center;font-size:7px;line-height:1.15;border-radius:6px}.directory-content{padding:12px;gap:8px;border-radius:10px}.directory-content h3{font-size:clamp(17px,5vw,24px)}.directory-content p{font-size:10px;line-height:1.45}.directory-feature-grid{gap:5px}.directory-feature-grid>div{padding:7px;gap:4px}.directory-feature-grid strong{font-size:8px}.directory-feature-grid span{font-size:8px}.directory-content .directory-faq{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.directory-content details{padding:6px;font-size:8px}.directory-content summary{font-size:8px}.directory-content details p{font-size:8px}.directory-footer{font-size:6px;letter-spacing:.3px;padding:6px 9px}.directory-original-link,.directory-action{font-size:8px;padding:8px 10px}}
 @media(prefers-reduced-motion:reduce){.cwo-directory,.directory-shell,.directory-content,.directory-close{transition:none!important;animation:none!important}}
+
+
+/* Final layout correction: keep the five cybersecurity frontier cards separated. */
+.domain-orbit-menu{width:min(490px,46vw);height:min(490px,65vh);min-height:390px}
+.orbit-card{width:clamp(138px,12vw,160px);min-height:108px;padding:12px}
+.card-ai{left:50%;top:0;transform:translateX(-50%)}
+.card-ai:hover{transform:translateX(-50%) translateY(-5px) scale(1.03)}
+.card-web{left:0;top:29%}
+.card-forensics{right:0;top:29%}
+.card-ctf{left:0;bottom:3%}
+.card-osint{right:0;bottom:3%}
+@media(max-width:900px) and (min-width:651px){
+ .domain-orbit-menu{right:1vw;width:48vw;height:min(450px,62vh);min-height:360px}
+ .orbit-card{width:clamp(124px,15vw,148px);min-height:100px;padding:10px}
+ .orbit-card strong{font-size:11px}
+ .card-web,.card-forensics{top:30%}
+ .card-ctf,.card-osint{bottom:3%}
+}
+@media(max-width:650px){
+ .domain-orbit-menu{width:94vw;height:37vh;min-height:270px;bottom:92px}
+ .orbit-card{width:clamp(112px,33vw,128px);min-height:84px;padding:8px}
+ .card-ai{top:0;left:50%}
+ .card-web,.card-forensics{top:34%}
+ .card-ctf,.card-osint{bottom:0}
+}
