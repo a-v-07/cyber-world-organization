@@ -42,7 +42,7 @@
         x: Math.random() * starWidth * .8, y: Math.random() * starHeight * .45,
         vx: 5 + Math.random() * 7, vy: 2 + Math.random() * 4,
         length: 45 + Math.random() * 90, life: 1,
-        hue: [190, 205, 225, 275, 330][Math.floor(Math.random() * 5)]
+        hue: [195, 210, 225, 350, 0][Math.floor(Math.random() * 5)]
       });
     }
     for (let i = shootingStars.length - 1; i >= 0; i--) {
@@ -59,7 +59,7 @@
       if (meteor.life <= 0 || meteor.x > starWidth + 150 || meteor.y > starHeight + 150) shootingStars.splice(i, 1);
     }
     starContext.font = '11px monospace';
-    const matrixPalette = ['#39ffc1','#22d6a3','#61ffe0','#43b9ff','#80ffcf'];
+    const matrixPalette = ['#4b93ff','#ff5964','#78aeff','#ff405f','#9cc4ff'];
     for (let i = 0; i < matrixColumns.length; i++) {
       const column = matrixColumns[i];
       column.y += column.speed;
@@ -960,7 +960,7 @@
   const directoryCloseButton = document.getElementById('close-cwo-directory');
   const directoryPageButtons = Array.from(document.querySelectorAll('[data-directory-page]'));
   // Official division image files will be mapped to local assets when imported.
-  const divisionLogo = {cca:'', suraksha:'', csci:'', nhc:'', coders:'', dfot:''};
+  const divisionLogo = {cca:'https://cwo.pages.dev/assets/cca-logo.png', suraksha:'https://cwo.pages.dev/assets/cs-logo.png', csci:'https://cwo.pages.dev/assets/csci-logo.png', nhc:'https://cwo.pages.dev/assets/nhc-logo.png', coders:'https://cwo.pages.dev/assets/coders-flow-ai.jpg', dfot:'https://cwo.pages.dev/assets/dfot-logo.jpg'};
   const directoryPages = {
     home: {title:'Secure · Educate · Empower',kicker:'CWO / NETWORK OVERVIEW',body:'The original CWO public-site experience is now gathered inside the Cyberverse: divisions, learning paths, events, safety resources, contact, volunteering, and community links.',points:['Cyber awareness and responsible security education','Digital forensics, investigation, software and AI exploration','A community-first approach with ethics and privacy in focus'],url:'index.html'},
     about: {title:'A community built around responsible cyber knowledge.',kicker:'ABOUT CWO',body:'Cyber World Organization is presented as a community concept for cybersecurity awareness, ethical learning, collaboration, and practical exploration.',points:['Ethics first','Learn by doing in authorised environments','Community impact and responsible knowledge-sharing'],url:'about.html'},
