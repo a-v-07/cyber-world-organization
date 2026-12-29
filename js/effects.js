@@ -35,9 +35,31 @@
       starContext.fillStyle = 'hsla(' + star.hue + ',100%,82%,' + (star.a * (.68 + .32 * Math.sin(star.phase))).toFixed(3) + ')';
       starContext.fill();
     }
-    // Prismatic Matrix rain: visible binary/katakana columns, with spectral neon heads and fading trails.
+    // Binary Matrix rain: numeric-only 0/1/2/3 streams with fading neon trails.
+    // Rare shooting stars add visible astronomical events behind the cyber scenes.
+    if (!reduceMotion && shootingStars.length < 3 && Math.random() < .004) {
+      shootingStars.push({
+        x: Math.random() * starWidth * .8, y: Math.random() * starHeight * .45,
+        vx: 5 + Math.random() * 7, vy: 2 + Math.random() * 4,
+        length: 45 + Math.random() * 90, life: 1,
+        hue: [190, 205, 225, 275, 330][Math.floor(Math.random() * 5)]
+      });
+    }
+    for (let i = shootingStars.length - 1; i >= 0; i--) {
+      const meteor = shootingStars[i];
+      meteor.x += meteor.vx; meteor.y += meteor.vy; meteor.life -= .018;
+      const trail = starContext.createLinearGradient(meteor.x, meteor.y, meteor.x - meteor.length, meteor.y - meteor.length * .42);
+      trail.addColorStop(0, 'hsla(' + meteor.hue + ',100%,92%,' + Math.max(0, meteor.life) + ')');
+      trail.addColorStop(1, 'hsla(' + meteor.hue + ',100%,70%,0)');
+      starContext.beginPath(); starContext.moveTo(meteor.x, meteor.y);
+      starContext.lineTo(meteor.x - meteor.length, meteor.y - meteor.length * .42);
+      starContext.strokeStyle = trail; starContext.lineWidth = 1.5;
+      starContext.shadowBlur = 12; starContext.shadowColor = 'hsla(' + meteor.hue + ',100%,75%,.7)';
+      starContext.stroke(); starContext.shadowBlur = 0;
+      if (meteor.life <= 0 || meteor.x > starWidth + 150 || meteor.y > starHeight + 150) shootingStars.splice(i, 1);
+    }
     starContext.font = '11px monospace';
-    const matrixPalette = ['#ff4d6d','#ff9e4a','#ffe66d','#70f0c0','#58dcff','#7798ff','#d28bff','#ff7bd5'];
+    const matrixPalette = ['#39ffc1','#22d6a3','#61ffe0','#43b9ff','#80ffcf'];
     for (let i = 0; i < matrixColumns.length; i++) {
       const column = matrixColumns[i];
       column.y += column.speed;
