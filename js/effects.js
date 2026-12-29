@@ -23,7 +23,7 @@
     }));
   }
   function drawStars() {
-    if (!starContext || reduceMotion) return;
+    if (!starContext) return;
     starContext.clearRect(0, 0, starWidth, starHeight);
     for (const star of stars) {
       star.phase += star.speed;
@@ -36,7 +36,7 @@
   }
   if (starCanvas && starContext) {
     resizeStars();
-    if (!reduceMotion) drawStars();
+    drawStars();
     window.addEventListener('resize', () => {
       cancelAnimationFrame(starFrame);
       resizeStars();
@@ -450,7 +450,7 @@
     const offset = new THREE.Vector3(...destinations.home.camera).sub(target);
     const desiredSpherical = new THREE.Spherical().setFromVector3(offset);
     const currentSpherical = desiredSpherical.clone();
-    let userYaw = 0, userPitch = 0, autoMotion = !reduceMotion;
+    let userYaw = 0, userPitch = 0, autoMotion = true;
     // Keep the control honest when the OS/browser requests reduced motion.
     // An explicit click on Motion on is allowed to override that preference for this 3D scene.
     if (motionButton) {
@@ -575,14 +575,14 @@
     }
     updateDestinationLabel(selectedDestination);
     travelTo(selectedDestination, true);
-    // Keep the render loop active for drag/camera controls. Reduced-motion mode
-    // snaps the camera to destinations and disables decorative scene animation.
+    // Keep the render loop active for drag/camera controls. The motion toggle is
+    // user-controlled and starts enabled, regardless of the OS reduced-motion preference.
     animate();
     if (motionButton) {
-      motionButton.disabled = reduceMotion;
+      motionButton.disabled = false;
+      motionButton.removeAttribute('title');
       motionButton.setAttribute('aria-pressed', String(autoMotion));
-      motionButton.textContent = reduceMotion ? 'Reduced motion' : (autoMotion ? 'Motion on' : 'Motion off');
-      if (reduceMotion) motionButton.title = 'Decorative motion is disabled by your system accessibility setting.';
+      motionButton.textContent = autoMotion ? 'Motion on' : 'Motion off';
     }
   }
 
