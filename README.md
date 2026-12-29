@@ -16,9 +16,17 @@ This website does not collect Moodle passwords or store student information. Stu
 
 - index.html — public landing page and content sections.
 - css/style.css — visual system, responsive layout, glass effects, planetary illustration and animations.
-- js/effects.js — animated starfield, scroll reveal, mobile navigation and footer year.
+- js/effects.js — Three.js-powered 3D scene, camera navigation, drag controls, procedural world texture, starfield, scroll reveal and mobile navigation.
 - assets/cwo-symbol.svg — original vector mark and favicon.
 - _headers — baseline static response security headers.
+
+## Interactive 3D navigation
+
+- The Three.js scene is loaded from a pinned jsDelivr CDN module; no local build step is required.
+- Drag inside the 3D cockpit to orbit the view. Click the destination shortcuts or use the previous/next controls to travel between Home, Domains, Programs and About.
+- Scrolling through those sections moves the virtual camera to the matching destination. Visible 3D nodes can also be clicked when they appear inside the scene.
+- The Motion toggle pauses/resumes decorative planet, station and particle motion. System reduced-motion preferences disable decorative motion and snap camera transitions.
+- If WebGL or the CDN is unavailable, the text content and ordinary section navigation remain usable; the 3D canvas falls back to the basic starfield layer.
 
 ## Cloudflare Pages deployment
 
@@ -34,7 +42,7 @@ This website does not collect Moodle passwords or store student information. Stu
 
 - Confirm final CWO wording, official contact details and social links.
 - Confirm advertised programs are active and approved.
-- Test desktop and mobile layouts after deployment.
+- Test desktop and mobile layouts after deployment, including drag/orbit, section-based camera travel, destination shortcuts, keyboard focus, and reduced-motion behavior.
 - Verify student portal links.
 - Keep Moodle access controls separate; do not expose admin pages or credentials here.
 - Never commit API keys, passwords or private student records.
