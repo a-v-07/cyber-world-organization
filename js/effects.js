@@ -243,7 +243,7 @@
       mapCanvas.width = 1024; mapCanvas.height = 512;
       const ctx = mapCanvas.getContext('2d');
       const ocean = ctx.createLinearGradient(0, 0, 1024, 512);
-      ocean.addColorStop(0, '#174c72'); ocean.addColorStop(.48, '#0a2c4c'); ocean.addColorStop(1, '#07172f');
+      ocean.addColorStop(0, '#174d2b'); ocean.addColorStop(.48, '#0c2e1c'); ocean.addColorStop(1, '#06150d');
       ctx.fillStyle = ocean; ctx.fillRect(0, 0, 1024, 512);
       const shapes = [
         [[65,115],[115,74],[175,82],[207,126],[192,158],[220,184],[184,215],[151,203],[128,247],[95,216],[73,168]],
@@ -254,19 +254,19 @@
         [[755,273],[808,245],[866,270],[886,315],[849,354],[803,341],[779,306]],
         [[927,130],[970,108],[1000,139],[983,180],[952,173]]
       ];
-      ctx.fillStyle = '#246d80'; ctx.strokeStyle = 'rgba(111,238,223,.46)'; ctx.lineWidth = 2;
+      ctx.fillStyle = '#347d43'; ctx.strokeStyle = 'rgba(180,255,133,.56)'; ctx.lineWidth = 2;
       shapes.forEach(points => {
         ctx.beginPath(); points.forEach((point, index) => index ? ctx.lineTo(point[0], point[1]) : ctx.moveTo(point[0], point[1]));
         ctx.closePath(); ctx.fill(); ctx.stroke();
       });
-      ctx.strokeStyle = 'rgba(100,218,255,.15)'; ctx.lineWidth = 1;
+      ctx.strokeStyle = 'rgba(165,255,120,.18)'; ctx.lineWidth = 1;
       for (let y = 32; y < 512; y += 32) {
         ctx.beginPath(); ctx.ellipse(512, y, 510, 23, 0, 0, Math.PI * 2); ctx.stroke();
       }
       for (let x = 0; x < 1024; x += 64) {
         ctx.beginPath(); ctx.ellipse(x, 256, 20, 256, 0, 0, Math.PI * 2); ctx.stroke();
       }
-      ctx.fillStyle = '#8bf4f2';
+      ctx.fillStyle = '#c8ffad';
       for (let i = 0; i < 90; i++) {
         const x = (i * 137) % 1024, y = (i * 73) % 512;
         ctx.globalAlpha = .2 + (i % 5) * .1;
