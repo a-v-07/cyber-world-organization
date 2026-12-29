@@ -37,7 +37,7 @@
   }
   async function loadFeed() {
     refreshButton.disabled = true;
-    updatedNode.textContent = 'Updating from the latest published feed…';
+    updatedNode.textContent = 'Loading the latest published feed…';
     try {
       const response = await fetch('data/threat-news.json?ts=' + Date.now(), {cache:'no-store'});
       if (!response.ok) throw new Error('Feed unavailable');
@@ -45,7 +45,7 @@
       if (!Array.isArray(payload.stories)) throw new Error('Invalid feed data');
       stories = payload.stories;
       updatedNode.textContent = payload.generatedAt ? 'Feed generated ' + timeLabel(payload.generatedAt) : 'Latest available source updates';
-      generatedNode.textContent = payload.nextScheduledUpdate ? 'Scheduled refresh: ' + timeLabel(payload.nextScheduledUpdate) : 'Daily scheduled refresh';
+      generatedNode.textContent = payload.nextScheduledUpdate ? 'Scheduled refresh: ' + timeLabel(payload.nextScheduledUpdate) : 'Scheduled refresh every 6 hours';
       render();
     } catch (error) {
       updatedNode.textContent = 'Could not load the news feed';
