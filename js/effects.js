@@ -157,13 +157,14 @@
       const token = ++mobileSceneTransitionToken;
       document.body.classList.add('mobile-scene-transition');
       currentScene.classList.add('scene-exit');
+      // Hold the destination back until the outgoing scene is gone and the signal-sweep has finished.
       window.setTimeout(() => {
         if (token !== mobileSceneTransitionToken) return;
         applyDestination();
         window.setTimeout(() => {
           if (token === mobileSceneTransitionToken) document.body.classList.remove('mobile-scene-transition');
         }, 520);
-      }, 120);
+      }, 430);
       return;
     }
     applyDestination();
