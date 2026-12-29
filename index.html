@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050914">
+  <meta name="description" content="Cyber World Organization — learn, investigate, build, and defend in the cyber world.">
+  <title>Cyber World Organization | Enter the Cyberverse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/cwo-symbol.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="ambient ambient-a" aria-hidden="true"></div><div class="ambient ambient-b" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Cyber World Organization home"><img src="assets/cwo-symbol.svg" alt="" width="34" height="34"><span class="brand-name">CYBER<span>WORLD</span><small>ORGANIZATION</small></span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="main-nav" class="main-nav"><a href="#domains">Domains</a><a href="#programs">Programs</a><a href="#about">About CWO</a><a class="nav-portal" href="https://cwo.gnomio.com/login/index.php" target="_blank" rel="noopener">Student portal ↗</a></nav>
+  </header>
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy reveal"><div class="eyebrow"><i></i> INDEPENDENT CYBERSECURITY COMMUNITY</div>
+        <h1>Explore the<br><span class="gradient-text">Cyberverse.</span></h1>
+        <p class="hero-lede">A world where curiosity becomes capability. Learn security, investigate digital evidence, build practical skills, and help make the internet safer.</p>
+        <div class="actions"><a class="btn primary" href="#domains">Explore CWO ↗</a><a class="btn ghost" href="https://cwo.gnomio.com/login/index.php" target="_blank" rel="noopener">Enter student portal →</a></div>
+        <div class="hero-note"><b>+</b> LEARN ETHICALLY. BUILD RESPONSIBLY. DEFEND TOGETHER.</div>
+      </div>
+      <div class="hero-visual reveal" aria-label="Abstract animated cybersecurity planet">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+        <div class="planet"><div class="planet-grid"></div><div class="planet-land land-one"></div><div class="planet-land land-two"></div><div class="planet-ring"></div></div>
+        <div class="float-card threat"><span class="symbol">⌁</span><div><small>THREAT INTEL</small><strong>Signals detected</strong></div><i></i></div>
+        <div class="float-card node"><span class="symbol">⌘</span><div><small>NETWORK NODE</small><strong>Secure connection</strong></div><b>●</b></div>
+        <div class="float-card terminal"><span class="live-dot"></span><code>cwo://explore <b>_</b></code></div>
+        <div class="visual-caption">FIG. 01 <span>THE DIGITAL FRONTIER</span></div>
+      </div>
+      <div class="hero-bottom"><span>01 / 04</span><i></i><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+    <div class="ticker"><div class="ticker-track"><span>WEB APPLICATION SECURITY</span><b>✳</b><span>DIGITAL FORENSICS</span><b>✳</b><span>OPEN-SOURCE INTELLIGENCE</span><b>✳</b><span>CTF & LABS</span><b>✳</b><span>AI SECURITY</span><b>✳</b><span>WEB APPLICATION SECURITY</span><b>✳</b><span>DIGITAL FORENSICS</span><b>✳</b><span>OPEN-SOURCE INTELLIGENCE</span><b>✳</b><span>CTF & LABS</span><b>✳</b><span>AI SECURITY</span><b>✳</b></div></div>
+    <section id="domains" class="wrap section">
+      <div class="section-head reveal"><div><div class="eyebrow">01 — THE KNOWLEDGE GRID</div><h2>Explore the <span class="gradient-text">domains.</span></h2></div><p>Cybersecurity is an ecosystem. Find your entry point, follow your curiosity, and keep learning.</p></div>
+      <div class="domain-grid">
+        <article class="domain-card reveal"><div class="card-top"><span>D-01</span><b>⌘</b></div><h3>Web Application Security</h3><p>Understand how modern applications fail—and how to build and test them more securely.</p><a href="#programs">Explore domain ↗</a></article>
+        <article class="domain-card reveal"><div class="card-top"><span>D-02</span><b>⌕</b></div><h3>Digital Forensics</h3><p>Preserve evidence, examine artifacts, and turn digital traces into defensible findings.</p><a href="#programs">Explore domain ↗</a></article>
+        <article class="domain-card reveal"><div class="card-top"><span>D-03</span><b>◎</b></div><h3>OSINT & Investigation</h3><p>Use ethical, open-source research methods to discover context and verify information.</p><a href="#programs">Explore domain ↗</a></article>
+        <article class="domain-card reveal"><div class="card-top"><span>D-04</span><b>⌬</b></div><h3>CTF & Practical Labs</h3><p>Practice problem-solving in authorized environments designed for safe experimentation.</p><a href="#programs">Explore domain ↗</a></article>
+        <article class="domain-card reveal"><div class="card-top"><span>D-05</span><b>⟁</b></div><h3>AI & Emerging Security</h3><p>Explore the security challenges surrounding AI systems and new technologies.</p><a href="#programs">Explore domain ↗</a></article>
+        <article class="domain-card feature-card reveal"><div class="card-top"><span>D-06</span><b>↗</b></div><h3>Build your path.</h3><p>Join a community of learners, contributors, and security-minded builders.</p><a href="#about">Connect with CWO ↗</a></article>
+      </div>
+    </section>
+    <section id="programs" class="program-band"><div class="wrap program-layout">
+      <div class="program-copy reveal"><div class="eyebrow">02 — LEARN BY DOING</div><h2>Turn knowledge<br>into <span class="gradient-text">capability.</span></h2><p>CWO brings together learning resources, collaborative activities, and practical cybersecurity exploration. Access to training spaces is controlled and may require approval.</p><a class="btn primary" href="https://cwo.gnomio.com/login/index.php" target="_blank" rel="noopener">Open learning hub ↗</a></div>
+      <div class="program-list reveal"><div><span>01</span><section><small>LEARN</small><strong>Structured learning paths</strong><p>Build your foundation step by step.</p></section><b>↗</b></div><div><span>02</span><section><small>INVESTIGATE</small><strong>Case-based exercises</strong><p>Practice careful analysis and reporting.</p></section><b>↗</b></div><div><span>03</span><section><small>COLLABORATE</small><strong>Community challenges</strong><p>Learn alongside curious minds.</p></section><b>↗</b></div></div>
+    </div></section>
+    <section id="about" class="wrap about-section">
+      <div class="about-orb reveal"><div></div><span>CURIOSITY</span><b>COMMUNITY</b><i>SECURITY</i></div>
+      <div class="about-copy reveal"><div class="eyebrow">03 — WHO WE ARE</div><h2>Security is a<br><span class="gradient-text">shared mission.</span></h2><p>Cyber World Organization is a community-oriented initiative focused on cybersecurity awareness, learning, collaboration, and responsible technical exploration.</p><p>We believe strong security starts with curious people, ethical practice, and the willingness to share what we learn.</p><a href="https://cwo.gnomio.com/" target="_blank" rel="noopener">Visit the CWO learning hub ↗</a></div>
+    </section>
+    <section class="wrap cta-section reveal"><div class="cta-frame"><div class="eyebrow">YOUR NEXT STEP STARTS HERE</div><h2>Curiosity is your<br><span class="gradient-text">first tool.</span></h2><p>Ready to explore the cyber world with CWO?</p><div class="actions centered"><a class="btn primary" href="https://cwo.gnomio.com/login/index.php" target="_blank" rel="noopener">Student portal ↗</a><a class="btn ghost" href="#domains">Discover CWO →</a></div><small>Course access may require CWO approval. Only test systems and environments you are authorized to use.</small></div></section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="#home"><img src="assets/cwo-symbol.svg" alt="" width="27" height="27"><span class="brand-name">CYBER<span>WORLD</span><small>ORGANIZATION</small></span></a><p>Explore responsibly. Defend collectively.</p><div>© <span id="year"></span> CWO <a href="#home">BACK TO TOP ↑</a></div></footer>
+  <script src="js/effects.js"></script>
+</body>
+</html>
