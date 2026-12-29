@@ -92,6 +92,7 @@
       button.classList.toggle('is-active', selected);
       button.setAttribute('aria-pressed', String(selected));
     });
+    window.dispatchEvent(new CustomEvent('cwo:scene-destination', {detail: {key: selectedDestination}}));
   }
   function scrollToDestination(key) {
     const section = document.getElementById(key);
@@ -370,6 +371,9 @@
       if (resetOrbit) { userYaw = 0; userPitch = 0; }
     }
     window.addEventListener('cwo:scene-reset', () => travelTo(selectedDestination, true));
+    window.addEventListener('cwo:scene-destination', event => {
+      if (event.detail && destinations[event.detail.key]) travelTo(event.detail.key);
+    });
     window.addEventListener('cwo:scene-motion', event => { autoMotion = Boolean(event.detail && event.detail.enabled); });
 
     function onPointerDown(event) {
@@ -422,7 +426,7 @@
     function animate() {
       animationFrame = requestAnimationFrame(animate);
       const delta = Math.min(clock.getDelta(), .04);
-      const blend = 1 - Math.exp(-delta * 3.2);
+      const blend = reduceMotion ? 1 : 1 - Math.exp(-delta * 3.2);
       target.lerp(desiredTarget, blend);
       currentSpherical.radius += (desiredSpherical.radius - currentSpherical.radius) * blend;
       currentSpherical.phi += (desiredSpherical.phi - currentSpherical.phi) * blend;
@@ -458,12 +462,9 @@
     }
     updateDestinationLabel(selectedDestination);
     travelTo(selectedDestination, true);
-    if (reduceMotion) {
-      renderer.render(scene, camera);
-      // Keep camera navigation active even when decorative motion is reduced.
-      const motionEvents = ['cwo:scene-reset', 'cwo:scene-motion'];
-      motionEvents.forEach(name => window.addEventListener(name, () => renderer.render(scene, camera)));
-    } else animate();
+    // Keep the render loop active for drag/camera controls. Reduced-motion mode
+    // snaps the camera to destinations and disables decorative scene animation.
+    animate();
     if (motionButton) {
       motionButton.setAttribute('aria-pressed', String(autoMotion));
       motionButton.textContent = autoMotion ? 'Motion on' : 'Motion off';
