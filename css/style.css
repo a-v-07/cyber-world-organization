@@ -609,3 +609,68 @@ body.scene-domains .threat-feed{display:block!important;visibility:visible!impor
 .orbit-card:hover,.division-card:hover,.partner-card:hover{
  box-shadow:0 0 26px rgba(58,220,178,.15),0 0 25px rgba(65,151,255,.13),inset 0 1px rgba(255,255,255,.2)!important;
 }
+
+
+/* MOBILE SCENE SWITCH — clear the outgoing text before the next scene appears. */
+@media(max-width:650px){
+  .experience-scene{
+    transition:opacity .18s ease,transform .2s ease,filter .18s ease,visibility 0s linear .18s!important;
+  }
+  .experience-scene.is-active{
+    transition:opacity .34s ease,transform .34s ease,filter .24s ease,visibility 0s!important;
+  }
+  .experience-scene.scene-exit{
+    opacity:0!important;
+    visibility:hidden!important;
+    pointer-events:none!important;
+    transform:translate3d(-8px,0,0) scale(.99)!important;
+    filter:blur(3px)!important;
+    transition:opacity .11s ease,transform .11s ease,filter .11s ease,visibility 0s linear .11s!important;
+  }
+  .experience-scene.scene-enter{
+    animation:cwo-mobile-scene-arrival .48s cubic-bezier(.2,.75,.2,1) both!important;
+    clip-path:none!important;
+  }
+  .experience-scene.scene-enter .scene-copy,
+  .experience-scene.scene-enter .core-label,
+  .experience-scene.scene-enter .threat-console,
+  .experience-scene.scene-enter .domain-orbit-menu,
+  .experience-scene.scene-enter .about-content{
+    animation:cwo-mobile-content-arrival .42s cubic-bezier(.2,.75,.2,1) both!important;
+    animation-delay:70ms!important;
+  }
+  body.mobile-scene-transition:after{
+    content:"";
+    position:fixed;
+    inset:0;
+    z-index:24;
+    pointer-events:none;
+    opacity:0;
+    background:repeating-linear-gradient(0deg,transparent 0 7px,rgba(80,220,190,.12) 8px,transparent 9px 14px),linear-gradient(90deg,transparent 0%,rgba(80,220,190,.06) 48%,rgba(117,217,255,.08) 52%,transparent 100%);
+    animation:cwo-mobile-signal-sweep .22s steps(2,end) both;
+  }
+}
+@keyframes cwo-mobile-scene-arrival{
+  from{opacity:0;transform:translate3d(0,5px,0) scale(.995);filter:blur(3px)}
+  to{opacity:1;transform:translate3d(0,0,0) scale(1);filter:blur(0)}
+}
+@keyframes cwo-mobile-content-arrival{
+  from{opacity:0;transform:translate3d(0,9px,0);filter:blur(2px)}
+  to{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}
+}
+@keyframes cwo-mobile-signal-sweep{
+  0%{opacity:0;transform:translateX(-8px)}
+  35%{opacity:.72;transform:translateX(0)}
+  100%{opacity:0;transform:translateX(8px)}
+}
+@media(prefers-reduced-motion:reduce){
+  .experience-scene.scene-exit,.experience-scene.scene-enter,
+  .experience-scene.scene-enter .scene-copy,
+  .experience-scene.scene-enter .core-label,
+  .experience-scene.scene-enter .threat-console,
+  .experience-scene.scene-enter .domain-orbit-menu,
+  .experience-scene.scene-enter .about-content,
+  body.mobile-scene-transition:after{
+    animation:none!important;filter:none!important;transition:none!important
+  }
+}
