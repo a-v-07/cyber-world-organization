@@ -96,15 +96,33 @@
     window.dispatchEvent(new CustomEvent('cwo:scene-destination', {detail: {key: selectedDestination}}));
   }
   function scrollToDestination(key) {
-    const section = document.getElementById(key);
-    if (section) section.scrollIntoView({behavior: reduceMotion ? 'auto' : 'smooth', block: 'start'});
+    const scene = document.getElementById(key);
+    if (!scene || !scene.classList.contains('experience-scene')) return;
+    document.querySelectorAll('.experience-scene').forEach(item => {
+      const active = item.id === key;
+      item.classList.toggle('is-active', active);
+      item.classList.remove('leaving');
+      item.setAttribute('aria-hidden', String(!active));
+    });
+    selectedDestination = key;
+    updateDestinationLabel(key);
+    document.querySelectorAll('.scene-dots [data-scene-destination]').forEach(dot => dot.classList.toggle('is-active', dot.dataset.sceneDestination === key));
+    document.querySelectorAll('.main-nav [data-scene-destination]').forEach(link => link.classList.toggle('is-active', link.dataset.sceneDestination === key));
+    const activeScene = document.getElementById(key);
+    if (activeScene) {
+      activeScene.classList.remove('scene-enter');
+      void activeScene.offsetWidth;
+      activeScene.classList.add('scene-enter');
+    }
+    history.replaceState(null, '', '#' + key);
+    window.dispatchEvent(new CustomEvent('cwo:scene-destination', {detail: {key}}));
   }
 
   // Navigation links and section scrolling both drive the virtual camera.
   document.querySelectorAll('a[href^="#"]').forEach(link => {
-    link.addEventListener('click', () => {
+    link.addEventListener('click', event => {
       const key = link.getAttribute('href').slice(1);
-      if (destinations[key]) updateDestinationLabel(key);
+      if (destinations[key]) { event.preventDefault(); updateDestinationLabel(key); scrollToDestination(key); }
     });
   });
   activeDestinationButtons.forEach(button => button.addEventListener('click', () => {
@@ -132,14 +150,44 @@
     window.dispatchEvent(new CustomEvent('cwo:scene-motion', {detail: {enabled}}));
   });
 
-  if ('IntersectionObserver' in window) {
-    const sectionObserver = new IntersectionObserver(entries => {
-      const visible = entries.filter(entry => entry.isIntersecting)
-        .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-      if (visible && destinations[visible.target.id]) updateDestinationLabel(visible.target.id);
-    }, {rootMargin: '-28% 0px -48% 0px', threshold: [0, .15, .35, .6]});
-    document.querySelectorAll('main > section[data-scene-destination]').forEach(section => sectionObserver.observe(section));
+  document.querySelectorAll('.experience-scene').forEach((scene, index) => {
+    scene.setAttribute('aria-hidden', String(!scene.classList.contains('is-active')));
+    scene.style.setProperty('--scene-index', index);
+  });
+
+  const sceneOrder = ['home', 'domains', 'programs', 'about'];
+  function stepScene(direction) {
+    const index = sceneOrder.indexOf(selectedDestination);
+    scrollToDestination(sceneOrder[(index + direction + sceneOrder.length) % sceneOrder.length]);
   }
+  const prevScene = document.getElementById('scene-prev');
+  const nextScene = document.getElementById('scene-next');
+  if (prevScene) prevScene.addEventListener('click', () => stepScene(-1));
+  if (nextScene) nextScene.addEventListener('click', () => stepScene(1));
+  document.querySelectorAll('.orbit-card').forEach(card => card.addEventListener('click', () => {
+    const status = document.getElementById('domain-status');
+    if (status) status.textContent = 'SELECTED FRONTIER · ' + card.dataset.domain.toUpperCase();
+    const toast = document.getElementById('scene-toast');
+    if (toast) {
+      toast.textContent = card.dataset.domain + ' · Explore this learning path through CWO programmes.';
+      toast.classList.add('visible');
+      window.clearTimeout(toast._hideTimer);
+      toast._hideTimer = window.setTimeout(() => toast.classList.remove('visible'), 2600);
+    }
+  }));
+  window.addEventListener('keydown', event => {
+    if (event.altKey || event.ctrlKey || event.metaKey || /INPUT|TEXTAREA/.test(event.target.tagName)) return;
+    if (['ArrowRight', 'PageDown'].includes(event.key)) { event.preventDefault(); stepScene(1); }
+    if (['ArrowLeft', 'PageUp'].includes(event.key)) { event.preventDefault(); stepScene(-1); }
+    if (event.key === 'Home') { event.preventDefault(); scrollToDestination('home'); }
+    if (event.key === 'End') { event.preventDefault(); scrollToDestination('about'); }
+  });
+  let touchStartX = 0, touchStartY = 0;
+  document.addEventListener('touchstart', event => { touchStartX = event.changedTouches[0].clientX; touchStartY = event.changedTouches[0].clientY; }, {passive:true});
+  document.addEventListener('touchend', event => {
+    const dx = event.changedTouches[0].clientX - touchStartX, dy = event.changedTouches[0].clientY - touchStartY;
+    if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.2) stepScene(dx < 0 ? 1 : -1);
+  }, {passive:true});
 
   import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js')
     .then(THREE => initCyberverse(THREE))
@@ -395,7 +443,7 @@
     window.addEventListener('cwo:scene-motion', event => { autoMotion = Boolean(event.detail && event.detail.enabled); });
 
     function onPointerDown(event) {
-      if (event.target.closest('button')) return;
+      if (event.target.closest('button,a')) return;
       dragging = true; dragDistance = 0;
       lastPointerX = event.clientX; lastPointerY = event.clientY;
       if (interactionArea.setPointerCapture) interactionArea.setPointerCapture(event.pointerId);
