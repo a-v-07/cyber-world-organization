@@ -262,20 +262,32 @@
       const ocean = ctx.createLinearGradient(0, 0, 1024, 512);
       ocean.addColorStop(0, '#174d86'); ocean.addColorStop(.48, '#0a2c4c'); ocean.addColorStop(1, '#07172f');
       ctx.fillStyle = ocean; ctx.fillRect(0, 0, 1024, 512);
+      // Recognisable stylised Earth continents, not arbitrary circuit polygons.
       const shapes = [
-        [[65,115],[115,74],[175,82],[207,126],[192,158],[220,184],[184,215],[151,203],[128,247],[95,216],[73,168]],
-        [[206,254],[248,273],[263,323],[245,375],[225,429],[203,386],[192,329]],
-        [[405,105],[455,77],[501,93],[523,128],[499,154],[470,147],[445,173],[420,145]],
-        [[450,180],[490,173],[527,211],[519,273],[485,336],[453,302],[438,240]],
-        [[542,104],[602,71],[678,86],[718,124],[777,117],[833,152],[809,184],[755,170],[710,211],[661,188],[626,218],[583,177],[550,151]],
-        [[755,273],[808,245],[866,270],[886,315],[849,354],[803,341],[779,306]],
-        [[927,130],[970,108],[1000,139],[983,180],[952,173]]
+        [[74,106],[102,76],[142,65],[170,83],[195,91],[213,116],[205,139],[229,151],[215,176],[187,185],[175,210],[151,218],[134,198],[117,179],[95,170],[81,145]],
+        [[177,224],[203,232],[224,258],[229,292],[215,326],[202,362],[185,398],[168,377],[158,342],[151,309],[143,276],[155,246]],
+        [[385,100],[409,82],[435,86],[455,103],[479,98],[497,116],[487,134],[461,141],[443,160],[419,153],[402,132]],
+        [[423,164],[451,169],[470,195],[477,224],[466,258],[451,294],[433,327],[416,311],[408,278],[399,248],[404,218],[395,190]],
+        [[514,111],[544,88],[577,78],[610,89],[637,83],[666,96],[691,108],[720,104],[750,118],[778,131],[805,151],[791,171],[765,176],[742,165],[718,186],[694,201],[670,194],[651,214],[628,203],[609,183],[587,179],[572,157],[547,149],[529,134]],
+        [[648,211],[674,219],[695,240],[700,266],[684,287],[670,313],[649,324],[631,303],[626,275],[633,246]],
+        [[760,263],[789,244],[820,248],[849,265],[865,293],[850,318],[825,336],[796,326],[778,302]],
+        [[910,142],[936,124],[961,131],[977,150],[968,174],[946,185],[925,168]],
+        [[311,338],[329,329],[341,340],[337,354],[322,360]]
       ];
-      ctx.fillStyle = '#246d80'; ctx.strokeStyle = 'rgba(117,217,255,.56)'; ctx.lineWidth = 2;
+      const landGradient = ctx.createLinearGradient(0, 60, 0, 430);
+      landGradient.addColorStop(0, '#8bbdff'); landGradient.addColorStop(.45, '#426fa9'); landGradient.addColorStop(1, '#17375e');
+      ctx.fillStyle = landGradient;
+      ctx.strokeStyle = 'rgba(218,235,255,.72)'; ctx.lineWidth = 1.8;
+      ctx.shadowColor = 'rgba(75,141,255,.55)'; ctx.shadowBlur = 10;
       shapes.forEach(points => {
         ctx.beginPath(); points.forEach((point, index) => index ? ctx.lineTo(point[0], point[1]) : ctx.moveTo(point[0], point[1]));
         ctx.closePath(); ctx.fill(); ctx.stroke();
       });
+      ctx.shadowBlur = 0;
+      // Polar ice and blue ocean relief add depth while keeping the map readable.
+      ctx.fillStyle = 'rgba(220,239,255,.68)';
+      ctx.beginPath(); ctx.ellipse(512, 22, 160, 17, 0, 0, Math.PI*2); ctx.fill();
+      ctx.beginPath(); ctx.ellipse(512, 489, 190, 13, 0, 0, Math.PI*2); ctx.fill();
       ctx.strokeStyle = 'rgba(117,217,255,.18)'; ctx.lineWidth = 1;
       for (let y = 32; y < 512; y += 32) {
         ctx.beginPath(); ctx.ellipse(512, y, 510, 23, 0, 0, Math.PI * 2); ctx.stroke();
@@ -361,12 +373,12 @@
     // Six named division worlds orbit the central CWO world; each is a real 3D planet, not a flat decoration.
     const divisionWorlds = [];
     const divisionSpecs = [
-      {name:'CCA', sub:'CYBER CRIME AGENCY', color:0xff5964, radius:5.9, angle:-.15, y:1.35, size:.48},
-      {name:'DFOT LAB', sub:'DIGITAL FORENSICS', color:0x3e9bff, radius:6.7, angle:1.0, y:-1.45, size:.43},
-      {name:'N00B HACK3R', sub:'COMMUNITY', color:0xff5964, radius:6.3, angle:2.15, y:1.05, size:.46},
-      {name:'CODERS FLOW AI', sub:'AI / ENGINEERING', color:0x3e9bff, radius:7.0, angle:3.2, y:-1.2, size:.47},
-      {name:'CYBER SURAKSHA', sub:'SAFETY / AWARENESS', color:0xff5964, radius:6.2, angle:4.25, y:1.4, size:.45},
-      {name:'CSCI', sub:'SECURITY COUNCIL', color:0x3e9bff, radius:6.8, angle:5.25, y:-1.0, size:.4}
+      {name:'CCA', sub:'CYBER CRIME AGENCY', color:0xff405f, land:'#8f2948', radius:5.9, angle:-.15, y:1.35, size:.48},
+      {name:'DFOT LAB', sub:'DIGITAL FORENSICS', color:0x5aa5ff, land:'#275a9e', radius:6.7, angle:1.0, y:-1.45, size:.43},
+      {name:'N00B HACK3R', sub:'COMMUNITY', color:0xff8a9a, land:'#8e435d', radius:6.3, angle:2.15, y:1.05, size:.46},
+      {name:'CODERS FLOW AI', sub:'AI / ENGINEERING', color:0x8db8ff, land:'#385c9d', radius:7.0, angle:3.2, y:-1.2, size:.47},
+      {name:'CYBER SURAKSHA', sub:'SAFETY / AWARENESS', color:0xff5964, land:'#742b42', radius:6.2, angle:4.25, y:1.4, size:.45},
+      {name:'CSCI', sub:'SECURITY COUNCIL', color:0xb4c9ff, land:'#42537e', radius:6.8, angle:5.25, y:-1.0, size:.4}
     ];
     divisionSpecs.forEach((spec, i) => {
       const group = new THREE.Group();
@@ -375,17 +387,17 @@
       const canvas = document.createElement('canvas'); canvas.width = 512; canvas.height = 256;
       const c = canvas.getContext('2d');
       const g = c.createLinearGradient(0, 0, 512, 256);
-      g.addColorStop(0, '#0b1b38'); g.addColorStop(.6, '#071021'); g.addColorStop(1, '#170914');
+      g.addColorStop(0, spec.land); g.addColorStop(.42, '#101a31'); g.addColorStop(1, '#050713');
       c.fillStyle = g; c.fillRect(0, 0, 512, 256);
       c.strokeStyle = spec.color === 0xff5964 ? 'rgba(255,89,100,.62)' : 'rgba(62,155,255,.62)';
       c.lineWidth = 2;
       for (let x=0; x<512; x+=28) { c.beginPath(); c.moveTo(x,0); c.lineTo(x,256); c.stroke(); }
       for (let y=0; y<256; y+=24) { c.beginPath(); c.moveTo(0,y); c.lineTo(512,y); c.stroke(); }
-      c.fillStyle = '#f1f7ff'; c.textAlign = 'center'; c.font = 'bold 35px monospace'; c.fillText(spec.name,256,122);
+      c.fillStyle = '#ffffff'; c.shadowColor = spec.color === 0xff405f || spec.color === 0xff8a9a || spec.color === 0xff5964 ? 'rgba(255,89,100,.75)' : 'rgba(90,165,255,.8)'; c.shadowBlur = 14; c.textAlign = 'center'; c.font = 'bold 35px monospace'; c.fillText(spec.name,256,122); c.shadowBlur = 0;
       c.fillStyle = spec.color === 0xff5964 ? '#ff5964' : '#5a9bff'; c.font = 'bold 15px monospace'; c.fillText(spec.sub,256,157);
       c.fillStyle = 'rgba(240,247,255,.7)'; c.font = '12px monospace'; c.fillText('CWO DIVISION WORLD / 0'+(i+1),256,207);
       const texture = new THREE.CanvasTexture(canvas); texture.colorSpace = THREE.SRGBColorSpace;
-      const planet = new THREE.Mesh(new THREE.SphereGeometry(spec.size, 40, 32), new THREE.MeshStandardMaterial({map:texture, emissive:spec.color, emissiveIntensity:.24, roughness:.3, metalness:.55}));
+      const planet = new THREE.Mesh(new THREE.SphereGeometry(spec.size, 48, 36), new THREE.MeshStandardMaterial({map:texture, color:0xffffff, emissive:spec.color, emissiveIntensity:.34, roughness:.19, metalness:.72}));
       group.add(planet);
       const shell = new THREE.Mesh(new THREE.SphereGeometry(spec.size*1.08,24,18),new THREE.MeshBasicMaterial({color:spec.color,wireframe:true,transparent:true,opacity:.22,depthWrite:false}));
       group.add(shell);
