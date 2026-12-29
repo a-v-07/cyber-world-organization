@@ -992,14 +992,24 @@
     else markup += '<div class="directory-kicker">' + directoryEsc(page.kicker) + '</div>';
     markup += '<h3>' + directoryEsc(page.title) + '</h3><p>' + directoryEsc(page.body) + '</p>';
     const publicContent = window.CWO_CONTENT || {};
+    const dbPage = Array.isArray(publicContent.pages)
+      ? publicContent.pages.find(item => item.slug === activeDirectoryPage)
+      : null;
+    if (dbPage) {
+      if (dbPage.title) page.title = dbPage.title;
+      if (dbPage.kicker) page.kicker = dbPage.kicker;
+      if (dbPage.body) page.body = dbPage.body;
+    }
     if (activeDirectoryPage === 'events') {
       const events = Array.isArray(publicContent.events) ? publicContent.events : [];
       if (events.length) {
         markup += '<div class="directory-db-list">' + events.map(item => {
-          const date = item.starts_at ? new Date(item.starts_at).toLocaleString('en-IN', {dateStyle:'long', timeStyle:'short', timeZone:item.timezone || 'Asia/Kolkata'}) : 'Date to be announced';
-          const registration = item.registration_url && /^https:\/\//i.test(item.registration_url)
-            ? '<a class="directory-action" href="' + directoryEsc(item.registration_url) + '" target="_blank" rel="noopener noreferrer">Register ↗</a>' : '';
-          return '<article class="directory-db-card"><small>' + directoryEsc(date) + '</small><h4>' + directoryEsc(item.title) + '</h4><p>' + directoryEsc(item.summary || '') + '</p>' + registration + '</article>';
+          const date = item.starts_at ? new Date(item.starts_at + 'T12:00:00').toLocaleDateString('en-IN', {dateStyle:'long', timeZone:item.timezone || 'Asia/Kolkata'}) + (item.event_time ? ' · ' + item.event_time : '') : 'Date to be announced';
+          const targetUrl = item.registration_url || item.application_url || '';
+          const registration = /^https:\/\//i.test(targetUrl)
+            ? '<a class="directory-action" href="' + directoryEsc(targetUrl) + '" target="_blank" rel="noopener noreferrer">Register / Apply ↗</a>' : '';
+          const venue = item.venue ? '<p>' + directoryEsc(item.venue) + (item.format ? ' · ' + directoryEsc(item.format) : '') + '</p>' : '';
+          return '<article class="directory-db-card"><small>' + directoryEsc(date) + '</small><h4>' + directoryEsc(item.title) + '</h4><p>' + directoryEsc(item.summary || '') + '</p>' + venue + registration + '</article>';
         }).join('') + '</div>';
       } else {
         markup += '<div class="directory-db-card"><small>UPCOMING · 14 JANUARY 2027</small><h4>Upcoming CWO workshop</h4><p>The workshop date is scheduled. Topic, session format, venue and registration details will be published here once confirmed.</p></div>';
@@ -1019,7 +1029,32 @@
       }
     }
     if (page.points) markup += '<ul>' + page.points.map(point => '<li>' + directoryEsc(point) + '</li>').join('') + '</ul>';
-    if (page.faqs) markup += '<div class="directory-faq">' + page.faqs.map(item => '<details><summary>' + directoryEsc(item[0]) + '</summary><p>' + directoryEsc(item[1]) + '</p></details>').join('') + '</div>';
+    if (activeDirectoryPage === 'partners' && Array.isArray(publicContent.partners) && publicContent.partners.length) {
+      markup += '<div class="directory-admin-grid">' + publicContent.partners.map(item => {
+        const url = item.website_url && /^https:\/\//i.test(item.website_url) ? '<a class="directory-action" href="' + directoryEsc(item.website_url) + '" target="_blank" rel="noopener noreferrer">Official website ↗</a>' : '';
+        return '<article class="directory-db-card"><small>CWO NETWORK</small><h4>' + directoryEsc(item.name) + '</h4><p>' + directoryEsc(item.description || '') + '</p>' + url + '</article>';
+      }).join('') + '</div>';
+    }
+    if (activeDirectoryPage === 'services') {
+      const paths = Array.isArray(publicContent.learning_paths) ? publicContent.learning_paths : [];
+      const applications = Array.isArray(publicContent.resources) ? publicContent.resources.filter(item => String(item.category).toUpperCase() === 'APPLICATION' && item.url) : [];
+      if (paths.length) markup += '<div class="directory-db-list">' + paths.map(item => '<article class="directory-db-card"><small>' + directoryEsc(item.category || 'LEARNING PATH') + '</small><h4>' + directoryEsc(item.title) + '</h4><p>' + directoryEsc(item.description || '') + '</p></article>').join('') + '</div>';
+      if (applications.length) markup += '<div class="directory-db-list">' + applications.map(item => {
+        const url = /^https:\/\//i.test(item.url) ? '<a class="directory-action" href="' + directoryEsc(item.url) + '" target="_blank" rel="noopener noreferrer">Open application ↗</a>' : '';
+        return '<article class="directory-db-card"><small>APPLICATION</small><h4>' + directoryEsc(item.label) + '</h4><p>' + directoryEsc(item.description || '') + '</p>' + url + '</article>';
+      }).join('') + '</div>';
+    }
+    if (activeDirectoryPage === 'report' && Array.isArray(publicContent.resources)) {
+      const reporting = publicContent.resources.filter(item => String(item.category).toUpperCase() === 'REPORTING' && item.url);
+      if (reporting.length) markup += '<div class="directory-db-list">' + reporting.map(item => {
+        const url = /^(https:\/\/|tel:)/i.test(item.url) ? '<a class="directory-action" href="' + directoryEsc(item.url) + '" target="_blank" rel="noopener noreferrer">Open resource ↗</a>' : '';
+        return '<article class="directory-db-card"><small>OFFICIAL RESOURCE</small><h4>' + directoryEsc(item.label) + '</h4><p>' + directoryEsc(item.description || '') + '</p>' + url + '</article>';
+      }).join('') + '</div>';
+    }
+    const faqItems = activeDirectoryPage === 'faq' && Array.isArray(publicContent.faqs) && publicContent.faqs.length
+      ? publicContent.faqs.map(item => [item.question, item.answer])
+      : page.faqs;
+    if (faqItems) markup += '<div class="directory-faq">' + faqItems.map(item => '<details><summary>' + directoryEsc(item[0]) + '</summary><p>' + directoryEsc(item[1]) + '</p></details>').join('') + '</div>';
     if (page.contactForm) markup += '<form class="directory-contact-form" id="directory-contact-form"><input name="name" placeholder="Your name" aria-label="Your name" required><input name="email" type="email" placeholder="Your email" aria-label="Your email" required><select name="type" aria-label="Enquiry type"><option>Course enquiry</option><option>Volunteer</option><option>Event or workshop</option><option>Project or service</option><option>Partnership or engagement</option><option>Other</option></select><textarea name="message" placeholder="Your message" aria-label="Your message" required></textarea><button class="directory-action" type="submit">Prepare email ↗</button></form>';
     if (page.actionUrl) markup += '<a class="directory-action" href="' + directoryEsc(page.actionUrl) + '" ' + (page.actionUrl.startsWith('http') ? 'target="_blank" rel="noopener noreferrer"' : '') + '>' + directoryEsc(page.actionLabel || 'Continue') + ' ↗</a>';
     markup += '<div class="directory-original-link">This section is hosted directly inside the independent CWO Cyberverse.</div>';
