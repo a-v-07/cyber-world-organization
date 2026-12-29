@@ -1051,6 +1051,25 @@
         return '<article class="directory-db-card"><small>OFFICIAL RESOURCE</small><h4>' + directoryEsc(item.label) + '</h4><p>' + directoryEsc(item.description || '') + '</p>' + url + '</article>';
       }).join('') + '</div>';
     }
+    if (activeDirectoryPage === 'events' && Array.isArray(publicContent.events) && publicContent.events.length) {
+      markup += '<div class="directory-db-list">' + publicContent.events.map(item => {
+        const date = item.starts_at ? new Date(item.starts_at + 'T12:00:00').toLocaleDateString('en-IN', {dateStyle:'long', timeZone:item.timezone || 'Asia/Kolkata'}) + (item.event_time ? ' · ' + directoryEsc(item.event_time) : '') : 'Date to be announced';
+        const url = item.registration_url && /^https:\/\//i.test(item.registration_url) ? '<a class="directory-action" href="' + directoryEsc(item.registration_url) + '" target="_blank" rel="noopener noreferrer">Register · ₹99 ↗</a>' : '';
+        const details = item.details ? '<p>' + directoryEsc(item.details) + '</p>' : '';
+        return '<article class="directory-db-card"><small>' + directoryEsc(date) + '</small><h4>' + directoryEsc(item.title) + '</h4><p>' + directoryEsc(item.summary || '') + '</p>' + details + url + '</article>';
+      }).join('') + '</div>';
+    }
+    if (activeDirectoryPage === 'contact' && Array.isArray(publicContent.admins) && publicContent.admins.length) {
+      markup += '<div class="directory-admin-grid">' + publicContent.admins.map(item => {
+        const links = [];
+        for (const [label, value] of [['LinkedIn',item.linkedin_url],['Instagram',item.instagram_url],['Contact',item.contact_url]]) {
+          if (value && /^https:\/\//i.test(value)) links.push('<a class="directory-action" href="' + directoryEsc(value) + '" target="_blank" rel="noopener noreferrer">' + label + ' ↗</a>');
+        }
+        if (item.email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(item.email)) links.push('<a class="directory-action" href="mailto:' + directoryEsc(item.email) + '">Email ↗</a>');
+        if (item.photo_path && /^\/(?!\/)[\w./-]+\.(?:png|jpe?g|webp|svg)$/i.test(item.photo_path)) links.unshift('<img class="division-db-logo" src="' + directoryEsc(item.photo_path) + '" alt="' + directoryEsc(item.name) + '" loading="lazy">');
+        return '<article class="directory-db-card"><small>CWO LEADERSHIP</small><h4>' + directoryEsc(item.name) + '</h4><strong>' + directoryEsc(item.role_title) + '</strong><p>' + directoryEsc(item.bio || '') + '</p><div class="directory-db-links">' + links.join('') + '</div></article>';
+      }).join('') + '</div>';
+    }
     const faqItems = activeDirectoryPage === 'faq' && Array.isArray(publicContent.faqs) && publicContent.faqs.length
       ? publicContent.faqs.map(item => [item.question, item.answer])
       : page.faqs;
