@@ -134,9 +134,10 @@
     divisions: {label: '03 · CWO DIVISIONS', target: [-7, -6.5, -2], camera: [-7, -5.8, 10]},
     network: {label: '04 · PARTNERS & COMMUNITY', target: [9, -6.5, -2], camera: [9, -5.8, 10]},
     about: {label: '05 · THE CWO COMMUNITY', target: [9, 1.6, -2], camera: [9, 2.2, 10.5]},
-    events: {label: '06 · CWO EVENTS & LEGACY', target: [1.5, -12.5, -2], camera: [1.5, -11.8, 10]}
+    events: {label: '06 · CWO EVENTS & LEGACY', target: [1.5, -12.5, -2], camera: [1.5, -11.8, 10]},
+    'threat-intelligence': {label: '07 · THREAT INTELLIGENCE', target: [-1.5, -18.5, -2], camera: [-1.5, -17.8, 10]}
   };
-  const destinationOrder = ['home', 'domains', 'programs', 'divisions', 'network', 'about', 'events'];
+  const destinationOrder = ['home', 'domains', 'programs', 'divisions', 'network', 'about', 'events', 'threat-intelligence'];
   let selectedDestination = 'home';
   function updateDestinationLabel(key) {
     selectedDestination = destinations[key] ? key : 'home';
@@ -230,7 +231,7 @@
     scene.style.setProperty('--scene-index', index);
   });
 
-  const sceneOrder = ['home', 'domains', 'programs', 'divisions', 'network', 'about'];
+  const sceneOrder = ['home', 'domains', 'programs', 'divisions', 'network', 'about', 'events', 'threat-intelligence'];
   function stepScene(direction) {
     const index = sceneOrder.indexOf(selectedDestination);
     scrollToDestination(sceneOrder[(index + direction + sceneOrder.length) % sceneOrder.length]);
@@ -281,7 +282,7 @@
     if (['ArrowRight', 'PageDown'].includes(event.key)) { event.preventDefault(); stepScene(1); }
     if (['ArrowLeft', 'PageUp'].includes(event.key)) { event.preventDefault(); stepScene(-1); }
     if (event.key === 'Home') { event.preventDefault(); scrollToDestination('home'); }
-    if (event.key === 'End') { event.preventDefault(); scrollToDestination('about'); }
+    if (event.key === 'End') { event.preventDefault(); scrollToDestination('threat-intelligence'); }
   });
   let touchStartX = 0, touchStartY = 0;
   document.addEventListener('touchstart', event => { touchStartX = event.changedTouches[0].clientX; touchStartY = event.changedTouches[0].clientY; }, {passive:true});
