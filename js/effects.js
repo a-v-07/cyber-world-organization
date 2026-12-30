@@ -21,7 +21,7 @@
     stars = Array.from({length: count}, () => ({
       x: Math.random() * starWidth, y: Math.random() * starHeight,
       r: Math.random() < .08 ? Math.random() * 1.9 + 1.15 : Math.random() * 1.25 + .2, a: Math.random() * .7 + .18,
-      hue: [0, 190, 205, 215, 38, 280][Math.floor(Math.random() * 6)],
+      hue: [0, 28, 45, 125, 155, 180, 195, 215, 235, 265, 285, 315, 335, 350][Math.floor(Math.random() * 14)],
       phase: Math.random() * Math.PI * 2, speed: Math.random() * .022 + .004
     }));
   }
@@ -58,8 +58,8 @@
       if (supernovaCooldown <= 0) {
         const x = starWidth * (.12 + Math.random() * .76);
         const y = starHeight * (.08 + Math.random() * .48);
-        supernovaBursts.push({x, y, life: 1, hue: [190, 205, 215, 38, 0][Math.floor(Math.random() * 5)]});
-        supernovaCooldown = 520 + Math.floor(Math.random() * 620);
+        supernovaBursts.push({x, y, life: 1, hue: [0, 28, 45, 125, 155, 180, 195, 215, 235, 265, 285, 315, 335, 350][Math.floor(Math.random() * 14)]});
+        supernovaCooldown = 330 + Math.floor(Math.random() * 430);
         for (let n = 0; n < 14; n++) {
           const a = Math.random() * Math.PI * 2;
           const speed = 1.5 + Math.random() * 5;
@@ -79,29 +79,31 @@
       if (burst.life <= 0) supernovaBursts.splice(i, 1);
     }
     // Binary Matrix rain: numeric-only 0/1 streams at half strength; meteor and supernova events sit behind the cyber scenes.
-    if (!reduceMotion && shootingStars.length < 8 && Math.random() < .012) {
+    if (!reduceMotion && shootingStars.length < 14 && Math.random() < .032) {
       shootingStars.push({
         x: Math.random() * starWidth * .8, y: Math.random() * starHeight * .45,
         vx: 4 + Math.random() * 9, vy: 2 + Math.random() * 5,
         length: 65 + Math.random() * 145, life: 1,
-        hue: [0, 190, 205, 215, 38, 280][Math.floor(Math.random() * 6)]
+        hue: [0, 28, 45, 125, 155, 180, 195, 215, 235, 265, 285, 315, 335, 350][Math.floor(Math.random() * 14)]
       });
     }
     for (let i = shootingStars.length - 1; i >= 0; i--) {
       const meteor = shootingStars[i];
       meteor.x += meteor.vx; meteor.y += meteor.vy; meteor.life -= .012;
       const trail = starContext.createLinearGradient(meteor.x, meteor.y, meteor.x - meteor.length, meteor.y - meteor.length * .42);
-      trail.addColorStop(0, 'hsla(' + meteor.hue + ',100%,92%,' + Math.max(0, meteor.life) + ')');
-      trail.addColorStop(1, 'hsla(' + meteor.hue + ',100%,70%,0)');
+      trail.addColorStop(0, 'hsla(' + meteor.hue + ',100%,98%,' + Math.max(0, meteor.life) + ')');
+      trail.addColorStop(.16, 'hsla(' + ((meteor.hue + 36) % 360) + ',100%,78%,' + Math.max(0, meteor.life * .9) + ')');
+      trail.addColorStop(.48, 'hsla(' + ((meteor.hue + 92) % 360) + ',100%,68%,' + Math.max(0, meteor.life * .58) + ')');
+      trail.addColorStop(1, 'hsla(' + ((meteor.hue + 145) % 360) + ',100%,65%,0)');
       starContext.beginPath(); starContext.moveTo(meteor.x, meteor.y);
       starContext.lineTo(meteor.x - meteor.length, meteor.y - meteor.length * .42);
-      starContext.strokeStyle = trail; starContext.lineWidth = 1.1 + (1 - meteor.life) * 1.1;
-      starContext.shadowBlur = 12; starContext.shadowColor = 'hsla(' + meteor.hue + ',100%,75%,.7)';
+      starContext.strokeStyle = trail; starContext.lineWidth = 1.5 + (1 - meteor.life) * 1.7;
+      starContext.shadowBlur = 18; starContext.shadowColor = 'hsla(' + meteor.hue + ',100%,75%,.95)';
       starContext.stroke(); starContext.shadowBlur = 0;
       if (meteor.life <= 0 || meteor.x > starWidth + 150 || meteor.y > starHeight + 150) shootingStars.splice(i, 1);
     }
     starContext.font = '11px monospace';
-    const matrixPalette = ['#20ff62','#ff2948'];
+    const matrixPalette = ['#42f5ff','#ff4fd8','#a78bff','#ffb84d','#5dffb3','#ff5577','#7aa8ff'];
     for (let i = 0; i < matrixColumns.length; i += 2) {
       const column = matrixColumns[i];
       column.y += column.speed;
@@ -118,7 +120,7 @@
         starContext.shadowBlur = j === 0 ? 10 : 2;
         starContext.shadowColor = hue;
         starContext.fillStyle = hue;
-        starContext.globalAlpha = (j === 0 ? .48 : .03 + fade * .14);
+        starContext.globalAlpha = (j === 0 ? .56 : .025 + fade * .12);
         starContext.fillText(column.chars[j], i * matrixFont, y);
       }
     }
