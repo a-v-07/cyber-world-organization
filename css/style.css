@@ -2052,3 +2052,20 @@ h1,h2,h3,.scene-copy,.brand-name{
 .orbit{border-color:rgba(0,242,255,.48)}
 .orbit-two{border-color:rgba(255,75,72,.38)}
 .orbit-three{border-color:rgba(255,206,0,.35)}
+
+
+/* CLEAN CWO PLANET — remove surrounding label text and oval orbit borders */
+#about .about-ring,
+#about .orbital-label{
+  display:none!important;
+}
+#about .about-core{
+  border:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+}
+#about .about-globe{
+  border:0!important;
+  outline:0!important;
+  border-radius:50%!important;
+}
