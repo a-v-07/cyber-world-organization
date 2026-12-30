@@ -1892,16 +1892,11 @@ html{height:auto!important;min-height:100%;overflow-y:auto!important;scroll-beha
 .label-a{top:8%;left:0}
 .label-b{right:-8%;top:45%}
 .label-c{bottom:8%;left:10%}
-.planet-tagline{
-  position:absolute;z-index:2;left:50%;bottom:-12%;width:max-content;max-width:90%;
-  transform:translateX(-50%);margin:0;text-align:center;
-  color:#a8c8f8;font:8px var(--mono);letter-spacing:1.35px;
-  text-shadow:0 0 12px rgba(62,135,255,.45);
-}
+
 @keyframes cwo-planet-surface{to{transform:rotate(342deg)}}
 @media(max-width:850px){
   .about-core{right:50%;top:auto;bottom:7%;width:min(370px,72vw);transform:translateX(50%)}
-  .planet-tagline{bottom:-11%;font-size:7px;letter-spacing:.8px}
+  
   .label-b{right:-3%}
 }
 @media(max-width:560px){
