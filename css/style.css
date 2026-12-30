@@ -574,7 +574,7 @@ body:before{
 }
 #cyberverse-canvas{z-index:0!important}
 #experience{z-index:2!important}
-.site-header,.scene-navigation,.scene-hud,.threat-feed,.cwo-directory{z-index:30!important}
+.site-header,.scene-navigation,.scene-hud,.threat-feed{z-index:30!important}.cwo-directory{z-index:80!important}
 .gradient-text{
   background-image:linear-gradient(105deg,#fff 0%,#9bc3ff 17%,#66a3ff 34%,#8bb9ff 49%,#ff9a6a 63%,#fff0a3 76%,#8ab9ff 89%,#ff7198 100%)!important;
   background-size:320% 100%!important;
