@@ -7,7 +7,7 @@
 <link rel="icon" href="https://cwo.pages.dev/assets/cwo-logo.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=notice-board-20261230-r2">
+<link rel="stylesheet" href="css/style.css?v=homepage-notice-20261230-r3">
 </head>
 <body class="cinematic-mode">
 <canvas id="starfield" aria-hidden="true"></canvas><canvas id="cyberverse-canvas" aria-hidden="true"></canvas>
@@ -17,13 +17,42 @@
 <a class="brand" href="#home" aria-label="CWO home"><img src="https://cwo.pages.dev/assets/cwo-logo.png" alt="Cyber World Organization official logo" width="42" height="42"><span class="brand-name">CYBER<span>WORLD</span><small>ORGANIZATION</small></span></a>
 <div class="header-status"><i></i><span>CYBERVERSE ONLINE</span></div>
 <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
-<nav id="main-nav" class="main-nav"><button type="button" data-scene-destination="home">Core</button><button type="button" data-scene-destination="domains">Threatscape</button><button type="button" data-scene-destination="programs">Explore</button><button type="button" data-scene-destination="divisions">Divisions</button><button type="button" data-scene-destination="network">Network</button><button type="button" data-scene-destination="about">CWO</button><button type="button" class="nav-notice" id="open-notice-board" aria-haspopup="dialog" aria-controls="notice-board"><span class="notice-pin"></span> NOTICE BOARD <span class="notice-count">02</span></button><button type="button" class="nav-intel" id="open-threat-intel" aria-haspopup="dialog"><span class="intel-live-dot"></span> LIVE ATTACKS</button><a class="nav-cybernexus" href="cybernexus.html">CyberNexus ↗</a><a class="nav-portal" href="https://cwo.gnomio.com/login/index.php" target="_blank" rel="noopener noreferrer">Student portal ↗</a></nav>
+<nav id="main-nav" class="main-nav"><button type="button" data-scene-destination="home">Core</button><button type="button" data-scene-destination="domains">Threatscape</button><button type="button" data-scene-destination="programs">Explore</button><button type="button" data-scene-destination="divisions">Divisions</button><button type="button" data-scene-destination="network">Network</button><button type="button" data-scene-destination="about">CWO</button><button type="button" class="nav-notice" id="open-notice-board" data-scene-destination="home" aria-label="Return to homepage notice board"><span class="notice-pin"></span> NOTICE BOARD <span class="notice-count">02</span></button><button type="button" class="nav-intel" id="open-threat-intel" aria-haspopup="dialog"><span class="intel-live-dot"></span> LIVE ATTACKS</button><a class="nav-cybernexus" href="cybernexus.html">CyberNexus ↗</a><a class="nav-portal" href="https://cwo.gnomio.com/login/index.php" target="_blank" rel="noopener noreferrer">Student portal ↗</a></nav>
 </header>
 <main id="experience" aria-label="Interactive Cyberverse">
 <section id="home" class="experience-scene is-active" data-scene-destination="home" aria-label="Cyberverse core">
 <div class="scene-copy scene-copy-left"><div class="eyebrow"><i></i> INDEPENDENT CYBERSECURITY COMMUNITY</div><h1>ENTER THE<br><span class="gradient-text">CYBERVERSE.</span></h1><p>A living universe of digital defence, discovery, and the hidden systems shaping our connected world.</p><button class="btn primary scene-cta" type="button" data-scene-destination="domains">Initiate exploration <span>↗</span></button></div>
+<div class="home-notice-anchor" aria-hidden="true"><span>PINNED / CWO UPDATES</span></div>
 
 <div class="scene-foot"><span>01 <i>/</i> 06</span><span class="foot-line"></span><span>SELECT A DESTINATION TO TRAVEL</span></div>
+<aside class="home-notice-board" id="notice-board" aria-label="CWO Notice Board">
+  <section class="notice-shell home-notice-shell glass-panel" aria-labelledby="notice-title">
+    <header class="notice-header">
+      <div><div class="eyebrow red"><i></i> CWO / COMMUNITY BULLETIN</div><h2 id="notice-title">Notice <span class="gradient-text">Board.</span></h2><p>Upcoming opportunities, workshops, and community updates—kept in one place.</p></div>
+    </header>
+    <div class="notice-meta"><span><i></i> 02 CURRENT NOTICES</span><span>Check each official link for the latest details.</span></div>
+    <div class="notice-cards">
+      <article class="notice-card notice-featured">
+        <div class="notice-card-top"><span class="notice-type"><i>01</i> WORKSHOP · CYBERNEXUS</span><span class="notice-status status-upcoming">UPCOMING</span></div>
+        <h3>Cybersecurity Workshop 2027</h3>
+        <p class="notice-summary">Explore AI security, bug bounty hunting, and penetration testing in a focused learning session hosted by Cyber World Organization (CWO) through CyberNexus.</p>
+        <div class="notice-facts"><div><small>DATE</small><strong>14 January 2027</strong></div><div><small>REGISTRATION</small><strong>₹99</strong></div></div>
+        <div class="notice-topics"><span>AI Security</span><span>Bug Bounty</span><span>Penetration Testing</span></div>
+        <a class="notice-action" href="https://docs.google.com/forms/d/1TB0kObg_n6lJCjvxOUzY4wIumM192huamZFO2YkbMdM/viewform" target="_blank" rel="noopener noreferrer">Register for the workshop <span>↗</span></a>
+        <small class="notice-disclaimer">Seats and session details are subject to the official workshop poster and registration form.</small>
+      </article>
+      <article class="notice-card">
+        <div class="notice-card-top"><span class="notice-type"><i>02</i> INTERNSHIP · CWO</span><span class="notice-status status-open">PORTAL LISTING</span></div>
+        <h3>Joint Internship Program 2027</h3>
+        <p class="notice-summary">View the Cyber World Organization internship listing on the National Internship Portal. Eligibility, application status, dates, and terms are determined by the official listing.</p>
+        <div class="notice-facts"><div><small>YEAR</small><strong>2027</strong></div><div><small>HOST PLATFORM</small><strong>National Internship Portal</strong></div></div>
+        <a class="notice-action" href="https://internship.aicte-india.org/internships/1-INTERNSHIP_17981937116b2e422f80ea5" target="_blank" rel="noopener noreferrer">View internship listing <span>↗</span></a>
+        <small class="notice-disclaimer">This board links to the portal; it does not independently confirm that applications are currently open.</small>
+      </article>
+    </div>
+    <footer class="notice-footer"><span>CYBERNEXUS IS AN INITIATIVE UNDER CWO</span><span>CONNECT · COMPETE · CREATE · DEFEND</span></footer>
+  </section>
+</aside>
 </section>
 <section id="domains" class="experience-scene" data-scene-destination="domains" aria-label="Cybersecurity threatscape">
 <div class="scene-copy scene-copy-left"><div class="eyebrow red"><i></i> THE DIGITAL THREATSCAPE</div><h2>EVERY SIGNAL<br>HAS A <span class="gradient-text">STORY.</span></h2><p>Explore the patterns behind breaches, phishing, malware, identity abuse, exposed systems, and emerging AI risks—through defensive, educational visualisations.</p><div class="threat-tags"><span>BREACH SIMULATION</span><span>THREAT INTELLIGENCE</span><span>INCIDENT RESPONSE</span></div><button class="btn ghost scene-cta" type="button" data-scene-destination="programs">Explore defence systems <span>→</span></button></div>
@@ -96,35 +125,7 @@
 </div>
 
 
-<div class="notice-overlay" id="notice-board" aria-hidden="true">
-  <section class="notice-shell glass-panel" role="dialog" aria-modal="true" aria-labelledby="notice-title">
-    <header class="notice-header">
-      <div><div class="eyebrow red"><i></i> CWO / COMMUNITY BULLETIN</div><h2 id="notice-title">Notice <span class="gradient-text">Board.</span></h2><p>Upcoming opportunities, workshops, and community updates—kept in one place.</p></div>
-      <button type="button" class="notice-close" id="close-notice-board" aria-label="Close notice board">×</button>
-    </header>
-    <div class="notice-meta"><span><i></i> 02 CURRENT NOTICES</span><span>Check each official link for the latest details.</span></div>
-    <div class="notice-cards">
-      <article class="notice-card notice-featured">
-        <div class="notice-card-top"><span class="notice-type"><i>01</i> WORKSHOP · CYBERNEXUS</span><span class="notice-status status-upcoming">UPCOMING</span></div>
-        <h3>Cybersecurity Workshop 2027</h3>
-        <p class="notice-summary">Explore AI security, bug bounty hunting, and penetration testing in a focused learning session hosted by Cyber World Organization (CWO) through CyberNexus.</p>
-        <div class="notice-facts"><div><small>DATE</small><strong>14 January 2027</strong></div><div><small>REGISTRATION</small><strong>₹99</strong></div></div>
-        <div class="notice-topics"><span>AI Security</span><span>Bug Bounty</span><span>Penetration Testing</span></div>
-        <a class="notice-action" href="https://docs.google.com/forms/d/1TB0kObg_n6lJCjvxOUzY4wIumM192huamZFO2YkbMdM/viewform" target="_blank" rel="noopener noreferrer">Register for the workshop <span>↗</span></a>
-        <small class="notice-disclaimer">Seats and session details are subject to the official workshop poster and registration form.</small>
-      </article>
-      <article class="notice-card">
-        <div class="notice-card-top"><span class="notice-type"><i>02</i> INTERNSHIP · CWO</span><span class="notice-status status-open">PORTAL LISTING</span></div>
-        <h3>Joint Internship Program 2027</h3>
-        <p class="notice-summary">View the Cyber World Organization internship listing on the National Internship Portal. Eligibility, application status, dates, and terms are determined by the official listing.</p>
-        <div class="notice-facts"><div><small>YEAR</small><strong>2027</strong></div><div><small>HOST PLATFORM</small><strong>National Internship Portal</strong></div></div>
-        <a class="notice-action" href="https://internship.aicte-india.org/internships/1-INTERNSHIP_17981937116b2e422f80ea5" target="_blank" rel="noopener noreferrer">View internship listing <span>↗</span></a>
-        <small class="notice-disclaimer">This board links to the portal; it does not independently confirm that applications are currently open.</small>
-      </article>
-    </div>
-    <footer class="notice-footer"><span>CYBERNEXUS IS AN INITIATIVE UNDER CWO</span><span>CONNECT · COMPETE · CREATE · DEFEND</span></footer>
-  </section>
-</div>
+
 
 <div class="investigation-overlay" id="investigation-overlay" aria-hidden="true">
   <section class="investigation-shell glass-panel" role="dialog" aria-modal="true" aria-labelledby="investigation-title">
@@ -189,7 +190,7 @@
   </div>
 </div>
 <script src="js/effects.js?v=ux-fix-20261230-r1"></script>
-<script src="js/notice-board.js?v=notice-board-20261230-r1" defer></script>
+
 <script src="js/cwo-content.js?v=security-hardening-20261230-r1" defer></script>
 <script src="js/threat-intel.js?v=security-hardening-20261230-r1" defer></script>
 </body></html>
