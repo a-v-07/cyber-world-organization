@@ -101,12 +101,14 @@
     menuButton.addEventListener('click', () => {
       const opened = navigation.classList.toggle('open');
       menuButton.setAttribute('aria-expanded', String(opened));
+      menuButton.setAttribute('aria-label', opened ? 'Close navigation' : 'Open navigation');
     });
     const closeMobileNavigation = () => {
       navigation.classList.remove('open');
       menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', 'Open navigation');
     };
-    navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMobileNavigation));
+    navigation.querySelectorAll('a, button').forEach(item => item.addEventListener('click', closeMobileNavigation));
 
     // On phones, tapping anywhere outside the open menu dismisses it.
     document.addEventListener('pointerdown', event => {
