@@ -502,17 +502,17 @@
             geometry.type === 'MultiPolygon' ? geometry.coordinates : [];
           polygons.forEach(poly => poly.forEach(ring => {
             drawRing(ring);
-            ctx.strokeStyle = 'rgba(0,8,17,.88)';
-            ctx.lineWidth = 1.55;
+            ctx.strokeStyle = 'rgba(0,5,12,.98)';
+            ctx.lineWidth = 2.7;
             ctx.lineJoin = 'round';
             ctx.stroke();
             drawRing(ring);
-            ctx.strokeStyle = 'rgba(8,32,45,.96)';
-            ctx.lineWidth = .88;
+            ctx.strokeStyle = 'rgba(3,19,31,1)';
+            ctx.lineWidth = 1.65;
             ctx.stroke();
             drawRing(ring);
-            ctx.strokeStyle = 'rgba(167,237,239,.82)';
-            ctx.lineWidth = .34;
+            ctx.strokeStyle = 'rgba(190,250,255,.98)';
+            ctx.lineWidth = .9;
             ctx.stroke();
           }));
         });
