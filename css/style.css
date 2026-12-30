@@ -1829,6 +1829,37 @@ html{height:auto!important;min-height:100%;overflow-y:auto!important;scroll-beha
   .directory-brand img{width:100px;max-height:42px}
 }
 
+
+/* FINAL OVERRIDE — frameless CWO logo on desktop and mobile.
+   The orbital rings remain separate decorations; the logo itself has no oval or frame. */
+.about-globe,
+.about-globe:hover,
+.about-globe:focus,
+.about-globe:focus-visible{
+  border:0!important;
+  outline:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  overflow:visible!important;
+  clip-path:none!important;
+}
+.about-globe::before,
+.about-globe::after{content:none!important;display:none!important}
+.about-globe img{
+  border:0!important;
+  outline:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  clip-path:none!important;
+  mix-blend-mode:normal!important;
+}
+@media(max-width:650px){
+  .about-globe{width:min(72vw,260px)!important;aspect-ratio:3/1!important}
+  .about-globe img{width:88%!important;height:auto!important;max-height:70px!important}
+}
+
 /* MAINTENANCE NOTE: add new component styles in the relevant section above;
    avoid piling on duplicate end-of-file overrides. See DEVELOPMENT.md. */
 
