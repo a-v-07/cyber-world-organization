@@ -274,7 +274,8 @@
     scene.style.setProperty('--scene-index', index);
   });
 
-  const sceneOrder = ['home', 'domains', 'programs', 'divisions', 'network', 'about', 'events', 'threat-intelligence'];
+  // Reuse the canonical order so next/previous controls cannot drift from scene navigation.
+  const sceneOrder = destinationOrder;
   function stepScene(direction) {
     const index = sceneOrder.indexOf(selectedDestination);
     scrollToDestination(sceneOrder[(index + direction + sceneOrder.length) % sceneOrder.length]);
