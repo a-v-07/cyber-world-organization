@@ -2092,3 +2092,30 @@ body{background:#000!important}
 .main-nav>a:hover,.main-nav>button:hover{color:#fff!important;text-shadow:0 0 10px rgba(158,210,255,.7),0 0 16px rgba(255,143,194,.4)}
 .site-header{border-bottom-color:rgba(204,224,255,.19);box-shadow:0 1px 0 rgba(255,255,255,.025),0 8px 34px rgba(0,0,0,.12)}
 @media(prefers-reduced-motion:reduce){.gradient-text,.scene-copy .gradient-text,#notice-title .gradient-text,.catalog-heading h2,.brand-name>span,.home-notice-shell,.notice-shell,.btn.primary,.scene-cta{animation:none!important}}
+
+
+/* RESPONSIVE CWO WORDMARK — larger on desktop and mobile without touching header bounds. */
+.site-header.cinematic-header .brand.cwo-main-brand{flex:0 1 auto;min-width:0;max-width:calc(100vw - 90px);overflow:visible}
+.site-header.cinematic-header .brand.cwo-main-brand img{
+  display:block!important;
+  width:clamp(190px,17vw,250px)!important;
+  height:68px!important;
+  max-width:100%!important;
+  max-height:72px!important;
+  min-width:0;
+  flex:0 1 auto!important;
+  object-fit:contain!important;
+  object-position:left center!important;
+}
+@media(max-width:650px){
+  .site-header.cinematic-header .brand.cwo-main-brand{max-width:calc(100vw - 76px)}
+  .site-header.cinematic-header .brand.cwo-main-brand img{
+    width:clamp(145px,43vw,190px)!important;
+    height:50px!important;
+    max-width:100%!important;
+    max-height:54px!important;
+  }
+}
+@media(max-width:350px){
+  .site-header.cinematic-header .brand.cwo-main-brand img{width:clamp(125px,41vw,145px)!important;height:46px!important}
+}
