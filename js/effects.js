@@ -1084,14 +1084,17 @@
         markup += '<div class="directory-archive-heading"><small>OFFICIAL CWO EVENT LISTINGS</small><p>Events published through the CWO public content system. These records are kept separate from the historical archive above.</p></div>';
         markup += '<div class="directory-db-list">' + events.map(item => {
           const date = item.starts_at ? new Date(item.starts_at + 'T12:00:00').toLocaleDateString('en-IN', {dateStyle:'long', timeZone:item.timezone || 'Asia/Kolkata'}) + (item.event_time ? ' · ' + item.event_time : '') : 'Date to be announced';
-          const targetUrl = item.registration_url || item.application_url || '';
+          const rawTargetUrl = item.registration_url || item.application_url || '';
+          const targetUrl = /^https:\/\/docs\.google\.com\/forms\/d\/[^/]+\/edit(?:\?.*)?$/i.test(rawTargetUrl) ? rawTargetUrl.replace(/\/edit(?:\?.*)?$/i, '/viewform') : rawTargetUrl;
           const registration = /^https:\/\//i.test(targetUrl)
             ? '<a class="directory-action" href="' + directoryEsc(targetUrl) + '" target="_blank" rel="noopener noreferrer">View event details / registration ↗</a>' : '';
           const details = item.details ? '<p>' + directoryEsc(item.details) + '</p>' : '';
           const venue = item.venue ? '<p>' + directoryEsc(item.venue) + (item.format ? ' · ' + directoryEsc(item.format) : '') + '</p>' : '';
-          return '<article class="directory-db-card"><small>UPCOMING / PUBLISHED · ' + directoryEsc(date) + '</small><h4>' + directoryEsc(item.title) + '</h4><p>' + directoryEsc(item.summary || '') + '</p>' + details + venue + registration + '</article>';
+          const isFuture = item.starts_at && new Date(item.starts_at + 'T23:59:59+05:30').getTime() >= Date.now();
+          return '<article class="directory-db-card"><small>' + (isFuture ? 'UPCOMING EVENT' : 'EVENT RECORD') + ' · ' + directoryEsc(date) + '</small><h4>' + directoryEsc(item.title) + '</h4><p>' + directoryEsc(item.summary || '') + '</p>' + details + venue + registration + '</article>';
         }).join('') + '</div>';
-      } else if (!hasCyberNexus) {
+      }
+      if (!hasCyberNexus) {
         markup += '<div class="directory-archive-heading"><small>UPCOMING · 14 JANUARY 2027</small></div><article class="directory-db-card"><h4>CYBERNEXUS | Cybersecurity Workshop 2027</h4><p>Hosted by Cyber World Organization through CyberNexus, a CWO initiative. Topics announced: Breaking into AI Security, Bug Bounty Hunting, and Penetration Testing. Registration fee: ₹99. Confirm final details using the official workshop announcement.</p><a class="directory-action" href="https://docs.google.com/forms/d/1TB0kObg_n6lJCjvxOUzY4wIumM192huamZFO2YkbMdM/viewform" target="_blank" rel="noopener noreferrer">View workshop registration ↗</a></article>';
       }
     }
