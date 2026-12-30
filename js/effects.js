@@ -502,17 +502,17 @@
             geometry.type === 'MultiPolygon' ? geometry.coordinates : [];
           polygons.forEach(poly => poly.forEach(ring => {
             drawRing(ring);
-            ctx.strokeStyle = 'rgba(0,5,12,.98)';
-            ctx.lineWidth = 2.7;
+            ctx.strokeStyle = 'rgba(0,5,12,1)';
+            ctx.lineWidth = 2.35;
             ctx.lineJoin = 'round';
             ctx.stroke();
             drawRing(ring);
             ctx.strokeStyle = 'rgba(3,19,31,1)';
-            ctx.lineWidth = 1.65;
+            ctx.lineWidth = 1.25;
             ctx.stroke();
             drawRing(ring);
-            ctx.strokeStyle = 'rgba(190,250,255,.98)';
-            ctx.lineWidth = .9;
+            ctx.strokeStyle = 'rgba(190,250,255,1)';
+            ctx.lineWidth = 1.15;
             ctx.stroke();
           }));
         });
@@ -529,10 +529,31 @@
         ctx.restore();
         texture.needsUpdate = true;
       };
-      fetch('https://raw.githubusercontent.com/holtzy/D3-graph-gallery/master/DATA/world.geojson')
-        .then(response => { if (!response.ok) throw new Error('Country map request failed'); return response.json(); })
-        .then(renderCountries)
-        .catch(error => console.warn('[CWO globe] Accurate country boundaries could not be loaded:', error));
+      // Try two public copies so a single CDN/network failure cannot leave the globe unmarked.
+      const countryMapSources = [
+        'https://raw.githubusercontent.com/holtzy/D3-graph-gallery/master/DATA/world.geojson',
+        'https://cdn.jsdelivr.net/gh/holtzy/D3-graph-gallery@master/DATA/world.geojson'
+      ];
+      const loadCountryMap = async () => {
+        let lastError;
+        for (const url of countryMapSources) {
+          try {
+            const response = await fetch(url, { cache: 'force-cache' });
+            if (!response.ok) throw new Error('HTTP ' + response.status);
+            const geojson = await response.json();
+            if (!geojson || !Array.isArray(geojson.features) || !geojson.features.length) {
+              throw new Error('Invalid country boundary data');
+            }
+            renderCountries(geojson);
+            console.info('[CWO globe] Country borders rendered:', geojson.features.length, 'features');
+            return;
+          } catch (error) {
+            lastError = error;
+          }
+        }
+        console.error('[CWO globe] Could not load country boundaries from either source:', lastError);
+      };
+      loadCountryMap();
       return texture;
     }
 
