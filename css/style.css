@@ -1274,3 +1274,46 @@ body.notice-board-open{overflow:hidden}
  .home-notice-shell .notice-footer{padding:6px 8px;font-size:5px}
  .home-notice-anchor{display:none}
 }
+
+
+/* Compact homepage notice widget — a small window, not a full bulletin panel. */
+.home-notice-board{right:clamp(18px,3.2vw,46px);top:52%;width:min(350px,31vw);max-height:min(390px,calc(100% - 130px));}
+.home-notice-shell{border-radius:14px;grid-template-rows:auto auto minmax(0,1fr);box-shadow:0 12px 42px rgba(0,0,0,.3),0 0 28px rgba(33,105,221,.12)}
+.home-notice-shell .notice-header{padding:12px 14px 9px}
+.home-notice-shell .notice-header h2{font-size:22px;margin:5px 0}
+.home-notice-shell .notice-header p{font-size:9px;line-height:1.35}
+.home-notice-shell .notice-meta{padding:7px 13px;font-size:7px}
+.home-notice-shell .notice-meta span:last-child{display:none}
+.home-notice-shell .notice-cards{gap:8px;padding:9px}
+.home-notice-shell .notice-card{padding:10px;gap:6px;border-radius:10px}
+.home-notice-shell .notice-card-top{gap:5px}
+.home-notice-shell .notice-type{font-size:7px}
+.home-notice-shell .notice-status{font-size:6px;padding:4px 5px}
+.home-notice-shell .notice-card h3{font-size:13px;line-height:1.25}
+.home-notice-shell .notice-summary,.home-notice-shell .notice-topics,.home-notice-shell .notice-disclaimer{display:none}
+.home-notice-shell .notice-facts{gap:8px}
+.home-notice-shell .notice-facts small{font-size:6px}
+.home-notice-shell .notice-facts strong{font-size:9px}
+.home-notice-shell .notice-action{padding:7px 9px;font-size:8px;border-radius:7px}
+.home-notice-shell .notice-footer{display:none}
+.home-notice-anchor{right:clamp(18px,3.2vw,46px);top:calc(52% - min(195px,24vh) - 18px);font-size:7px}
+#home .scene-copy{width:min(560px,51vw);margin-left:clamp(26px,6vw,96px)}
+@media(max-width:900px) and (min-width:721px){
+ .home-notice-board{right:14px;width:34vw;max-height:calc(100% - 115px)}
+ #home .scene-copy{width:50vw;margin-left:25px}
+}
+@media(max-width:720px){
+ #home .scene-copy{width:calc(100% - 28px);margin:0 14px;padding-top:10px;transform:scale(.9)}
+ #home .scene-copy h1{font-size:clamp(36px,10vw,49px)}
+ .home-notice-board{left:auto;right:10px;top:auto;bottom:56px;width:min(330px,calc(100% - 20px));max-height:38%;z-index:6}
+ .home-notice-shell{border-radius:11px}
+ .home-notice-shell .notice-header{padding:8px 10px 6px}
+ .home-notice-shell .notice-header h2{font-size:19px}
+ .home-notice-shell .notice-header p{font-size:8px}
+ .home-notice-shell .notice-meta{padding:5px 10px}
+ .home-notice-shell .notice-cards{grid-template-columns:1fr;padding:6px;gap:6px}
+ .home-notice-shell .notice-card{padding:8px;gap:5px}
+ .home-notice-shell .notice-card h3{font-size:12px}
+ .home-notice-shell .notice-action{font-size:7px;padding:6px 7px}
+ .home-notice-anchor{display:none}
+}
