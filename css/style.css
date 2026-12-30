@@ -2164,5 +2164,5 @@ body{background:#000!important}
 }
 @media(prefers-reduced-motion:reduce){
   #starfield{filter:none!important}
-  .home-notice-shell,.notice-shell,.#notice-title .gradient-text,.home-notice-shell .notice-card h3,.notice-shell .notice-card h3{animation:none!important}
+  .home-notice-shell,.notice-shell,#notice-title .gradient-text,.home-notice-shell .notice-card h3,.notice-shell .notice-card h3{animation:none!important}
 }
