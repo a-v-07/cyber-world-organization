@@ -1,0 +1,18 @@
+/* CWO emblem motion: green-and-white rotating sphere, fixed dove cutout. */
+.cwo-emblem-motion{position:relative!important;isolation:isolate;display:grid!important;place-items:center;overflow:hidden;aspect-ratio:1;border-radius:50%;background:transparent!important;transform:none!important}
+.cwo-emblem-motion>.cwo-emblem-globe{position:absolute;inset:5%;z-index:0;overflow:hidden;border-radius:50%;background:
+ radial-gradient(ellipse at 29% 20%,rgba(255,255,255,.98) 0 2%,rgba(255,255,255,.34) 9%,transparent 26%),
+ radial-gradient(ellipse at 34% 30%,#f7fff9 0%,#d9f6e4 12%,#2bbf70 34%,#08783e 64%,#032d20 100%);
+ box-shadow:inset -14px -10px 24px rgba(0,0,0,.45),inset 4px 4px 13px rgba(255,255,255,.42),0 0 22px rgba(38,220,130,.24)}
+.cwo-emblem-motion>.cwo-emblem-globe:before{content:"";position:absolute;inset:-12%;border-radius:50%;background:
+ repeating-linear-gradient(0deg,transparent 0 13%,rgba(255,255,255,.7) 13.3% 13.8%,transparent 14.1% 26%),
+ repeating-linear-gradient(90deg,transparent 0 18%,rgba(255,255,255,.64) 18.3% 18.8%,transparent 19.1% 37%),
+ repeating-radial-gradient(ellipse at 50% 50%,transparent 0 15%,rgba(255,255,255,.36) 15.4% 15.9%,transparent 16.3% 30%);
+ mix-blend-mode:screen;animation:cwo-globe-turn 9s linear infinite;transform-origin:center;filter:drop-shadow(0 0 3px rgba(255,255,255,.15))}
+.cwo-emblem-motion>.cwo-emblem-globe:after{content:"";position:absolute;inset:0;border-radius:50%;background:linear-gradient(105deg,transparent 22%,rgba(255,255,255,.22) 45%,transparent 58%),radial-gradient(ellipse at 50% 50%,transparent 56%,rgba(0,0,0,.34) 100%);pointer-events:none}
+.cwo-emblem-motion>img.cwo-emblem-original{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:contain!important;z-index:2;opacity:0!important;pointer-events:none}
+.cwo-emblem-motion>.cwo-emblem-dove{position:absolute;inset:0;z-index:3;width:100%;height:100%;object-fit:contain;clip-path:ellipse(25% 27% at 50% 50%);filter:drop-shadow(0 1px 2px rgba(0,0,0,.22));pointer-events:none}
+.about-globe.cwo-emblem-motion{width:42%;height:auto}
+.domain-orbit-core.cwo-emblem-motion{width:100%;height:100%}
+@keyframes cwo-globe-turn{0%{transform:rotate(0deg) scaleX(1)}25%{transform:rotate(90deg) scaleX(.91)}50%{transform:rotate(180deg) scaleX(1)}75%{transform:rotate(270deg) scaleX(.91)}100%{transform:rotate(360deg) scaleX(1)}}
+@media(prefers-reduced-motion:reduce){.cwo-emblem-motion>.cwo-emblem-globe:before{animation:none}}
