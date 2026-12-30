@@ -180,7 +180,7 @@ def main():
     stories.sort(key=lambda item: (item.get("published") or item.get("feedDate") or ""), reverse=True)
     payload = {
         "generatedAt": NOW.isoformat().replace("+00:00", "Z"),
-        "nextScheduledUpdate": (NOW.replace(minute=0, second=0, microsecond=0) + timedelta(hours=6 - NOW.hour % 6)).isoformat().replace("+00:00", "Z"),
+        "nextScheduledUpdate": (NOW.replace(minute=0, second=0, microsecond=0) + timedelta(hours=1)).isoformat().replace("+00:00", "Z"),
         "updateFrequency": "hourly feed refresh; browser checks every 60 seconds",
         "sourcesChecked": source_health,
         "stories": stories,
