@@ -1,0 +1,55 @@
+name: Bug report
+description: Report a reproducible problem with the public CWO website
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please report only issues involving the public website. Do not include passwords, tokens, private records, or sensitive personal data.
+  - type: input
+    id: page
+    attributes:
+      label: Affected page or URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: List the steps needed to reproduce the issue.
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Environment
+      options:
+        - Desktop browser
+        - Mobile browser
+        - Tablet
+        - Other / not sure
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Safe supporting evidence
+      description: Add screenshots or console errors only after removing tokens, personal information, and private URLs.
+    validations:
+      required: false
