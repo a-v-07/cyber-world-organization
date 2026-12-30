@@ -13,6 +13,16 @@
   let activeFilter = 'all';
   let lastFocus = null;
   const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const safeStoryUrl = value => {
+    if (typeof value !== 'string') return '';
+    try {
+      const url = new URL(value);
+      if (url.protocol !== 'https:' || !url.hostname || url.username || url.password) return '';
+      return url.href;
+    } catch (_) {
+      return '';
+    }
+  };
   const timeLabel = value => {
     const date = new Date(value);
     if (Number.isNaN(date.getTime())) return 'Publication time unavailable';
@@ -43,7 +53,16 @@
       if (!response.ok) throw new Error('Feed unavailable');
       const payload = await response.json();
       if (!Array.isArray(payload.stories)) throw new Error('Invalid feed data');
-      stories = payload.stories;
+      stories = payload.stories
+        .filter(item => item && typeof item.title === 'string' && safeStoryUrl(item.url))
+        .map(item => ({
+          title: item.title.slice(0, 260),
+          url: safeStoryUrl(item.url),
+          source: typeof item.source === 'string' ? item.source.slice(0, 120) : 'News source',
+          summary: typeof item.summary === 'string' ? item.summary.slice(0, 600) : '',
+          published: typeof item.published === 'string' ? item.published : '',
+          categories: Array.isArray(item.categories) ? item.categories.filter(cat => typeof cat === 'string').slice(0, 3) : []
+        }));
       updatedNode.textContent = payload.generatedAt ? 'Feed generated ' + timeLabel(payload.generatedAt) : 'Latest available source updates';
       generatedNode.textContent = payload.nextScheduledUpdate ? 'Scheduled refresh: ' + timeLabel(payload.nextScheduledUpdate) : 'Scheduled refresh every 6 hours';
       render();
