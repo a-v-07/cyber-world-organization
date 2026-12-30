@@ -3,11 +3,15 @@ const JSON_HEADERS = {
   "cache-control": "no-store",
   "access-control-allow-origin": "https://cyber-world-organization.pages.dev",
   "x-content-type-options": "nosniff",
+  "cross-origin-opener-policy": "same-origin",
+  "x-permitted-cross-domain-policies": "none",
+  "x-dns-prefetch-control": "off",
+  "origin-agent-cluster": "?1",
   "strict-transport-security": "max-age=31536000; includeSubDomains",
   "referrer-policy": "strict-origin-when-cross-origin",
   "x-frame-options": "DENY",
   "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
-  "content-security-policy": "default-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+  "content-security-policy": "default-src 'none'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'"
 };
 
 function rows(result) {
