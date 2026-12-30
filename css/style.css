@@ -1422,3 +1422,40 @@ body.notice-board-open{overflow:hidden}
   .home-notice-shell .notice-disclaimer{font-size:6px}
   .home-notice-shell .notice-rotation-status{padding:5px 8px;font-size:6px}
 }
+
+
+/* Mobile fix: show all five One World / Many Frontiers domain nodes in a clear, responsive flow layout. */
+@media(max-width:650px){
+  #programs{overflow:hidden}
+  #programs .scene-copy{position:absolute;top:clamp(76px,10vh,96px);left:18px;right:18px;width:auto;max-width:none;margin:0;z-index:4}
+  #programs .scene-copy h2{font-size:clamp(30px,8.4vw,40px);line-height:1.04;margin:10px 0}
+  #programs .scene-copy p{max-width:440px;font-size:10px;line-height:1.45;margin:8px 0 10px}
+  #programs .scene-copy .scene-cta{padding:7px 10px;font-size:8px}
+  #programs .domain-orbit-menu{
+    position:absolute;left:12px;right:12px;top:auto;bottom:72px;
+    width:auto;height:auto;min-height:0;max-height:none;
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+    grid-template-rows:auto auto auto;gap:8px;padding:0;
+    transform:none;overflow:visible;align-content:end;
+  }
+  #programs .orbit-card{
+    position:relative!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;
+    transform:none!important;width:100%!important;min-width:0;min-height:76px;height:auto;
+    padding:9px 8px;display:flex;align-items:flex-start;justify-content:center;gap:4px;
+    overflow:visible;border-radius:11px;
+  }
+  #programs .orbit-card .domain-symbol{font-size:17px;line-height:1}
+  #programs .orbit-card small{font-size:6px;letter-spacing:.65px}
+  #programs .orbit-card strong{font-size:10px;line-height:1.2}
+  #programs .orbit-card>span:last-child{font-size:7px;line-height:1.2}
+  #programs .card-ai{grid-column:1 / -1;justify-self:center;width:calc(50% - 4px)!important;min-height:70px}
+  #programs .domain-orbit-core{display:none!important}
+  #programs .scene-foot{z-index:5}
+}
+@media(max-width:380px){
+  #programs .domain-orbit-menu{left:9px;right:9px;gap:6px;bottom:68px}
+  #programs .orbit-card{min-height:70px;padding:7px 6px}
+  #programs .orbit-card strong{font-size:9px}
+  #programs .orbit-card>span:last-child{font-size:6px}
+  #programs .card-ai{width:58%!important}
+}
