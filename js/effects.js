@@ -426,7 +426,7 @@
     const world = new THREE.Group();
     scene.add(world);
 
-    // Animated premium antique-gold overlay restricted to India's actual GeoJSON boundary.
+    // Animated ultra-bright signature gold overlay restricted to India's actual GeoJSON boundary.
     const indiaGoldCanvas = document.createElement('canvas');
     indiaGoldCanvas.width = 2048; indiaGoldCanvas.height = 1024;
     const indiaGoldCtx = indiaGoldCanvas.getContext('2d');
@@ -452,16 +452,17 @@
       }));
       indiaGoldCtx.clip();
       // Rich antique gold: deep bronze edges, warm champagne midtones and a controlled gold highlight.
-      const gold = indiaGoldCtx.createLinearGradient(shineX - 190, 0, shineX + 190, 0);
-      gold.addColorStop(0, '#3b2107');
-      gold.addColorStop(.18, '#70420d');
-      gold.addColorStop(.34, '#a86f19');
-      gold.addColorStop(.46, '#d6a84b');
-      gold.addColorStop(.5, '#f8e4a0');
-      gold.addColorStop(.54, '#d8ad53');
-      gold.addColorStop(.72, '#986018');
-      gold.addColorStop(.88, '#593309');
-      gold.addColorStop(1, '#2d1906');
+      const gold = indiaGoldCtx.createLinearGradient(shineX - 210, 0, shineX + 210, 0);
+      gold.addColorStop(0, '#8a4b00');
+      gold.addColorStop(.16, '#c87900');
+      gold.addColorStop(.30, '#f0a900');
+      gold.addColorStop(.40, '#ffca28');
+      gold.addColorStop(.48, '#fff1a1');
+      gold.addColorStop(.52, '#fff8c9');
+      gold.addColorStop(.58, '#ffd23f');
+      gold.addColorStop(.72, '#f2a900');
+      gold.addColorStop(.86, '#c77b00');
+      gold.addColorStop(1, '#7a4000');
       indiaGoldCtx.fillStyle = gold;
       indiaGoldCtx.fillRect(0, 0, 1024, 512);
       // A narrow, slow-moving champagne reflection gives the gold a premium polished finish.
@@ -483,10 +484,10 @@
         });
         indiaGoldCtx.closePath();
       }));
-      indiaGoldCtx.strokeStyle = 'rgba(255,222,132,.98)';
-      indiaGoldCtx.lineWidth = 1.25;
-      indiaGoldCtx.shadowColor = 'rgba(255,181,55,.95)';
-      indiaGoldCtx.shadowBlur = 7;
+      indiaGoldCtx.strokeStyle = 'rgba(255,248,184,1)';
+      indiaGoldCtx.lineWidth = 1.8;
+      indiaGoldCtx.shadowColor = 'rgba(255,184,0,1)';
+      indiaGoldCtx.shadowBlur = 11;
       indiaGoldCtx.stroke();
       indiaGoldCtx.restore();
       indiaGoldTexture.needsUpdate = true;
@@ -673,7 +674,7 @@
     core.add(globe);
     const indiaGoldOverlay = new THREE.Mesh(
       new THREE.SphereGeometry(3.815, 160, 128),
-      new THREE.MeshBasicMaterial({map: indiaGoldTexture, transparent: true, opacity: .98, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -1})
+      new THREE.MeshBasicMaterial({map: indiaGoldTexture, transparent: true, opacity: 1, depthWrite: false, toneMapped: false, polygonOffset: true, polygonOffsetFactor: -2})
     );
     core.add(indiaGoldOverlay);
     const wireGlobe = new THREE.Mesh(
