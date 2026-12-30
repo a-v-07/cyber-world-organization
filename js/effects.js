@@ -4,7 +4,7 @@
   // Lightweight starfield remains available if WebGL or the 3D CDN is unavailable.
   const starCanvas = document.getElementById('starfield');
   const starContext = starCanvas && starCanvas.getContext('2d');
-  let stars = [], starWidth = 0, starHeight = 0, starFrame = 0, matrixColumns = [], matrixFont = 12, shootingStars = [], satellites = [], lastSatelliteAt = 0;
+  let stars = [], starWidth = 0, starHeight = 0, starFrame = 0, matrixColumns = [], matrixFont = 12, shootingStars = [], satellites = [], novas = [], lastSatelliteAt = 0, lastNovaAt = 0;
   const matrixGlyphs = '0123'.split('');
   function resizeStars() {
     if (!starCanvas || !starContext) return;
@@ -40,6 +40,8 @@
       if (star.r > 1.28 && Math.sin(star.phase * 1.7) > .91) { starContext.save(); starContext.globalAlpha = Math.min(.82, star.a); starContext.strokeStyle = 'rgba(245,250,255,.96)'; starContext.lineWidth = .7; starContext.beginPath(); starContext.moveTo(star.x-4.2,star.y); starContext.lineTo(star.x+4.2,star.y); starContext.moveTo(star.x,star.y-4.2); starContext.lineTo(star.x,star.y+4.2); starContext.stroke(); starContext.restore(); }
       starContext.shadowBlur = 0;
     }
+    if (!reduceMotion && novas.length < 1 && performance.now() - lastNovaAt > 22000 && Math.random() < .0018) { novas.push({x:starWidth*(.12+Math.random()*.76),y:starHeight*(.12+Math.random()*.62),r:2,life:1,hue:[190,215,285,330,35][Math.floor(Math.random()*5)]}); lastNovaAt=performance.now(); }
+    for (let i=novas.length-1;i>=0;i--) { const n=novas[i]; n.r+=1.8; n.life-=.008; starContext.save(); starContext.globalAlpha=Math.max(0,n.life)*.22; const g=starContext.createRadialGradient(n.x,n.y,0,n.x,n.y,n.r*3); g.addColorStop(0,'hsla('+n.hue+',100%,95%,.85)'); g.addColorStop(.25,'hsla('+n.hue+',100%,70%,.28)'); g.addColorStop(1,'hsla('+n.hue+',100%,55%,0)'); starContext.fillStyle=g; starContext.beginPath(); starContext.arc(n.x,n.y,n.r*3,0,Math.PI*2); starContext.fill(); starContext.strokeStyle='hsla('+n.hue+',100%,88%,'+Math.max(0,n.life*.5)+')'; starContext.lineWidth=1; starContext.beginPath(); starContext.arc(n.x,n.y,n.r,0,Math.PI*2); starContext.stroke(); starContext.restore(); if(n.life<=0) novas.splice(i,1); }
     // Celestial events: meteors, occasional satellite passes, and a faint orbital glint.
     if (!reduceMotion && shootingStars.length < 3 && Math.random() < .0028) {
       shootingStars.push({
