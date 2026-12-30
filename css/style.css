@@ -2215,3 +2215,55 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.site-header.cinematic-header .brand.cwo-main-brand img,.main-nav>a,.main-nav>button,.btn,.scene-cta,.notice-card,.scene-navigation>button,.scene-dots button{transition:none!important}.site-header.cinematic-header .brand.cwo-main-brand:hover img,.btn:hover,.scene-cta:hover,.catalog-actions .btn:hover{transform:none!important}}
 /* CWO request: remove only the oval/logo graphic on the 'DEFENCE IS A SHARED MISSION' scene. Preserve homepage and other scene artwork. */
 #about .about-core{display:none!important}
+
+
+/* CINEMATIC BLACK HOLE — replaces only the removed oval/logo in the About scene. */
+#about .about-black-hole{
+  position:absolute;
+  right:clamp(55px,12vw,200px);
+  top:50%;
+  width:min(420px,40vw);
+  aspect-ratio:1;
+  transform:translateY(-50%);
+  display:grid;
+  place-items:center;
+  isolation:isolate;
+  pointer-events:none;
+  filter:drop-shadow(0 0 32px rgba(77,145,255,.18));
+}
+#about .about-black-hole span{position:absolute;display:block;pointer-events:none}
+#about .black-hole-disc{
+  width:100%;height:34%;
+  border-radius:50%;
+  transform:rotate(-18deg);
+  background:conic-gradient(from 12deg,transparent 0deg,#ff344f 28deg,#ff8d62 54deg,#f6f4ff 74deg,#5ebeff 105deg,#477aff 143deg,transparent 190deg,#ff405e 246deg,#ffb36c 282deg,transparent 330deg);
+  filter:blur(1px) saturate(1.3);
+  box-shadow:0 0 16px rgba(95,164,255,.42),0 0 38px rgba(255,66,90,.2);
+  animation:black-hole-disc-spin 8s linear infinite;
+}
+#about .black-hole-lensing{
+  width:48%;height:48%;border-radius:50%;
+  background:radial-gradient(circle at 50% 50%,#000 0 48%,rgba(1,3,10,.98) 54%,rgba(11,20,43,.86) 62%,transparent 73%);
+  box-shadow:0 0 0 2px rgba(167,205,255,.85),0 0 10px 4px rgba(106,172,255,.8),0 0 26px 9px rgba(255,74,102,.5),0 0 56px 18px rgba(54,117,255,.23);
+  z-index:2;
+}
+#about .black-hole-core{
+  width:41%;height:41%;border-radius:50%;z-index:3;
+  background:radial-gradient(circle at 40% 34%,#020308 0,#000 58%,#030611 100%);
+  box-shadow:inset 0 0 22px #000,0 0 12px rgba(0,0,0,.95);
+}
+#about .black-hole-glow{
+  width:76%;height:76%;border-radius:50%;z-index:0;
+  background:radial-gradient(circle,rgba(28,56,113,.13) 0 30%,rgba(44,111,255,.08) 43%,rgba(255,51,83,.07) 53%,transparent 72%);
+  filter:blur(8px);
+  animation:black-hole-breathe 4s ease-in-out infinite alternate;
+}
+@keyframes black-hole-disc-spin{from{rotate:0deg}to{rotate:360deg}}
+@keyframes black-hole-breathe{from{scale:.94;opacity:.65}to{scale:1.08;opacity:1}}
+@media(max-width:650px){
+  #about .about-black-hole{right:4vw;top:auto;bottom:12%;width:min(62vw,270px);transform:none;opacity:.95}
+  #about .black-hole-disc{height:34%}
+}
+@media(prefers-reduced-motion:reduce){
+  #about .black-hole-disc,#about .black-hole-glow{animation:none!important}
+}
