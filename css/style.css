@@ -2078,3 +2078,17 @@ body{background:#000!important}
 .scanlines,.cyber-grid,.light-streak{display:none!important}
 #cyberverse-canvas{filter:none!important;opacity:1!important}
 #starfield{opacity:.72!important}
+
+
+/* HOLOGRAPHIC CHROME FINISH — pearlescent silver with a moving rainbow diffraction sheen. */
+:root{--prism-chrome:linear-gradient(112deg,#f8fbff 0%,#aeb9ca 9%,#ffffff 16%,#9cecff 24%,#7da8ff 31%,#e8baff 39%,#ffffff 46%,#ff9bb4 53%,#ffd9a0 60%,#ffffff 67%,#a6f4e6 75%,#a7bfff 83%,#ffffff 91%,#d4dbe8 100%);--prism-blue:rgba(112,177,255,.34);--prism-pink:rgba(255,126,181,.22)}
+@keyframes cwo-holographic-chrome{0%{background-position:0% 50%;filter:brightness(.98) saturate(1.05)}50%{background-position:100% 50%;filter:brightness(1.18) saturate(1.35)}100%{background-position:0% 50%;filter:brightness(.98) saturate(1.05)}}
+@keyframes cwo-chrome-glint{0%,100%{opacity:.22;transform:translateX(-35%)}50%{opacity:.75;transform:translateX(35%)}}
+.gradient-text,.scene-copy .gradient-text,#notice-title .gradient-text,.catalog-heading h2,.brand-name>span{background-image:var(--prism-chrome)!important;background-size:300% 220%!important;background-position:0% 50%;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;animation:cwo-holographic-chrome 8s ease-in-out infinite!important;text-shadow:0 0 18px rgba(161,205,255,.14)}
+.home-notice-shell,.notice-shell{border:1px solid transparent!important;background:linear-gradient(145deg,rgba(7,15,29,.96),rgba(9,12,23,.94) 62%,rgba(25,12,28,.93)) padding-box,var(--prism-chrome) border-box!important;background-size:auto,300% 220%!important;animation:cwo-holographic-chrome 11s ease-in-out infinite;box-shadow:0 16px 54px rgba(0,0,0,.3),0 0 28px var(--prism-blue),0 0 25px var(--prism-pink),inset 0 1px 0 rgba(255,255,255,.18)!important}
+.home-notice-shell .notice-header,.notice-shell .notice-header{background:linear-gradient(105deg,rgba(125,190,255,.12),rgba(255,255,255,.035) 42%,rgba(255,130,184,.09) 68%,rgba(157,246,255,.08))!important;border-bottom-color:rgba(220,232,255,.22)!important}
+.notice-card,.glass-panel,.orbit-card,.division-card,.partner-card{border-color:rgba(197,220,255,.2);box-shadow:inset 0 1px 0 rgba(255,255,255,.13),0 12px 34px rgba(0,0,0,.16)}
+.btn.primary,.scene-cta{background-image:linear-gradient(110deg,#f7fbff 0%,#b8d7ff 18%,#e8c8ff 34%,#fff 48%,#ffc6d7 62%,#b9f3ff 78%,#dbe5ff 100%)!important;background-size:260% 100%!important;color:#101726!important;border:1px solid rgba(255,255,255,.72)!important;box-shadow:0 0 20px rgba(125,184,255,.18),inset 0 1px 0 rgba(255,255,255,.8)!important;animation:cwo-holographic-chrome 9s ease-in-out infinite}
+.main-nav>a:hover,.main-nav>button:hover{color:#fff!important;text-shadow:0 0 10px rgba(158,210,255,.7),0 0 16px rgba(255,143,194,.4)}
+.site-header{border-bottom-color:rgba(204,224,255,.19);box-shadow:0 1px 0 rgba(255,255,255,.025),0 8px 34px rgba(0,0,0,.12)}
+@media(prefers-reduced-motion:reduce){.gradient-text,.scene-copy .gradient-text,#notice-title .gradient-text,.catalog-heading h2,.brand-name>span,.home-notice-shell,.notice-shell,.btn.primary,.scene-cta{animation:none!important}}
