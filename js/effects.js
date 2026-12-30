@@ -727,8 +727,27 @@
     const globeGeometry = new THREE.SphereGeometry(3.05, 160, 128);
     const globeMaterial = new THREE.MeshStandardMaterial({
       map: createWorldTexture(), color: 0xb4e8ff,
-      roughness: .62, metalness: .12, emissive: 0x061b2b, emissiveIntensity: .22
+      roughness: .78, metalness: .04, emissive: 0x06101c, emissiveIntensity: .12
     });
+    // Real surface-normal data adds subtle mountain and ocean relief under the key light.
+    // The generated map remains the fallback if the texture host is unavailable.
+    try {
+      const surfaceLoader = new THREE.TextureLoader();
+      surfaceLoader.load(
+        'https://threejs.org/examples/textures/planets/earth_normal_2048.jpg',
+        normalTexture => {
+          normalTexture.colorSpace = THREE.NoColorSpace;
+          normalTexture.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 16);
+          globeMaterial.normalMap = normalTexture;
+          globeMaterial.normalScale.set(.34, .34);
+          globeMaterial.needsUpdate = true;
+        },
+        undefined,
+        error => console.warn('Earth relief texture unavailable; using procedural surface shading.', error)
+      );
+    } catch (error) {
+      console.warn('Earth relief texture could not be initialized.', error);
+    }
     const globe = new THREE.Mesh(globeGeometry, globeMaterial);
     core.add(globe);
     const wireGlobe = new THREE.Mesh(
