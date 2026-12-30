@@ -15,18 +15,18 @@
     starCanvas.style.width = starWidth + 'px';
     starCanvas.style.height = starHeight + 'px';
     starContext.setTransform(ratio, 0, 0, ratio, 0, 0);
-    const count = Math.min(150, Math.floor(starWidth * starHeight / 8500));
+    const count = Math.min(520, Math.max(220, Math.floor(starWidth * starHeight / 2500)));
     matrixFont = starWidth < 600 ? 10 : 12;
     matrixColumns = Array.from({length: Math.ceil(starWidth / matrixFont)}, () => ({y: Math.random() * starHeight, speed: 1.35 + Math.random() * 2.8, chars: Array.from({length: 13 + Math.floor(Math.random() * 8)}, () => matrixGlyphs[Math.floor(Math.random() * matrixGlyphs.length)])}));
     stars = Array.from({length: count}, () => ({
       x: Math.random() * starWidth, y: Math.random() * starHeight,
-      r: Math.random() * 1.45 + .2, a: Math.random() * .66 + .14,
-      hue: 0,
-      phase: Math.random() * Math.PI * 2, speed: Math.random() * .009 + .002
+      r: Math.random() < .08 ? Math.random() * 1.9 + 1.15 : Math.random() * 1.25 + .2, a: Math.random() * .7 + .18,
+      hue: [0, 190, 205, 215, 38, 280][Math.floor(Math.random() * 6)],
+      phase: Math.random() * Math.PI * 2, speed: Math.random() * .022 + .004
     }));
   }
   // A few extra spectral glints create a layered, iridescent cosmic field.
-  let prismTick = 0;
+  let prismTick = 0, supernovaCooldown = 480, supernovaBursts = [];
   function drawStars() {
     if (!starContext) return;
     starContext.clearRect(0, 0, starWidth, starHeight);
@@ -52,32 +52,57 @@
         starContext.stroke(); starContext.restore();
       }
     }
-    // Binary Matrix rain: numeric-only 0/1/2/3 streams with fading neon trails.
-    // Rare shooting stars add visible astronomical events behind the cyber scenes.
-    if (!reduceMotion && shootingStars.length < 3 && Math.random() < .004) {
+    // Occasional supernova-style glitter burst: a bright core throws short starfall rays across the background.
+    if (!reduceMotion) {
+      supernovaCooldown--;
+      if (supernovaCooldown <= 0) {
+        const x = starWidth * (.12 + Math.random() * .76);
+        const y = starHeight * (.08 + Math.random() * .48);
+        supernovaBursts.push({x, y, life: 1, hue: [190, 205, 215, 38, 0][Math.floor(Math.random() * 5)]});
+        supernovaCooldown = 520 + Math.floor(Math.random() * 620);
+        for (let n = 0; n < 14; n++) {
+          const a = Math.random() * Math.PI * 2;
+          const speed = 1.5 + Math.random() * 5;
+          shootingStars.push({x, y, vx: Math.cos(a) * speed, vy: Math.sin(a) * speed, length: 12 + Math.random() * 55, life: .65 + Math.random() * .35, hue: [190, 205, 215, 38, 0][Math.floor(Math.random() * 5)]});
+        }
+      }
+    }
+    for (let i = supernovaBursts.length - 1; i >= 0; i--) {
+      const burst = supernovaBursts[i];
+      burst.life -= .018;
+      const radius = (1 - burst.life) * 54 + 5;
+      const glow = starContext.createRadialGradient(burst.x, burst.y, 0, burst.x, burst.y, radius);
+      glow.addColorStop(0, 'hsla(' + burst.hue + ',100%,96%,' + Math.max(0, burst.life) + ')');
+      glow.addColorStop(.18, 'hsla(' + burst.hue + ',100%,72%,' + Math.max(0, burst.life * .62) + ')');
+      glow.addColorStop(1, 'hsla(' + burst.hue + ',100%,60%,0)');
+      starContext.fillStyle = glow; starContext.beginPath(); starContext.arc(burst.x, burst.y, radius, 0, Math.PI * 2); starContext.fill();
+      if (burst.life <= 0) supernovaBursts.splice(i, 1);
+    }
+    // Binary Matrix rain: numeric-only 0/1 streams at half strength; meteor and supernova events sit behind the cyber scenes.
+    if (!reduceMotion && shootingStars.length < 8 && Math.random() < .012) {
       shootingStars.push({
         x: Math.random() * starWidth * .8, y: Math.random() * starHeight * .45,
-        vx: 5 + Math.random() * 7, vy: 2 + Math.random() * 4,
-        length: 45 + Math.random() * 90, life: 1,
-        hue: 0
+        vx: 4 + Math.random() * 9, vy: 2 + Math.random() * 5,
+        length: 65 + Math.random() * 145, life: 1,
+        hue: [0, 190, 205, 215, 38, 280][Math.floor(Math.random() * 6)]
       });
     }
     for (let i = shootingStars.length - 1; i >= 0; i--) {
       const meteor = shootingStars[i];
-      meteor.x += meteor.vx; meteor.y += meteor.vy; meteor.life -= .018;
+      meteor.x += meteor.vx; meteor.y += meteor.vy; meteor.life -= .012;
       const trail = starContext.createLinearGradient(meteor.x, meteor.y, meteor.x - meteor.length, meteor.y - meteor.length * .42);
       trail.addColorStop(0, 'hsla(' + meteor.hue + ',100%,92%,' + Math.max(0, meteor.life) + ')');
       trail.addColorStop(1, 'hsla(' + meteor.hue + ',100%,70%,0)');
       starContext.beginPath(); starContext.moveTo(meteor.x, meteor.y);
       starContext.lineTo(meteor.x - meteor.length, meteor.y - meteor.length * .42);
-      starContext.strokeStyle = trail; starContext.lineWidth = 1.5;
+      starContext.strokeStyle = trail; starContext.lineWidth = 1.1 + (1 - meteor.life) * 1.1;
       starContext.shadowBlur = 12; starContext.shadowColor = 'hsla(' + meteor.hue + ',100%,75%,.7)';
       starContext.stroke(); starContext.shadowBlur = 0;
       if (meteor.life <= 0 || meteor.x > starWidth + 150 || meteor.y > starHeight + 150) shootingStars.splice(i, 1);
     }
     starContext.font = '11px monospace';
     const matrixPalette = ['#20ff62','#ff2948'];
-    for (let i = 0; i < matrixColumns.length; i++) {
+    for (let i = 0; i < matrixColumns.length; i += 2) {
       const column = matrixColumns[i];
       column.y += column.speed;
       if (column.y > starHeight + 160) {
@@ -93,7 +118,7 @@
         starContext.shadowBlur = j === 0 ? 10 : 2;
         starContext.shadowColor = hue;
         starContext.fillStyle = hue;
-        starContext.globalAlpha = j === 0 ? .96 : .06 + fade * .28;
+        starContext.globalAlpha = (j === 0 ? .48 : .03 + fade * .14);
         starContext.fillText(column.chars[j], i * matrixFont, y);
       }
     }
@@ -610,12 +635,12 @@
     // Six named division worlds orbit the central CWO world; each is a real 3D planet, not a flat decoration.
     const divisionWorlds = [];
     const divisionSpecs = [
-      {name:'CCA', sub:'CYBER CRIME AGENCY', color:0xff5964, land:'#56101d', radius:5.9, angle:-.15, y:1.35, size:.48},
-      {name:'DFOT LAB', sub:'DIGITAL FORENSICS', color:0x75d9ff, land:'#173d6c', radius:6.7, angle:1.0, y:-1.45, size:.43},
-      {name:'N00B HACK3R', sub:'COMMUNITY', color:0x4b8dff, land:'#15386a', radius:6.3, angle:2.15, y:1.05, size:.46},
-      {name:'CODERS FLOW AI', sub:'AI / ENGINEERING', color:0x67b8ff, land:'#174b72', radius:7.0, angle:3.2, y:-1.2, size:.47},
-      {name:'CYBER SURAKSHA', sub:'SAFETY / AWARENESS', color:0xff405f, land:'#4c0c1b', radius:6.2, angle:4.25, y:1.4, size:.45},
-      {name:'CSCI', sub:'SECURITY COUNCIL', color:0x4a92ff, land:'#153a64', radius:6.8, angle:5.25, y:-1.0, size:.4}
+      {name:'CCA', sub:'CYBER CRIME AGENCY', color:0xff5964, land:'#56101d', radius:9.2, angle:0, y:1.25, size:.48},
+      {name:'DFOT LAB', sub:'DIGITAL FORENSICS', color:0x75d9ff, land:'#173d6c', radius:9.2, angle:1.0472, y:-1.25, size:.43},
+      {name:'N00B HACK3R', sub:'COMMUNITY', color:0x4b8dff, land:'#15386a', radius:9.2, angle:2.0944, y:1.25, size:.46},
+      {name:'CODERS FLOW AI', sub:'AI / ENGINEERING', color:0x67b8ff, land:'#174b72', radius:9.2, angle:3.1416, y:-1.25, size:.47},
+      {name:'CYBER SURAKSHA', sub:'SAFETY / AWARENESS', color:0xff405f, land:'#4c0c1b', radius:9.2, angle:4.1888, y:1.25, size:.45},
+      {name:'CSCI', sub:'SECURITY COUNCIL', color:0x4a92ff, land:'#153a64', radius:9.2, angle:5.2360, y:-1.25, size:.4}
     ];
     divisionSpecs.forEach((spec, i) => {
       const group = new THREE.Group();
