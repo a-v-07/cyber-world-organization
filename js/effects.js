@@ -813,6 +813,32 @@
     );
     core.add(cloudShell);
 
+    // One quiet lunar companion: a small cratered moon orbiting the Earth.
+    function createMoonTexture() {
+      const canvas = document.createElement('canvas');
+      canvas.width = 512; canvas.height = 256;
+      const ctx = canvas.getContext('2d');
+      const base = ctx.createLinearGradient(0, 0, 512, 256);
+      base.addColorStop(0, '#9ca8b7'); base.addColorStop(.48, '#697687'); base.addColorStop(1, '#343e50');
+      ctx.fillStyle = base; ctx.fillRect(0, 0, 512, 256);
+      let seed = 87321;
+      const rand = () => { seed = (seed * 48271) % 2147483647; return (seed - 1) / 2147483646; };
+      for (let i = 0; i < 180; i++) {
+        const x = rand() * 512, y = rand() * 256, r = 1.5 + rand() * 10;
+        ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(' + (rand() > .5 ? '225,232,240,' : '18,28,42,') + (.035 + rand() * .13).toFixed(3) + ')'; ctx.fill();
+        ctx.beginPath(); ctx.arc(x - r * .16, y - r * .18, r * .68, Math.PI, Math.PI * 1.9);
+        ctx.strokeStyle = 'rgba(240,245,250,.12)'; ctx.lineWidth = .8; ctx.stroke();
+      }
+      const texture = new THREE.CanvasTexture(canvas); texture.colorSpace = THREE.SRGBColorSpace; return texture;
+    }
+    const moon = new THREE.Mesh(
+      new THREE.SphereGeometry(.46, 48, 36),
+      new THREE.MeshStandardMaterial({map:createMoonTexture(), color:0xd7dfeb, roughness:.94, metalness:.02, emissive:0x182231, emissiveIntensity:.12})
+    );
+    moon.position.set(4.45, .72, .35);
+    core.add(moon);
+
     const orbitA = new THREE.Mesh(
       new THREE.TorusGeometry(4.05, .018, 8, 180),
       new THREE.MeshBasicMaterial({color: 0xa9e7ff, transparent: true, opacity: .36})
@@ -1296,6 +1322,14 @@
     }
     window.addEventListener('resize', resize, {passive: true});
 
+    // Keep the hero scene intentionally minimal: Earth, its soft atmosphere/clouds, and one moon.
+    // The other meshes remain in code for legacy scene logic, but are not rendered in this view.
+    scene.traverse(object => {
+      if (object.isMesh || object.isLine || object.isPoints || object.isSprite) {
+        object.visible = object === globe || object === atmosphere || object === cloudShell || object === moon;
+      }
+    });
+
     let animationFrame = 0;
     function animate() {
       animationFrame = requestAnimationFrame(animate);
@@ -1318,7 +1352,8 @@
 
       if (autoMotion) {
         core.rotation.y += delta * .075;
-        wireGlobe.rotation.y -= delta * .018;
+        moon.position.set(Math.cos(clock.elapsedTime * .19) * 4.35, .62 + Math.sin(clock.elapsedTime * .19) * .24, Math.sin(clock.elapsedTime * .19) * 4.35);
+        moon.rotation.y += delta * .045;
         cloudShell.rotation.y += delta * .035;
         shieldField.rotation.y -= delta * .026;
         shieldField.rotation.x += delta * .009;
