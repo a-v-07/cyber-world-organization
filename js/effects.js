@@ -880,18 +880,18 @@
       group.userData = {speed:.12 + i*.012, shell, ring, planet, planetMaterial, shellMaterial, ringMaterial, color:spec.color, angle:spec.angle, radius:spec.radius, baseY:spec.y};
       divisionWorlds.push(group);
     });
-    const divisionOrbit = new THREE.Mesh(new THREE.TorusGeometry(6.55,.012,6,180),new THREE.MeshBasicMaterial({color:0x3e9bff,transparent:true,opacity:.18}));
+    const divisionOrbit = new THREE.Mesh(new THREE.TorusGeometry(6.55,.012,6,180),new THREE.MeshBasicMaterial({color:0x8bcfff,transparent:true,opacity:.07}));
     divisionOrbit.rotation.set(1.15,.1,.2); core.add(divisionOrbit);
 
     // Living cyber systems: rotating shield field, scan sweep, and a perimeter of moving satellites.
     const shieldField = new THREE.Mesh(
       new THREE.SphereGeometry(3.48, 64, 48),
-      new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .065, blending: THREE.AdditiveBlending, depthWrite: false})
+      new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .035, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(shieldField);
     const scanRing = new THREE.Mesh(
       new THREE.TorusGeometry(3.32, .025, 8, 220),
-      new THREE.MeshBasicMaterial({color: 0x75d9ff, transparent: true, opacity: .8, blending: THREE.AdditiveBlending})
+      new THREE.MeshBasicMaterial({color: 0x9edfff, transparent: true, opacity: .42, blending: THREE.AdditiveBlending})
     );
     scanRing.rotation.set(.7, .15, .2);
     core.add(scanRing);
