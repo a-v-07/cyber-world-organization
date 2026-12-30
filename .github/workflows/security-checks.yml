@@ -1,0 +1,89 @@
+name: Security regression checks
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: security-regression-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  static-security-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check JavaScript syntax
+        run: |
+          set -eu
+          for file in js/*.js; do
+            echo "Checking $file"
+            node --check "$file"
+          done
+
+      - name: Check Python syntax
+        run: python -m py_compile scripts/update_threat_news.py
+
+      - name: Validate threat feed JSON
+        run: python -m json.tool data/threat-news.json > /dev/null
+
+      - name: Verify security baselines and feed links
+        run: |
+          python - <<'PY'
+          import json
+          import re
+          from pathlib import Path
+          from urllib.parse import urlsplit
+
+          headers = Path("_headers").read_text(encoding="utf-8")
+          required_headers = [
+              "Strict-Transport-Security:",
+              "X-Content-Type-Options: nosniff",
+              "Referrer-Policy:",
+              "X-Frame-Options: DENY",
+              "Permissions-Policy:",
+              "Content-Security-Policy:",
+              "object-src 'none'",
+              "frame-ancestors 'none'",
+          ]
+          for value in required_headers:
+              assert value in headers, f"Missing security header/directive: {value}"
+          assert not re.search(r"(?m)^\s*#?\s*Content-Security-Policy:", headers) is None or "Content-Security-Policy:" in headers
+          assert "unsafe-eval" not in headers, "CSP must not allow unsafe-eval"
+
+          content_js = Path("js/cwo-content.js").read_text(encoding="utf-8")
+          assert r"\n    card.querySelectorAll" not in content_js, "Literal escaped newline could break logo hydration"
+
+          threat_js = Path("js/threat-intel.js").read_text(encoding="utf-8")
+          assert "safeStoryUrl" in threat_js, "Threat feed links must be protocol-validated"
+
+          api_files = list(Path("functions/api").glob("*.js"))
+          for path in api_files:
+              source = path.read_text(encoding="utf-8")
+              assert not re.search(r"export\s+(?:async\s+)?function\s+onRequest(?:Post|Put|Patch|Delete)\b", source), f"Unexpected public write handler in {path}"
+
+          feed = json.loads(Path("data/threat-news.json").read_text(encoding="utf-8"))
+          assert isinstance(feed.get("stories"), list), "Threat feed stories must be a list"
+          for index, story in enumerate(feed["stories"]):
+              parsed = urlsplit(story.get("url", ""))
+              assert parsed.scheme == "https" and parsed.hostname and not parsed.username and not parsed.password, f"Unsafe feed URL at story {index}"
+          print(f"Security baselines passed; validated {len(feed['stories'])} threat-feed URLs.")
+          PY
