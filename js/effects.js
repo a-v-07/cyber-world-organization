@@ -993,7 +993,7 @@
     faq: {title:'Frequently asked questions',kicker:'CWO / FAQ',body:'Quick answers about CWO participation, learning, safety and community activity.',faqs:[['What is CWO?','A cybersecurity awareness and community initiative focused on learning, responsible practice and collaboration.'],['Are all courses running now?','No. Course topics are proposed learning pathways unless a course is explicitly announced.'],['Can I test a real website?','Only when you have explicit permission and a clearly defined scope. Use labs or systems you own otherwise.'],['How do I volunteer?','Send a volunteer enquiry to support@cyberworldorg.tech.'],['How do I report cybercrime in India?','Use the National Cyber Crime Reporting Portal or call 1930 for financial cyber fraud assistance.'],['Are listed partners formal endorsements?','No. Listing engagement or linking to an institution does not imply sponsorship, accreditation or endorsement.']],url:'faq.html'},
     divisions: {title:'Six divisions. One community.',kicker:'CWO / DIVISIONS',body:'Explore the organisation’s six specialist communities and their stated focus areas.',points:['Cyber Crime Agency — investigation and digital evidence','Cyber Suraksha — public cyber safety and fraud prevention','Cyber Security Council of India — security collaboration','N00B Hack3r Community — peer learning and practical challenges','Coders Flow AI — software and AI exploration','DFOT — digital forensics and evidence handling'],url:'divisions.html'},
     report: {title:'Report cybercrime safely',kicker:'SAFETY / INDIA',body:'If you are reporting an incident, preserve relevant evidence, avoid engaging with suspected offenders, and use official reporting channels.',points:['National Cyber Crime Reporting Portal: cybercrime.gov.in','Helpline 1930 for reporting financial cyber fraud in India','Keep transaction IDs, screenshots, dates and relevant messages available for official investigators'],url:'report-cyber-crime.html',actionLabel:'Open National Cyber Crime Portal',actionUrl:'https://www.cybercrime.gov.in/'},
-    events: {title:'Events and learning tracks',kicker:'CWO / EVENTS',body:'CWO is maintaining an active programme of workshops and community learning events. The next workshop is scheduled for 14 January 2027; session details and registration will be published after confirmation.',points:['Cyber safety and awareness','Security engineering and ethical practice','AI and emerging security','Digital forensics','Community forums and workshops'],url:'events.html'},
+    events: {title:'Events, workshops and legacy archive',kicker:'CWO / EVENTS & LEGACY',body:'Explore archived CWO and community learning sessions, recorded webinars, CTF education, and documented partner engagements. Historical entries link to public records where available; approximate periods are labelled when exact dates are not listed. Partner participation is not presented as a CWO-hosted event.',points:['Archived awareness webinars and educational sessions','N00B Hack3r Community CTF and web-research sessions','Documented community and partner engagements','Upcoming events appear separately from historical records'],url:'events.html'},
     partners: {title:'Engagement and partner network',kicker:'CWO / PARTNERS',body:'The original site references institutional engagement areas and public resources. These listings are not a claim of formal partnership or endorsement.',points:['National Career Service — career resources','AICTE — technical education resources','Ministry of MSME — enterprise ecosystem','Startup India / DPIIT — innovation ecosystem'],url:'partners.html'},
     volunteer: {title:'Contribute to the CWO community',kicker:'CWO / VOLUNTEER',body:'Volunteer interest areas include awareness, community support, content, technical projects, event support and research. Send an enquiry to discuss availability and fit.',points:['Awareness and educational content','Community and event support','Technical projects and research','Digital forensics and responsible security education'],url:'volunteer.html',actionLabel:'Email volunteer enquiry',actionUrl:'mailto:support@cyberworldorg.tech?subject=CWO%20Volunteer%20Enquiry'},
     contact: {title:'Contact Cyber World Organization',kicker:'CWO / CONTACT',body:'The contact form prepares an email in your email application. This static hub does not transmit or store enquiry data.',points:['Email: support@cyberworldorg.tech'],url:'contact.html',contactForm:true},
@@ -1026,21 +1026,6 @@
     if (page.logo) markup += '<div class="directory-logo-row"><img src="' + page.logo + '" alt="' + directoryEsc(page.logoAlt || '') + '"><span class="directory-kicker">' + directoryEsc(page.kicker) + '</span></div>';
     else markup += '<div class="directory-kicker">' + directoryEsc(page.kicker) + '</div>';
     markup += '<h3>' + directoryEsc(page.title) + '</h3><p>' + directoryEsc(page.body) + '</p>';
-    if (activeDirectoryPage === 'events') {
-      const events = Array.isArray(publicContent.events) ? publicContent.events : [];
-      if (events.length) {
-        markup += '<div class="directory-db-list">' + events.map(item => {
-          const date = item.starts_at ? new Date(item.starts_at + 'T12:00:00').toLocaleDateString('en-IN', {dateStyle:'long', timeZone:item.timezone || 'Asia/Kolkata'}) + (item.event_time ? ' · ' + item.event_time : '') : 'Date to be announced';
-          const targetUrl = item.registration_url || item.application_url || '';
-          const registration = /^https:\/\//i.test(targetUrl)
-            ? '<a class="directory-action" href="' + directoryEsc(targetUrl) + '" target="_blank" rel="noopener noreferrer">Register / Apply ↗</a>' : '';
-          const venue = item.venue ? '<p>' + directoryEsc(item.venue) + (item.format ? ' · ' + directoryEsc(item.format) : '') + '</p>' : '';
-          return '<article class="directory-db-card"><small>' + directoryEsc(date) + '</small><h4>' + directoryEsc(item.title) + '</h4><p>' + directoryEsc(item.summary || '') + '</p>' + venue + registration + '</article>';
-        }).join('') + '</div>';
-      } else {
-        markup += '<div class="directory-db-card"><small>UPCOMING · 14 JANUARY 2027</small><h4>Upcoming CWO workshop</h4><p>The workshop date is scheduled. Topic, session format, venue and registration details will be published here once confirmed.</p></div>';
-      }
-    }
     if (activeDirectoryPage === 'admins') {
       const profiles = Array.isArray(publicContent.admins) ? publicContent.admins : [];
       if (profiles.length) {
@@ -1077,13 +1062,38 @@
         return '<article class="directory-db-card"><small>OFFICIAL RESOURCE</small><h4>' + directoryEsc(item.label) + '</h4><p>' + directoryEsc(item.description || '') + '</p>' + url + '</article>';
       }).join('') + '</div>';
     }
-    if (activeDirectoryPage === 'events' && Array.isArray(publicContent.events) && publicContent.events.length) {
-      markup += '<div class="directory-db-list">' + publicContent.events.map(item => {
-        const date = item.starts_at ? new Date(item.starts_at + 'T12:00:00').toLocaleDateString('en-IN', {dateStyle:'long', timeZone:item.timezone || 'Asia/Kolkata'}) + (item.event_time ? ' · ' + directoryEsc(item.event_time) : '') : 'Date to be announced';
-        const url = item.registration_url && /^https:\/\//i.test(item.registration_url) ? '<a class="directory-action" href="' + directoryEsc(item.registration_url) + '" target="_blank" rel="noopener noreferrer">Register · ₹99 ↗</a>' : '';
-        const details = item.details ? '<p>' + directoryEsc(item.details) + '</p>' : '';
-        return '<article class="directory-db-card"><small>' + directoryEsc(date) + '</small><h4>' + directoryEsc(item.title) + '</h4><p>' + directoryEsc(item.summary || '') + '</p>' + details + url + '</article>';
-      }).join('') + '</div>';
+    if (activeDirectoryPage === 'events') {
+      const archive = [
+        {period:'LEGACY ARCHIVE · c. 2020',title:'Cyber Suraksha Webinar 1',summary:'An early long-form cyber-awareness session preserved on CWO’s public video channel. The indexed public listing does not show an exact event date.',url:'https://www.youtube.com/results?search_query=Cyber+Suraksha+Webinar+1+Cyber+World+Organization'},
+        {period:'LEGACY ARCHIVE · c. 2020',title:'Cyber Suraksha Webinar 2',summary:'A second archived Cyber Suraksha webinar, part of the organisation’s earlier public cyber-awareness activity. Exact event date not shown in the indexed listing.',url:'https://www.youtube.com/results?search_query=Cyber+Suraksha+Webinar+2+Cyber+World+Organization'},
+        {period:'LEGACY ARCHIVE · c. 2020',title:'Tactics of Social Engineering',summary:'An archived expert session on social engineering associated with Cyber Suraksha and CWO. The public video description names IPS Maithili Sharan Gupta, former DGP of Madhya Pradesh, as a guest speaker.',url:'https://www.youtube.com/results?search_query=Tactics+of+Social+Engineering+Pawan+Chodhary+Cyber+Suraksha+CWO'},
+        {period:'LEGACY ARCHIVE · c. 2021',title:'What’s Dark, Deep & Surface Web? · NHC Webinar 5',summary:'A recorded N00B Hack3r Community learning session exploring the distinctions between the surface, deep and dark web.',url:'https://www.youtube.com/results?search_query=What%27s+Dark+Deep+Surface+Web+Webinar+5+N00B+HACK3RS+COMMUNITY'},
+        {period:'LEGACY ARCHIVE · c. 2021',title:'Capture the Flag · NHC Webinar 8',summary:'A recorded educational session on Capture the Flag (CTF), listed by CWO’s public channel as organised by N00B Hack3r Community.',url:'https://www.youtube.com/results?search_query=Webinar+8+Capture+the+Flag+N00B+HACK3RS+COMMUNITY+Cyber+World+Organization'},
+        {period:'LEGACY ARCHIVE · c. 2021',title:'Encountering Bank Frauds',summary:'An archived public awareness video focused on bank-fraud risks and safer digital behaviour.',url:'https://www.youtube.com/results?search_query=Encountering+Bank+Frauds+Cyber+World+Organization'},
+        {period:'LEGACY ARCHIVE · c. 2021',title:'CTF Write-ups from NHC / CyberGrabs',summary:'Publicly listed CTF write-up videos documenting challenge analysis and practical learning from the N00B Hack3r Community. These are learning resources, not a claim of a separately dated event.',url:'https://www.youtube.com/results?search_query=CyberGrabs+CTF+Writeups+N00B+HACK3RS+COMMUNITY'},
+        {period:'PARTNER ENGAGEMENT · 16 JUNE 2026',title:'Cyber First India 2026',summary:'CWO was listed as a supporting partner for this cybersecurity and cyber-resilience event organised by Events First Group in New Delhi. This is recorded as partner participation, not as a CWO-hosted event.',url:'https://www.linkedin.com/posts/events-first-group_cyberfirstindia-cybersecurity-cyberresilience-activity-7442532994088673281-hPzU'},
+        {period:'COMMUNITY PARTNERSHIP · JULY 2026',title:'CodeMahotsav 2026',summary:'CWO was publicly announced as a community partner for CodeMahotsav 2026. A related CTF Round 1 listing advertised an online Jeopardy-style competition for 19–20 July 2026; this entry records the partnership and linked activity, not sole event ownership.',url:'https://www.linkedin.com/company/cyber-world-org/'}
+      ];
+      markup += '<div class="directory-archive-heading"><small>THE RECORD · PUBLICLY TRACEABLE HISTORY</small><p>Periods marked “c.” are approximate, based on the age shown in the public archive. Open the source links to explore the original recordings or announcements.</p></div>';
+      markup += '<div class="directory-db-list directory-legacy-list">' + archive.map(item =>
+        '<article class="directory-db-card directory-legacy-card"><small>' + directoryEsc(item.period) + '</small><h4>' + directoryEsc(item.title) + '</h4><p>' + directoryEsc(item.summary) + '</p><a class="directory-action" href="' + directoryEsc(item.url) + '" target="_blank" rel="noopener noreferrer">View public archive ↗</a></article>'
+      ).join('') + '</div>';
+      const events = Array.isArray(publicContent.events) ? publicContent.events : [];
+      const hasCyberNexus = events.some(item => /cybernexus|cybersecurity workshop 2027/i.test(String(item.title || '') + ' ' + String(item.slug || '')));
+      if (events.length) {
+        markup += '<div class="directory-archive-heading"><small>OFFICIAL CWO EVENT LISTINGS</small><p>Events published through the CWO public content system. These records are kept separate from the historical archive above.</p></div>';
+        markup += '<div class="directory-db-list">' + events.map(item => {
+          const date = item.starts_at ? new Date(item.starts_at + 'T12:00:00').toLocaleDateString('en-IN', {dateStyle:'long', timeZone:item.timezone || 'Asia/Kolkata'}) + (item.event_time ? ' · ' + item.event_time : '') : 'Date to be announced';
+          const targetUrl = item.registration_url || item.application_url || '';
+          const registration = /^https:\/\//i.test(targetUrl)
+            ? '<a class="directory-action" href="' + directoryEsc(targetUrl) + '" target="_blank" rel="noopener noreferrer">View event details / registration ↗</a>' : '';
+          const details = item.details ? '<p>' + directoryEsc(item.details) + '</p>' : '';
+          const venue = item.venue ? '<p>' + directoryEsc(item.venue) + (item.format ? ' · ' + directoryEsc(item.format) : '') + '</p>' : '';
+          return '<article class="directory-db-card"><small>UPCOMING / PUBLISHED · ' + directoryEsc(date) + '</small><h4>' + directoryEsc(item.title) + '</h4><p>' + directoryEsc(item.summary || '') + '</p>' + details + venue + registration + '</article>';
+        }).join('') + '</div>';
+      } else if (!hasCyberNexus) {
+        markup += '<div class="directory-archive-heading"><small>UPCOMING · 14 JANUARY 2027</small></div><article class="directory-db-card"><h4>CYBERNEXUS | Cybersecurity Workshop 2027</h4><p>Hosted by Cyber World Organization through CyberNexus, a CWO initiative. Topics announced: Breaking into AI Security, Bug Bounty Hunting, and Penetration Testing. Registration fee: ₹99. Confirm final details using the official workshop announcement.</p><a class="directory-action" href="https://docs.google.com/forms/d/1TB0kObg_n6lJCjvxOUzY4wIumM192huamZFO2YkbMdM/viewform" target="_blank" rel="noopener noreferrer">View workshop registration ↗</a></article>';
+      }
     }
     if (activeDirectoryPage === 'contact' && Array.isArray(publicContent.admins) && publicContent.admins.length) {
       markup += '<div class="directory-admin-grid">' + publicContent.admins.map(item => {
