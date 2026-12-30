@@ -1685,3 +1685,29 @@ html{height:auto!important;min-height:100%;overflow-y:auto!important;scroll-beha
 .collab-logo-wrap img{width:84%!important;max-width:190px!important;height:86px!important;max-height:86px!important;padding:2px!important;object-fit:contain!important;object-position:center!important;transform:scale(.88);transform-origin:center;background:#fff}
 .cwo-partner-logo[alt*="Udyam"],.collab-logo-wrap img[alt*="Udyam"],.cwo-partner-logo[alt*="MSME"],.collab-logo-wrap img[alt*="MSME"]{width:76%!important;max-width:165px!important;transform:scale(.78)}
 @media(max-width:650px){.cwo-partner-logo{width:80%!important;height:60px!important;transform:scale(.84)}.collab-logo-wrap img{width:80%!important;height:78px!important;max-height:78px!important;transform:scale(.84)}}
+
+
+/* Reliable partner-logo presentation: larger image canvases and visible fallbacks.
+   External logo hosts can block or move image URLs; never delete the partner card. */
+.cwo-partner-item{min-width:215px!important;min-height:178px!important;padding:14px!important;gap:8px!important;overflow:visible!important}
+.cwo-partner-logo{display:block;width:100%!important;max-width:205px!important;height:112px!important;padding:6px!important;object-fit:contain!important;object-position:center!important;transform:none!important;background:#fff!important;border-radius:10px!important;box-sizing:border-box!important}
+.cwo-partner-logo[hidden],.collab-logo-wrap img[hidden]{display:none!important}
+.cwo-partner-logo[alt*="Udyam"],.cwo-partner-logo[alt*="MSME"],.collab-logo-wrap img[alt*="Udyam"],.collab-logo-wrap img[alt*="MSME"]{width:100%!important;max-width:230px!important;height:124px!important;max-height:124px!important;transform:none!important;padding:5px!important}
+.cwo-logo-fallback,.collab-logo-fallback{width:100%;min-height:112px;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:12px;background:#fff;border:1px solid #d7e0ed;border-radius:10px;color:#15345b;text-align:center;overflow-wrap:anywhere}
+.cwo-logo-fallback strong,.collab-logo-fallback strong{display:block;max-width:100%;font-family:'Space Grotesk',sans-serif;font-size:clamp(16px,2.2vw,25px);font-weight:700;line-height:1.15;letter-spacing:.02em;color:#173c70}
+.cwo-logo-fallback span,.collab-logo-fallback span{font:9px 'DM Mono',monospace;letter-spacing:1.2px;color:#6c7f98}
+.collab-logo-wrap{height:166px!important;min-height:166px!important;padding:12px!important;overflow:hidden!important;background:#fff!important;box-sizing:border-box!important}
+.collab-logo-wrap img{display:block;width:100%!important;max-width:260px!important;height:140px!important;max-height:140px!important;padding:4px!important;object-fit:contain!important;object-position:center!important;transform:none!important;background:#fff!important;box-sizing:border-box!important}
+.collab-logo-wrap img[alt*="Udyam"],.collab-logo-wrap img[alt*="MSME"]{max-width:270px!important;height:146px!important;max-height:146px!important}
+.collab-logo-wrap .collab-logo-fallback{min-height:140px;height:100%;max-width:100%}
+.collab-slide{min-height:322px!important}
+@media(max-width:650px){
+  .cwo-partner-item{min-width:190px!important;min-height:165px!important;padding:11px!important}
+  .cwo-partner-logo{height:100px!important;max-width:175px!important}
+  .cwo-partner-logo[alt*="Udyam"],.cwo-partner-logo[alt*="MSME"]{height:110px!important;max-width:185px!important}
+  .collab-logo-wrap{height:148px!important;min-height:148px!important;padding:8px!important}
+  .collab-logo-wrap img{height:126px!important;max-height:126px!important}
+  .collab-logo-wrap img[alt*="Udyam"],.collab-logo-wrap img[alt*="MSME"]{height:132px!important;max-height:132px!important}
+  .collab-logo-wrap .collab-logo-fallback{min-height:126px}
+  .collab-slide{min-height:305px!important}
+}
