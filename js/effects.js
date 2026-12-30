@@ -133,9 +133,10 @@
     programs: {label: '02 · LEARNING PROGRAMS', target: [1.4, -6.5, -2], camera: [1.4, -5.8, 10]},
     divisions: {label: '03 · CWO DIVISIONS', target: [-7, -6.5, -2], camera: [-7, -5.8, 10]},
     network: {label: '04 · PARTNERS & COMMUNITY', target: [9, -6.5, -2], camera: [9, -5.8, 10]},
-    about: {label: '05 · THE CWO COMMUNITY', target: [9, 1.6, -2], camera: [9, 2.2, 10.5]}
+    about: {label: '05 · THE CWO COMMUNITY', target: [9, 1.6, -2], camera: [9, 2.2, 10.5]},
+    events: {label: '06 · CWO EVENTS & LEGACY', target: [1.5, -12.5, -2], camera: [1.5, -11.8, 10]}
   };
-  const destinationOrder = ['home', 'domains', 'programs', 'divisions', 'network', 'about'];
+  const destinationOrder = ['home', 'domains', 'programs', 'divisions', 'network', 'about', 'events'];
   let selectedDestination = 'home';
   function updateDestinationLabel(key) {
     selectedDestination = destinations[key] ? key : 'home';
@@ -1163,11 +1164,36 @@
     if (directoryOpenButton) directoryOpenButton.focus();
   }
   let activeDirectoryPage = 'home';
+  // Keep the Events archive available as a real seventh full-screen destination,
+  // while preserving the directory's existing Events entry as a secondary route.
+  const eventsSceneContent = document.getElementById('events-content');
+  function wireStandaloneEventFilters() {
+    if (!eventsSceneContent) return;
+    eventsSceneContent.querySelectorAll('[data-legacy-filter]').forEach(button => {
+      button.addEventListener('click', () => {
+        const filter = button.dataset.legacyFilter;
+        eventsSceneContent.querySelectorAll('[data-legacy-filter]').forEach(item => item.classList.toggle('is-active', item === button));
+        eventsSceneContent.querySelectorAll('[data-legacy-category]').forEach(card => {
+          const category = card.dataset.legacyCategory || '';
+          card.hidden = filter !== 'all' && !category.toUpperCase().includes(filter.toUpperCase());
+        });
+      });
+    });
+  }
+  function refreshStandaloneEvents() {
+    if (!eventsSceneContent || !directoryContent) return;
+    renderDirectoryPage('events');
+    eventsSceneContent.innerHTML = directoryContent.innerHTML;
+    wireStandaloneEventFilters();
+    renderDirectoryPage('home');
+  }
+  refreshStandaloneEvents();
   if (directoryOpenButton) directoryOpenButton.addEventListener('click', () => openDirectory('home'));
   if (directoryCloseButton) directoryCloseButton.addEventListener('click', closeDirectory);
   directoryPageButtons.forEach(button => button.addEventListener('click', () => renderDirectoryPage(button.dataset.directoryPage)));
   document.querySelectorAll('[data-directory-open]').forEach(button => button.addEventListener('click', () => openDirectory(button.dataset.directoryOpen)));
   window.addEventListener('cwo:content-ready', () => {
+    refreshStandaloneEvents();
     if (directoryOverlay && directoryOverlay.classList.contains('is-open')) renderDirectoryPage(activeDirectoryPage);
   });
   if (directoryOverlay) directoryOverlay.addEventListener('click', event => { if (event.target === directoryOverlay) closeDirectory(); });
