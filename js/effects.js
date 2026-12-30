@@ -551,13 +551,7 @@
       ctx.fillStyle = 'rgba(220,239,255,.68)';
       ctx.beginPath(); ctx.ellipse(512, 22, 160, 17, 0, 0, Math.PI*2); ctx.fill();
       ctx.beginPath(); ctx.ellipse(512, 489, 190, 13, 0, 0, Math.PI*2); ctx.fill();
-      ctx.strokeStyle = 'rgba(117,217,255,.18)'; ctx.lineWidth = 1;
-      for (let y = 32; y < 512; y += 32) {
-        ctx.beginPath(); ctx.ellipse(512, y, 510, 23, 0, 0, Math.PI * 2); ctx.stroke();
-      }
-      for (let x = 0; x < 1024; x += 64) {
-        ctx.beginPath(); ctx.ellipse(x, 256, 20, 256, 0, 0, Math.PI * 2); ctx.stroke();
-      }
+      // No latitude/longitude grid or graphic borders on the Earth surface.
       ctx.fillStyle = '#75d9ff';
       for (let i = 0; i < 90; i++) {
         const x = (i * 137) % 1024, y = (i * 73) % 512;
@@ -565,37 +559,7 @@
         ctx.fillRect(x, y, 2, 2);
       }
       ctx.globalAlpha = 1;
-      // Preserve the Earth-like map and restore a restrained CWO identity plaque on the central world.
-      // Global colour grade blends turquoise, blue, sea-green, amber and blood-red
-      // highlights over the dark oceans without flattening the terrain relief.
-      const aurora = ctx.createLinearGradient(0, 40, 1024, 470);
-      aurora.addColorStop(0, 'rgba(87,246,222,.10)');
-      aurora.addColorStop(.18, 'rgba(0,190,170,.07)');
-      aurora.addColorStop(.34, 'rgba(55,155,255,.09)');
-      aurora.addColorStop(.50, 'rgba(255,255,255,.035)');
-      aurora.addColorStop(.64, 'rgba(177,220,62,.045)');
-      aurora.addColorStop(.77, 'rgba(255,155,52,.065)');
-      aurora.addColorStop(.90, 'rgba(183,27,48,.075)');
-      aurora.addColorStop(1, 'rgba(5,6,12,.12)');
-      ctx.fillStyle = aurora; ctx.fillRect(0, 0, 1024, 512);
-      ctx.save();
-      ctx.textAlign = 'center';
-      ctx.fillStyle = 'rgba(2,10,20,.68)';
-      ctx.beginPath(); ctx.ellipse(512, 268, 190, 35, 0, 0, Math.PI * 2); ctx.fill();
-      ctx.shadowColor = 'rgba(82,165,255,.92)'; ctx.shadowBlur = 28;
-      ctx.strokeStyle = 'rgba(117,217,255,.98)'; ctx.lineWidth = 2.5;
-      ctx.beginPath(); ctx.ellipse(512, 268, 190, 35, 0, 0, Math.PI * 2); ctx.stroke();
-      ctx.shadowBlur = 0;
-      ctx.font = '700 27px "Space Grotesk", Arial, sans-serif';
-      ctx.fillStyle = '#f5fbff'; ctx.shadowColor = 'rgba(92,174,255,.98)'; ctx.shadowBlur = 24;
-      ctx.font = '800 23px "Space Grotesk", Arial, sans-serif';
-      ctx.letterSpacing = '1.1px';
-      ctx.fillText('CYBER WORLD ORGANIZATION', 512, 263, 348);
-      ctx.font = 'bold 12px monospace'; ctx.fillStyle = '#ff7580';
-      ctx.shadowColor = 'rgba(255,75,95,.95)'; ctx.shadowBlur = 15;
-      // Removed globe-wrap lettering to keep the sphere clean and prevent text crossing its edge.
-      ctx.shadowBlur = 0;
-      ctx.restore();
+      // Keep the globe purely geographic: no CWO lettering, plaque, border, or text overlay.
       const texture = new THREE.CanvasTexture(mapCanvas);
       texture.colorSpace = THREE.SRGBColorSpace;
       texture.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 16);
