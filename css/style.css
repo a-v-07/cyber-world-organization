@@ -2041,3 +2041,11 @@ body.cinematic-mode { background: #000 !important; }
     transition-duration: 0s !important;
   }
 }
+
+
+/* CWO spectral polish: liquid chrome-rainbow typography. */
+:root { --cwo-spectral-gradient: linear-gradient(105deg,#f7fbff 0%,#b8c6d8 8%,#fff 15%,#8fe9ff 23%,#b9a7ff 33%,#fff 41%,#ffb8cf 50%,#fff5dc 59%,#9fffe1 68%,#d6d9ff 77%,#fff 85%,#c7d5e8 94%,#fff 100%); }
+.gradient-text, .hero-title, .scene-title, .section-title, .site-header .brand, .eyebrow, .scene-kicker, .hero-kicker, .domain-card h3, .division-card h3, .partner-card h3 { background-image:var(--cwo-spectral-gradient);background-size:260% 100%;background-position:0% 50%;color:transparent;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 7px rgba(198,225,255,.16));animation:cwo-spectral-shimmer 10s linear infinite; }
+@keyframes cwo-spectral-shimmer { 0%{background-position:0% 50%}100%{background-position:260% 50%} }
+#cyberverse-canvas { filter:saturate(1.12) contrast(1.025); }
+@media(prefers-reduced-motion:reduce){.gradient-text,.hero-title,.scene-title,.section-title,.site-header .brand,.eyebrow,.scene-kicker,.hero-kicker,.domain-card h3,.division-card h3,.partner-card h3{animation:none}}
