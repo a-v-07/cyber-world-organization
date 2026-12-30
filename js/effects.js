@@ -437,338 +437,130 @@
     scene.add(world);
 
     // Procedural equirectangular map: no external image assets needed.
+    // CWO's homeworld is a graphic emblem-sphere, not a photographic Earth.
+    // A glossy midnight-blue surface carries engraved orbital geometry and the
+    // actual CWO mark, with cyan/blue highlights and restrained red signal accents.
     function createWorldTexture() {
       const mapCanvas = document.createElement('canvas');
       mapCanvas.width = 2048; mapCanvas.height = 1024;
       const ctx = mapCanvas.getContext('2d');
-      ctx.scale(2, 2); // 2x texture resolution; all existing map coordinates remain unchanged.
-      const ocean = ctx.createRadialGradient(420, 190, 35, 500, 255, 720);
-      ocean.addColorStop(0, '#1c7291');
-      ocean.addColorStop(.24, '#176e82');
-      ocean.addColorStop(.48, '#124f75');
-      ocean.addColorStop(.72, '#0b2b4b');
-      ocean.addColorStop(1, '#02040c');
-      ctx.fillStyle = ocean; ctx.fillRect(0, 0, 1024, 512);
-      // Recognisable stylised Earth continents, not arbitrary circuit polygons.
-      const shapes = [
-        [[74,106],[102,76],[142,65],[170,83],[195,91],[213,116],[205,139],[229,151],[215,176],[187,185],[175,210],[151,218],[134,198],[117,179],[95,170],[81,145]],
-        [[177,224],[203,232],[224,258],[229,292],[215,326],[202,362],[185,398],[168,377],[158,342],[151,309],[143,276],[155,246]],
-        [[385,100],[409,82],[435,86],[455,103],[479,98],[497,116],[487,134],[461,141],[443,160],[419,153],[402,132]],
-        [[423,164],[451,169],[470,195],[477,224],[466,258],[451,294],[433,327],[416,311],[408,278],[399,248],[404,218],[395,190]],
-        [[514,111],[544,88],[577,78],[610,89],[637,83],[666,96],[691,108],[720,104],[750,118],[778,131],[805,151],[791,171],[765,176],[742,165],[718,186],[694,201],[670,194],[651,214],[628,203],[609,183],[587,179],[572,157],[547,149],[529,134]],
-        [[648,211],[674,219],[695,240],[700,266],[684,287],[670,313],[649,324],[631,303],[626,275],[633,246]],
-        [[760,263],[789,244],[820,248],[849,265],[865,293],[850,318],[825,336],[796,326],[778,302]],
-        [[910,142],[936,124],[961,131],[977,150],[968,174],[946,185],[925,168]],
-        [[311,338],[329,329],[341,340],[337,354],[322,360]]
-      ];
-      // Multispectral terrain grade: cyan coastlines, sea-green lowlands, green
-      // forests, yellow highlands, orange ridges and restrained blood-red hotspots.
-      const landGradient = ctx.createLinearGradient(0, 30, 0, 485);
-      landGradient.addColorStop(0, '#e7f3ed');
-      landGradient.addColorStop(.10, '#c6d9b0');
-      landGradient.addColorStop(.24, '#5f9d68');
-      landGradient.addColorStop(.40, '#39794b');
-      landGradient.addColorStop(.53, '#8eaa65');
-      landGradient.addColorStop(.66, '#c5b17b');
-      landGradient.addColorStop(.78, '#b48a60');
-      landGradient.addColorStop(.90, '#e1d5b4');
-      landGradient.addColorStop(1, '#f1f5f4');
-      ctx.fillStyle = landGradient;
-      ctx.strokeStyle = 'rgba(170,232,235,.22)'; ctx.lineWidth = .65;
-      ctx.shadowColor = 'rgba(64,224,255,.20)'; ctx.shadowBlur = 4;
-      shapes.forEach((points, shapeIndex) => {
-        ctx.beginPath(); points.forEach((point, index) => index ? ctx.lineTo(point[0], point[1]) : ctx.moveTo(point[0], point[1]));
-        ctx.closePath(); ctx.fill(); ctx.stroke();
+      ctx.scale(2, 2);
+      const bg = ctx.createLinearGradient(0, 0, 1024, 512);
+      bg.addColorStop(0, '#071a35');
+      bg.addColorStop(.22, '#0a3c66');
+      bg.addColorStop(.43, '#087e9a');
+      bg.addColorStop(.56, '#103c72');
+      bg.addColorStop(.78, '#07172e');
+      bg.addColorStop(1, '#02050e');
+      ctx.fillStyle = bg; ctx.fillRect(0, 0, 1024, 512);
 
-        // Clip each continent so elevation bands stay on land, like a topographic map.
-        ctx.save();
-        ctx.clip();
-        const bounds = points.reduce((b, point) => ({
-          minX: Math.min(b.minX, point[0]), maxX: Math.max(b.maxX, point[0]),
-          minY: Math.min(b.minY, point[1]), maxY: Math.max(b.maxY, point[1])
-        }), {minX:1024,maxX:0,minY:512,maxY:0});
-        for (let ridge = 0; ridge < 18; ridge++) {
-          const y = bounds.minY + (bounds.maxY - bounds.minY) * ridge / 18;
-          ctx.beginPath();
-          ctx.moveTo(bounds.minX - 12, y);
-          ctx.bezierCurveTo(bounds.minX + (bounds.maxX-bounds.minX)*.28, y - 15 - shapeIndex,
-            bounds.minX + (bounds.maxX-bounds.minX)*.68, y + 17 + shapeIndex,
-            bounds.maxX + 12, y - 2);
-          ctx.strokeStyle = ridge % 6 === 0 ? 'rgba(255,246,187,.48)' :
-            ridge % 3 === 0 ? 'rgba(255,172,89,.25)' : 'rgba(3,27,40,.22)';
-          ctx.lineWidth = ridge % 6 === 0 ? 1.35 : .7;
-          ctx.stroke();
-        }
-        // Sparse highlight peaks and darker valleys add visual elevation cues.
-        for (let peak = 0; peak < 22; peak++) {
-          const px = bounds.minX + ((peak * 37 + shapeIndex * 19) % 101) / 101 * (bounds.maxX - bounds.minX);
-          const py = bounds.minY + ((peak * 53 + shapeIndex * 11) % 97) / 97 * (bounds.maxY - bounds.minY);
-          const glow = ctx.createRadialGradient(px, py, 0, px, py, 5 + peak % 7);
-          glow.addColorStop(0, peak % 4 === 0 ? 'rgba(255,247,208,.72)' : 'rgba(6,35,42,.34)');
-          glow.addColorStop(1, 'rgba(0,0,0,0)');
-          ctx.fillStyle = glow;
-          ctx.fillRect(px - 12, py - 12, 24, 24);
-        }
-        ctx.restore();
-      });
-      ctx.shadowBlur = 0;
-
-      // HD surface pass: deterministic fine-grain ocean relief and terrain shading.
-      // Kept procedural so the planet has no fragile third-party image dependency.
-      let terrainSeed = 41723;
-      const terrainRandom = () => {
-        terrainSeed = (terrainSeed * 16807) % 2147483647;
-        return (terrainSeed - 1) / 2147483646;
-      };
-      for (let i = 0; i < 1900; i++) {
-        const x = terrainRandom() * 1024;
-        const y = 30 + terrainRandom() * 452;
-        const radius = 1.2 + terrainRandom() * 8.5;
-        const oceanMark = terrainRandom() > .36;
-        ctx.beginPath();
-        ctx.ellipse(x, y, radius * (1.2 + terrainRandom()), radius * .28, terrainRandom() * Math.PI, 0, Math.PI * 2);
-        ctx.fillStyle = oceanMark
-          ? (terrainRandom() > .5 ? 'rgba(83,164,226,.055)' : 'rgba(0,5,20,.09)')
-          : (terrainRandom() > .5 ? 'rgba(184,218,255,.12)' : 'rgba(3,20,42,.16)');
-        ctx.fill();
-      }
-      // Fine coast-following striations suggest elevation instead of flat vector land.
+      // Fine engraved latitude/longitude lines create a spherical, Earth-like form
+      // without realistic continents, satellite imagery or an external Earth texture.
       ctx.save();
-      ctx.globalAlpha = .2;
-      ctx.lineWidth = .65;
-      for (let i = 0; i < 420; i++) {
-        const x = terrainRandom() * 1024;
-        const y = 65 + terrainRandom() * 385;
+      ctx.strokeStyle = 'rgba(106,220,255,.32)';
+      ctx.lineWidth = .9;
+      for (let y = 24; y < 512; y += 24) {
+        const poleDistance = Math.abs(y - 256) / 256;
         ctx.beginPath();
-        ctx.moveTo(x, y);
-        ctx.bezierCurveTo(x + 4, y - 3, x + 7, y + 5, x + 12, y + 1);
-        ctx.strokeStyle = i % 3 === 0 ? '#c7e2ff' : '#102f54';
+        ctx.ellipse(512, y, 510 * Math.sqrt(Math.max(.05, 1 - poleDistance * poleDistance)), 10 + poleDistance * 15, 0, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+      for (let x = 0; x <= 1024; x += 64) {
+        ctx.beginPath();
+        ctx.ellipse(x, 256, 16 + Math.abs(x - 512) * .15, 254, 0, 0, Math.PI * 2);
         ctx.stroke();
       }
       ctx.restore();
 
-      // Polar ice and blue ocean relief add depth while keeping the map readable.
-      ctx.fillStyle = 'rgba(220,239,255,.68)';
-      ctx.beginPath(); ctx.ellipse(512, 22, 160, 17, 0, 0, Math.PI*2); ctx.fill();
-      ctx.beginPath(); ctx.ellipse(512, 489, 190, 13, 0, 0, Math.PI*2); ctx.fill();
-      ctx.strokeStyle = 'rgba(117,217,255,.18)'; ctx.lineWidth = 1;
-      for (let y = 32; y < 512; y += 32) {
-        ctx.beginPath(); ctx.ellipse(512, y, 510, 23, 0, 0, Math.PI * 2); ctx.stroke();
+      // Engraved digital pathways and small signal nodes, deliberately sparse
+      // enough to keep the CWO insignia as the unmistakable centrepiece.
+      for (let i = 0; i < 72; i++) {
+        const x = (i * 137 + 29) % 1024;
+        const y = 42 + ((i * 83 + 17) % 428);
+        const w = 10 + (i % 5) * 7;
+        ctx.beginPath();
+        ctx.moveTo(x - w, y);
+        ctx.lineTo(x - w * .35, y);
+        ctx.lineTo(x, y - (i % 2 ? 5 : -5));
+        ctx.lineTo(x + w, y - (i % 2 ? 5 : -5));
+        ctx.strokeStyle = i % 4 === 0 ? 'rgba(255,65,90,.52)' : 'rgba(89,219,255,.4)';
+        ctx.lineWidth = i % 4 === 0 ? 1.15 : .8;
+        ctx.stroke();
+        ctx.beginPath(); ctx.arc(x, y, i % 5 === 0 ? 2 : 1.1, 0, Math.PI * 2);
+        ctx.fillStyle = i % 4 === 0 ? '#ff4058' : '#71e7ff'; ctx.fill();
       }
-      for (let x = 0; x < 1024; x += 64) {
-        ctx.beginPath(); ctx.ellipse(x, 256, 20, 256, 0, 0, Math.PI * 2); ctx.stroke();
-      }
-      ctx.fillStyle = '#75d9ff';
-      for (let i = 0; i < 90; i++) {
-        const x = (i * 137) % 1024, y = (i * 73) % 512;
-        ctx.globalAlpha = .2 + (i % 5) * .1;
-        ctx.fillRect(x, y, 2, 2);
-      }
-      ctx.globalAlpha = 1;
-      // Preserve the Earth-like map and restore a restrained CWO identity plaque on the central world.
-      // Global colour grade blends turquoise, blue, sea-green, amber and blood-red
-      // highlights over the dark oceans without flattening the terrain relief.
-      const aurora = ctx.createLinearGradient(0, 40, 1024, 470);
-      aurora.addColorStop(0, 'rgba(87,246,222,.10)');
-      aurora.addColorStop(.18, 'rgba(0,190,170,.07)');
-      aurora.addColorStop(.34, 'rgba(55,155,255,.09)');
-      aurora.addColorStop(.50, 'rgba(255,255,255,.035)');
-      aurora.addColorStop(.64, 'rgba(177,220,62,.045)');
-      aurora.addColorStop(.77, 'rgba(255,155,52,.065)');
-      aurora.addColorStop(.90, 'rgba(183,27,48,.075)');
-      aurora.addColorStop(1, 'rgba(5,6,12,.12)');
-      ctx.fillStyle = aurora; ctx.fillRect(0, 0, 1024, 512);
+
+      // The broad centre engraving hides the distracting seam/line beneath the
+      // logo instead of allowing a bare ring or latitude line to cut through it.
+      const plaque = ctx.createRadialGradient(512, 256, 16, 512, 256, 236);
+      plaque.addColorStop(0, 'rgba(4,19,43,.96)');
+      plaque.addColorStop(.62, 'rgba(3,15,35,.90)');
+      plaque.addColorStop(1, 'rgba(3,12,28,0)');
+      ctx.fillStyle = plaque; ctx.fillRect(265, 105, 494, 302);
+
       ctx.save();
       ctx.textAlign = 'center';
-      ctx.fillStyle = 'rgba(2,10,20,.68)';
-      ctx.beginPath(); ctx.ellipse(512, 268, 190, 35, 0, 0, Math.PI * 2); ctx.fill();
-      ctx.shadowColor = 'rgba(82,165,255,.92)'; ctx.shadowBlur = 28;
-      ctx.strokeStyle = 'rgba(117,217,255,.98)'; ctx.lineWidth = 2.5;
-      ctx.beginPath(); ctx.ellipse(512, 268, 190, 35, 0, 0, Math.PI * 2); ctx.stroke();
+      ctx.shadowColor = 'rgba(46,170,255,.98)';
+      ctx.shadowBlur = 30;
+      ctx.strokeStyle = 'rgba(79,207,255,.94)';
+      ctx.lineWidth = 2.5;
+      ctx.beginPath(); ctx.ellipse(512, 256, 220, 72, 0, 0, Math.PI * 2); ctx.stroke();
+      ctx.shadowColor = 'rgba(255,53,83,.8)';
+      ctx.shadowBlur = 18;
+      ctx.strokeStyle = 'rgba(255,63,91,.82)';
+      ctx.lineWidth = 1.4;
+      ctx.beginPath(); ctx.ellipse(512, 256, 203, 60, -.045, .15, Math.PI * 1.15); ctx.stroke();
       ctx.shadowBlur = 0;
-      ctx.font = '700 27px "Space Grotesk", Arial, sans-serif';
-      ctx.fillStyle = '#f5fbff'; ctx.shadowColor = 'rgba(92,174,255,.98)'; ctx.shadowBlur = 24;
-      ctx.font = '800 23px "Space Grotesk", Arial, sans-serif';
-      ctx.letterSpacing = '1.1px';
-      ctx.fillText('CYBER WORLD ORGANIZATION', 512, 263, 348);
-      ctx.font = 'bold 12px monospace'; ctx.fillStyle = '#ff7580';
-      ctx.shadowColor = 'rgba(255,75,95,.95)'; ctx.shadowBlur = 15;
-      // Removed globe-wrap lettering to keep the sphere clean and prevent text crossing its edge.
-      ctx.shadowBlur = 0;
-      ctx.restore();
+
+      // Load the official CWO logo into the texture so the mark is engraved onto
+      // the sphere itself, not displayed in a floating HTML box.
+      const logo = new Image();
+      logo.crossOrigin = 'anonymous';
+      logo.onload = () => {
+        ctx.save();
+        ctx.globalCompositeOperation = 'screen';
+        ctx.shadowColor = 'rgba(70,190,255,.98)';
+        ctx.shadowBlur = 26;
+        const ratio = Math.min(220 / logo.width, 130 / logo.height);
+        const w = logo.width * ratio, h = logo.height * ratio;
+        ctx.drawImage(logo, 512 - w / 2, 221 - h / 2, w, h);
+        ctx.restore();
+        ctx.save();
+        ctx.font = '800 25px "Space Grotesk", Arial, sans-serif';
+        ctx.letterSpacing = '1.4px';
+        ctx.fillStyle = '#f4fbff';
+        ctx.shadowColor = 'rgba(62,178,255,.98)';
+        ctx.shadowBlur = 22;
+        ctx.fillText('CYBER WORLD ORGANIZATION', 512, 322, 390);
+        ctx.restore();
+        texture.needsUpdate = true;
+      };
+      logo.onerror = () => {
+        ctx.save();
+        ctx.font = '900 62px "Space Grotesk", Arial, sans-serif';
+        ctx.fillStyle = '#f4fbff';
+        ctx.shadowColor = 'rgba(62,178,255,.98)'; ctx.shadowBlur = 24;
+        ctx.fillText('CWO', 512, 267);
+        ctx.font = '800 23px "Space Grotesk", Arial, sans-serif';
+        ctx.fillText('CYBER WORLD ORGANIZATION', 512, 322, 390);
+        ctx.restore();
+        texture.needsUpdate = true;
+      };
       const texture = new THREE.CanvasTexture(mapCanvas);
       texture.colorSpace = THREE.SRGBColorSpace;
       texture.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 16);
-
-      // Replace the illustrative continent silhouettes with real Natural Earth
-      // country geometry. The 1:110m dataset is appropriate for a full-globe view.
-      // If the network is unavailable, the original procedural map remains as fallback.
-      (async () => {
-        try {
-          const [topojson, response] = await Promise.all([
-            import('https://cdn.jsdelivr.net/npm/topojson-client@3/+esm'),
-            fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json', {cache: 'force-cache'})
-          ]);
-          if (!response.ok) throw new Error('World boundary dataset unavailable');
-          const topology = await response.json();
-          const countries = topojson.feature(topology, topology.objects.countries);
-          const project = ([longitude, latitude]) => [
-            (longitude + 180) / 360 * 1024,
-            (90 - Math.max(-90, Math.min(90, latitude))) / 180 * 512
-          ];
-          const traceRing = ring => {
-            ring.forEach((coordinate, index) => {
-              const [x, y] = project(coordinate);
-              if (index === 0) ctx.moveTo(x, y);
-              else {
-                const [prevX] = project(ring[index - 1]);
-                // Avoid drawing a long false segment across the map seam.
-                if (Math.abs(x - prevX) > 512) { ctx.stroke(); ctx.beginPath(); ctx.moveTo(x, y); }
-                else ctx.lineTo(x, y);
-              }
-            });
-          };
-
-          // Redraw the texture cleanly so no hand-drawn coastlines show beneath
-          // the real geographic data.
-          ctx.save();
-          ctx.setTransform(2, 0, 0, 2, 0, 0);
-          ctx.clearRect(0, 0, 1024, 512);
-          const accurateOcean = ctx.createLinearGradient(0, 0, 1024, 512);
-          accurateOcean.addColorStop(0, '#173b66');
-          accurateOcean.addColorStop(.22, '#087f91');
-          accurateOcean.addColorStop(.38, '#42d9c0');
-          accurateOcean.addColorStop(.50, '#1261a4');
-          accurateOcean.addColorStop(.68, '#12345b');
-          accurateOcean.addColorStop(.84, '#071827');
-          accurateOcean.addColorStop(1, '#02040c');
-          ctx.fillStyle = accurateOcean;
-          ctx.fillRect(0, 0, 1024, 512);
-
-          const accurateLand = ctx.createLinearGradient(0, 25, 0, 485);
-          accurateLand.addColorStop(0, '#e7f3ed');
-          accurateLand.addColorStop(.10, '#c6d9b0');
-          accurateLand.addColorStop(.24, '#5f9d68');
-          accurateLand.addColorStop(.40, '#39794b');
-          accurateLand.addColorStop(.53, '#8eaa65');
-          accurateLand.addColorStop(.66, '#c5b17b');
-          accurateLand.addColorStop(.78, '#b48a60');
-          accurateLand.addColorStop(.90, '#e1d5b4');
-          accurateLand.addColorStop(1, '#f1f5f4');
-
-          // Draw all country polygons from the same global dataset; outlines
-          // follow actual coastlines and international boundaries, not sketches.
-          countries.features.forEach(feature => {
-            const geometry = feature.geometry;
-            if (!geometry) return;
-            const polygons = geometry.type === 'Polygon' ? [geometry.coordinates] :
-              geometry.type === 'MultiPolygon' ? geometry.coordinates : [];
-            polygons.forEach(polygon => {
-              const outer = polygon[0];
-              if (!outer || outer.length < 3) return;
-              ctx.beginPath();
-              traceRing(outer);
-              ctx.closePath();
-              ctx.fillStyle = accurateLand;
-              ctx.fill();
-              ctx.strokeStyle = 'rgba(226,250,255,.82)';
-              ctx.lineWidth = .72;
-              ctx.shadowColor = 'rgba(64,224,255,.42)';
-              ctx.shadowBlur = 4;
-              ctx.stroke();
-            });
-          });
-          ctx.shadowBlur = 0;
-
-          // Fine, subtle topographic-style lines add terrain texture without
-          // changing the underlying geographic borders.
-          ctx.save();
-          ctx.globalAlpha = .16;
-          ctx.strokeStyle = '#fff1a8';
-          ctx.lineWidth = .7;
-          for (let y = 55; y < 470; y += 9) {
-            ctx.beginPath();
-            ctx.moveTo(0, y);
-            ctx.bezierCurveTo(260, y - 18, 620, y + 21, 1024, y - 5);
-            ctx.stroke();
-          }
-          ctx.restore();
-
-          const auroraGrade = ctx.createLinearGradient(0, 40, 1024, 470);
-          auroraGrade.addColorStop(0, 'rgba(87,246,222,.09)');
-          auroraGrade.addColorStop(.22, 'rgba(0,190,170,.06)');
-          auroraGrade.addColorStop(.40, 'rgba(55,155,255,.08)');
-          auroraGrade.addColorStop(.62, 'rgba(177,220,62,.045)');
-          auroraGrade.addColorStop(.78, 'rgba(255,155,52,.06)');
-          auroraGrade.addColorStop(.92, 'rgba(183,27,48,.07)');
-          auroraGrade.addColorStop(1, 'rgba(5,6,12,.12)');
-          ctx.fillStyle = auroraGrade;
-          ctx.fillRect(0, 0, 1024, 512);
-
-          // Keep the original CWO identity plaque over the accurate map.
-          ctx.textAlign = 'center';
-          ctx.fillStyle = 'rgba(2,10,20,.68)';
-          ctx.beginPath();
-          ctx.ellipse(512, 268, 190, 35, 0, 0, Math.PI * 2);
-          ctx.fill();
-          ctx.shadowColor = 'rgba(82,165,255,.92)';
-          ctx.shadowBlur = 24;
-          ctx.strokeStyle = 'rgba(117,217,255,.98)';
-          ctx.lineWidth = 2.5;
-          ctx.beginPath();
-          ctx.ellipse(512, 268, 190, 35, 0, 0, Math.PI * 2);
-          ctx.stroke();
-          ctx.shadowBlur = 0;
-          ctx.font = '700 27px "Space Grotesk", Arial, sans-serif';
-          ctx.fillStyle = '#f5fbff';
-          ctx.shadowColor = 'rgba(92,174,255,.98)';
-          ctx.shadowBlur = 22;
-          ctx.font = '800 23px "Space Grotesk", Arial, sans-serif';
-      ctx.letterSpacing = '1.1px';
-      ctx.fillText('CYBER WORLD ORGANIZATION', 512, 263, 348);
-          ctx.font = 'bold 12px monospace';
-          ctx.fillStyle = '#ff7580';
-          ctx.shadowColor = 'rgba(255,75,95,.95)';
-          ctx.shadowBlur = 12;
-          // Intentionally no lettering on the Earth texture.
-          ctx.restore();
-          texture.needsUpdate = true;
-        } catch (error) {
-          console.warn('Accurate country outlines could not load; keeping the fallback globe texture.', error);
-        }
-      })();
-
+      logo.src = 'https://cwo.pages.dev/assets/cwo-logo.png';
+      ctx.restore();
       return texture;
     }
 
-    const core = new THREE.Group();
-    core.position.set(1.4, 0, 0);
-    world.add(core);
-    // A much larger, physically shaded Earth sphere; no text or graphic overlays on its surface.
-    const globeGeometry = new THREE.SphereGeometry(6.1, 192, 160);
+        const globeGeometry = new THREE.SphereGeometry(6.1, 192, 160);
     const globeMaterial = new THREE.MeshStandardMaterial({
-      map: createWorldTexture(), color: 0xb4e8ff,
-      roughness: .78, metalness: .04, emissive: 0x06101c, emissiveIntensity: .12
+      map: createWorldTexture(), color: 0xe0f7ff,
+      roughness: .19, metalness: .62, emissive: 0x062b55, emissiveIntensity: .48
     });
-    // Real surface-normal data adds subtle mountain and ocean relief under the key light.
-    // The generated map remains the fallback if the texture host is unavailable.
-    try {
-      const surfaceLoader = new THREE.TextureLoader();
-      surfaceLoader.load(
-        'https://threejs.org/examples/textures/planets/earth_normal_2048.jpg',
-        normalTexture => {
-          normalTexture.colorSpace = THREE.NoColorSpace;
-          normalTexture.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 16);
-          globeMaterial.normalMap = normalTexture;
-          globeMaterial.normalScale.set(.34, .34);
-          globeMaterial.needsUpdate = true;
-        },
-        undefined,
-        error => console.warn('Earth relief texture unavailable; using procedural surface shading.', error)
-      );
-    } catch (error) {
-      console.warn('Earth relief texture could not be initialized.', error);
-    }
+    // The sphere uses its own graphic texture and glossy material; no photographic
+    // Earth normal map is applied, keeping the CWO insignia crisp and integrated.
     const globe = new THREE.Mesh(globeGeometry, globeMaterial);
     core.add(globe);
     // Removed the decorative wireframe: it created the unwanted hard colour-separation lines.
