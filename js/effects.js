@@ -18,7 +18,7 @@
     const count = Math.min(150, Math.floor(starWidth * starHeight / 8500));
     matrixFont = starWidth < 600 ? 10 : 12;
     // Sparse Matrix rain: reserve most of the view for the starfield and celestial events.
-    const matrixCount = Math.max(3, Math.floor(starWidth / matrixFont * 0.11));
+    const matrixCount = Math.max(2, Math.floor(starWidth / matrixFont * 0.045));
     matrixColumns = Array.from({length: matrixCount}, (_, i) => ({x: (i + Math.random() * .7) * starWidth / matrixCount, y: Math.random() * starHeight, speed: .65 + Math.random() * 1.5, chars: Array.from({length: 7 + Math.floor(Math.random() * 7)}, () => matrixGlyphs[Math.floor(Math.random() * matrixGlyphs.length)])}));
     stars = Array.from({length: count}, () => ({
       x: Math.random() * starWidth, y: Math.random() * starHeight,
@@ -98,7 +98,7 @@
         starContext.shadowBlur = j === 0 ? 10 : 2;
         starContext.shadowColor = hue;
         starContext.fillStyle = j === 0 ? '#ffffff' : hue;
-        starContext.globalAlpha = j === 0 ? .58 : .025 + fade * .105;
+        starContext.globalAlpha = j === 0 ? .38 : .012 + fade * .055;
         starContext.fillText(column.chars[j], column.x, y);
       }
     }
@@ -443,16 +443,16 @@
       ];
       // Multispectral terrain grade: cyan coastlines, sea-green lowlands, green
       // forests, yellow highlands, orange ridges and restrained blood-red hotspots.
-      const landGradient = ctx.createLinearGradient(0, 45, 0, 445);
-      landGradient.addColorStop(0, '#e8fbff');
-      landGradient.addColorStop(.12, '#63e6d0');
-      landGradient.addColorStop(.28, '#2baf91');
-      landGradient.addColorStop(.43, '#398c55');
-      landGradient.addColorStop(.57, '#a9c94b');
-      landGradient.addColorStop(.70, '#f0c34d');
-      landGradient.addColorStop(.82, '#e98942');
-      landGradient.addColorStop(.93, '#a92f3d');
-      landGradient.addColorStop(1, '#5b172e');
+      const landGradient = ctx.createLinearGradient(0, 30, 0, 485);
+      landGradient.addColorStop(0, '#e7f3ed');
+      landGradient.addColorStop(.10, '#c6d9b0');
+      landGradient.addColorStop(.24, '#5f9d68');
+      landGradient.addColorStop(.40, '#39794b');
+      landGradient.addColorStop(.53, '#8eaa65');
+      landGradient.addColorStop(.66, '#c5b17b');
+      landGradient.addColorStop(.78, '#b48a60');
+      landGradient.addColorStop(.90, '#e1d5b4');
+      landGradient.addColorStop(1, '#f1f5f4');
       ctx.fillStyle = landGradient;
       ctx.strokeStyle = 'rgba(225,250,255,.82)'; ctx.lineWidth = 1.25;
       ctx.shadowColor = 'rgba(64,224,255,.52)'; ctx.shadowBlur = 12;
@@ -549,13 +549,13 @@
       // Global colour grade blends turquoise, blue, sea-green, amber and blood-red
       // highlights over the dark oceans without flattening the terrain relief.
       const aurora = ctx.createLinearGradient(0, 40, 1024, 470);
-      aurora.addColorStop(0, 'rgba(87,246,222,.13)');
-      aurora.addColorStop(.18, 'rgba(0,190,170,.10)');
-      aurora.addColorStop(.34, 'rgba(55,155,255,.14)');
+      aurora.addColorStop(0, 'rgba(87,246,222,.10)');
+      aurora.addColorStop(.18, 'rgba(0,190,170,.07)');
+      aurora.addColorStop(.34, 'rgba(55,155,255,.09)');
       aurora.addColorStop(.50, 'rgba(255,255,255,.035)');
-      aurora.addColorStop(.64, 'rgba(177,220,62,.085)');
-      aurora.addColorStop(.77, 'rgba(255,155,52,.11)');
-      aurora.addColorStop(.90, 'rgba(183,27,48,.13)');
+      aurora.addColorStop(.64, 'rgba(177,220,62,.045)');
+      aurora.addColorStop(.77, 'rgba(255,155,52,.065)');
+      aurora.addColorStop(.90, 'rgba(183,27,48,.075)');
       aurora.addColorStop(1, 'rgba(5,6,12,.12)');
       ctx.fillStyle = aurora; ctx.fillRect(0, 0, 1024, 512);
       ctx.save();
@@ -568,7 +568,9 @@
       ctx.shadowBlur = 0;
       ctx.font = '700 27px "Space Grotesk", Arial, sans-serif';
       ctx.fillStyle = '#f5fbff'; ctx.shadowColor = 'rgba(92,174,255,.98)'; ctx.shadowBlur = 24;
-      ctx.fillText('Cyber World Organization', 512, 263, 352);
+      ctx.font = '800 23px "Space Grotesk", Arial, sans-serif';
+      ctx.letterSpacing = '1.1px';
+      ctx.fillText('CYBER WORLD ORGANIZATION', 512, 263, 348);
       ctx.font = 'bold 12px monospace'; ctx.fillStyle = '#ff7580';
       ctx.shadowColor = 'rgba(255,75,95,.95)'; ctx.shadowBlur = 15;
       ctx.fillText('SECURE  /  EDUCATE  /  EMPOWER', 512, 284);
@@ -623,16 +625,16 @@
           ctx.fillStyle = accurateOcean;
           ctx.fillRect(0, 0, 1024, 512);
 
-          const accurateLand = ctx.createLinearGradient(0, 35, 0, 470);
-          accurateLand.addColorStop(0, '#e8fbff');
-          accurateLand.addColorStop(.12, '#63e6d0');
-          accurateLand.addColorStop(.28, '#2baf91');
-          accurateLand.addColorStop(.43, '#398c55');
-          accurateLand.addColorStop(.57, '#a9c94b');
-          accurateLand.addColorStop(.70, '#f0c34d');
-          accurateLand.addColorStop(.82, '#e98942');
-          accurateLand.addColorStop(.93, '#a92f3d');
-          accurateLand.addColorStop(1, '#5b172e');
+          const accurateLand = ctx.createLinearGradient(0, 25, 0, 485);
+          accurateLand.addColorStop(0, '#e7f3ed');
+          accurateLand.addColorStop(.10, '#c6d9b0');
+          accurateLand.addColorStop(.24, '#5f9d68');
+          accurateLand.addColorStop(.40, '#39794b');
+          accurateLand.addColorStop(.53, '#8eaa65');
+          accurateLand.addColorStop(.66, '#c5b17b');
+          accurateLand.addColorStop(.78, '#b48a60');
+          accurateLand.addColorStop(.90, '#e1d5b4');
+          accurateLand.addColorStop(1, '#f1f5f4');
 
           // Draw all country polygons from the same global dataset; outlines
           // follow actual coastlines and international boundaries, not sketches.
@@ -673,12 +675,12 @@
           ctx.restore();
 
           const auroraGrade = ctx.createLinearGradient(0, 40, 1024, 470);
-          auroraGrade.addColorStop(0, 'rgba(87,246,222,.10)');
-          auroraGrade.addColorStop(.22, 'rgba(0,190,170,.08)');
-          auroraGrade.addColorStop(.40, 'rgba(55,155,255,.10)');
-          auroraGrade.addColorStop(.62, 'rgba(177,220,62,.055)');
-          auroraGrade.addColorStop(.78, 'rgba(255,155,52,.08)');
-          auroraGrade.addColorStop(.92, 'rgba(183,27,48,.09)');
+          auroraGrade.addColorStop(0, 'rgba(87,246,222,.09)');
+          auroraGrade.addColorStop(.22, 'rgba(0,190,170,.06)');
+          auroraGrade.addColorStop(.40, 'rgba(55,155,255,.08)');
+          auroraGrade.addColorStop(.62, 'rgba(177,220,62,.045)');
+          auroraGrade.addColorStop(.78, 'rgba(255,155,52,.06)');
+          auroraGrade.addColorStop(.92, 'rgba(183,27,48,.07)');
           auroraGrade.addColorStop(1, 'rgba(5,6,12,.12)');
           ctx.fillStyle = auroraGrade;
           ctx.fillRect(0, 0, 1024, 512);
@@ -701,7 +703,9 @@
           ctx.fillStyle = '#f5fbff';
           ctx.shadowColor = 'rgba(92,174,255,.98)';
           ctx.shadowBlur = 22;
-          ctx.fillText('Cyber World Organization', 512, 263, 352);
+          ctx.font = '800 23px "Space Grotesk", Arial, sans-serif';
+      ctx.letterSpacing = '1.1px';
+      ctx.fillText('CYBER WORLD ORGANIZATION', 512, 263, 348);
           ctx.font = 'bold 12px monospace';
           ctx.fillStyle = '#ff7580';
           ctx.shadowColor = 'rgba(255,75,95,.95)';
@@ -723,7 +727,7 @@
     const globeGeometry = new THREE.SphereGeometry(3.05, 160, 128);
     const globeMaterial = new THREE.MeshStandardMaterial({
       map: createWorldTexture(), color: 0xb4e8ff,
-      roughness: .34, metalness: .42, emissive: 0x0a3650, emissiveIntensity: .48
+      roughness: .62, metalness: .12, emissive: 0x061b2b, emissiveIntensity: .22
     });
     const globe = new THREE.Mesh(globeGeometry, globeMaterial);
     core.add(globe);
