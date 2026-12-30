@@ -1074,6 +1074,118 @@
     );
     scene.add(particleField);
 
+    // GOD-PARTICLE UPGRADE: layered volumetric star dust and spectral energy motes.
+    // A small custom shader gives every particle a soft luminous core and feathered halo
+    // without loading textures or creating thousands of individual mesh objects.
+    function createSpectralField(count, innerRadius, outerRadius, sizeMin, sizeMax, seed) {
+      let state = seed >>> 0;
+      const random = () => {
+        state = (Math.imul(state, 1664525) + 1013904223) >>> 0;
+        return state / 4294967296;
+      };
+      const positions = new Float32Array(count * 3);
+      const colors = new Float32Array(count * 3);
+      const sizes = new Float32Array(count);
+      const phases = new Float32Array(count);
+      const palette = [
+        [0.34, 0.93, 1.00], // ice cyan
+        [0.18, 0.56, 1.00], // electric blue
+        [0.28, 1.00, 0.72], // sea green
+        [0.76, 1.00, 0.35], // aurora lime
+        [1.00, 0.61, 0.24], // amber
+        [1.00, 0.20, 0.32], // blood red
+        [0.88, 0.96, 1.00]  // starlight
+      ];
+      for (let i = 0; i < count; i++) {
+        const radius = innerRadius + Math.pow(random(), .72) * (outerRadius - innerRadius);
+        const theta = random() * Math.PI * 2;
+        const z = random() * 2 - 1;
+        const planar = Math.sqrt(Math.max(0, 1 - z * z));
+        positions[i * 3] = 1.4 + radius * planar * Math.cos(theta);
+        positions[i * 3 + 1] = radius * z;
+        positions[i * 3 + 2] = radius * planar * Math.sin(theta);
+        const color = palette[Math.floor(random() * palette.length)];
+        const intensity = .55 + random() * .65;
+        colors[i * 3] = color[0] * intensity;
+        colors[i * 3 + 1] = color[1] * intensity;
+        colors[i * 3 + 2] = color[2] * intensity;
+        sizes[i] = sizeMin + random() * (sizeMax - sizeMin);
+        phases[i] = random() * Math.PI * 2;
+      }
+      const geometry = new THREE.BufferGeometry();
+      geometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+      geometry.setAttribute('aColor', new THREE.BufferAttribute(colors, 3));
+      geometry.setAttribute('aSize', new THREE.BufferAttribute(sizes, 1));
+      geometry.setAttribute('aPhase', new THREE.BufferAttribute(phases, 1));
+      const material = new THREE.ShaderMaterial({
+        transparent: true,
+        depthWrite: false,
+        blending: THREE.AdditiveBlending,
+        uniforms: { uTime: { value: 0 }, uPixelRatio: { value: Math.min(window.devicePixelRatio || 1, 1.5) } },
+        vertexShader: `
+          attribute vec3 aColor;
+          attribute float aSize;
+          attribute float aPhase;
+          uniform float uTime;
+          uniform float uPixelRatio;
+          varying vec3 vColor;
+          varying float vTwinkle;
+          void main() {
+            vColor = aColor;
+            vTwinkle = 0.62 + 0.38 * sin(uTime * (0.65 + aPhase * 0.16) + aPhase);
+            vec4 mvPosition = modelViewMatrix * vec4(position, 1.0);
+            gl_Position = projectionMatrix * mvPosition;
+            gl_PointSize = clamp(aSize * uPixelRatio * (34.0 / max(1.0, -mvPosition.z)), 1.0, 8.0);
+          }
+        `,
+        fragmentShader: `
+          varying vec3 vColor;
+          varying float vTwinkle;
+          void main() {
+            vec2 p = gl_PointCoord - vec2(0.5);
+            float d = length(p);
+            if (d > 0.5) discard;
+            float core = exp(-d * 24.0);
+            float halo = exp(-d * 8.0) * 0.42;
+            float alpha = (core + halo) * vTwinkle;
+            gl_FragColor = vec4(vColor * (1.0 + core * 1.7), alpha);
+          }
+        `
+      });
+      return new THREE.Points(geometry, material);
+    }
+    const cosmicDust = createSpectralField(
+      window.innerWidth < 650 ? 1250 : 2600, 24, 86, 1.1, 3.4, 73421
+    );
+    cosmicDust.frustumCulled = false;
+    scene.add(cosmicDust);
+    const nearEnergyMotes = createSpectralField(
+      window.innerWidth < 650 ? 380 : 850, 7.5, 22, 1.8, 5.2, 98231
+    );
+    nearEnergyMotes.frustumCulled = false;
+    scene.add(nearEnergyMotes);
+
+    // Fine energy filaments wrap the central world like magnetic field lines.
+    const spectralRings = [];
+    [
+      { radius: 5.55, tube: .009, color: 0x45f3e3, opacity: .42, rotation: [.42, .8, .15] },
+      { radius: 6.15, tube: .006, color: 0x398dff, opacity: .36, rotation: [1.1, .1, .62] },
+      { radius: 7.15, tube: .008, color: 0xffa342, opacity: .24, rotation: [.75, 1.2, -.42] },
+      { radius: 7.65, tube: .005, color: 0xff304e, opacity: .24, rotation: [1.4, -.55, .25] }
+    ].forEach((spec, index) => {
+      const ring = new THREE.Mesh(
+        new THREE.TorusGeometry(spec.radius, spec.tube, 6, 240),
+        new THREE.MeshBasicMaterial({
+          color: spec.color, transparent: true, opacity: spec.opacity,
+          blending: THREE.AdditiveBlending, depthWrite: false
+        })
+      );
+      ring.rotation.set(...spec.rotation);
+      ring.position.set(1.4, (index % 2 ? -.45 : .35), -.2);
+      world.add(ring);
+      spectralRings.push({ ring, speed: (index % 2 ? -1 : 1) * (.012 + index * .004) });
+    });
+
     const travelParticles = travelCurves.map(item => {
       const particle = new THREE.Mesh(
         new THREE.SphereGeometry(.055, 10, 8),
@@ -1203,6 +1315,17 @@
         orbitC.rotation.z += delta * .014;
         orbitD.rotation.z -= delta * .018;
         particleField.rotation.y += delta * .002;
+        cosmicDust.material.uniforms.uTime.value = clock.elapsedTime;
+        nearEnergyMotes.material.uniforms.uTime.value = clock.elapsedTime * 1.45;
+        cosmicDust.rotation.y += delta * .0009;
+        cosmicDust.rotation.x += delta * .00012;
+        nearEnergyMotes.rotation.y -= delta * .006;
+        nearEnergyMotes.rotation.z += delta * .0012;
+        spectralRings.forEach(({ring, speed}, i) => {
+          ring.rotation.z += delta * speed;
+          ring.rotation.x += delta * speed * .28;
+          ring.material.opacity = (i < 2 ? .32 : .18) + .10 * (0.5 + 0.5 * Math.sin(clock.elapsedTime * .8 + i));
+        });
         stationGroups.forEach((station, i) => {
           const d = station.userData;
           if (d.rotationSpeed) station.rotation.y += delta * d.rotationSpeed;
