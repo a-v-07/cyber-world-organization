@@ -1,8 +1,18 @@
+const HEALTH_HEADERS = {
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "strict-transport-security": "max-age=31536000; includeSubDomains",
+  "referrer-policy": "strict-origin-when-cross-origin",
+  "x-frame-options": "DENY",
+  "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+  "content-security-policy": "default-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+};
+
 export async function onRequestGet({ env }) {
   if (!env.CWO_DB) {
     return Response.json(
       { ok: false, database: "not_configured" },
-      { status: 503, headers: { "cache-control": "no-store", "x-content-type-options": "nosniff" } }
+      { status: 503, headers: HEALTH_HEADERS }
     );
   }
 
@@ -14,19 +24,19 @@ export async function onRequestGet({ env }) {
     if (!table) {
       return Response.json(
         { ok: false, database: "connected_schema_pending" },
-        { status: 503, headers: { "cache-control": "no-store", "x-content-type-options": "nosniff" } }
+        { status: 503, headers: HEALTH_HEADERS }
       );
     }
 
     return Response.json(
       { ok: true, database: "ready", service: "CWO public content" },
-      { headers: { "cache-control": "no-store", "x-content-type-options": "nosniff" } }
+      { headers: HEALTH_HEADERS }
     );
   } catch (error) {
     console.error("CWO database health check failed", error);
     return Response.json(
       { ok: false, database: "unavailable" },
-      { status: 503, headers: { "cache-control": "no-store", "x-content-type-options": "nosniff" } }
+      { status: 503, headers: HEALTH_HEADERS }
     );
   }
 }
