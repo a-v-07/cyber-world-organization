@@ -248,4 +248,4 @@
 <script src="js/notice-rotator.js?v=notice-rotator-20261230-r1" defer></script>
 
 
-<script id="cwo-logo-error-handler">document.querySelectorAll('.cwo-partner-logo').forEach(img=>{img.addEventListener('error',()=>{const card=img.closest('.cwo-partner-item');if(card)card.remove();});});</script></body></html>
+<script id="cwo-logo-error-handler">document.querySelectorAll('.cwo-partner-logo').forEach(img=>{const removeBroken=()=>{const card=img.closest('.cwo-partner-item');if(card)card.remove();};img.addEventListener('error',removeBroken);if(img.complete&&img.naturalWidth===0)removeBroken();});</script></body></html>
