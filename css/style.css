@@ -2269,33 +2269,39 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
 }
 
 
-/* Official CWO mark, rendered as prismatic chrome at the black hole's centre. */
+/* Preserve the official CWO logo colours and centre it precisely in the event horizon. */
 #about .black-hole-logo-wrap{
   position:absolute;left:50%;top:50%;z-index:5;
-  width:29%;aspect-ratio:1;transform:translate(-50%,-50%);
-  display:grid;place-items:center;overflow:hidden;border-radius:50%;
-  background:radial-gradient(circle at 35% 24%,rgba(255,255,255,.22),rgba(8,12,26,.62) 58%,rgba(0,0,0,.94) 78%);
-  border:1px solid rgba(221,239,255,.72);
-  box-shadow:0 0 8px rgba(220,239,255,.9),0 0 18px rgba(99,160,255,.68),0 0 26px rgba(255,61,115,.38),inset 0 0 10px rgba(255,255,255,.2);
+  width:35%;aspect-ratio:1;transform:translate(-50%,-50%);
+  display:grid;place-items:center;overflow:visible;border-radius:50%;
+  background:radial-gradient(circle,rgba(8,12,28,.9) 0 48%,rgba(8,12,28,.32) 72%,transparent 100%);
+  border:1px solid rgba(190,220,255,.7);
+  box-shadow:0 0 7px rgba(255,255,255,.82),0 0 16px rgba(50,145,255,.95),0 0 28px rgba(255,45,86,.7),0 0 44px rgba(65,110,255,.42);
   isolation:isolate;
 }
 #about .black-hole-cwo-logo{
-  position:relative;z-index:1;width:88%;height:88%;object-fit:contain;
-  filter:grayscale(1) brightness(1.75) contrast(1.25) drop-shadow(0 0 3px rgba(255,255,255,.9));
-  mix-blend-mode:screen;
+  position:relative;z-index:1;display:block;
+  width:100%;height:100%;object-fit:contain;
+  filter:drop-shadow(0 0 4px rgba(255,255,255,.95))
+         drop-shadow(0 0 9px rgba(54,150,255,.95))
+         drop-shadow(0 0 15px rgba(255,48,93,.65));
+  mix-blend-mode:normal;opacity:1;
 }
 #about .black-hole-logo-wrap::after{
-  content:"";position:absolute;z-index:2;inset:-35%;
-  background:linear-gradient(112deg,transparent 30%,rgba(70,178,255,.1) 39%,rgba(255,255,255,.95) 46%,rgba(255,67,145,.65) 51%,rgba(105,94,255,.65) 56%,rgba(83,232,255,.72) 61%,transparent 70%);
-  transform:translateX(-85%) rotate(8deg);
+  content:"";position:absolute;z-index:2;inset:-18%;border-radius:50%;
+  background:linear-gradient(112deg,transparent 34%,rgba(74,190,255,.12) 42%,rgba(255,255,255,.9) 48%,rgba(255,73,151,.58) 52%,rgba(110,100,255,.58) 57%,rgba(83,232,255,.66) 62%,transparent 70%);
+  transform:translateX(-110%) rotate(8deg);
   mix-blend-mode:screen;pointer-events:none;
   animation:cwo-prismatic-chrome-sweep 3.6s ease-in-out infinite;
 }
 @keyframes cwo-prismatic-chrome-sweep{
-  0%,12%{transform:translateX(-90%) rotate(8deg);opacity:.25}
-  48%{opacity:1}
-  78%,100%{transform:translateX(90%) rotate(8deg);opacity:.2}
+  0%,12%{transform:translateX(-110%) rotate(8deg);opacity:.18}
+  48%{opacity:.85}
+  78%,100%{transform:translateX(110%) rotate(8deg);opacity:.18}
+}
+@media(max-width:650px){
+  #about .black-hole-logo-wrap{width:36%}
 }
 @media(prefers-reduced-motion:reduce){
-  #about .black-hole-logo-wrap::after{animation:none!important;transform:translateX(0);opacity:.35}
+  #about .black-hole-logo-wrap::after{animation:none!important;transform:translateX(0);opacity:.25}
 }
