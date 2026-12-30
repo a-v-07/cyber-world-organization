@@ -1017,7 +1017,7 @@
     const dbPage = Array.isArray(publicContent.pages)
       ? publicContent.pages.find(item => item.slug === activeDirectoryPage)
       : null;
-    if (dbPage) {
+    if (dbPage && activeDirectoryPage !== 'events') {
       if (dbPage.title) page.title = dbPage.title;
       if (dbPage.kicker) page.kicker = dbPage.kicker;
       if (dbPage.body) page.body = dbPage.body;
