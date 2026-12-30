@@ -34,5 +34,8 @@ jobs:
             echo "No feed changes to publish."
           else
             git commit -m "chore: refresh daily cyber threat intelligence"
+            # Other source changes may land while the feed is being generated.
+            # Rebase the feed-only commit before pushing to avoid a stale-branch rejection.
+            git pull --rebase origin main
             git push
           fi
