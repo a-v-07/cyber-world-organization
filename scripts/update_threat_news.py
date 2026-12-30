@@ -89,7 +89,15 @@ def extract_items(xml_bytes, fallback_source):
         summary = text_of(node, {"description", "summary", "content", "encoded"})
         published_raw = text_of(node, {"pubdate", "published", "updated", "date"})
         published = parse_date(published_raw)
-        if not title or not link or not link.startswith(("https://", "http://")):
+        if not title or not link:
+            continue
+        parsed_link = urllib.parse.urlsplit(link)
+        if (
+            parsed_link.scheme.lower() != "https"
+            or not parsed_link.hostname
+            or parsed_link.username
+            or parsed_link.password
+        ):
             continue
         summary = clean_html(summary)[:420]
         if not TERMS.search(title + " " + summary):
