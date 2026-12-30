@@ -45,7 +45,7 @@
 /* CWO AURORA GLASS SYSTEM — cinematic, layered, always alive */
 :root{
   --bg:#030911;--text:#f3f8ff;--muted:#a3b3ca;--line:rgba(181,211,255,.17);
-  --cyan:#74acff;--violet:#9ac2ff;--blue:#78aeff;--mint:#79afff;--green:#8dbbff;--rose:#ff7b9f;
+  --cyan:#74acff;--violet:#9ac2ff;--blue:#78aeff;--mint:#79afff;--rose:#ff7b9f;
   --glass:rgba(12,24,42,.54);--glass-edge:rgba(203,224,255,.2);
   --font:'Space Grotesk',sans-serif;--mono:'DM Mono',monospace;
 }
@@ -1767,32 +1767,7 @@ html{height:auto!important;min-height:100%;overflow-y:auto!important;scroll-beha
    is presented as a logo. Keep the compact SVG symbol only for the favicon.
    ========================================================================== */
 
-/* About scene logo: no oval, frame, background, or border on any viewport. */
-.about-globe{
-  width:clamp(220px, 30vw, 330px);
-  height:auto;
-  aspect-ratio:3 / 1;
-  border:0!important;
-  border-radius:0!important;
-  background:transparent!important;
-  box-shadow:none!important;
-  overflow:visible!important;
-  animation:none;
-}
-.about-globe img{
-  display:block;
-  width:86%;
-  max-width:270px;
-  height:auto;
-  max-height:90px;
-  object-fit:contain;
-  border:0!important;
-  border-radius:0!important;
-  background:transparent!important;
-  box-shadow:none!important;
-  clip-path:none!important;
-  filter:drop-shadow(0 0 10px rgba(116,172,255,.2));
-}
+/* Explore and directory logo sizing. About-scene logo rules live in the scene section below. */
 
 /* The Explore orbit core also uses the official wordmark, not a substitute icon. */
 .domain-orbit-core{
@@ -1825,45 +1800,11 @@ html{height:auto!important;min-height:100%;overflow-y:auto!important;scroll-beha
   filter:drop-shadow(0 0 10px rgba(87,154,255,.2));
 }
 @media(max-width:650px){
-  /* Keep the official CWO wordmark unframed on mobile and desktop. */
-  .about-globe{width:min(72vw,260px);aspect-ratio:3 / 1;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;overflow:visible!important}
-  .about-globe:before,.about-globe:after{content:none!important;display:none!important}
-  .about-globe img{width:88%;height:auto;max-height:70px;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;clip-path:none!important;mix-blend-mode:normal}
   .domain-orbit-core{width:105px;height:48px;padding:5px 7px;border-radius:10px}
   .domain-orbit-core img{max-width:88px;max-height:34px}
   .directory-brand img{width:100px;max-height:42px}
 }
 
-
-/* FINAL OVERRIDE — frameless CWO logo on desktop and mobile.
-   The orbital rings remain separate decorations; the logo itself has no oval or frame. */
-.about-globe,
-.about-globe:hover,
-.about-globe:focus,
-.about-globe:focus-visible{
-  border:0!important;
-  outline:0!important;
-  border-radius:0!important;
-  background:transparent!important;
-  box-shadow:none!important;
-  overflow:visible!important;
-  clip-path:none!important;
-}
-.about-globe::before,
-.about-globe::after{content:none!important;display:none!important}
-.about-globe img{
-  border:0!important;
-  outline:0!important;
-  border-radius:0!important;
-  background:transparent!important;
-  box-shadow:none!important;
-  clip-path:none!important;
-  mix-blend-mode:normal!important;
-}
-@media(max-width:650px){
-  .about-globe{width:min(72vw,260px)!important;aspect-ratio:3/1!important}
-  .about-globe img{width:88%!important;height:auto!important;max-height:70px!important}
-}
 
 /* MAINTENANCE NOTE: add new component styles in the relevant section above;
    avoid piling on duplicate end-of-file overrides. See DEVELOPMENT.md. */
