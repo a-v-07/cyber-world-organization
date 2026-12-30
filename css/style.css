@@ -1754,3 +1754,71 @@ html{height:auto!important;min-height:100%;overflow-y:auto!important;scroll-beha
 .cwo-footer-division-logo img{display:block;width:42px;height:38px;object-fit:contain;object-position:center;background:#fff;border-radius:6px;padding:3px;box-sizing:border-box}
 .cwo-footer-division-logo span{font:10px 'DM Mono',monospace;letter-spacing:.7px;color:#a9c9f6}
 @media(max-width:650px){.cwo-footer-division-logos{gap:8px}.cwo-footer-division-logo{padding:6px 8px;gap:7px}.cwo-footer-division-logo img{width:36px;height:34px}.cwo-footer-division-logo span{font-size:9px}}
+
+
+/* ==========================================================================
+   OFFICIAL BRANDING FIX — use the original CWO wordmark wherever the brand
+   is presented as a logo. Keep the compact SVG symbol only for the favicon.
+   ========================================================================== */
+
+/* The About scene uses a clean wordmark panel instead of a decorative orb. */
+.about-globe{
+  width:clamp(220px, 30vw, 330px);
+  height:auto;
+  aspect-ratio: 3 / 1;
+  border-radius:16px;
+  background:rgba(5,12,27,.72);
+  border:1px solid rgba(116,172,255,.28);
+  box-shadow:0 12px 38px rgba(0,0,0,.22);
+  animation:none;
+}
+.about-globe img{
+  display:block;
+  width:86%;
+  max-width:270px;
+  height:auto;
+  max-height:90px;
+  object-fit:contain;
+  filter:drop-shadow(0 0 10px rgba(116,172,255,.2));
+}
+
+/* The Explore orbit core also uses the official wordmark, not a substitute icon. */
+.domain-orbit-core{
+  width:150px;
+  height:66px;
+  border-radius:13px;
+  flex-direction:row;
+  gap:0;
+  padding:8px 12px;
+  box-sizing:border-box;
+}
+.domain-orbit-core img{
+  display:block;
+  width:100%;
+  max-width:120px;
+  height:auto;
+  max-height:46px;
+  object-fit:contain;
+}
+.domain-orbit-core span{display:none}
+
+/* The directory header keeps the complete official logo legible on all screens. */
+.directory-brand img{
+  display:block;
+  width:clamp(112px, 15vw, 165px);
+  height:auto;
+  max-height:54px;
+  object-fit:contain;
+  flex:0 0 auto;
+  filter:drop-shadow(0 0 10px rgba(87,154,255,.2));
+}
+@media(max-width:650px){
+  .about-globe{width:min(72vw,260px);border-radius:12px}
+  .about-globe img{width:88%;max-height:70px}
+  .domain-orbit-core{width:105px;height:48px;padding:5px 7px;border-radius:10px}
+  .domain-orbit-core img{max-width:88px;max-height:34px}
+  .directory-brand img{width:100px;max-height:42px}
+}
+
+/* MAINTENANCE NOTE: add new component styles in the relevant section above;
+   avoid piling on duplicate end-of-file overrides. See DEVELOPMENT.md. */
