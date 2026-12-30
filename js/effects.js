@@ -238,6 +238,32 @@
   const nextScene = document.getElementById('scene-next');
   if (prevScene) prevScene.addEventListener('click', () => stepScene(-1));
   if (nextScene) nextScene.addEventListener('click', () => stepScene(1));
+  // Keep navigation discoverable during activity, then fade it away when the viewer pauses.
+  const sceneNavigation = document.querySelector('.scene-navigation');
+  if (sceneNavigation) {
+    let sceneNavIdleTimer;
+    const scheduleSceneNavIdle = () => {
+      window.clearTimeout(sceneNavIdleTimer);
+      sceneNavigation.classList.remove('is-idle');
+      sceneNavIdleTimer = window.setTimeout(() => {
+        if (sceneNavigation.matches(':hover') || sceneNavigation.contains(document.activeElement)) {
+          scheduleSceneNavIdle();
+          return;
+        }
+        sceneNavigation.classList.add('is-idle');
+      }, 3600);
+    };
+    ['pointermove', 'pointerdown', 'touchstart', 'keydown', 'focusin'].forEach(type => {
+      document.addEventListener(type, scheduleSceneNavIdle, {passive: type !== 'keydown'});
+    });
+    sceneNavigation.addEventListener('pointerenter', () => {
+      window.clearTimeout(sceneNavIdleTimer);
+      sceneNavigation.classList.remove('is-idle');
+    });
+    sceneNavigation.addEventListener('pointerleave', scheduleSceneNavIdle);
+    sceneNavigation.addEventListener('focusout', scheduleSceneNavIdle);
+    scheduleSceneNavIdle();
+  }
   document.querySelectorAll('.orbit-card').forEach(card => card.addEventListener('click', () => {
     const status = document.getElementById('domain-status');
     if (status) status.textContent = 'SELECTED FRONTIER · ' + card.dataset.domain.toUpperCase();
