@@ -1889,4 +1889,18 @@ html{height:auto!important;min-height:100%;overflow-y:auto!important;scroll-beha
   .orbital-label{transition:none}
 }
 
-
+/* CWO SPACE BACKDROP: true black space; keep stars and the live 3D globe, remove coloured nebula washes. */
+html, body, body.cinematic-mode {
+  background: #000 !important;
+  background-color: #000 !important;
+}
+body:before {
+  background: #000 !important;
+  opacity: 1 !important;
+}
+.ambient, .cyber-grid, .light-streak {
+  display: none !important;
+}
+.experience-scene:before {
+  background: none !important;
+}
