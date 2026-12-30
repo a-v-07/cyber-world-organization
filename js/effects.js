@@ -4,7 +4,7 @@
   // Lightweight starfield remains available if WebGL or the 3D CDN is unavailable.
   const starCanvas = document.getElementById('starfield');
   const starContext = starCanvas && starCanvas.getContext('2d');
-  let stars = [], starWidth = 0, starHeight = 0, starFrame = 0, matrixColumns = [], matrixFont = 12, shootingStars = [];
+  let stars = [], starWidth = 0, starHeight = 0, starFrame = 0, matrixColumns = [], matrixFont = 12, shootingStars = [], satellites = [], lastSatelliteAt = 0;
   const matrixGlyphs = '0123'.split('');
   function resizeStars() {
     if (!starCanvas || !starContext) return;
@@ -17,7 +17,9 @@
     starContext.setTransform(ratio, 0, 0, ratio, 0, 0);
     const count = Math.min(150, Math.floor(starWidth * starHeight / 8500));
     matrixFont = starWidth < 600 ? 10 : 12;
-    matrixColumns = Array.from({length: Math.ceil(starWidth / matrixFont)}, () => ({y: Math.random() * starHeight, speed: 1.35 + Math.random() * 2.8, chars: Array.from({length: 13 + Math.floor(Math.random() * 8)}, () => matrixGlyphs[Math.floor(Math.random() * matrixGlyphs.length)])}));
+    // Sparse Matrix rain: reserve most of the view for the starfield and celestial events.
+    const matrixCount = Math.max(3, Math.floor(starWidth / matrixFont * 0.11));
+    matrixColumns = Array.from({length: matrixCount}, (_, i) => ({x: (i + Math.random() * .7) * starWidth / matrixCount, y: Math.random() * starHeight, speed: .65 + Math.random() * 1.5, chars: Array.from({length: 7 + Math.floor(Math.random() * 7)}, () => matrixGlyphs[Math.floor(Math.random() * matrixGlyphs.length)])}));
     stars = Array.from({length: count}, () => ({
       x: Math.random() * starWidth, y: Math.random() * starHeight,
       r: Math.random() * 1.45 + .2, a: Math.random() * .66 + .14,
@@ -35,15 +37,34 @@
       starContext.fillStyle = 'hsla(' + star.hue + ',100%,82%,' + (star.a * (.68 + .32 * Math.sin(star.phase))).toFixed(3) + ')';
       starContext.fill();
     }
-    // Binary Matrix rain: numeric-only 0/1/2/3 streams with fading neon trails.
-    // Rare shooting stars add visible astronomical events behind the cyber scenes.
-    if (!reduceMotion && shootingStars.length < 3 && Math.random() < .004) {
+    // Celestial events: meteors, occasional satellite passes, and a faint orbital glint.
+    if (!reduceMotion && shootingStars.length < 3 && Math.random() < .0028) {
       shootingStars.push({
-        x: Math.random() * starWidth * .8, y: Math.random() * starHeight * .45,
-        vx: 5 + Math.random() * 7, vy: 2 + Math.random() * 4,
-        length: 45 + Math.random() * 90, life: 1,
-        hue: [195, 210, 225, 350, 0][Math.floor(Math.random() * 5)]
+        x: Math.random() * starWidth * .85, y: Math.random() * starHeight * .42,
+        vx: 4 + Math.random() * 7, vy: 1.5 + Math.random() * 3.2,
+        length: 70 + Math.random() * 130, life: 1,
+        hue: [195, 205, 220, 350, 0][Math.floor(Math.random() * 5)]
       });
+    }
+    const now = performance.now();
+    if (!reduceMotion && satellites.length < 1 && now - lastSatelliteAt > 18000 && Math.random() < .004) {
+      satellites.push({x: -50, y: starHeight * (.14 + Math.random() * .48), vx: 1.1 + Math.random() * .7, phase: Math.random() * Math.PI * 2, life: 1});
+      lastSatelliteAt = now;
+    }
+    for (let i = satellites.length - 1; i >= 0; i--) {
+      const sat = satellites[i];
+      sat.x += sat.vx; sat.phase += .045; sat.life -= .0012;
+      starContext.save();
+      starContext.translate(sat.x, sat.y + Math.sin(sat.phase) * 3);
+      starContext.rotate(-.12);
+      starContext.globalAlpha = Math.min(1, sat.life * 3) * .65;
+      starContext.strokeStyle = '#9edcff'; starContext.lineWidth = 1;
+      starContext.shadowColor = '#5aaeff'; starContext.shadowBlur = 7;
+      starContext.strokeRect(-10, -3, 6, 6); starContext.strokeRect(4, -3, 6, 6);
+      starContext.beginPath(); starContext.moveTo(-4, 0); starContext.lineTo(4, 0); starContext.stroke();
+      starContext.fillStyle = '#ffffff'; starContext.beginPath(); starContext.arc(0, 0, 1.7, 0, Math.PI * 2); starContext.fill();
+      starContext.restore();
+      if (sat.x > starWidth + 60 || sat.life <= 0) satellites.splice(i, 1);
     }
     for (let i = shootingStars.length - 1; i >= 0; i--) {
       const meteor = shootingStars[i];
@@ -65,8 +86,9 @@
       column.y += column.speed;
       if (column.y > starHeight + 160) {
         column.y = -Math.random() * 260;
-        column.speed = 1.35 + Math.random() * 2.8;
-        column.chars = Array.from({length: 13 + Math.floor(Math.random() * 8)}, () => matrixGlyphs[Math.floor(Math.random() * matrixGlyphs.length)]);
+        column.x = (i + Math.random() * .7) * starWidth / matrixColumns.length;
+        column.speed = .65 + Math.random() * 1.5;
+        column.chars = Array.from({length: 7 + Math.floor(Math.random() * 7)}, () => matrixGlyphs[Math.floor(Math.random() * matrixGlyphs.length)]);
       }
       const hue = matrixPalette[i % matrixPalette.length];
       for (let j = 0; j < column.chars.length; j++) {
@@ -76,8 +98,8 @@
         starContext.shadowBlur = j === 0 ? 10 : 2;
         starContext.shadowColor = hue;
         starContext.fillStyle = j === 0 ? '#ffffff' : hue;
-        starContext.globalAlpha = j === 0 ? .96 : .06 + fade * .28;
-        starContext.fillText(column.chars[j], i * matrixFont, y);
+        starContext.globalAlpha = j === 0 ? .58 : .025 + fade * .105;
+        starContext.fillText(column.chars[j], column.x, y);
       }
     }
     starContext.globalAlpha = 1;
