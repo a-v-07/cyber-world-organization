@@ -158,7 +158,7 @@
   transitionBridge.setAttribute('aria-hidden', 'true');
   transitionBridge.innerHTML = `
     <div class="cwo-bridge-core" role="status" aria-live="polite">
-      <div class="cwo-bridge-orbit" aria-hidden="true"><i></i><b>CWO</b></div>
+      <div class="cwo-bridge-orbit" aria-hidden="true"><i></i><img src="https://cwo.pages.dev/assets/cwo-logo.png" alt="" width="27" height="27"></div>
       <div class="cwo-bridge-kicker">SECURE ROUTE</div>
       <h2 class="cwo-bridge-title">Switching scene</h2>
       <div class="cwo-bridge-destination">ESTABLISHING CONNECTION</div>
