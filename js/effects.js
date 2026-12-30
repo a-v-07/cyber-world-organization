@@ -151,13 +151,50 @@
     window.dispatchEvent(new CustomEvent('cwo:scene-destination', {detail: {key: selectedDestination}}));
   }
   let mobileSceneTransitionToken = 0;
+
+  // A persistent animated bridge prevents a blank frame from looking like a hang.
+  const transitionBridge = document.createElement('div');
+  transitionBridge.className = 'cwo-transition-bridge';
+  transitionBridge.setAttribute('aria-hidden', 'true');
+  transitionBridge.innerHTML = `
+    <div class="cwo-bridge-core" role="status" aria-live="polite">
+      <div class="cwo-bridge-orbit" aria-hidden="true"><i></i><b>CWO</b></div>
+      <div class="cwo-bridge-kicker">CYBER WORLD ORGANIZATION</div>
+      <h2 class="cwo-bridge-title">Re-aligning the Cyberverse</h2>
+      <div class="cwo-bridge-destination">ESTABLISHING SECURE ROUTE</div>
+      <div class="cwo-bridge-track" aria-hidden="true"><span></span></div>
+      <div class="cwo-bridge-foot">PLEASE STAY CONNECTED · TRANSITION IN PROGRESS</div>
+    </div>`;
+  document.body.appendChild(transitionBridge);
+  const bridgeDestination = transitionBridge.querySelector('.cwo-bridge-destination');
+  let bridgeHideTimer = 0;
+  function showTransitionBridge(key) {
+    window.clearTimeout(bridgeHideTimer);
+    const label = destinations[key] ? destinations[key].label : 'ESTABLISHING SECURE ROUTE';
+    if (bridgeDestination) bridgeDestination.textContent = label;
+    transitionBridge.classList.add('is-visible');
+    transitionBridge.setAttribute('aria-hidden', 'false');
+  }
+  function hideTransitionBridge(delay = 360, token = mobileSceneTransitionToken) {
+    window.clearTimeout(bridgeHideTimer);
+    bridgeHideTimer = window.setTimeout(() => {
+      if (token !== mobileSceneTransitionToken) return;
+      transitionBridge.classList.remove('is-visible');
+      transitionBridge.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('mobile-scene-transition');
+    }, delay);
+  }
   function scrollToDestination(key) {
     const scene = document.getElementById(key);
     if (!scene || !scene.classList.contains('experience-scene')) return;
 
     const mobile = window.matchMedia('(max-width: 650px)').matches;
     const currentScene = document.querySelector('.experience-scene.is-active');
+    const token = ++mobileSceneTransitionToken;
+    showTransitionBridge(key);
+
     const applyDestination = () => {
+      if (token !== mobileSceneTransitionToken) return;
       document.querySelectorAll('.experience-scene').forEach(item => {
         const active = item.id === key;
         item.classList.toggle('is-active', active);
@@ -173,22 +210,13 @@
       scene.classList.add('scene-enter');
       history.replaceState(null, '', '#' + key);
       window.dispatchEvent(new CustomEvent('cwo:scene-destination', {detail: {key}}));
+      hideTransitionBridge(420, token);
     };
 
-    // On phones, fully clear the old scene before revealing the next one.
-    // This prevents two sets of animated headings from briefly drawing over each other.
     if (mobile && currentScene && currentScene !== scene) {
-      const token = ++mobileSceneTransitionToken;
       document.body.classList.add('mobile-scene-transition');
       currentScene.classList.add('scene-exit');
-      // Hold the destination back until the outgoing scene is gone and the signal-sweep has finished.
-      window.setTimeout(() => {
-        if (token !== mobileSceneTransitionToken) return;
-        applyDestination();
-        window.setTimeout(() => {
-          if (token === mobileSceneTransitionToken) document.body.classList.remove('mobile-scene-transition');
-        }, 520);
-      }, 430);
+      window.setTimeout(applyDestination, 340);
       return;
     }
     applyDestination();
