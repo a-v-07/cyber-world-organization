@@ -1744,3 +1744,13 @@ html{height:auto!important;min-height:100%;overflow-y:auto!important;scroll-beha
 @media(max-width:950px){.cwo-footer-grid{grid-template-columns:minmax(0,1fr) minmax(130px,.7fr) minmax(150px,.8fr)}}
 @media(max-width:650px){.brand.cwo-main-brand img{width:126px;height:48px}.cwo-footer-grid{grid-template-columns:1fr 1fr;gap:24px}.cwo-footer-brand{grid-column:1/-1}.cwo-footer-logo{height:64px}.cwo-footer-logo img{height:54px}.cwo-footer-pages>a,.cwo-footer-useful>a{font-size:12px}}
 @media(max-width:420px){.cwo-footer-grid{grid-template-columns:1fr}.cwo-footer-brand{grid-column:auto}.cwo-footer-bottom{display:flex;flex-direction:column;align-items:flex-start}}
+
+
+/* Footer identity row: official CWO logo with original CCA and DFOTL marks alongside. */
+.cwo-footer-identity{display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-width:0}
+.cwo-footer-division-logos{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.cwo-footer-division-logo{display:flex;align-items:center;gap:8px;min-width:0;padding:7px 10px;border:1px solid rgba(100,160,255,.26);border-radius:10px;background:rgba(8,18,38,.72);color:#dce8ff;text-decoration:none;transition:border-color .2s,background .2s,transform .2s}
+.cwo-footer-division-logo:hover,.cwo-footer-division-logo:focus-visible{border-color:#ff6675;background:rgba(255,65,95,.09);transform:translateY(-2px);outline:none}
+.cwo-footer-division-logo img{display:block;width:42px;height:38px;object-fit:contain;object-position:center;background:#fff;border-radius:6px;padding:3px;box-sizing:border-box}
+.cwo-footer-division-logo span{font:10px 'DM Mono',monospace;letter-spacing:.7px;color:#a9c9f6}
+@media(max-width:650px){.cwo-footer-division-logos{gap:8px}.cwo-footer-division-logo{padding:6px 8px;gap:7px}.cwo-footer-division-logo img{width:36px;height:34px}.cwo-footer-division-logo span{font-size:9px}}
