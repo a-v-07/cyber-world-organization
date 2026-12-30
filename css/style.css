@@ -1995,3 +1995,49 @@ body.cinematic-mode { background: #000 !important; }
   }
   .orbit-card:hover, .division-card:hover, .partner-card:hover { transform: none; }
 }
+
+
+/* CWO rounded-corner cleanup: keep focus rings and layered card edges aligned. */
+:where(
+  .orbit-card,.division-card,.partner-card,.notice-card,.glass-panel,
+  .investigation-shell,.notice-shell,.home-notice-shell,.directory-shell,
+  .events-scene-content-wrap,.threat-intel-shell,.cwo-legal-card,
+  .cwo-legal-contact,.cwo-useful-footer,.cwo-footer-notice,
+  .directory-feature-grid > div,.directory-menu button,
+  .investigation-side button,.directory-legacy-filter,
+  .main-nav button,.main-nav a,.btn,.notice-action,.directory-action,
+  .collab-slide,.cwo-partner-item,.cwo-partner-control
+) {
+  background-clip: padding-box;
+}
+:where(
+  .orbit-card,.division-card,.partner-card,.notice-card,.glass-panel,
+  .investigation-shell,.notice-shell,.home-notice-shell,.directory-shell,
+  .events-scene-content-wrap,.threat-intel-shell,.cwo-legal-card,
+  .cwo-legal-contact,.cwo-useful-footer,.cwo-footer-notice,
+  .directory-feature-grid > div,.directory-menu button,
+  .investigation-side button,.directory-legacy-filter,
+  .main-nav button,.main-nav a,.btn,.notice-action,.directory-action,
+  .collab-slide,.cwo-partner-item,.cwo-partner-control
+) {
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+}
+:where(
+  .orbit-card,.division-card,.partner-card,.notice-card,
+  .investigation-side button,.directory-menu button,
+  .directory-legacy-filter,.main-nav button,.main-nav a,.btn,
+  .notice-action,.directory-action,.collab-slide,.cwo-partner-item,
+  .cwo-partner-control
+):focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(88,217,255,.9), 0 0 0 5px rgba(0,0,0,.92);
+}
+:where(.orbit-card,.division-card,.partner-card,.notice-card,.collab-slide,.cwo-partner-item) {
+  isolation: isolate;
+}
+@media (prefers-reduced-motion: reduce) {
+  :where(.orbit-card,.division-card,.partner-card,.notice-card,.collab-slide,
+  .cwo-partner-item,.main-nav button,.main-nav a,.btn,.notice-action,.directory-action) {
+    transition-duration: 0s !important;
+  }
+}
