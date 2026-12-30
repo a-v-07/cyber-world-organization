@@ -382,14 +382,23 @@
     if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.2) stepScene(dx < 0 ? 1 : -1);
   }, {passive:true});
 
-  import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js')
-    .then(THREE => initCyberverse(THREE))
-    .catch(error => {
-      console.warn('CWO 3D scene could not be loaded; basic site navigation remains available.', error);
-      const live = document.querySelector('.scene-live');
-      if (live) live.innerHTML = '<i></i> 3D MODULE OFFLINE · WEB MODE';
-      if (sceneCanvas) sceneCanvas.style.display = 'none';
-    });
+  // Mobile performance guard: avoid starting the continuous WebGL render loop on phones.
+  // The desktop 3D experience remains unchanged; phone navigation and CSS visuals stay active.
+  const lowPowerViewport = window.matchMedia('(max-width: 760px)').matches;
+  if (lowPowerViewport) {
+    if (sceneCanvas) sceneCanvas.style.display = 'none';
+    const live = document.querySelector('.scene-live');
+    if (live) live.innerHTML = '<i></i> MOBILE VISUAL MODE · OPTIMISED';
+  } else {
+    import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js')
+      .then(THREE => initCyberverse(THREE))
+      .catch(error => {
+        console.warn('CWO 3D scene could not be loaded; basic site navigation remains available.', error);
+        const live = document.querySelector('.scene-live');
+        if (live) live.innerHTML = '<i></i> 3D MODULE OFFLINE · WEB MODE';
+        if (sceneCanvas) sceneCanvas.style.display = 'none';
+      });
+  }
 
   function initCyberverse(THREE) {
     if (!sceneCanvas || !interactionArea) return;
