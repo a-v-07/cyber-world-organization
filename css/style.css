@@ -1459,3 +1459,21 @@ body.notice-board-open{overflow:hidden}
   #programs .orbit-card>span:last-child{font-size:6px}
   #programs .card-ai{width:58%!important}
 }
+
+
+/* Events & Legacy Archive: visually separate recorded history from official upcoming listings. */
+.directory-archive-heading{margin:24px 0 10px;padding:13px 15px;border:1px solid rgba(76,151,255,.24);border-left:2px solid #e34b5c;border-radius:10px;background:linear-gradient(110deg,rgba(25,55,104,.28),rgba(8,13,31,.24))}
+.directory-archive-heading small{display:block;color:#8dbbff;font:500 10px/1.5 "DM Mono",monospace;letter-spacing:1.1px}
+.directory-archive-heading p{margin:7px 0 0;color:rgba(226,234,249,.74);font-size:12px;line-height:1.6}
+.directory-legacy-list{gap:10px}
+.directory-legacy-card{position:relative;overflow:hidden}
+.directory-legacy-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:linear-gradient(180deg,#4d9fff,#e34b5c)}
+.directory-legacy-card>small{color:#91bfff;letter-spacing:.65px}
+.directory-legacy-card h4{margin-top:7px}
+.directory-legacy-card .directory-action{display:inline-flex;margin-top:5px}
+@media(max-width:650px){
+ .directory-archive-heading{margin:17px 0 8px;padding:11px 12px}
+ .directory-archive-heading small{font-size:9px;letter-spacing:.75px}
+ .directory-archive-heading p{font-size:11px}
+ .directory-legacy-list{gap:8px}
+}
