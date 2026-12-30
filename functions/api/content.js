@@ -1,7 +1,12 @@
 const JSON_HEADERS = {
   "content-type": "application/json; charset=utf-8",
-  "cache-control": "public, max-age=60, stale-while-revalidate=300",
-  "x-content-type-options": "nosniff"
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "strict-transport-security": "max-age=31536000; includeSubDomains",
+  "referrer-policy": "strict-origin-when-cross-origin",
+  "x-frame-options": "DENY",
+  "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+  "content-security-policy": "default-src 'none'; base-uri 'none'; frame-ancestors 'none'"
 };
 
 function rows(result) {
@@ -70,6 +75,6 @@ export async function onRequestGet({ env }) {
 }
 
 export async function onRequest({ request }) {
-  if (request.method === "GET") return new Response("Use GET /api/content.", { status: 405, headers: { allow: "GET" } });
-  return new Response("Method not allowed.", { status: 405, headers: { allow: "GET" } });
+  if (request.method === "GET") return new Response("Use GET /api/content.", { status: 405, headers: { ...JSON_HEADERS, allow: "GET" } });
+  return new Response("Method not allowed.", { status: 405, headers: { ...JSON_HEADERS, allow: "GET" } });
 }
