@@ -426,67 +426,70 @@
     const world = new THREE.Group();
     scene.add(world);
 
-    // Animated chrome-silver overlay restricted to India's actual GeoJSON boundary.
-    const indiaSilverCanvas = document.createElement('canvas');
-    indiaSilverCanvas.width = 2048; indiaSilverCanvas.height = 1024;
-    const indiaSilverCtx = indiaSilverCanvas.getContext('2d');
-    indiaSilverCtx.scale(2, 2);
-    const indiaSilverTexture = new THREE.CanvasTexture(indiaSilverCanvas);
-    indiaSilverTexture.colorSpace = THREE.SRGBColorSpace;
-    indiaSilverTexture.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 16);
-    let indiaSilverPolygons = [];
-    let indiaSilverLastDraw = 0;
-    function drawIndiaSilver(timeSeconds) {
-      if (!indiaSilverPolygons.length) return;
-      indiaSilverCtx.clearRect(0, 0, 1024, 512);
-      const shineX = ((timeSeconds * 150) % 1300) - 150;
-      indiaSilverCtx.save();
-      indiaSilverCtx.beginPath();
-      indiaSilverPolygons.forEach(poly => poly.forEach(ring => {
+    // Animated premium antique-gold overlay restricted to India's actual GeoJSON boundary.
+    const indiaGoldCanvas = document.createElement('canvas');
+    indiaGoldCanvas.width = 2048; indiaGoldCanvas.height = 1024;
+    const indiaGoldCtx = indiaGoldCanvas.getContext('2d');
+    indiaGoldCtx.scale(2, 2);
+    const indiaGoldTexture = new THREE.CanvasTexture(indiaGoldCanvas);
+    indiaGoldTexture.colorSpace = THREE.SRGBColorSpace;
+    indiaGoldTexture.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 16);
+    let indiaGoldPolygons = [];
+    let indiaGoldLastDraw = 0;
+    function drawIndiaGold(timeSeconds) {
+      if (!indiaGoldPolygons.length) return;
+      indiaGoldCtx.clearRect(0, 0, 1024, 512);
+      const shineX = ((timeSeconds * 115) % 1300) - 150;
+      indiaGoldCtx.save();
+      indiaGoldCtx.beginPath();
+      indiaGoldPolygons.forEach(poly => poly.forEach(ring => {
         ring.forEach((point, index) => {
           const x = (point[0] + 180) / 360 * 1024;
           const y = (90 - point[1]) / 180 * 512;
-          if (index === 0) indiaSilverCtx.moveTo(x, y); else indiaSilverCtx.lineTo(x, y);
+          if (index === 0) indiaGoldCtx.moveTo(x, y); else indiaGoldCtx.lineTo(x, y);
         });
-        indiaSilverCtx.closePath();
+        indiaGoldCtx.closePath();
       }));
-      indiaSilverCtx.clip();
-      const silver = indiaSilverCtx.createLinearGradient(shineX - 180, 0, shineX + 180, 0);
-      silver.addColorStop(0, '#5b6875');
-      silver.addColorStop(.24, '#b9c5d0');
-      silver.addColorStop(.42, '#f8fdff');
-      silver.addColorStop(.5, '#ffffff');
-      silver.addColorStop(.58, '#dce8f2');
-      silver.addColorStop(.78, '#8f9eac');
-      silver.addColorStop(1, '#536171');
-      indiaSilverCtx.fillStyle = silver;
-      indiaSilverCtx.fillRect(0, 0, 1024, 512);
-      // Soft moving specular streak for a polished, liquid-metal shine.
-      const streak = indiaSilverCtx.createLinearGradient(shineX - 45, 0, shineX + 45, 0);
-      streak.addColorStop(0, 'rgba(255,255,255,0)');
-      streak.addColorStop(.5, 'rgba(255,255,255,.72)');
-      streak.addColorStop(1, 'rgba(255,255,255,0)');
-      indiaSilverCtx.fillStyle = streak;
-      indiaSilverCtx.fillRect(0, 0, 1024, 512);
-      indiaSilverCtx.restore();
-      // Bright, thin outline remains confined to India's border.
-      indiaSilverCtx.save();
-      indiaSilverCtx.beginPath();
-      indiaSilverPolygons.forEach(poly => poly.forEach(ring => {
+      indiaGoldCtx.clip();
+      // Rich antique gold: deep bronze edges, warm champagne midtones and a controlled gold highlight.
+      const gold = indiaGoldCtx.createLinearGradient(shineX - 190, 0, shineX + 190, 0);
+      gold.addColorStop(0, '#3b2107');
+      gold.addColorStop(.18, '#70420d');
+      gold.addColorStop(.34, '#a86f19');
+      gold.addColorStop(.46, '#d6a84b');
+      gold.addColorStop(.5, '#f8e4a0');
+      gold.addColorStop(.54, '#d8ad53');
+      gold.addColorStop(.72, '#986018');
+      gold.addColorStop(.88, '#593309');
+      gold.addColorStop(1, '#2d1906');
+      indiaGoldCtx.fillStyle = gold;
+      indiaGoldCtx.fillRect(0, 0, 1024, 512);
+      // A narrow, slow-moving champagne reflection gives the gold a premium polished finish.
+      const streak = indiaGoldCtx.createLinearGradient(shineX - 38, 0, shineX + 38, 0);
+      streak.addColorStop(0, 'rgba(255,236,174,0)');
+      streak.addColorStop(.5, 'rgba(255,244,198,.78)');
+      streak.addColorStop(1, 'rgba(255,236,174,0)');
+      indiaGoldCtx.fillStyle = streak;
+      indiaGoldCtx.fillRect(0, 0, 1024, 512);
+      indiaGoldCtx.restore();
+      // Fine warm-white/gold rim follows India's real GeoJSON boundary only.
+      indiaGoldCtx.save();
+      indiaGoldCtx.beginPath();
+      indiaGoldPolygons.forEach(poly => poly.forEach(ring => {
         ring.forEach((point, index) => {
           const x = (point[0] + 180) / 360 * 1024;
           const y = (90 - point[1]) / 180 * 512;
-          if (index === 0) indiaSilverCtx.moveTo(x, y); else indiaSilverCtx.lineTo(x, y);
+          if (index === 0) indiaGoldCtx.moveTo(x, y); else indiaGoldCtx.lineTo(x, y);
         });
-        indiaSilverCtx.closePath();
+        indiaGoldCtx.closePath();
       }));
-      indiaSilverCtx.strokeStyle = 'rgba(255,255,255,.98)';
-      indiaSilverCtx.lineWidth = 1.15;
-      indiaSilverCtx.shadowColor = 'rgba(205,235,255,.95)';
-      indiaSilverCtx.shadowBlur = 5;
-      indiaSilverCtx.stroke();
-      indiaSilverCtx.restore();
-      indiaSilverTexture.needsUpdate = true;
+      indiaGoldCtx.strokeStyle = 'rgba(255,222,132,.98)';
+      indiaGoldCtx.lineWidth = 1.25;
+      indiaGoldCtx.shadowColor = 'rgba(255,181,55,.95)';
+      indiaGoldCtx.shadowBlur = 7;
+      indiaGoldCtx.stroke();
+      indiaGoldCtx.restore();
+      indiaGoldTexture.needsUpdate = true;
     }
 
     // Procedural equirectangular map: no external image assets needed.
@@ -497,10 +500,10 @@
       ctx.scale(2, 2); // Keep the existing 1024 × 512 equirectangular texture coordinates.
       const paintOcean = () => {
         const ocean = ctx.createLinearGradient(0, 0, 1024, 512);
-        ocean.addColorStop(0, '#06466c');
-        ocean.addColorStop(.42, '#04365f');
-        ocean.addColorStop(.72, '#03284d');
-        ocean.addColorStop(1, '#021a35');
+        ocean.addColorStop(0, '#0879ad');
+        ocean.addColorStop(.42, '#07548d');
+        ocean.addColorStop(.72, '#032f66');
+        ocean.addColorStop(1, '#010f2b');
         ctx.fillStyle = ocean;
         ctx.fillRect(0, 0, 1024, 512);
         // Subtle latitude/longitude guides stay beneath the real geographic outlines.
@@ -564,16 +567,16 @@
           const lat = coordCount ? latTotal / coordCount : 0;
           let landColor;
           if (Math.abs(lat) > 68) landColor = '#647c83';                 // polar ice
-          else if (Math.abs(lat) < 23 && lon > -20 && lon < 65) landColor = '#70452d'; // Sahara / Arabian drylands
-          else if (Math.abs(lat) < 28 && lon > 65 && lon < 145) landColor = '#285a39'; // tropical Asia
-          else if (Math.abs(lat) < 28 && lon > -115 && lon < -30) landColor = '#214f39'; // tropical Americas
-          else if (Math.abs(lat) < 32 && lon > 110) landColor = '#713c2e'; // Australia / dry southern zones
-          else if (Math.abs(lat) > 35 && lon > -15 && lon < 60) landColor = '#75462d'; // Europe / West Asia warmer terrain
-          else if (Math.abs(lat) > 30 && lon < -15 && lon > -130) landColor = '#3a6036'; // North America
-          else landColor = ['#2f633e', '#3c7048', '#285e51', '#70442f', '#805632'][index % 5];
+          else if (Math.abs(lat) < 23 && lon > -20 && lon < 65) landColor = '#92502b'; // Sahara / Arabian drylands
+          else if (Math.abs(lat) < 28 && lon > 65 && lon < 145) landColor = '#24764a'; // tropical Asia
+          else if (Math.abs(lat) < 28 && lon > -115 && lon < -30) landColor = '#216c49'; // tropical Americas
+          else if (Math.abs(lat) < 32 && lon > 110) landColor = '#a25a32'; // Australia / dry southern zones
+          else if (Math.abs(lat) > 35 && lon > -15 && lon < 60) landColor = '#93603b'; // Europe / West Asia warmer terrain
+          else if (Math.abs(lat) > 30 && lon < -15 && lon > -130) landColor = '#4a8544'; // North America
+          else landColor = ['#3d8752', '#4c945e', '#2e8172', '#96603b', '#ad7946'][index % 5];
           const land = landColor;
           ctx.fillStyle = land;
-          ctx.strokeStyle = 'rgba(207,238,224,.72)';
+          ctx.strokeStyle = 'rgba(160,224,255,.88)';
           ctx.lineWidth = .45;
           ctx.shadowColor = 'rgba(0,0,0,0)';
           ctx.shadowBlur = 0;
@@ -590,9 +593,9 @@
         });
         if (indiaFeature && indiaFeature.geometry) {
           const g = indiaFeature.geometry;
-          indiaSilverPolygons = g.type === 'Polygon' ? [g.coordinates] :
+          indiaGoldPolygons = g.type === 'Polygon' ? [g.coordinates] :
             g.type === 'MultiPolygon' ? g.coordinates : [];
-          drawIndiaSilver(performance.now() / 1000);
+          drawIndiaGold(performance.now() / 1000);
         }
         geojson.features.forEach(feature => {
           const geometry = feature && feature.geometry;
@@ -664,15 +667,15 @@
     const globeGeometry = new THREE.SphereGeometry(3.8, 160, 128);
     const globeMaterial = new THREE.MeshStandardMaterial({
       map: createWorldTexture(), color: 0xffffff,
-      roughness: .82, metalness: .04, emissive: 0x123a70, emissiveIntensity: .22
+      roughness: .82, metalness: .04, emissive: 0x124d9a, emissiveIntensity: .32
     });
     const globe = new THREE.Mesh(globeGeometry, globeMaterial);
     core.add(globe);
-    const indiaSilverOverlay = new THREE.Mesh(
+    const indiaGoldOverlay = new THREE.Mesh(
       new THREE.SphereGeometry(3.815, 160, 128),
-      new THREE.MeshBasicMaterial({map: indiaSilverTexture, transparent: true, opacity: .98, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -1})
+      new THREE.MeshBasicMaterial({map: indiaGoldTexture, transparent: true, opacity: .98, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -1})
     );
-    core.add(indiaSilverOverlay);
+    core.add(indiaGoldOverlay);
     const wireGlobe = new THREE.Mesh(
       new THREE.SphereGeometry(3.85, 48, 32),
       new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .006})
@@ -680,13 +683,13 @@
     core.add(wireGlobe);
     const atmosphere = new THREE.Mesh(
       new THREE.SphereGeometry(4.02, 96, 64),
-      new THREE.MeshBasicMaterial({color: 0x3b9fff, side: THREE.BackSide, transparent: true, opacity: .19, blending: THREE.AdditiveBlending, depthWrite: false})
+      new THREE.MeshBasicMaterial({color: 0x28aaff, side: THREE.BackSide, transparent: true, opacity: .23, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(atmosphere);
     // Thin outer atmospheric halo: a softer, wider scattering layer beyond the bright blue limb.
     const outerAtmosphere = new THREE.Mesh(
       new THREE.SphereGeometry(4.2, 96, 64),
-      new THREE.MeshBasicMaterial({color: 0x2c7dff, side: THREE.BackSide, transparent: true, opacity: .075, blending: THREE.AdditiveBlending, depthWrite: false})
+      new THREE.MeshBasicMaterial({color: 0x236bff, side: THREE.BackSide, transparent: true, opacity: .10, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(outerAtmosphere);
     const cloudShell = new THREE.Mesh(
@@ -1096,9 +1099,9 @@
       camera.position.copy(scratchPosition);
       camera.lookAt(target);
 
-      if (indiaSilverPolygons.length && performance.now() - indiaSilverLastDraw > 55) {
-        drawIndiaSilver(clock.elapsedTime);
-        indiaSilverLastDraw = performance.now();
+      if (indiaGoldPolygons.length && performance.now() - indiaGoldLastDraw > 55) {
+        drawIndiaGold(clock.elapsedTime);
+        indiaGoldLastDraw = performance.now();
       }
       if (autoMotion) {
         core.rotation.y += delta * .075;
