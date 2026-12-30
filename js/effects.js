@@ -15,10 +15,10 @@
     starCanvas.style.width = starWidth + 'px';
     starCanvas.style.height = starHeight + 'px';
     starContext.setTransform(ratio, 0, 0, ratio, 0, 0);
-    const count = Math.min(190, Math.floor(starWidth * starHeight / 6800));
+    const count = Math.min(230, Math.floor(starWidth * starHeight / 5600));
     matrixFont = starWidth < 600 ? 10 : 12;
     // Sparse Matrix rain: reserve most of the view for the starfield and celestial events.
-    const matrixCount = Math.max(3, Math.floor(starWidth / matrixFont * 0.075));
+    const matrixCount = Math.max(4, Math.floor(starWidth / matrixFont * 0.095));
     matrixColumns = Array.from({length: matrixCount}, (_, i) => ({x: (i + Math.random() * .7) * starWidth / matrixCount, y: Math.random() * starHeight, speed: .65 + Math.random() * 1.5, chars: Array.from({length: 7 + Math.floor(Math.random() * 7)}, () => matrixGlyphs[Math.floor(Math.random() * matrixGlyphs.length)])}));
     stars = Array.from({length: count}, () => ({
       x: Math.random() * starWidth, y: Math.random() * starHeight,
@@ -30,6 +30,23 @@
   function drawStars() {
     if (!starContext) return;
     starContext.clearRect(0, 0, starWidth, starHeight);
+    // Projector-like deep-space nebulae: soft layered gas clouds and distant suns.
+    const nebulae = [
+      {x:.18,y:.27,r:.30,h:278,a:.075}, {x:.76,y:.19,r:.24,h:198,a:.065},
+      {x:.68,y:.76,r:.34,h:330,a:.052}, {x:.34,y:.72,r:.22,h:34,a:.045}
+    ];
+    for (const n of nebulae) {
+      const x=starWidth*n.x, y=starHeight*n.y, radius=Math.max(starWidth,starHeight)*n.r;
+      const fog=starContext.createRadialGradient(x,y,0,x,y,radius);
+      fog.addColorStop(0,'hsla('+n.h+',90%,62%,'+n.a+')');
+      fog.addColorStop(.28,'hsla('+n.h+',85%,45%,'+(n.a*.62)+')');
+      fog.addColorStop(.65,'hsla('+(n.h+22)+',75%,32%,'+(n.a*.24)+')');
+      fog.addColorStop(1,'hsla('+n.h+',80%,20%,0)');
+      starContext.fillStyle=fog; starContext.fillRect(x-radius,y-radius,radius*2,radius*2);
+    }
+    // A few distant suns, with restrained diffraction glints.
+    const distantSuns=[{x:.86,y:.23,r:2.1,h:38},{x:.13,y:.66,r:1.5,h:195},{x:.58,y:.12,r:1.2,h:285}];
+    for(const sun of distantSuns){const x=starWidth*sun.x,y=starHeight*sun.y; const halo=starContext.createRadialGradient(x,y,0,x,y,38);halo.addColorStop(0,'hsla('+sun.h+',100%,90%,.34)');halo.addColorStop(.15,'hsla('+sun.h+',100%,70%,.12)');halo.addColorStop(1,'hsla('+sun.h+',100%,60%,0)');starContext.fillStyle=halo;starContext.fillRect(x-38,y-38,76,76);starContext.fillStyle='rgba(245,250,255,.85)';starContext.fillRect(x-sun.r,y-sun.r,sun.r*2,sun.r*2);}
     for (const star of stars) {
       star.phase += star.speed;
       starContext.beginPath();
@@ -425,13 +442,11 @@
       mapCanvas.width = 2048; mapCanvas.height = 1024;
       const ctx = mapCanvas.getContext('2d');
       ctx.scale(2, 2); // 2x texture resolution; all existing map coordinates remain unchanged.
-      const ocean = ctx.createLinearGradient(0, 0, 1024, 512);
-      ocean.addColorStop(0, '#173b66');
-      ocean.addColorStop(.22, '#087f91');
-      ocean.addColorStop(.38, '#42d9c0');
-      ocean.addColorStop(.50, '#1261a4');
-      ocean.addColorStop(.68, '#12345b');
-      ocean.addColorStop(.84, '#071827');
+      const ocean = ctx.createRadialGradient(420, 190, 35, 500, 255, 720);
+      ocean.addColorStop(0, '#1c7291');
+      ocean.addColorStop(.24, '#176e82');
+      ocean.addColorStop(.48, '#124f75');
+      ocean.addColorStop(.72, '#0b2b4b');
       ocean.addColorStop(1, '#02040c');
       ctx.fillStyle = ocean; ctx.fillRect(0, 0, 1024, 512);
       // Recognisable stylised Earth continents, not arbitrary circuit polygons.
@@ -459,8 +474,8 @@
       landGradient.addColorStop(.90, '#e1d5b4');
       landGradient.addColorStop(1, '#f1f5f4');
       ctx.fillStyle = landGradient;
-      ctx.strokeStyle = 'rgba(225,250,255,.82)'; ctx.lineWidth = 1.25;
-      ctx.shadowColor = 'rgba(64,224,255,.52)'; ctx.shadowBlur = 12;
+      ctx.strokeStyle = 'rgba(170,232,235,.22)'; ctx.lineWidth = .65;
+      ctx.shadowColor = 'rgba(64,224,255,.20)'; ctx.shadowBlur = 4;
       shapes.forEach((points, shapeIndex) => {
         ctx.beginPath(); points.forEach((point, index) => index ? ctx.lineTo(point[0], point[1]) : ctx.moveTo(point[0], point[1]));
         ctx.closePath(); ctx.fill(); ctx.stroke();
@@ -578,7 +593,7 @@
       ctx.fillText('CYBER WORLD ORGANIZATION', 512, 263, 348);
       ctx.font = 'bold 12px monospace'; ctx.fillStyle = '#ff7580';
       ctx.shadowColor = 'rgba(255,75,95,.95)'; ctx.shadowBlur = 15;
-      ctx.fillText('SECURE  /  EDUCATE  /  EMPOWER', 512, 284);
+      // Removed globe-wrap lettering to keep the sphere clean and prevent text crossing its edge.
       ctx.shadowBlur = 0;
       ctx.restore();
       const texture = new THREE.CanvasTexture(mapCanvas);
@@ -755,11 +770,7 @@
     }
     const globe = new THREE.Mesh(globeGeometry, globeMaterial);
     core.add(globe);
-    const wireGlobe = new THREE.Mesh(
-      new THREE.SphereGeometry(3.09, 48, 32),
-      new THREE.MeshBasicMaterial({color: 0x9edfff, wireframe: true, transparent: true, opacity: .018, depthWrite: false})
-    );
-    core.add(wireGlobe);
+    // Removed the decorative wireframe: it created the unwanted hard colour-separation lines.
     const atmosphere = new THREE.Mesh(
       new THREE.SphereGeometry(3.22, 96, 64),
       new THREE.MeshBasicMaterial({color: 0x8ddfff, side: THREE.BackSide, transparent: true, opacity: .13, blending: THREE.AdditiveBlending, depthWrite: false})
