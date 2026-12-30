@@ -1888,3 +1888,14 @@ html{height:auto!important;min-height:100%;overflow-y:auto!important;scroll-beha
   .about-globe,.about-globe:before,.about-ring{animation:none!important}
   .orbital-label{transition:none}
 }
+
+
+/* Cyber ambience controls — accessible and consistent with CWO blue/red styling. */
+.cyber-audio{position:fixed;right:18px;bottom:18px;z-index:80;display:flex;align-items:center;gap:10px;max-width:calc(100vw - 24px);padding:9px 12px;border:1px solid rgba(84,152,255,.42);border-radius:10px;background:rgba(4,10,21,.88);box-shadow:0 8px 32px rgba(0,0,0,.28),0 0 22px rgba(35,105,230,.12);backdrop-filter:blur(16px);color:#edf4ff;font:10px var(--mono);letter-spacing:.8px}
+.cyber-audio__toggle{display:inline-flex;align-items:center;gap:8px;min-height:28px;padding:4px 0;border:0;background:transparent;color:inherit;font:inherit;letter-spacing:inherit;cursor:pointer}
+.cyber-audio__icon{display:grid;place-items:center;width:24px;height:24px;border:1px solid rgba(84,152,255,.6);border-radius:50%;color:#8ab9ff;font-size:10px}
+.cyber-audio.is-playing .cyber-audio__icon{border-color:rgba(255,76,100,.75);color:#ff6578;box-shadow:0 0 12px rgba(255,58,82,.15)}
+.cyber-audio__volume-label,.cyber-audio__status{color:#8fa7ca;font-size:9px}
+.cyber-audio__volume{width:64px;height:3px;accent-color:#579bff;cursor:pointer}
+.cyber-audio__toggle:focus-visible,.cyber-audio__volume:focus-visible{outline:2px solid #ff6578;outline-offset:4px}
+@media(max-width:560px){.cyber-audio{right:10px;bottom:10px;gap:7px;padding:7px 9px}.cyber-audio__label{font-size:9px}.cyber-audio__volume{width:48px}}
