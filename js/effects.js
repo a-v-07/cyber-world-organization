@@ -5,7 +5,7 @@
   const starCanvas = document.getElementById('starfield');
   const starContext = starCanvas && starCanvas.getContext('2d');
   let stars = [], starWidth = 0, starHeight = 0, starFrame = 0, matrixColumns = [], matrixFont = 12, shootingStars = [], satellites = [], novas = [], lastSatelliteAt = 0, lastNovaAt = 0;
-  const matrixGlyphs = '0123'.split('');
+  const matrixGlyphs = '01'.split('');
   function resizeStars() {
     if (!starCanvas || !starContext) return;
     const ratio = Math.min(window.devicePixelRatio || 1, 1.7);
@@ -102,7 +102,7 @@
       if (meteor.life <= 0 || meteor.x > starWidth + 150 || meteor.y > starHeight + 150) shootingStars.splice(i, 1);
     }
     starContext.font = '11px monospace';
-    const matrixPalette = ['#45a7ff','#ff4058','#55dfff','#ff5b64','#8dc9ff'];
+    const matrixPalette = ['#00ff41'];
     for (let i = 0; i < matrixColumns.length; i++) {
       const column = matrixColumns[i];
       column.y += column.speed;
@@ -119,8 +119,8 @@
         const fade = 1 - j / column.chars.length;
         starContext.shadowBlur = j === 0 ? 8 : 2;
         starContext.shadowColor = hue;
-        starContext.fillStyle = j === 0 ? '#ffffff' : hue;
-        starContext.globalAlpha = j === 0 ? .9 : .08 + fade * .2;
+        starContext.fillStyle = hue;
+        starContext.globalAlpha = j === 0 ? .95 : .12 + fade * .32;
         starContext.fillText(column.chars[j], column.x, y);
       }
     }
