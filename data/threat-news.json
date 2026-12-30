@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T15:50:12.483750Z",
-  "nextScheduledUpdate": "2026-12-30T16:00:00Z",
+  "generatedAt": "2026-12-30T21:50:43.023578Z",
+  "nextScheduledUpdate": "2026-12-30T22:00:00Z",
   "updateFrequency": "hourly feed refresh; browser checks every 60 seconds",
   "sourcesChecked": [
     {
@@ -21,7 +21,7 @@
     {
       "name": "Google News · India & banking",
       "status": "ok",
-      "items": 99
+      "items": 93
     },
     {
       "name": "Google News · incidents",
@@ -35,6 +35,120 @@
     }
   ],
   "stories": [
+    {
+      "title": "Bank of India reports Rs 5.22 crore cyber fraud - The Hans India",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLWFvRnltMzB3ZDR1UlZzb01JbVZYb0lRZlU5a0hEUmJuME80YUNFWS1hWjhsZXVHSnZkV2c4dHZ4NUkzMUNOaTV6dHBuZXpfNWZjY0pmTzR6WEY4MElINjhOa0ZES3B6VXVNd2t5OUI3QXZfWWdFUzV3MkpzZnJCMXdxNlo5cHVqWkgxWW5qUDhXMHhyR2ZV0gGcAUFVX3lxTE0yUnJhQS1EYzVPSzdOZFgwUkp2LU42UDAybm5yZEFSV2hOczBYR2ZGRmpadlRRc05INVFlXzNWNm15SjY2akxsTVhTVDI4dzVfSW9EeVU0dEJiWnVPamk2cjVvRnZDYnRfLUxfYmZDTHhCWWh1bFlYU3cyWUwtZnV4cGh1WWNJdU02cVo2andDMXZ4b1dMSGFFRTZieg?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Bank of India reports Rs 5.22 crore cyber fraud The Hans India",
+      "published": null,
+      "feedDate": "2026-12-30T19:38:59Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "cyber attacks on banks double in a year with losses exceeding ₹419 crore due to ai driven fraud - India Today - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNjR0VHBKQ3l0azhXTkxTMnhGVUJsT25zd3JWaXA0ZFU2MVhRcXpCZFZCZ1RFRkZHOHQzOUc1SVpMdV9PVHMzTnp4dVU4aklFTkxHdW1ub3RoQUxYWUhjU3JNbUlXUUtENHVmR3dhTkVkYU1iUk9BVnpUdDR4dGhsNDluZHVzRXhQTHZ3d0JXcUFjdEZUbk9DRDhiWlFGQ1Q0UmxjcExqRzVHT2s2ck9LcEU2cUFWaFZILUl0blBRUHJfekI0aGpRRVRUN0JXUEhNNXfSAdcBQVVfeXFMTWhfd1Q2QlpLS1hZTXVwMWRpVmNfT3JOa3Qxd04wWGU3TzZiWTJ2Z2dYRVJCTWJZX0o4ME1yTkNXX2hIOHAtWjZvNDVUQ0hnSHRVX250WGpMTjFkbTIxUF9qUmd6dWMtcERyWHh0cHV6Tmd0SndiSzl1X2RoLXBhZnluTk1XSGRrSkZzVGs4VkUyM2xsaVQ4UmtSNmt4ZHBHSklncFcwSkhDcUs0RDBzUTNvMm91ZEgtYUNBWlM1ODdXd0tWOWtEeGdWMUViRXFhWUxpZDNQdFk?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "cyber attacks on banks double in a year with losses exceeding ₹419 crore due to ai driven fraud - India Today India Today",
+      "published": null,
+      "feedDate": "2026-12-30T19:25:14Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Now, Jio Payments Bank Hit By ₹3.6 Cr Cyber Fraud: Report - Inc42",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN3I2RFdOc2F4NEVxa2VPYy1KVGNfaXhOYWJLVXkwcUFMcy1UWUM3N3FDbm9mTDJ4bmNzNVJIMmdMVThJMEFmT0tWbk1wRkwtZkVPVWNmbEd4MGNONmN0UUIySDZDai1RQUIxaklldmhURV9RalZLZ0JSN0J4NTlaYUZibnZHcXlTVnJrM0pfYjZrV09BNGtqWkRxYw?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Now, Jio Payments Bank Hit By ₹3.6 Cr Cyber Fraud: Report Inc42",
+      "published": null,
+      "feedDate": "2026-12-30T19:19:41Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Maharashtra IPS officer highlights rise in cyberattacks on banks and evolving security measures - India Today - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMDFEZGltNXc3QUFtaFhFdnU0Nm5DS2s1NTAxamp5LUFQYTZRVURqM3JfVnFTSmJBMWZjbnFPS1pfdDRKYXlJeTNWQ1JUS3Q0Z194YWhOWUQ3M19vSWVleDJZVEUtTG05ODlCalNXRzJweExZMG5Xdy1kTHRKNmdwRS14b1lPOTRBNDRQZEg2clRtWnBVT19lMU9GamMyOXFhbFh0MFA1RWR4SDVscW85SW9RVC1GMl91VnJXN2FtcEhFblBtTS1MbS1QMmpoMV9kRl9rZGYxZWJPamJkQjBEMDVTc9IB6AFBVV95cUxPSURzeU1tT1plOE0zb3lZMjhqSnkxMUdEaVVYcDlWS3Nyc2ktTkhpVE8ta245YURza0RXSmNrMXFnVjFHMVAzVEsweE1Ib2pfQTFSRXprRjE0TjZzQ01UMXdBSjhIQTRPOF80enlKYVVpN3lSMWlQMHdRR3hWdHlqUGE4NEJzcnRhTXNXdnp2Nk96cmVrblViZ0JkNGpYXzNLempKc0RmSzlhdVRMcldjYVB1T2R3LWpvUHdrcUdVdlF6Y1NwSWZDMFFBZXpCZW1VUDQxYW4yaTZBYnlLNjBncHN0UTBJLWRu?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Maharashtra IPS officer highlights rise in cyberattacks on banks and evolving security measures - India Today India Today",
+      "published": null,
+      "feedDate": "2026-12-30T19:11:45Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "BoI cyber fraud: Rs 5.22 cr siphoned off from 67 A/Cs - The Hans India",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYksyQ19xUWRiT0FNWmQySGtWZ1IwaUUxemtXM1gwaTZNcGhQa0hDczVZQXFPQUhndGViSmsyZjcxcXhnaktYQ0NYUXROMk1NLWhFdXlQQlBUbWdTbVdLQ1lrZHJsSUdRTE8ya0lqUFo3SVFfTGROZTZvS0djakE0LXV2RE9VYmE1QWs3NHRsNnU2cWxYZWtaSnln0gGfAUFVX3lxTE14MmRuN2hVM3NMd3dfZFRpamg2X0hfMlpKT2NTUUlxVks2OXpaS0lGWFAzSXJzMWhzUHpnSDE0VEdmRHdJU3pTVHB1cTNya3RqZDQ4azRtbkE3a0ZWbWtkWmlDc05CQks1UjNXaXM2SW9NNVRVS3ZYVy1yT1BzbFdUNHI1Nmd2WjMwX2ZBUk5HdWkxZGlXV0lMTy1RM3BDaw?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "BoI cyber fraud: Rs 5.22 cr siphoned off from 67 A/Cs The Hans India",
+      "published": null,
+      "feedDate": "2026-12-30T19:00:52Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "source": "SecurityWeek",
+      "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek .",
+      "published": "2026-12-30T17:34:33Z",
+      "feedDate": "2026-12-30T17:34:33Z",
+      "dateConfidence": "article",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "RBI asks banks to simulate over two dozen cyberattacks, fraud scenarios amid rising AI threats: Report - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPdDVoOTNGVFY5ZVJsYVFUTFd6Ui1NWnBZeWVIMHp3LWFmQXhTR0ZYWWtUdzg2MDFDeXdmOWpVUXNRTmNrdFZxTmMzcGNGQmViRmszX1dZU19mVnVvOVVZVVJhcTMxY2YzQXZtSjZMSVZ2Z2xtOHNGeG5QbUhaX25TSjNkUUtxelp5SEF6ZzFEcmVPTllYcVRPZzJqY25oX3pxdkhXMmZhZ3lvQ053RmNBZTRZOEllSG5CR3RWVmFnV3N4OFdxcnM5QjBoeDJTUGd3eEk3QzZlOWtIV3k3cXJ0dG5uMDFVLXdta1FTQkNOb0FrNy1JTVlzX2RFYTdKcG9GT2NLLTJUVnFaNHhfZU9CMy1iQmfSAZoCQVVfeXFMT0QtaWV6YVplTE52eWRQdmVJaXU2RkZ0TEJNejFFMGpNMlEySEgwVHpNdnh2MmJ1UFdtY0Jxa0tyQko2NXVydHZUdWRwazNZZzJESTRkOVVka2NndjdmUDhzcGJlNEJyUG9GWEZqWDhXdXFxQ2dscE5YbEhuaTlKNWNjT1A5eTlvajRzemhxT2hsUmVKNVIxY010WmQtNHNZczF3M2pSWjl5Q1l3bThRMjZBbzV0QXRZOHF2SEVrM2dPc1RFOUJWeFRiWDVOdFctd202NzlVX0xVamR4ZV9UNlZUSmNXXzlxd1lBcXVaUHNJMFl2LXFUZmc4LVBFWGNDQV9rM3c1dHFEVU5YSUl1WlF2WThVWnRRRWJR?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "RBI asks banks to simulate over two dozen cyberattacks, fraud scenarios amid rising AI threats: Report The Times of India",
+      "published": null,
+      "feedDate": "2026-12-30T17:09:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "source": "BleepingComputer",
+      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "published": "2026-12-30T16:31:42Z",
+      "feedDate": "2026-12-30T16:31:42Z",
+      "dateConfidence": "article",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Bank of India hit by Rs 5.22-crore cyber fraud, hackers bypass security system - Indiablooms",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMExpa0JsNVFOaVdLdnI2UDRPZjJWeVJpWDBOQVE0UktiRUphYktEODR6dkJ1bEdtc1JBNzZXUDMxRE5VRWluaXZYXy1oYnM5V0pBZ2FkUW81Z0lFWjJYQkQyVVhSRFVpSFFlbDgwaDlPc1ZqY2o4dzFkMENEVUlROGNsVldCekU4N3VjYzFqMWNSMzR2LWRpOC1IeXE5UW9Ca25HLUNkMzFQSHNDRnVFcWNXWkJZMlFyZWpfaA?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Bank of India hit by Rs 5.22-crore cyber fraud, hackers bypass security system Indiablooms",
+      "published": null,
+      "feedDate": "2026-12-30T16:04:58Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
     {
       "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
       "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
@@ -97,19 +211,6 @@
       ]
     },
     {
-      "title": "Delhi Police Busts Crypto Network Used to Move Cyber-Fraud Proceeds Abroad; 23 Held - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE02TjJrZi1QekdMRldMaHhVWkl1NVpqcThDajhSMEEyd1psZkxRVWptUE5jZ05Tb01qMEtZ?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Delhi Police Busts Crypto Network Used to Move Cyber-Fraud Proceeds Abroad; 23 Held Howl.Link",
-      "published": null,
-      "feedDate": "2026-12-30T13:23:12Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cyber fraud",
-        "Investigations"
-      ]
-    },
-    {
       "title": "Webinar: Why protecting passwords is no longer enough",
       "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
       "source": "BleepingComputer",
@@ -122,12 +223,12 @@
       ]
     },
     {
-      "title": "Bank of India reports ₹5.22 crore cyber fraud; 67 customers affected, 175 unauthorised transactions detected - SME Futures",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zdy0xam52ZkVlLUE2dDRFdkJrQlVJNnhpSFpwYzdrZVJ5bDlvZWlON0J0VnRqbVk4Y2JlWENsUkNRbHdoRVgxbTJkNVkxdEV4Ulk0ZXB5NHp6OUlqRjdmZGs3Rnp4T3NjUkw5Mg?oc=5",
+      "title": "Bank Of India Cyber Fraud: Rs 5.22 Crore Stolen From 67 Accounts Despite OTP Checks, Says Report - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQakhBZl9fdVFOYWhvYXpXazhPN2Flb01IY3RKb25tTGktekJqMkJLdmZWVDZWSERkYXMwT1hTRmRwcERPS28zRy0xdHFkLUJUVGJ2SHF5VVBLTDNHdHZYaGQ4YXozdUtNa0ZHZUQzc0o2QkpONlZzVnczajlwT0tCYVhfX0hDRWotQnFMTmZpLVhyVE5QWmJ0ZFc0VkJDNmlMY2txbGVySkFWRlpDa2RtU2ZwdzhJZUMzS1EwSFg3SmYtelpkSGdUTDh5bHhrZk5Cd1U4YUFB0gHeAUFVX3lxTE9ueHlJV21WdHVjaHFfSENxYnRFdmtXYjYwb2dmVnB4N1lmcXJmMUdnUzN3c2tMUnhGV1pVOG5qa0tYTDhSdUJCb3RoNWN1bll6OWc5UlBSUk9VSFd6VWdzN2tKemtuZklCVUowVlJWZk1DTVdVdU4wcWxxTnRKUkxoSEVPazQtRS1BT2JEM2dwT3JHSTEyMUJ2ZTNMZUNfNmM1VDJxdS1pS3pyd1U1ZFl4UkpzYzAxcFd2bzI1VFpjZnJoMDR2bThralVRcFgxaXhaYWJ5UmY1VURRU0lMUQ?oc=5",
       "source": "Google News · India & banking",
-      "summary": "Bank of India reports ₹5.22 crore cyber fraud; 67 customers affected, 175 unauthorised transactions detected SME Futures",
+      "summary": "Bank Of India Cyber Fraud: Rs 5.22 Crore Stolen From 67 Accounts Despite OTP Checks, Says Report NDTV Profit",
       "published": null,
-      "feedDate": "2026-12-30T12:56:01Z",
+      "feedDate": "2026-12-30T12:55:28Z",
       "dateConfidence": "feed",
       "categories": [
         "India & banking",
@@ -135,12 +236,12 @@
       ]
     },
     {
-      "title": "Bank Of India Cyber Fraud: Rs 5.22 Crore Stolen From 67 Accounts Despite OTP Checks, Says Report - NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQakhBZl9fdVFOYWhvYXpXazhPN2Flb01IY3RKb25tTGktekJqMkJLdmZWVDZWSERkYXMwT1hTRmRwcERPS28zRy0xdHFkLUJUVGJ2SHF5VVBLTDNHdHZYaGQ4YXozdUtNa0ZHZUQzc0o2QkpONlZzVnczajlwT0tCYVhfX0hDRWotQnFMTmZpLVhyVE5QWmJ0ZFc0VkJDNmlMY2txbGVySkFWRlpDa2RtU2ZwdzhJZUMzS1EwSFg3SmYtelpkSGdUTDh5bHhrZk5Cd1U4YUFB0gHeAUFVX3lxTE9ueHlJV21WdHVjaHFfSENxYnRFdmtXYjYwb2dmVnB4N1lmcXJmMUdnUzN3c2tMUnhGV1pVOG5qa0tYTDhSdUJCb3RoNWN1bll6OWc5UlBSUk9VSFd6VWdzN2tKemtuZklCVUowVlJWZk1DTVdVdU4wcWxxTnRKUkxoSEVPazQtRS1BT2JEM2dwT3JHSTEyMUJ2ZTNMZUNfNmM1VDJxdS1pS3pyd1U1ZFl4UkpzYzAxcFd2bzI1VFpjZnJoMDR2bThralVRcFgxaXhaYWJ5UmY1VURRU0lMUQ?oc=5",
+      "title": "RBI asks banks to simulate over two dozen cyberattack scenarios amid rising AI-led threats: Report - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONzJZR3FjOE1ENzJGS0JScmF2ZEE1V2FaaFp1bzB4dDRNbXd4SC1OeGxPTXdzTjYxWi1TV21hSWlLaGN5ZG9HMFZ4dU1rNkNaajU5MFBwbm5wM1NGRWtSbjFSZFdjeFA1djI1cVE5U2JNbDlCYk01ZENpTS03cXBMTGpoYmpDbjlNNEpUemZmZk9LUmZBT2R4azhOLXE2VVplZzFCbzh3N0RUQ29tVTFTeXA0dXp1UmFVYVBtcjhyekNrWThRNU13bU9Xa18tUkVUXzNhcEZlZDl1TVBiSmo5RjJsYw?oc=5",
       "source": "Google News · India & banking",
-      "summary": "Bank Of India Cyber Fraud: Rs 5.22 Crore Stolen From 67 Accounts Despite OTP Checks, Says Report NDTV Profit",
+      "summary": "RBI asks banks to simulate over two dozen cyberattack scenarios amid rising AI-led threats: Report ANI News",
       "published": null,
-      "feedDate": "2026-12-30T12:55:28Z",
+      "feedDate": "2026-12-30T12:52:00Z",
       "dateConfidence": "feed",
       "categories": [
         "India & banking",
@@ -173,12 +274,12 @@
       ]
     },
     {
-      "title": "RBI Tightens Digital Banking Rules After Cyber Fraud Surge - The Hans India",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOazJ0djVVaXRTX1E2cmVuejAtZC1jSFVmb1dHb0ZSdGUzN3dLOXBhTTRKZGZlWDlpVm5RdmR2d3VnQV9ERFIwSzZzQktoSzhoNWs0cTlNWFVrZjdPSmpCN2dtMGg3Sjc2X3ktWS1jSWFSWDFDNDJPb1B0V19SOUZuejd5TUR1ZGhoemdmdzdUOHRDYVNBNWx2V2JZR21Xb2ZzUUHSAacBQVVfeXFMTUtSeGotWVhkUjFQeUI2U3lhSFdNQTA0WTlUS0hkRzBmNjNkU0k0VW1hVTlIZkZ5UWtXemtSa24wUEg2RmRxb2ZSSmFZbDJNdnBHQXNlenh0cXNYSzlaNWFULW1wcFBGR0hRbm9XMmR4cnpvckxOWHM2RUhWTEh0b0VydFVXRHR0Q216SlN5QVN3TDdfZWRWWlVyWmpyRzYtZFJZSU4yRVU?oc=5",
+      "title": "Your OTP may be safe, but your bank may now be in the hackers' crosshairs - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNN20zVndzREhJWmZxd1hoMmJsQ1dmLWR3TG5oY1RjYklRLTVLbnI0SG8xejNPa0RCdFRTbW80Q0o0TTdpd0hLTlViVmtPM2lidDh4NHFKWTktVlRzSEVrcGdNNTNwRHowX0JnQnFNeUxJcDdFTEhBR2dBN3BXZU9aUDhZX2RFdk5qcmVHNjFuWUlFNmNGLXQ5OWFZS01waEpJWGhZTG40SE5Sek1MWjZZOFJUY18zcWdFeTR1OEZOUUVleW1GZmszY1owQld3T1hYT3FEQW5aakk1LXlVMzUyY3dlR0xLT3M3N0pXd3h3?oc=5",
       "source": "Google News · India & banking",
-      "summary": "RBI Tightens Digital Banking Rules After Cyber Fraud Surge The Hans India",
+      "summary": "Your OTP may be safe, but your bank may now be in the hackers' crosshairs The Times of India",
       "published": null,
-      "feedDate": "2026-12-30T12:15:52Z",
+      "feedDate": "2026-12-30T12:08:00Z",
       "dateConfidence": "feed",
       "categories": [
         "India & banking",
@@ -186,12 +287,12 @@
       ]
     },
     {
-      "title": "Your OTP may be safe, but your bank may now be in the hackers' crosshairs - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNN20zVndzREhJWmZxd1hoMmJsQ1dmLWR3TG5oY1RjYklRLTVLbnI0SG8xejNPa0RCdFRTbW80Q0o0TTdpd0hLTlViVmtPM2lidDh4NHFKWTktVlRzSEVrcGdNNTNwRHowX0JnQnFNeUxJcDdFTEhBR2dBN3BXZU9aUDhZX2RFdk5qcmVHNjFuWUlFNmNGLXQ5OWFZS01waEpJWGhZTG40SE5Sek1MWjZZOFJUY18zcWdFeTR1OEZOUUVleW1GZmszY1owQld3T1hYT3FEQW5aakk1LXlVMzUyY3dlR0xLT3M3N0pXd3h3?oc=5",
+      "title": "Bank Of India Reports ₹5.2 Cr Cyber Fraud Involving 67 Customers - Inc42",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdXI0Y1Y1aGNBMXhWdFJ6amF1T0FNRWFYWWRVc0xHZ29NZ1ZqN1hacnVLMFQ4YXpYQ3Q1Q2RBWmN5cnFFNy1ISmVTZ3BqMzQ0ODdOVVRIV3U1R05qNmhxU0JjM2pWUmJ0T3ltUEVkVmZpOUx4enpmMDZ0bFZNZllhWTBOaFFhX1JiRjJxSmVDb0xnZG1wTjR2c09rN0o?oc=5",
       "source": "Google News · India & banking",
-      "summary": "Your OTP may be safe, but your bank may now be in the hackers' crosshairs The Times of India",
+      "summary": "Bank Of India Reports ₹5.2 Cr Cyber Fraud Involving 67 Customers Inc42",
       "published": null,
-      "feedDate": "2026-12-30T12:08:00Z",
+      "feedDate": "2026-12-30T12:03:24Z",
       "dateConfidence": "feed",
       "categories": [
         "India & banking",
@@ -249,6 +350,19 @@
       ]
     },
     {
+      "title": "Bank Of India Cyber Fraud: Rs 5.22 Crore Stolen From 67 Accounts In Two Hours - Outlook Money",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWkFHOG1BNkIxNzJZMmdFZThacFdpTkM5OVFvWE5NWDhKZ2dEb1cxdVVxaTV6WFFvMW14WWJEc3JSR2hwMmlMaW9WS2owaE5LM196RDJJZ2ZUNktwVllrRHFCc1d1R1hkYWM4NWhZOEs2MWczY0tjWllKUEE1WS1seWZKcF83MVdBUnRYS3BxZ19aQ2FxbDJjdzE3ckxOZ3l1R0I2LTg4X0V3MXYxQ1JmSGtn0gG_AUFVX3lxTE54aDJmZkJqRlNuYnM4bVNsTmt1US1xdlVCZDNuLWpFRnVUal9yRUxVejVPWk5yLVM0Z2Y1NzhCTE9vZ2NJRkxuOHhvNGZJNHZzZnpQNHZ4elhIX3JVWTFod25XbTQtVDBMNjZjNDk5cEZIQ3c5SDkwOFNVc2N2cDMxVkE3enZqeUlJUzc1SFlUWnhiU1N2ZGNKVGRhaWE2bzlLS1czS3ZxSmVVWE55WmZ3U0FhamNNX2NmTkRYa0F3?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Bank Of India Cyber Fraud: Rs 5.22 Crore Stolen From 67 Accounts In Two Hours Outlook Money",
+      "published": null,
+      "feedDate": "2026-12-30T10:58:04Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
       "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
       "source": "Google News · India & banking",
@@ -275,32 +389,6 @@
       ]
     },
     {
-      "title": "₹3.63 Cr Gone in 17 Mins: Jio Payments Bank Hit by Cyberattack - Analytics India Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbkpWNjliR056cDlYbkh4RmV5MzFQOTJ4WFVjWW5IRWg3R09zeDI5X053N1lJZXEycl9aRGJ2a2xFa3RpMjBtNS0yMndjU21uYXpzX1VjRExKTWRqLUt4TGw3aEJ2UUllT2staG11ZFplUWhZTWp3UVF0cjJYQWJVQ2p4Mk1LQklSd2RzOVR5MGVfQWJSbGhOSGRXaV9Fd0FxeUpKNmNVUVZTNVU?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "₹3.63 Cr Gone in 17 Mins: Jio Payments Bank Hit by Cyberattack Analytics India Magazine",
-      "published": null,
-      "feedDate": "2026-12-30T10:20:26Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "Bank Of India Reports Rs 5.22 Crore Cyber Fraud, 67 Accounts Hit - The Hans India",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUEdOS2lHRW40ek5DMklpU3N1TldNdjNEeE54bWtsUHhOVHpBMEpXT0oyQzhBMy1oaXgxT3plYU5wYWV3aktlNlhtVERrTTZWSUVMbHRGRnFwTDhXazZkYmw5Y29sTXFoc0xzUDhzVk1memZtUmROUEJpUDNjUGxIM0UzdklpLVBmTnc4Tl9jaXZreFRnV2pIb2I4OFJHWU5uSnRPc2x6b9IBrAFBVV95cUxPVVpEOEFrengtRmtwUTROczRDYlQzR1BPSEpuWjdfWFplbXNlRWZ6NGhfSFVEMzVQbWdRMF9IVmk0NEd1QWJMamY5Y0NEYUpGYnVXOVNmenB3UU5KQ3NMT2xoMlo4Y2xVUE5uYkp3ZGJLR3Y3dXVpX1Q4WmNybmpZX25zT3dOYTNaRzVCSEhXNWJIS2M4ektteTV6SGx4NFZLQnNPUlprWVpWT0xr?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Bank Of India Reports Rs 5.22 Crore Cyber Fraud, 67 Accounts Hit The Hans India",
-      "published": null,
-      "feedDate": "2026-12-30T10:11:23Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
       "title": "Cyber fraud alert: 67 Bank of India customers lose Rs 5.22 cr in 175 transactions - The Pioneer",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTllLVFd1OEtHSWZjeVd3eENKcWRwdDZIbUt2eXJLRGlIcTQ3aHhLQ3c5NE80YjhucncwRGRIUmNKWG9OTzV0c3NHUVBoT0FpbDRFbWp5MWlLSXluWU9rX0pKMWJ4VDlHczdIUUV6VXI5dVlHTjJtdG5NcTkzc0FrdHY1dVpUWi1YVFZ0QVZZeHl1YU01YkFjUWRmWGMtbUV4b1N0S2FpaTZwOEIxaHI40gG8AUFVX3lxTE14LUU5ZGRFTTY5S0RKLXNiV29NSVBsbDl3ak9JMXVLR053RTVzeVRkQ2R3NERod1VaQm1va05mVG1UWTRiQ0ZRMmViNjhxSWNaVV9zNFZETkhMdzNSR1Y3WGxZaTlHelprQjk4X0tGcnRjUlhBQm9KZm9xVGp1ekl3TTBlTjUwa0dLcFBlbFZXYno2VHdHdGxSN245U29fc0RIa3hFbDJMUkE4a0xzZ1RMUHg5elVZSVRyUjhF?oc=5",
       "source": "Google News · India & banking",
@@ -310,18 +398,6 @@
       "dateConfidence": "feed",
       "categories": [
         "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "Cyberattacks on banks: How to ensure safety while banking online? Here’s what you can do - The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZHVNUnVIVmRGa3ZzZkNvdWVDYVdhYmFGbDY1UEc2YVY0WlJBeXBTQ1lhckUwbjVEa3Q0elNKQy1DQ0JpSzhYdlBEOUEwMmRDZHh5b0F3M1MxSENSWHNXaG5oSjBmX1p3RlZPVWRYeFpaa2d0ZWdoOEtXd1hsYUN6SGEyMG1JU25SUHk0QU9nY2YtYWh2NWhCb3RQUHBwbXBzN0HSAagBQVVfeXFMTV9ZSHNfUlRIUGpoX283NDgtZVYyUGVPQzZBcnZlcXd0ZlRyTHVKZmhJaGNRWmRYcV9xbnV3UlBPQXdVZ1ctTkYyMVA2cS0tNmlRam9BUTZyNjRic1k0ZFg5ZWVwZGtWVlRZRm1DaThnUkpQRXI2di0yU3B6VHd5dmVsaGliQTQxdkhmZl9ySlJEbV80U285RXEzLUdGek15aWZSZnFYOXpj?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Cyberattacks on banks: How to ensure safety while banking online? Here’s what you can do The Hindu",
-      "published": null,
-      "feedDate": "2026-12-30T09:50:04Z",
-      "dateConfidence": "feed",
-      "categories": [
         "Cyber fraud"
       ]
     },
@@ -399,19 +475,6 @@
       ]
     },
     {
-      "title": "Indian banks report cyber incidents: When must banks refund customers? What RBI rules say - Upstox",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOTNxQ0RHWkRlTlBvMUF6bXJOd2l0TWZBOWlJN29OT00xNUJuUFpseldpeVo5YWFXMWx0T3NhVS1GTEpfdl8wUi1LUzV6V3l0YnRwYTZ2RE53eHRObnB2WEZXNFBlRDlZZkhJODhqQ3NwbDVDRm11WERtX1dQVDhxclBwWkJDZjZkYXcwTF9nQkN2S1JhR0F6NGk2dGdVelZlVFR2eFNEcFM3T0l5cHhXNXVPZHZmTW5LZUV2RXpuaEJycEFCUjZYRlA5T2l2RGF1anV3WERPaElad3g5ZFRITG8ta2hGMTB5aktteFBlaVNnV2NvU3E2OUJB?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Indian banks report cyber incidents: When must banks refund customers? What RBI rules say Upstox",
-      "published": null,
-      "feedDate": "2026-12-30T09:00:36Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
       "title": "Bank cyber fraud wipes out your balance? Who is liable and can you get your money back? - The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMFFBakdtZHpER3JfSVQyTDlDRktzSW1xWmMxVFJNZ2o0dFExVmp1bUUyS1lEeGZrZEd0cHY0ZU5IZ3UxUDk1bjRFMGFUaHUxUWlqZHRJMXgwWlc4ZTdiVTFmMkRDYUQzZFlCaEJSZXdsNDh2LTRzSnhaSjRvaDNnQmI3TXlIYnBMdF9JNFZ4U0xCYV9ndVYyWWhCdXJOVm1odlBpYVZSMjV1bEs4ZTlOQm5vNWpMV1ZHSlZJM3FfaXlRcW5ySGF2YkJ3bUxxcFN0V0k0Vm9kdDUxcWhaM0hBRVdqR2VZZjR4VUkwMTF1VXpRUzUtazlRR0tmRlVHTzZxU2FTXw?oc=5",
       "source": "Google News · India & banking",
@@ -421,6 +484,18 @@
       "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
+      ]
+    },
+    {
+      "title": "RBI puts cybersecurity, third-party risks in supervisory spotlight for FY27 - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOVZQdlY4QXllTHBHSGF0bjlMWEUwRDM5aDc2Z3RnT1lhbVc3dkhWZGo5YXR3NEdvakJ2UFdFN0NRZlpxNDRnSlBSeGx4Sk5PVmV3ZlVvd2M1cW11dkhxdmxyRzVyQ0xnV0g5dVVSZ3YzR1M2NWFsWDZhc1JSQ21jTVpac3gzdTFvT05jeDBsMng2N1g3YUJJLVhpSXZXeTlNWlE0a2R6SGdvQ3lGekNTMjl3MDYzZmhuWmFtNTZ1M1drY05NSUZMQmVvV2tYQ1l1OW5VY2VmNnQtTUlXNk5kd0FfQm8yR3VDV0tGNWlpc1FHUdIB9wFBVV95cUxNZlEtMW9uVzVaR2NCVlQ4X1dHdXN2WkthX3NGWHNzaUtaMEVJN0Q0S3VNY3pES0N5ZXhteUt4aWJHTnR2X1IzMXRPU2xoZjV0ekFQa05nS0kzMC01ZTJhYzctRDdGeE1MSjYyMFh2QzA1NWtUZDh0Sm1UVUNIWFllel9yeUwtNVNGdUdpbGE0elUzVVVjQkJ0Rzd4eVVKZXdzTDdISi1IUkpPZDRmQlVEZXJCeThBWmFDcVkxc01JZXdqU1BfckNfRjdVNmstR2N1ZjhiUTBkX1JaS2RmbDdybm00MEt4SXlBaEFzMEgteFVBNWg1RGtJ?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "RBI puts cybersecurity, third-party risks in supervisory spotlight for FY27 Business Standard",
+      "published": null,
+      "feedDate": "2026-12-30T08:31:13Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking"
       ]
     },
     {
@@ -439,7 +514,7 @@
       "title": "Bank Of India Hit By Cyberattack, Hackers Drain 67 Accounts Of Rs 5.22 Crore - NDTV",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObU53R2FEQ0FJXzZsSjBNaUhKSkpVZlp5dHlxVjl5cEdMOHdyZmE3WUtueGhyN2RTd1ZtY29MaTBTNmFlX0ZGdV9sa0hnS2sxVnlLeXpqVW9IUlhuSnJZNmlsUEJWcVBLYURuNnhHM2xQalRCNjctZmowTmZPMDE5THBjZWxqcGJMeE9MeWtyNVZMdGhYZHpuUlBQVC1xWENkQ0RiYWFjMS10TUFEZ01HR3dNdVlqTWpLN0ZR0gHDAUFVX3lxTE91WVNaRi11ejdBMW9QNmhkMFhhUEV0b3RSZFEtYTY0R011a1VRNktxSF80VUVPRk5VR1habk9YSE02dVhlX1lYUmFiVHQ2R3RwSDZFTXh2aHJHZmthYkxGZVVxNkdNeUI0NjVycGs0LVhIZE5LMVRmLXlDakY1MzVvZ3JvMmlPMWJ0WnVvaHhleVA5b1dzQ0lib3dOcmtHb0lCSk5Cb1VRaTVsTUZCTHNEa3FYcDRZLWFWZ3Z3U05HZlhvYw?oc=5",
       "source": "Google News · India & banking",
-      "summary": "Bank Of India Hit By Cyberattack, Hackers Drain 67 Accounts Of Rs 5.22 Crore NDTV",
+      "summary": "Bank Of India Hit By Cyberattack, Hackers Drain 67 Accounts Of Rs 5.22 Crore NDTV Cyberattacks on banks: How to ensure safety while banking online? Here’s what you can do The Hindu Nine banks hit by cyber attacks in December, digital services and customer data at risk Telegraph India At least 9 banks report cyber incidents in December; 6 temporarily suspend digital services bfsi.economictimes.indiatimes.com Bank of I",
       "published": null,
       "feedDate": "2026-12-30T08:15:23Z",
       "dateConfidence": "feed",
@@ -495,6 +570,19 @@
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
+      ]
+    },
+    {
+      "title": "Bank of India reports ₹5.22 crore cyber fraud; 67 customers affected, 175 unauthorised transactions detected - SME Futures",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSHBjRExNZVRzdzF0RmdYMVBJbVh4RkdWVjdsdEJraGhGWm1MQWZUYWVZSmNVcEdRaFBFcFlrdDJJYXZLQkVSdWx6RlV1OTUxS3NKbTY5Sk52bDk3ZF81YjYxcWxCS0ZZQUlySjVNZTVZaHpqYUlVRDBzdVdraEVHVzhSZWNGVDhqdGRuTk84Und6amRlWGJCV052Wnp6bVg1YWx3S3BwdXdmVWlJaHVScjRCVmV6QVlPM3Z6Vm1MVGF3dmdCQmlqbWpWdzFRcFhiRi1UTg?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Bank of India reports ₹5.22 crore cyber fraud; 67 customers affected, 175 unauthorised transactions detected SME Futures",
+      "published": null,
+      "feedDate": "2026-12-30T07:47:58Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
       ]
     },
     {
@@ -587,15 +675,14 @@
       ]
     },
     {
-      "title": "Bank of India Cyber Fraud: ₹5.22 Crore Stolen From 67 Custo… - Gujarat Samachar",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQY3FPWXRyYzQyUmZPandVdld4WmVyT081MDczamdJR1ZsWHM3RU8tRGVJNzZxa1ZJSTBOemF1VkI1NnN4ZUdtTThEbWZ0NlpZWjIycEdHOFpfUDdadkstZkd1QkdCMUU5Yjk2TDBQZnNseFN4NE5SZGhDRldyMUxib0p2YUludklkWVV5c1lQUHE3ckVJT3ZDZVBBdW4ybFdIbHcwVEFWdkJSQ1MwdVNPQXpTdk8tSTN5M09vOER4N1RGdVBJRXd6Z2plNWxMRkhZWnJSZDM0Tkd4bGN6Wnd0bnBQaFhvYWlGU2lOVjFlbWdES3hoVFQ2djJhYw?oc=5",
+      "title": "Jio Financial Services flags cyber incident at Jio Payments Bank - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOaGZHMFNKSnl6QmFhR0NPNUJ6amNfa01MbDNHYjFkSThQbGJGY0FqSlE5Qi1NczhDcWJyMDJhMmN2MkhuOW05OTdtR05NVHBrdkx4ZVY3cVZWVnNLNVdxYWVqZXllTEdRaVhRZkdEMy1sQzVGMmpuVmh4UlJOZnFCNjhQbDc2M3F0UUVqYkRLNDMxQkVFeDk1X3VrcTdXclViZXk0ZVN4UUNJQUZsZWpYV3pFOWhHTWQySl9fQ2xpQ2VCNnI2MHRDT1QxU0Y3aVo1WmRqN0hfWTFOLUNzeG5GZE4tc2Z4SXdOc3RkcXJSSlFlcnhBSmpCMGswUTBpRUk1emFPcUZaVm5hZ21JeHowSFl30gGXAkFVX3lxTFBzazI3THVwSGs4YXNjQS03M3p6RmswSXJnX3FkUUVtUTdCcGJhdmYzT0pETDhqNHNaVWFiTGt3OGVpcHk4SVUwV2ZQTFQ2VlZkS0VPYzV2SVMtZUdYTUZXcVhKUC1vR2ltdkxXR3YwYUl0WktOWmlGUlNTalF4SHEtdlA5RXZNWUE5OFNhSVY4eE95YnpMeGRPcEx4LW00MWxQTmppUlhweWd2d1UzUUUzazlRR1ROS2FsZzZ2MHA1TEdqaXl4SDRFelBQelA4dk56bEdFclV0Tk5ucmdVa1lPX2NKSzRDdWROWXBtRUxIUjlMXzJwN1BqYW5nbnV2eXZTcTNnS3NtanpFN24yVGlILS0zLTV5dw?oc=5",
       "source": "Google News · India & banking",
-      "summary": "Bank of India Cyber Fraud: ₹5.22 Crore Stolen From 67 Custo… Gujarat Samachar",
+      "summary": "Jio Financial Services flags cyber incident at Jio Payments Bank The Economic Times",
       "published": null,
-      "feedDate": "2026-12-30T06:43:59Z",
+      "feedDate": "2026-12-30T06:18:59Z",
       "dateConfidence": "feed",
       "categories": [
-        "India & banking",
         "Cyber fraud"
       ]
     },
@@ -674,19 +761,6 @@
       ]
     },
     {
-      "title": "Rs 92.5 crore routed through 57 banks, 500 accounts in Bank of Maharashtra fraud case - India Today",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRFpRdkhxWFdvMmF1enRBMEtPdmN0emtGc0s1RC1BWDJXbFRwd0RGR3h3V2M5N0YtaDJjeWFEb1ZPRXpQNW82R09MVHA0UnBOV1lMa0dnQ0VIVloyOFpFNzl3ejEtcEYyNkN4aldsSGFFc1NsYWlhZHlwSkZWRXduX1NkNklIdWNrUkdiTzhTbGQzaDJEQ0ZSdFF6SXNEZF9MN3VTbk5rdEcwdFl1UW1valZyTFl2ZkphVXfSAb8BQVVfeXFMTUlCcF9lQzhGN1Vsd1lGd2RxMndrcXNPNkhaZTBxZzVPNGtWQU00dGxPVHJ5TVJxY19HNlZDNDlGSkltOV9ha2RGZWFfa0RtYVdTRmU1UGg0TjFRX0VTWGczclFMVmNFSlpCTG4tN1JITjBUbFdnMzR5WS1Ud1h2RDh1MHdFSWM0OXNvQU9TeXczNjNnY0RQVGJHaTJlbW83VWRkdk5JcWxpYzU3R21nTEk1UTh5cVJkcTFOLUV2YXc?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Rs 92.5 crore routed through 57 banks, 500 accounts in Bank of Maharashtra fraud case India Today",
-      "published": null,
-      "feedDate": "2026-12-30T01:36:33Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
       "title": "Cyber incidents at RBI-regulated entities double to 384 in 2026, losses jump to Rs 419 crore - bfsi.economictimes.indiatimes.com",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa0trUzBNNXpZRkFqSHZfUU5ESEJFRUFBQVNLMk0tUmozVjd5NEx5Z1BXVjNYY0VWSE5nZzY3R3JPVGlTcG04YU5vQWo5eDI5WEtibzNIUGRzNG9WOW9rV25rbGlxaGhpNkxKT25pWXJKQUZ0cF9PSEtCTWRrREdwck41bDM1QTZWN3dieEZSblFKX1JCTWFwWFNINHV5MjJ2elZKOXVmbEpoZFRqbmlmVWxfZmtEMElCMFpEaFEycnlDckdtb3hyeGszRWhDQ0hoV1l4M1ZYZUp5WDYzUVdISTQwSVhNcHfSAewBQVVfeXFMUHZtSHh2Y0xNWExrU0E2NkJoVEhLSmVUbW1FcmdfSFllUHNLQnk0RUJJOWpyOFhYdEN6SjJhMEdfYlUxVlA4WEt0enZHVVI3R0RKV0NrdERtTGdiNGdOUHlpb29wQTYxVE9vNEkwUDhMUHhzd3lqeVQxZXRTVWNqUlNPUzdoTHBKUGs1LVNwUk5NYUowcnNIdWFLc2VuRXhlMmVfQ0RJbzFmS0hEdjN4OHQ4V2pmc01SUGZyNE00cmdpQmZqZU1NSnZGOF9lY3EtZDVPN0ZFeU5hTnFHMzNWbF9aMFJ4RzFtUE1qYlU?oc=5",
       "source": "Google News · India & banking",
@@ -707,82 +781,6 @@
       "feedDate": "2026-12-29T20:36:45Z",
       "dateConfidence": "feed",
       "categories": [
-        "Vulnerabilities"
-      ]
-    },
-    {
-      "title": "Bank of Maharashtra cyber heist: 19 accounts that received Rs 54 crore; USDT conversion focus of probe - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa0IzV1MyY2xNeEFabEZDYVRUUlRjZVJGNzlDUjhpcUluMnJRR1drdlkzVG1VLVpCbXNCSkEwVEp5c21TWEdXVFVydEEwQlVncERqMWppYkNXanpydGtzVDIySGI3bUdicHJ4S0tUaXBHbDRaSDR1T2Nsb1lMWEZ0Qy14YzlrYWlwZGhlOVFNZ2JTRlFSWnRGOFV2MlpmeWY0a0NLcklfUTVxdHZfeXBsbHVZYy01YXhiNWc4VlREdU9fbDJSQ3lMMHp3TWpWaHRPUU9lNV81X2pEYzFhOWdzeVktVmZtLTRBSDgzMNIB8wFBVV95cUxOUXBNM1BIX3J1ekFhREVzYlJKeDQtZFhUME1OZlJFLUFpQV8wSlY2VFllaGhGVU92VmN5U3hCNE5uMVIxUzRTaHZwMXRWcVB1eDZQaEZ1aE1kbHFCRXlvYUdIdVljbGxHaUdwdU5Eb3dGNXJIcVh5VUZ4RnVDTjJKYmpJR00xLUMyWW9WV3lUeWt6SWgtbHBhWXJ5QzhnZzFybGlKaWtvLWlibjdzMU1zTnFtd19DWXE0U2pfanhJMTg3WC00NmUwa2pZSWhDcmNCMWNnbk9NbjdjOTBEUmFQeVBQd0hFVktJRW9Lclk2dndEbDQ?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Bank of Maharashtra cyber heist: 19 accounts that received Rs 54 crore; USDT conversion focus of probe The Indian Express",
-      "published": null,
-      "feedDate": "2026-12-29T19:45:37Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "source": "BleepingComputer",
-      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-      "published": null,
-      "feedDate": "2026-12-29T19:17:32Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ]
-    },
-    {
-      "title": "Bank of India detects Rs 5.22-crore cyber fraud, lodges complaint with Maharashtra Cyber police - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbEZDMFFkNWZXWTBIcVlIeXRQSFIxVm02OEtTWlFzME9BYndINjB1amZGM3AyanlEaHJZR21MOU13cGRaRXFKT1N3bXUtQUtaMFJQNjV5MFA5LUtpRDZYVkprTW53ZzNiNWk3emE5anZlRHhFR203NGlMR3owTnI1RWdVMFVhVDVLQ1haNUNaOUFLN2diYVd3MUdpVkx2RnJTck9DSU9jaVVfaXczcXFNZzVqSUJBdGRqZGQweDBTYWFaQngyQ2dyQzhsX3ZqRTBXY3BZRXlGMWJCcmk0anhkT0FPMVZiUy10cGFBWjQ2MzU5Vmo5RXh0dUU0YzfSAYICQVVfeXFMTWlzRVdCSFFyVXVFSTl1UlA1RzBCcHRrak11Z2IxdUVhZDFNSHNfa1U0MTdtVjZJQktOWHhHZmJnTW9PVk8yT2VsQnRoMjA5ZGIwRThVUXl0NGdyeEdlcFJQNFU5b19HSzhsblc5OXZrOUlNeGprVldOQ2FFcW1RSUl5N1Vjd3FPYmh6TFJnaHFCR2Y2UHJ6MVBRRjZROFZTQVZ1R0lLWldtVkhKZ1dOOTVvYU1STkRBYUlqSWYzU0lpa1hycGlDUi15THRhSG9wR2hqTnRFOVFVZXltOENfR0dHQ0VrTVhvVUd1MVZMcmJiNDZ5UTVXUkRNaWxNVHlwenpn?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Bank of India detects Rs 5.22-crore cyber fraud, lodges complaint with Maharashtra Cyber police The Times of India",
-      "published": null,
-      "feedDate": "2026-12-29T19:09:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud",
-        "Investigations"
-      ]
-    },
-    {
-      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
-      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
-      "source": "SecurityWeek",
-      "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
-      "published": null,
-      "feedDate": "2026-12-29T17:58:28Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ]
-    },
-    {
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "source": "BleepingComputer",
-      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
-      "published": null,
-      "feedDate": "2026-12-29T16:32:43Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ]
-    },
-    {
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "source": "The Hacker News",
-      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
-      "published": null,
-      "feedDate": "2026-12-29T16:11:48Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cyber fraud",
         "Vulnerabilities"
       ]
     }
