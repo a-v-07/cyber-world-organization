@@ -588,7 +588,7 @@
     const core = new THREE.Group();
     core.position.set(1.4, 0, 0);
     world.add(core);
-    const globeGeometry = new THREE.SphereGeometry(3.28, 160, 128);
+    const globeGeometry = new THREE.SphereGeometry(3.8, 160, 128);
     const globeMaterial = new THREE.MeshStandardMaterial({
       map: createWorldTexture(), color: 0xffffff,
       roughness: .82, metalness: .04, emissive: 0x123a70, emissiveIntensity: .22
@@ -596,23 +596,23 @@
     const globe = new THREE.Mesh(globeGeometry, globeMaterial);
     core.add(globe);
     const wireGlobe = new THREE.Mesh(
-      new THREE.SphereGeometry(3.325, 48, 32),
+      new THREE.SphereGeometry(3.85, 48, 32),
       new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .006})
     );
     core.add(wireGlobe);
     const atmosphere = new THREE.Mesh(
-      new THREE.SphereGeometry(3.47, 96, 64),
+      new THREE.SphereGeometry(4.02, 96, 64),
       new THREE.MeshBasicMaterial({color: 0x3b9fff, side: THREE.BackSide, transparent: true, opacity: .19, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(atmosphere);
     // Thin outer atmospheric halo: a softer, wider scattering layer beyond the bright blue limb.
     const outerAtmosphere = new THREE.Mesh(
-      new THREE.SphereGeometry(3.62, 96, 64),
+      new THREE.SphereGeometry(4.2, 96, 64),
       new THREE.MeshBasicMaterial({color: 0x2c7dff, side: THREE.BackSide, transparent: true, opacity: .075, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(outerAtmosphere);
     const cloudShell = new THREE.Mesh(
-      new THREE.SphereGeometry(3.365, 96, 64),
+      new THREE.SphereGeometry(3.9, 96, 64),
       new THREE.MeshBasicMaterial({color: 0x8bdcff, wireframe: true, transparent: true, opacity: .012, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(cloudShell);
