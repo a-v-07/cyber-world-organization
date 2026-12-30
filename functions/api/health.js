@@ -1,5 +1,6 @@
 const HEALTH_HEADERS = {
   "cache-control": "no-store",
+  "access-control-allow-origin": "https://cyber-world-organization.pages.dev",
   "x-content-type-options": "nosniff",
   "strict-transport-security": "max-age=31536000; includeSubDomains",
   "referrer-policy": "strict-origin-when-cross-origin",
