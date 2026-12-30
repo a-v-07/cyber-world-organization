@@ -1211,3 +1211,17 @@ body.investigation-open{overflow:hidden}
  .notice-footer{font-size:6px;letter-spacing:.2px;padding:7px 10px}
 }
 @media(prefers-reduced-motion:reduce){.notice-overlay,.notice-shell{transition:none!important}.notice-pin{animation:none!important}}
+
+/* Notice-board polish: prevent background scroll and keep the header navigation contained. */
+body.notice-board-open{overflow:hidden}
+@media(min-width:1051px){
+  .main-nav{gap:clamp(7px,.72vw,11px);font-size:10px}
+  .main-nav>button,.main-nav>a{flex-shrink:0}
+  .main-nav .nav-cybernexus{padding:8px 9px;font-size:9px}
+  .main-nav .nav-portal{padding:8px 9px;font-size:9px}
+  .nav-notice{padding:7px 8px;font-size:8px;gap:5px}
+}
+@media(max-width:1050px) and (min-width:721px){
+  .main-nav{gap:8px}
+  .main-nav .nav-cybernexus,.main-nav .nav-portal{padding:8px;font-size:9px}
+}
