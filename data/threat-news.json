@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T05:34:55.326255Z",
-  "nextScheduledUpdate": "2026-12-30T06:00:00Z",
+  "generatedAt": "2026-12-30T07:12:18.004895Z",
+  "nextScheduledUpdate": "2026-12-30T12:00:00Z",
   "updateFrequency": "every 6 hours",
   "sourcesChecked": [
     {
@@ -20,8 +20,8 @@
     },
     {
       "name": "Google News · India & banking",
-      "status": "ok",
-      "items": 99
+      "status": "unavailable",
+      "items": 0
     },
     {
       "name": "Google News · incidents",
@@ -46,27 +46,6 @@
       ]
     },
     {
-      "title": "At least 9 banks report cyber incidents in December; 6 temporarily suspend digital services - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSXd6RzRDS3lBRl9lUnI4bEFWOGZSNEpxbk5laVVTZm9SQ2JuaExDSmRaYnVnSjNKOExiR3ZNODJXQ0JWMzczenRybmtpV2loTm5YNl9RUFE2VElUQ2hzZmNGWUVyc3NxOXNjakFYNW91dEtrUG5JOTYycWdMYjMwSGJIa1VlU0MzZzc5V1VUYU5HU204QlZKUmZ0QmJYVG1keUNidjJHUy1HN2pvTzl6enA1cVdkRnRjZ1kyUWRWRkttd2l4V2piTWYwdFpXeHZ3dHpURURMVUtQM05pM2ZIZnZib09zZ9IB6wFBVV95cUxNd01qdnRCdThjQkNFN0tfbzVjdXVLc0J5UHZ5S1I2YWpOc2JyRm1VQnJMV1U3NExEUHE0YnRKZzNOejZkQzdSQXY1a09FZVQ1blRTb1d4LTBGcHd4djlCMFhKNXM4cU9qTGVIc3VTZy1ydVFxbXFCbFE0RmNBRFNwdFpzdzVUME1oTjBlMERndER0eGVDdC1yd2FMb0ltcmNxdFFMdlFETHpjb2dRcFROS0JtWEtPZDlaTEtxYnhJcXg2clhlbGVYVl9md3JLVlZJOUtQcG9LZ25CeG8wckZvNmZmdkdsT2YyR1Bj?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "At least 9 banks report cyber incidents in December; 6 temporarily suspend digital services bfsi.economictimes.indiatimes.com",
-      "published": "2026-12-30T04:06:02Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "2026 IN REVIEW | Cyberattacks on India's Financial Firms Doubled. Why Did Losses Increase More Than Fivefold? - Open Magazine",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPd01hTk9kQXNSTmVXRmZZSXg3eUtlSzRISHJaUlJsNEZPaTdSNW1SeVBZcTJTTXJwSVdmOV94elJmdHF4N1N1bENCX3NPNDBjTk1ydjhfcVRFYzJjdWh0dGh5MjJScUpETFJZZjcyX29oQXphY05FSnc4ZkVYaWhoRy1HenNTVk9VaGlieGpZaVVRYmlSVUpKYzhnX1N4dVNCMWlfdWIwUFVHcXNmUnNZWFFWMEJsOW5Pa29DVjl5TUF4enhIMDZHMDlkeUpDRmY0YmlGZWNNbE8?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "2026 IN REVIEW | Cyberattacks on India's Financial Firms Doubled. Why Did Losses Increase More Than Fivefold? Open Magazine",
-      "published": "2026-12-30T03:10:39Z",
-      "categories": [
-        "India & banking"
-      ]
-    },
-    {
       "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
       "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
       "source": "The Hacker News",
@@ -74,26 +53,6 @@
       "published": "2026-12-30T02:38:42Z",
       "categories": [
         "Cyber fraud"
-      ]
-    },
-    {
-      "title": "How Pune couple built a network for ₹92-crore Bank of Maharashtra cyber heist | Hindustan Times - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcWZ6YnBIT3F5X3ppSVR0aVVxOHJRRFUtQk9mV2lPSnU0bkMyNmxadlkzTG0zaVQzRzNOLWhuNWlCUExodG90T1BCYXVUWDhwemJ5YkhDVWJ0bVFSOE5odEVXSFhqeUk0QXZ1OEN1NnRtVjBvNjBpcnVqMXVJNWlsZkFKWEtLR2ExXzVEQ0xMX29uT2V4cVJZdG1KOHdxeVNRcERGeUNzSEtSSTlsbUY1M0xPV2N1ekp5WFV6U1BMU05ocU5nMUljc0ZXWE1lVGlqbkJvM0Q5V1laUTlBV0d4MUdXWTdJd2Nwa2htZDJmQXdPLUh1NkhGSllGamXSAYICQVVfeXFMTlZMclRsRGpTQjQ2MGdMcWhZcEwxV1RJQTlaU3RILWo2b0JuUHdQMlo1aFZiWWRVQlR1TkNCd2o3VUJpQzBqSUg4d3QxNXViSV9GWHc2WWNSVFRIVkFTR19KeGpoMzhwOGdlSmhzcmlsMl8wMTNTUGNCZ1NKamRpODVFSFFlb1JhX2R1ZlZfd3E3dVJoOW1Ndmd3WW1ObG1SM254M09EQXpwNjRwMmtDc095aHBJNUtGM3dLVEJMVWJxeTV1emRLM280TGxiX3lpbWRuUHJ4VDB5bm83eW9XRTdaNTA1RDVZbGR4Q1RHRVU1T3IxUHRpVEpqMWxvRTI0VzFR?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "How Pune couple built a network for ₹92-crore Bank of Maharashtra cyber heist | Hindustan Times Hindustan Times",
-      "published": "2026-12-30T02:13:00Z",
-      "categories": [
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "Cyber incidents at RBI-regulated entities double to 384 in 2026, losses jump to Rs 419 crore - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa0trUzBNNXpZRkFqSHZfUU5ESEJFRUFBQVNLMk0tUmozVjd5NEx5Z1BXVjNYY0VWSE5nZzY3R3JPVGlTcG04YU5vQWo5eDI5WEtibzNIUGRzNG9WOW9rV25rbGlxaGhpNkxKT25pWXJKQUZ0cF9PSEtCTWRrREdwck41bDM1QTZWN3dieEZSblFKX1JCTWFwWFNINHV5MjJ2elZKOXVmbEpoZFRqbmlmVWxfZmtEMElCMFpEaFEycnlDckdtb3hyeGszRWhDQ0hoV1l4M1ZYZUp5WDYzUVdISTQwSVhNcHfSAewBQVVfeXFMUHZtSHh2Y0xNWExrU0E2NkJoVEhLSmVUbW1FcmdfSFllUHNLQnk0RUJJOWpyOFhYdEN6SjJhMEdfYlUxVlA4WEt0enZHVVI3R0RKV0NrdERtTGdiNGdOUHlpb29wQTYxVE9vNEkwUDhMUHhzd3lqeVQxZXRTVWNqUlNPUzdoTHBKUGs1LVNwUk5NYUowcnNIdWFLc2VuRXhlMmVfQ0RJbzFmS0hEdjN4OHQ4V2pmc01SUGZyNE00cmdpQmZqZU1NSnZGOF9lY3EtZDVPN0ZFeU5hTnFHMzNWbF9aMFJ4RzFtUE1qYlU?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Cyber incidents at RBI-regulated entities double to 384 in 2026, losses jump to Rs 419 crore bfsi.economictimes.indiatimes.com",
-      "published": "2026-12-29T21:32:45Z",
-      "categories": [
-        "India & banking"
       ]
     },
     {
@@ -107,17 +66,6 @@
       ]
     },
     {
-      "title": "Bank of Maharashtra cyber heist: 19 accounts that received Rs 54 crore; USDT conversion focus of probe - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa0IzV1MyY2xNeEFabEZDYVRUUlRjZVJGNzlDUjhpcUluMnJRR1drdlkzVG1VLVpCbXNCSkEwVEp5c21TWEdXVFVydEEwQlVncERqMWppYkNXanpydGtzVDIySGI3bUdicHJ4S0tUaXBHbDRaSDR1T2Nsb1lMWEZ0Qy14YzlrYWlwZGhlOVFNZ2JTRlFSWnRGOFV2MlpmeWY0a0NLcklfUTVxdHZfeXBsbHVZYy01YXhiNWc4VlREdU9fbDJSQ3lMMHp3TWpWaHRPUU9lNV81X2pEYzFhOWdzeVktVmZtLTRBSDgzMNIB8wFBVV95cUxOUXBNM1BIX3J1ekFhREVzYlJKeDQtZFhUME1OZlJFLUFpQV8wSlY2VFllaGhGVU92VmN5U3hCNE5uMVIxUzRTaHZwMXRWcVB1eDZQaEZ1aE1kbHFCRXlvYUdIdVljbGxHaUdwdU5Eb3dGNXJIcVh5VUZ4RnVDTjJKYmpJR00xLUMyWW9WV3lUeWt6SWgtbHBhWXJ5QzhnZzFybGlKaWtvLWlibjdzMU1zTnFtd19DWXE0U2pfanhJMTg3WC00NmUwa2pZSWhDcmNCMWNnbk9NbjdjOTBEUmFQeVBQd0hFVktJRW9Lclk2dndEbDQ?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Bank of Maharashtra cyber heist: 19 accounts that received Rs 54 crore; USDT conversion focus of probe The Indian Express",
-      "published": "2026-12-29T19:45:37Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
       "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
       "source": "BleepingComputer",
@@ -125,18 +73,6 @@
       "published": "2026-12-29T19:17:32Z",
       "categories": [
         "Vulnerabilities"
-      ]
-    },
-    {
-      "title": "Bank of India detects Rs 5.22-crore cyber fraud, lodges complaint with Maharashtra Cyber police - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbEZDMFFkNWZXWTBIcVlIeXRQSFIxVm02OEtTWlFzME9BYndINjB1amZGM3AyanlEaHJZR21MOU13cGRaRXFKT1N3bXUtQUtaMFJQNjV5MFA5LUtpRDZYVkprTW53ZzNiNWk3emE5anZlRHhFR203NGlMR3owTnI1RWdVMFVhVDVLQ1haNUNaOUFLN2diYVd3MUdpVkx2RnJTck9DSU9jaVVfaXczcXFNZzVqSUJBdGRqZGQweDBTYWFaQngyQ2dyQzhsX3ZqRTBXY3BZRXlGMWJCcmk0anhkT0FPMVZiUy10cGFBWjQ2MzU5Vmo5RXh0dUU0YzfSAYICQVVfeXFMTWlzRVdCSFFyVXVFSTl1UlA1RzBCcHRrak11Z2IxdUVhZDFNSHNfa1U0MTdtVjZJQktOWHhHZmJnTW9PVk8yT2VsQnRoMjA5ZGIwRThVUXl0NGdyeEdlcFJQNFU5b19HSzhsblc5OXZrOUlNeGprVldOQ2FFcW1RSUl5N1Vjd3FPYmh6TFJnaHFCR2Y2UHJ6MVBRRjZROFZTQVZ1R0lLWldtVkhKZ1dOOTVvYU1STkRBYUlqSWYzU0lpa1hycGlDUi15THRhSG9wR2hqTnRFOVFVZXltOENfR0dHQ0VrTVhvVUd1MVZMcmJiNDZ5UTVXUkRNaWxNVHlwenpn?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Bank of India detects Rs 5.22-crore cyber fraud, lodges complaint with Maharashtra Cyber police The Times of India",
-      "published": "2026-12-29T19:09:00Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud",
-        "Investigations"
       ]
     },
     {
@@ -191,26 +127,6 @@
       ]
     },
     {
-      "title": "'Real Challenge Of Cyberattacks Yet To Come In 2027, We Need To Prepare For Significant Increase In AI-powered Attacks' - ETV Bharat",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOTlZSQW9HeHRBUFg3aXFvYThUVzFOc1Y3dG5tZXdlaWRlbjRQQUpsZ3JXVk9LTDdsMTFybk5tQWFFU2J0TTVXTUo4MENwS0RTR2g1QktheUs0LWVmdE5pYk1lQ2ludGllM3hmeGhOVm8xM3FFVTRnTndPOXplRG9RYVFsV1RLM20xMXMyeVFYMkNkN2ZzOXJNenZuNmZ4LU9iVGtXS3FsS3RkcTBmQTVLNTBpdFo0aUI4dllmcGtISHprSGd5X3A4YmpYME05RTB6UU5YNXhwYXFOR01WcUhVM1M0dU5GVUU1eDl2Y05Nb012WnZoN0JhTlBfclZBbzQ1cGR6OXg1RVpaLW9jVGRZYTd6TWbSAZoCQVVfeXFMTktudU1oTFB6bm85cHpzSC0zcVhUMERFQU1LdWZUUWxNNndjdkhmbzd2VnFaWVM0aXN1ZzU1cFYtUW15ZnFkS1E0ZTVqRnZyQUNaUDNwaFlDTHJHOFhoTXloTk5ZdldyeXpQYTUtUV9TV1hCcjFpeUpEZEpyOXNqY2Y5eDZuaXp0YUp3clhkMndPTHRDMF9PaGpqMlpXaU1PUVFRSUFyNjNCd3ptU3NKZ3hwQ1pmdkVOQ0s1NXNkdllVN2Z2UGxqTWNna3lnVUhyQ2Vvc3FnWkVVbzRidjlnVEhnZzlEMnhkS0tzelJDX2tUTUxPbWc5YmtHaXd5WG9FdXU4UlRRZlFBeUdmNDNwQWRlSnAtQ09VcHpR?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "'Real Challenge Of Cyberattacks Yet To Come In 2027, We Need To Prepare For Significant Increase In AI-powered Attacks' ETV Bharat",
-      "published": "2026-12-29T15:25:50Z",
-      "categories": [
-        "Cybersecurity"
-      ]
-    },
-    {
-      "title": "Banks, financial institutions report 4.44 lakh digital frauds involving Rs 2,918 crore in three years: Govt - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUGEybUQ4Ni1pazBBb0FKb19zcW5xZFFxR3h1eGpnSUJGc1EzTXVOLTBRcWxlT3Z4a1V0VG5lR01TVFhoT2dKbFAydm9sWVBXY294azJEWXEtenVfNzVhako3dnlwUE5CcXQ1Rk1peWFPcE14cHdRUTd1dFdydnR4YWppTkM0MlM0ZkhMMlhMbjRUWFFVOUp6WTNQMEc0SnhOZmpKVE1UNXNyeGZOLUdpY0JIRXpYUmdSd1JFTlEtYTJCSEFoZjZEWkMxRlJBNEtHR1hfYjYzR2RVYWxZMEpmeFBfX3ZwVXVfT29v?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Banks, financial institutions report 4.44 lakh digital frauds involving Rs 2,918 crore in three years: Govt ANI News",
-      "published": "2026-12-29T15:25:00Z",
-      "categories": [
-        "Cyber fraud"
-      ]
-    },
-    {
       "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
       "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
       "source": "BleepingComputer",
@@ -218,17 +134,6 @@
       "published": "2026-12-29T15:00:16Z",
       "categories": [
         "Cybersecurity"
-      ]
-    },
-    {
-      "title": "Cyberattacks, glitches hit 13 Indian banks in two weeks: Here’s what happened - The Federal",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSnFIb3hPN3haalV4UC1TSWw0UWd3SkZCbkdDNERsRUlsTlRPR0RHQ21odTEyTDB4N05hSWx3aEQ3STdUYUE0NFZYZmJhWjlTdjFlc1JwdTM1TWZjTjJkUlRwZzFNMXcwNmQ3cDBXMl8wNkVPMkVJREFaRmwwdjZ2dG5MU1ZXYng0eWI2cV8yQ1luQkd2cC1XOEpqOGtRSEFETkVrSGVLa3k4dG9qWkJTbnJRMA?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Cyberattacks, glitches hit 13 Indian banks in two weeks: Here’s what happened The Federal",
-      "published": "2026-12-29T13:28:50Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
       ]
     },
     {
@@ -304,16 +209,6 @@
       ]
     },
     {
-      "title": "Cyber incidents at RBI-regulated entities more than double in 2026, financial losses surge fivefold: Govt - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZFhIVlIycjJtVUF4VXZhTnU5Q1VlOVZXcGZjLVJCOEEwMkhDTmppLS1neEpDVjRBNXhnWTlzcEdyU3NFc2l4OEpaOFVNUWZNWXB5cnMtcENpQjlPMGROZHg4TURzb1ZHTFhXNWVFQjRsSVlhWjNweHhxUlFzdXFmc1c0NEtaVTJPRmdUWGJzQ094dDFELTFIeWFfdmpIcV9HUnpEaVM5bnJqOHRPUDJpV09uUzQ5RVduaGFXWFl4S3ZwdkF5aEw0T1p3Y2xaMW4xLUM3M0dLa05JWURYNE5yNVlBTXdiRHB0aEpJ?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Cyber incidents at RBI-regulated entities more than double in 2026, financial losses surge fivefold: Govt ANI News",
-      "published": "2026-12-29T10:53:00Z",
-      "categories": [
-        "India & banking"
-      ]
-    },
-    {
       "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
       "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
       "source": "SecurityWeek",
@@ -341,17 +236,6 @@
       "published": "2026-12-29T09:16:32Z",
       "categories": [
         "Vulnerabilities"
-      ]
-    },
-    {
-      "title": "Cyber attacks hit Indian banking sector - News Today",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOajRHY2h6T1RzS19RSWh0Y0pqQ2wzUm8ycl9EYTdRckJqdzZJdmRQVzZCbWJLMmtFUjZhUDRaYWRhSkVNcjJxVmRSZFdHQUIxVW1hT1prMlp6OUtSLVdIcy11b2M3aDFRR19ZZGpWRGpkcTktNjNCRUt6ZDZlNWxmOWxR?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Cyber attacks hit Indian banking sector News Today",
-      "published": "2026-12-29T09:09:58Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
       ]
     },
     {
@@ -396,28 +280,6 @@
       ]
     },
     {
-      "title": "Burger, Sanitiser, Tissues: Maharashtra Bank Fraud Accused's Demands In Police Custody - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaUx4Z2loS05jTVAzMnduNkZKOGo4RTNPcDFjUjV1UGV3b2dKejZjZURlb0xPalJfZ0VNejNCRHRlbmpiRzVwdWJpNUV4dGxyYUo0M09VWHBBbzVVUmpLMUtTSjNsVG9VZTNiRTNvT0x1Mmt1UV81Sk5wdmUzMmRQVVdmX0VHbXpXVHkzWTV4YUdSYmUtQUo1d09IVTIwSUd6cFZ3Y2JmVHIwZ2ZOdjdmcUpRdERIR0d3WEJ5RmYtYWHSAcgBQVVfeXFMTXBhZzdLM0g3eFVwTnR0UHhTNVJEMHU4Mll0WXpsUXpRZkg0OEVPQmpaUl9wd1pLMFl1d0NvQUY0dWhQS1dtakYybGszTDdIWE50am1WZmZNQ1J6c2NuTWFnWWljSVBERF96YUNWYkgxYTdkdHRtRFZGOHhlaEZxYkFjRXEzUEZoNFYtbGQtd0diNmN0dFpjcEZGRHl5WVJ4RllrQmpjRk1BdC0wOEgzMC1sRzhrWUFsVERFbWF6eWxxQlh4aW9zTDU?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Burger, Sanitiser, Tissues: Maharashtra Bank Fraud Accused's Demands In Police Custody NDTV",
-      "published": "2026-12-29T08:07:20Z",
-      "categories": [
-        "Cyber fraud",
-        "Investigations"
-      ]
-    },
-    {
-      "title": "9 Indian banks report cyber incidents in December: Full list, what happened and should you worry? | India News - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVGtQMVBReUU4N3lndkpDNUFtRVZ1Q1ZGSG9IZEVYM1FTYW5WblMyVmY1TkVDNXgxQ3RKZzZIRVdROHhMaGZxZlNCb1NQR3FGTmI3cnQ1anU5SVIta1NDYWtZeU54RDJlVE00ODQ5YVNrWFdsY3hQcDN0MjFfTkJNMnBXclQ5cVZJcGt4SU9TYVR4NWlKNkNqTkpQOGJvZmY0WmJpakNEeXJJWmdReldQeEo1QjRpNFJhdFpQWUxJV1EzZG5pRE4tTUxMOUwzZ3JrSmJSS2pUMFlva3Z6ZDg4NFR1bGgzUEVpNWQ1Sm5hQdIB9AFBVV95cUxOWW5leGpLdENSRmw1bEZoQTN3cC1pWElBSWZ0OHFQUUVNTnB2Yk51RHBjdkRVWGxpTkNfeWFjS212eTZwd2JmWTdoSm01NUdPalFfS3NJZlBfRlRXck80UDZWRzdla3cwcElnTUZwZUxGLWFFU2NVTm51TGhtLTJkMU5rcm1JZ3NtN2kyenI2UkE2dHFfWER3QS1kYnlZSncwYXd4cEx5c0VkZkhiZzBSZ2ZHUjVHYjVBVWtuV0RPUGZic2gxMjJQT0VKTHBXTHQwRnlrYTBrVFJ3ZHVQWWtxYW0tUERlZWt0dzJ2YWM0M29KbnZP?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "9 Indian banks report cyber incidents in December: Full list, what happened and should you worry? | India News Hindustan Times",
-      "published": "2026-12-29T07:51:14Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
       "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
       "source": "The Hacker News",
@@ -426,60 +288,6 @@
       "categories": [
         "India & banking",
         "Vulnerabilities"
-      ]
-    },
-    {
-      "title": "Decoding India's Banking Cyber Siege: AI Bots, Stolen Credentials And A Rs 92.54-Crore Heist - News18",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVkJld1pzeGdHM2pqNU81ZFZ4R1ZLS2J0ZU9LWHpEdkpoWEN3N0dYelE0Tmt5Z2x3ejhZUWliY0ZKU3hjUldMc1VjZWdMTjVBSFpfRmZqQjJHd0FSR3N4VW8teWtvV201RENSSEpuRG5tZ2pVU0tKZjNnZHMwYUhtZXY3Q1RNNVlSR3FZdnBtSGhBX200amhnSy1ncnpzdjgwR3NDZW03bDEzLXZDSnNUbDBYbU55bU1wMFdPZ1Azb2k3SmRKZG9pV3JBUVVPMXlyYjFKdtIB2gFBVV95cUxPLVhocXgzc29OYnJUMk1RWW9OczczdV81bDlHcmNJR2ptVHpGT0J3Vnk3UTViR0I3UHNXWi1OVDNiS25lcUt1MGR4X2hXbVBjM2FlMXdHZnhWdUpnQUFnbnlOR2RydUhuaEJfWlloZWlidG82elExZmh3WUpKc04yVDFQN3FqTnl2dTF2OVpwRWdnXzZiT2ZoY2ZINWFHMVpBSjNXbXR6OXNFYWducldFZnh0d1BLdTB5cWQ4V1FMWWpwemlLbHpOb05YdTQ2bjZwS2I4UjdMVjhYUQ?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Decoding India's Banking Cyber Siege: AI Bots, Stolen Credentials And A Rs 92.54-Crore Heist News18",
-      "published": "2026-12-29T06:34:57Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "Is your money safe? The growing cyber threat to Indian banks - Fortune India",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaGM3M2ZmMmdnemxUVEE5UkNzd2p6ZFQzUE1GMFo0MXNTVWUwXzNuUkRnQzdhTEcyT1plZ3ZUVkRISnpBRUo4ZG1HdFJGWFZkSzdWQU54Zl9HdUxKMXNhUXByZ01SWHBVU3FJQmdNTjh3bzhRcjhTSVJZeTRyNUFKVmpIa0lFWUY0X0JrMWNHRl9kMG1xTW5ibm5abDlnWGlwcG9NS0tGUHNld255TVlDUmFtWmdaTVppSkJSZtIBygFBVV95cUxNV2Fzdi1YTHd6T1NOMXJhQnhpMWtVdHljNEVVYU1zbklQZExiT213c1h0bFhYbEhIN3hoVy01SkY2dHZ4RzhaZTREeGhtUE1uLUdpMHcwOENWWkp6YUFjMzZXNlJwOHBTXzdwdFdpZTdybnZ3MVpIVDNSUklDZEMzVkhZNkRtZloyQUZ2bHV4Y202VFRWa0FUelNEVDYxMG1sZXVyLTVvcTh5M2gzR2lqd0VOdW55Y1dVSDZtcm1kV0o2M0t4YTdTeW5B?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Is your money safe? The growing cyber threat to Indian banks Fortune India",
-      "published": "2026-12-29T06:16:16Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "India's Banking Cybersecurity Risks, Online Fraud And Growing Threat Of Cyberattacks Explained - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSGpGaS1BM3RPeVRUTTFVc3V4b1hCTUFJU1lfNjZwODV5Z1ZsNUtEVTRsMzhIUDVlNW4tOEhZV2ZNWlExYWJsc2dENS00d2VXeGs4UUNZNEVtZ2JMalZNUDhsay1RanJPLXRHZk5sS2kyclhMOE9udDNxWWl6b2ctb1ZrdVgyWWw5TElwNk9WUWQ3dlZuMm5EWWpYWXBNMXdzS2F3R18taUpseHJ3RldSM1F6b2lhSTczLTVxUzQ1N21BWlpsZ1hwblE1U05zSmt3aU1PTW56MTZUc3RIdTY3WUdvTGFDRUxqYl9KRGducFFiUFU?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "India's Banking Cybersecurity Risks, Online Fraud And Growing Threat Of Cyberattacks Explained Business Today",
-      "published": "2026-12-29T06:11:46Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "Bandhan Bank joins list of banks reporting cyber incidents, says services unaffected - The Week",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2FBR3FBekhJNUNHWGVrZGJOQVRMLUVvelB4aklfR2ttRno1RW5sY25sT25zMExjMWoxVjl5ZnN1NnBpS0tPS3E1bXNqM1pWaEE2TlJWT3J0b0s5bmZSb2Nra0dPcGdWSXR0aHlKbVo4SkZtUERzQzlCSHhMa0ZTSHdRNFpjbmvSAYwBQVVfeXFMT2MxeW51UjVRc2J1NzA1UE9GM3FNcjFTajJRdF90NkxLNW4wZHU0bFFDZGJ3MWZaOTA3Z1FkVm1BZmpDMVBQbTNNa2wwU0x5bjYxZ2NkQkh3YjZRTGRqS1oxbFNzRU5CeU5lYjBNU3NZVmxwVmI5Z3BDb1BnSm9NNFBtX1RuT3h4VFFiLW8?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Bandhan Bank joins list of banks reporting cyber incidents, says services unaffected The Week",
-      "published": "2026-12-29T05:38:54Z",
-      "categories": [
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "Bandhan Bank joins list of lenders reporting ‘cyber incidents’ after Axis, Bank of India, others | India News - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZ1kzbXFTMVVNV3BJS0IxbnpUaDJ4NF95dWJmZDNMMEFXYjZUTnN5NXROQk1NaC1aeDdjTVFfUkRWUlJyYmVoOWtxaWpyd21XR2FzXzlOV2dPRVo5QmEtcVJCY19CRm1xXzhSYWp5RlU3aEhZMFlQQVFpams3YWFXalN2TlVPTXdTbXpOcGo3NldXX25sM0dMZnNUVi0zRmxHR0xXRkdlRE1OYXlOcEhsY1puYVBZNy13a3VIYUYzOEJ5Z0xpX3VfdmJSRHRaOExwU3ROdXh6TUFPTkV5SWRMZzlZUdIB6AFBVV95cUxNcVRMNVgwM0trbjllVy1sb2tycXBGMFRfMlJCVXFrbEZmRmdvWHFrOVRXMk55cHZIajhjTWxSTi0yRGRFMmJfTU1mNTJTNGJNMG9yanV4Nk1Ucl9SVXZIZ2hYY2Z5Y2dVZnpjelhRYmt1N1VPMmx3a2VvRFhOYkIxLS1nd3lEMFNreVJmcFpaUUpfdGtEXzZsM1dfU2tiSHRxXzd0TzZqcDdrenhPVTBNRzhxZHJBbDNqS0F0SHp3ZWRVV0tkb0NVRzE3VmNKbmtyY3dMT0lHS0Z5RU9CWm1MeENkZnhCa0pX?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Bandhan Bank joins list of lenders reporting ‘cyber incidents’ after Axis, Bank of India, others | India News Hindustan Times",
-      "published": "2026-12-29T05:05:26Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
       ]
     },
     {
@@ -500,17 +308,6 @@
       "published": "2026-12-29T04:07:44Z",
       "categories": [
         "Cybersecurity"
-      ]
-    },
-    {
-      "title": "Three held in Rs 2.41-crore investment fraud, links emerge to Bank of Maharashtra cyber heist - Telegraph India",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOGd5c25IYlhfV1dRMV80RF9SOVBVb1E3dXdWbW5hLUdQckZFS1Z6Yl9Qa1FQNHlhLW56N1JseUl1cXNDVkd3OUZPRXByd3RTWjZuX1NaVTA3S2VfM0RQM2U1cEtmTDJsLWdvTDZhTF9MR3ZKODI3WXdkcU1vdHlUTHI4eHdXTlFyZHZydVRraGpidkxZLTROaEhfMlBjMWxXZTBITlVYMmtZQS1iLWxYSkZXaDZTUW9uN1RYaEpCN25IWU5hV1I3b0FGSnR6cGdSb1o4OGdiSFjSAd4BQVVfeXFMT1dDRFRNUmxTSHFyWXlYX0hzXzlhUEw5VFF0WDc4NFBVWGE5Z3o3dGx1VHJGQVJpek9PQnB0QU1hY2xBa3JMLUFtLXdQdWZrdVlna3B4dFE4NDVSSnRyZ3dXamNvbDZNejVnOGlIZ05RN0hUeE1iWlIzc0NmRXI4ajJtVU54bnVvbkFONjhzZWxOUlpxOXNPdVZvOE5xd296ZlNmWkFOMWFqRF9CaFEwUnBqMndERUVFLWM1VzdoQzRRV1M1VGNLNW1qOTNkQXpfaEF2VDRUemhyUnhidTdn?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Three held in Rs 2.41-crore investment fraud, links emerge to Bank of Maharashtra cyber heist Telegraph India",
-      "published": "2026-12-29T03:58:53Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
       ]
     },
     {
@@ -564,29 +361,6 @@
       ]
     },
     {
-      "title": "Nine banks hit by cyber attacks in December, digital services and customer data at risk - Telegraph India",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb2o4Rk9vMWxmekV4cEFlNEVIQU1ubVo5cDVWVTZNbGNXbHVsMlhxdWJKRkZBYXl3dTctTk9ZdEliQlJQWWFJTmdXTUNQRVJvWk1hVGJoYWI4aUoxUlRGdXdrTnBkQ3RxZE9nWDhZaWxhUFBya05BTTNwMzZyaWY2U25XSUk2N0U5dXFQSUVqOW5ockZwU1Z3ZnBUZEZISlNaeGxQVFNoNGZ6VzRyN0toWVEyb2dGcThhdGRXdTVudmxlTjktWWNlT3hqVUQ1b1BtNWtEakt2ZW9GQdIB3wFBVV95cUxNc2NucDA3N3NFbkpCQ0V6RW1UYkZ6T0t0U1dHZ3h5eTNMN1dQLW43UGdFZTFrRHRuWDY2NU1CQ1IzMGh1XzU4WklkTDRBNjdTdmxEeFowc0gydlJkVThaeGZrYy04aWNEbnJRclJkcE1LdzZ6MWxvSGgyOHdpSWlvYUVWQU02RE9UdnpjNTlOUG96bkVOUGFVQ2pPb090OWNidWtVT05GM2NvN2hZYTRSaW9aYnl2NnAzdjJtM25kLWlOQUl5S18tdGhxaTI3NGU3RlJUNkFncUc1dUp2c0o4?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Nine banks hit by cyber attacks in December, digital services and customer data at risk Telegraph India",
-      "published": "2026-12-29T01:16:25Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "Axis Bank reports cybersecurity incident, says no impact on operations - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONXR5eF92ZzI2UVY3QXVDaTBsZmN3eldLMTNDMU1OeHhQTTBZUU8zcnFEdzZLdHpnRzhuTDlzTzFBM0tVdk9HMWtxN2ZDNGd0UlhrblV0aVhSUDJ6bVdIZXF4ZVR4YnRMcGpQR0ZBMWRNbjFIbmlSQnQ0dVFlLVE3eE95Qk5sY3FfRF9SVWZqb29jc3RoNFV6UWk2bUxacENhTkJmanFid3o1YWpZejdIaGwtVTFsWnpWN2lCUUFTbzBCSER6dXd5bEVhemFKeW8yZHpOYWotUW96ZHPSAeABQVVfeXFMT1RyMUg1SW00c2lsdFJFakFIWU5NQXRraFZ5OURYMHJGdFlpY1ZzcVk2VzBHY0IyYTZ6Vm84S0JQZ3Fqb21rUjBIcnRad2dCc0piRVlHeGpJUDE0ZWs1SXRWYmJReTNUdlpYMzJieDhMN2pTempiUExaX19NVklhVzdEQXZJeG8wdE1DM1dkSkdoMndUZmQ1RlhRaTN3OEFfWEFMc2ZjQUlYVEpGN1pST3JlTmxnNW1EWmxPcm5LUlhEb3RtMVlmek84c1VZVW9RU3VUdEtrV3JkQTZIWnFEWUQ?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Axis Bank reports cybersecurity incident, says no impact on operations The Economic Times",
-      "published": "2026-12-29T01:01:55Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud",
-        "Investigations"
-      ]
-    },
-    {
       "title": "Japan suspends some online services after My Number Portal breach",
       "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
       "source": "BleepingComputer",
@@ -594,29 +368,6 @@
       "published": "2026-12-28T22:51:08Z",
       "categories": [
         "Cybersecurity"
-      ]
-    },
-    {
-      "title": "Pune police arrest 2 more in Rs 92.5-crore Bank of Maharashtra cyber heist - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTzBReFZUX3M4N1NHa2hobHBVNjBYajA3cmdzakRBRHpyMzg2MDJhamVFdVFQeFh1aThkZFA3MUxNdkJWZDVvaER3VXBWV2U1dVNUbHpSQTVIRFZPQmVJcVBmOGxDSHlNSVF2eWJicDJOSFVHVGsyWDFjQXgwRXM3TG9PMDNyVTJ2M0tCUzJSMWY0bjhGQS1PYmw5TEJ5eEVYSkJSdko4ampKeTNWUV8yNmFaM2ktSm_SAb4BQVVfeXFMUGlES2VhQk1qaDJlTHk3amVrbC1Xb29jM2hwX2diUVA5aUh2aTNnU2drVXc4RzFDOWRsc240T0dKR2Z3aHFLd0ozdjRjbGQ0eXpHaXBWVk85WGd1TEZvT2QtQkVGSlk4QTBGamRlUXV2SmpESmlaZzAzb1Y5b2I5akVnQVpYb2NRLVFBTVFfX3VLVDUtUHF5Y0NGRTJSUEZtVEJaMWlrTDk3Yjg2Z2ktSUJIOXpDMWFnM0RiVFBxdw?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Pune police arrest 2 more in Rs 92.5-crore Bank of Maharashtra cyber heist The Indian Express",
-      "published": "2026-12-28T22:39:00Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud",
-        "Investigations"
-      ]
-    },
-    {
-      "title": "Indian banks face cyberattacks as fraudsters target digital systems - Mumbai Mirror",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPekFIZzhnZk80R3RrOVowX1Aya2E5VEdlSHlOQzV1cl9xVDREUmZnM01haDFoOXhtcmszMk1DX1p1WndHWkZ1ZnFQejRobkpjd0Exbml2aGRaVXFrbmtYNFpBNVZodkh6SEhsRFVQWWxWVk5YNFg4aXlYYS1QNDNDdFp2anBiTUpHbzNZNjFuNXhGaktTVFJvVW5BOXJBSmVHN1dWb0dGM0hCUHQ0dzlBMQ?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Indian banks face cyberattacks as fraudsters target digital systems Mumbai Mirror",
-      "published": "2026-12-28T22:30:00Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
       ]
     },
     {
@@ -637,17 +388,6 @@
       "published": "2026-12-28T19:59:35Z",
       "categories": [
         "Vulnerabilities"
-      ]
-    },
-    {
-      "title": "Jio Payments Bank cyber fraud: ₹3.63 crore siphoned off in 17 minutes; are India's banks prepared for rising threats? - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOeUtDMUZYeGoxc0lsb25qSm14ZGxlWGlucFdGZnNscDZ0TlNtTEN0a0MxeE05WTFOMl82U29MLTJvelNBU0d3Q3g4VVFVOUFLeE9BdmdIMFl2Wm84eFlubmExXzhSNFVjSEJ2bktNZnZ2MHR1dDU4Z1N0VUEzUENwdFEwRWx2RndOQzN2WDhtVkIxQ2NoMDgyVlZoSDFST3FILWJyb292UU91YXdXek1tT3ZaRmFhdDRQalBzYWx5VjRGenN5Y2pvME0zbFhGcDlFVVQtOThvbkMzTEpnT1JXMkVQNVhLZVVxYXVTaW16aEg4dHczMlFsNXJIUjJJNlJ5OEl3WnA4cUxWTUxh0gGSAkFVX3lxTFAybXpZTEFLVy1ndHE4R1dJQ2E3V2FkSk9SNWtXdUdaOHNjTk1nMDdJZkxUOTJJeVNDOHhJX3FEWmdxVC1TZmpjYTNlN1UwZS1ZMkUzWWd4UFRNWmx2YlFaclZ3TVRlXzJUUU80ZXc3c0c5UkJZTV9JVVROM1Nxb0NUWWlZMUU1SC1aSlJndUg3WFJwcVZ5TnkyaU5VdlpGRTBJSHZNaXEzeWdqOF9LRFVWdVhMNzdic0VPMG5uMXF0OWhuRUREVzUzLWlqN2N6UVVQNTFkZ3RzNDJubHVHT0s3UU53ZEVjSHRBZTEtMTdSWTZYM2Q2U3g0UmNPVjJ1ck5oZ25LVHV5ck1kb3NzRG5TTGc?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Jio Payments Bank cyber fraud: ₹3.63 crore siphoned off in 17 minutes; are India's banks prepared for rising threats? Livemint",
-      "published": "2026-12-28T17:04:14Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
       ]
     },
     {
@@ -682,17 +422,6 @@
       ]
     },
     {
-      "title": "Axis Bank Hit By Cyber Incident, So Far 11 Lenders Affected - Deccan Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNlR3QkplUFNLZGpWemhQSlZSY1pRbERFU3hJanNwTHAyU0syOEdvQkxRNEQ0Tm1vcXpMUFgwVEh4bzZsdmd0bi16RGZaSGIyYlk1aEdZYW91bkRDeDFoc0NOb0xzTTJRQ2FSQkNObG84ZUdEZ3lSclRUeGVHLVJ0YTdTdFYzbVVjVnRnQzhrM1pjQWJBRkxUdmdBcFZPR0s3ZE04QmVqQkZnSHPSAbABQVVfeXFMTi1HWkttYmtOZHpLa1JQd0t0b2EtVnlxNkZxclZMaUNxQ1BtaFhKNlEyaUMzcWhuVThqQnRWZXpRd2d0dlhiUHM4VnU2Z0NpVWxBNTRnRVFiRVA0Z1BmLWdJWTM3TzdyQ1ZYWHJpRHVjVUNZTjJFeVpjRXNSbVJ6ZDNhOUFzb0hBWnBYOVRCS1NXNGhxNEoxOWZPLXh3STlaLVBucjJYYkt4Q3NoZVNXay0?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Axis Bank Hit By Cyber Incident, So Far 11 Lenders Affected Deccan Chronicle",
-      "published": "2026-12-28T16:08:59Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
       "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
       "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
       "source": "The Hacker News",
@@ -713,69 +442,6 @@
       ]
     },
     {
-      "title": "Cyberattacks expose growing vulnerabilities for India - ET Entrepreneur",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWEhwb29tS0otTUs1eXdhZXJnOGxjVl9JYlRJcW95Z0lNWHlTeEV6WmJsZXhPV0xUcUdQZEJtLWNPWTFJSnNZeDhqSTV2VkNCR0ZtRnhNSFVwcW9xaS14Yy1jUFhod3hCU2JQOHlQTnlXOEpQZ3MxWXRhcTRKaWFhREQxYmRwVllKRWVZNEZVZklxSGNGNnRDUTBfSU43U2hsRkZldmROVHY0Mjd3VEZYWExTV0M1TWJBTkHSAb8BQVVfeXFMTzM0NVZxVjdtUVlwTktmX29pSGtuWlVXR01HU1oyNEp0LUlrSzZMUjBzblhsN2VyY09BeE4xbGpsZ2JrMzhvcTIwT3F1SGo4RDVzTDhqbV9BWTN6aHp6QnBBMll1Q1FSZ2Mtb243Z3VrUm5vQmVHNTZ6eFhVQmdmZnFsdjJHZG1BQ19XZXBRUFFrcHBNaEZaVzFlMTZ6UHhBczFKOVJSTUIxSzlVRE5iNlRHUHJMdHNqR0g3TW13cDg?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Cyberattacks expose growing vulnerabilities for India ET Entrepreneur",
-      "published": "2026-12-28T15:08:54Z",
-      "categories": [
-        "India & banking",
-        "Vulnerabilities"
-      ]
-    },
-    {
-      "title": "Bank of Maharashtra cyber fraud: 4 arrested in ₹92.54 cr case; What Ashwini Vaishnaw had warned about - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbTUxSVFUNUtJcjV2YnppQlh0MWNXR1p4d1pBYzlFbDlGSzliRlhZYW1LNFFSYmFSX2hHdmZCZW9ibEZMWnFZOHRFaTFLcDZqYWUyMkRiUERGSXl4R0VOTzNfLUNySnJOOWdPOWdRb0Y1R0RPcGNzRHNoUWRNanQtTmQ5cWFiRm1HbFJqT3hnQkFBWm1rbk5pdWY3VmR2NDdFeklTRF9jRFVmUDZsVkZER1FEREd2MF9fVUFYcENpNU1pOThpSlJxc2FwYlgxT1dNUE8zNFlwUQ?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Bank of Maharashtra cyber fraud: 4 arrested in ₹92.54 cr case; What Ashwini Vaishnaw had warned about CNBC TV18",
-      "published": "2026-12-28T14:53:18Z",
-      "categories": [
-        "Cyber fraud",
-        "Investigations"
-      ]
-    },
-    {
-      "title": "CreditAccess Grameen reports cyber incident as cybersecurity concerns mount across India's financial sector - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcTZKUklwVlBQZEQ0SlFVSnY4STNfelN0SEZCN3laYXZCU2I1bDFWNzEtMmVaS0RWZzhmN0xGQl83LTZmUGozbVdQXzV0c0pEeFZHN240MkZ1bGUwaGRFR2lUaWJrbzgyVnI2MGY5SG9hSjR1SjR1S1pWeVZrWnNwYjRONW1BT2YtRzdLRDJiMTFCdUV2ZnNjUzk0d1JKdVZEQ2piMnNydnJzOGNGTnVUaTFGWHBaMHNOX005WWt6MGwtd3B4NXZ4UXpRcUVUc0ZDYzVLS1VHSGFwRFRnQkxFRnlPTndxaGt2NVNKSXRncw?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "CreditAccess Grameen reports cyber incident as cybersecurity concerns mount across India's financial sector ANI News",
-      "published": "2026-12-28T14:16:00Z",
-      "categories": [
-        "India & banking"
-      ]
-    },
-    {
-      "title": "One Wrong Click Can Cost You Your Savings: 49 Arrested in Cybercrime Crackdown Across 8 States - DD News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRWtXbmpDYjFWZWpqTVhQZk9BSjNsX3dIX2piMUplbE91WTUwMk1KYURqbWIxYTFZQlNZVXRWSW1MSEh5V0RFRVJCWnZONFBWb0l4eUtBOUxwM05oSWh5c084MnR4bHlKWlJQVERETWtLQUpYUTdPZVEwMjR2RU9mQUZYRDFOYVczeS1FVTNxRnpRQ3BQZ282WENWUUlOT2oyYTZLQ0dMcVd2cnZpcWM1WTdRNUJEcnk2YU5j?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "One Wrong Click Can Cost You Your Savings: 49 Arrested in Cybercrime Crackdown Across 8 States DD News",
-      "published": "2026-12-28T13:16:48Z",
-      "categories": [
-        "Investigations"
-      ]
-    },
-    {
-      "title": "Jio Payments Bank vendor hit by cyber fraud of ₹3.63 crore - TechGig",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGgtNmdlVld5YzBBZEZuSEZrMUxFcElPdVNmdy1oWVFxSnNUN3lSZWpVc0xOX1NfdmFFSkI3SjdyMnF1VGxTbXNHVUs4WG5UQjdxaktMRTRKQld2LWxiS2VzQ0JXeGNHZkNJN193TllsYW9aenNpNHk1RHU5VVQ0cHM5aFpFNEFDS1BxRks0d3V1TXZtUkdfNU0takZ3OUNPazlJLVZ1RzFGQdIBrwFBVV95cUxNckl5SUYzaXExXzRBZ01BQUhHNG5BSk9sSHJzVE83cXVLZVljVlYzM2hFcF9vQjlIcGFYOEpSc2U4MEd1bnplWVZfWHB5bS1YMWEzVjNJZjZ0aXVDOEdpdnA4LVNXQVZxNmNmaWV6Mk9INWVGTkc1NGxUbTVNbVZXbl9WSmszX3dwZFp0b25rTkxJM3YwZ00tRDFmOVBJNGRNYjFGa01OSmsxS2R2MVRN?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Jio Payments Bank vendor hit by cyber fraud of ₹3.63 crore TechGig",
-      "published": "2026-12-28T12:59:11Z",
-      "categories": [
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "ASSOCHAM urges RBI, govt, banks to unite on banking cybersecurity - Asia Insurance Post",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53OG5wSGlTMzNSVGUzT2lSSDNxUlY3bF9MZElSc2M4bDFGT0s2d0tEdEcyTUFFNk1EMFB2YjUzVVlMUDUtd0JJUGlkQWFQekdhUnF3Rl9IMA?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "ASSOCHAM urges RBI, govt, banks to unite on banking cybersecurity Asia Insurance Post",
-      "published": "2026-12-28T12:33:53Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
       "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
       "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
       "source": "SecurityWeek",
@@ -783,60 +449,6 @@
       "published": "2026-12-28T12:15:22Z",
       "categories": [
         "Cybersecurity"
-      ]
-    },
-    {
-      "title": "SBI, Axis Bank among banks hit by cyberattacks: 6 ways customers can keep their money safe - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRmx6aHp6TmhVbGdmYUNWS2k0Z292SmNobG16WS1YWl9XV0pnSnRSSzRoSFNldnFxUVVlVW5SeTVST0o2WG16UnhUOVI1TzZWQWExVV9IaXRiWVpkVVl1V0FwQ1RKUkxyQWw0a1lKZWZSM3NQemFsT3R3TWVZY2Jkd1VoTUhTMFZQdlBLME1ncmtqeFpTYXJMV01pTDNOcVU3S3E4WnpsWURjWlpDZ0VOdjZkS092YU95dnV4aDBTejQzTElIZ0ZZWGdIZjNFdENXemNZMlNn0gHbAUFVX3lxTFBCRVRhZmQyTVZsT0xMQ1Z1TzF1X2RzcU8wa0JWUGVXaFY5SURzUTM4TzFaODRtY2MtYUdqM1pQQjV2Vm9QbUUwbVZ2R3Bfd3g5R2Q1R0EzMEN2MTh0QUw3VzdIUHdyZVQxMUx4eHlWa1M3NTFKcEVYejg1eTdwVHBJWU1LdEVpdjh4WXRSMjU0bkxVQkViczJfTWdsNnFOZ0Q1Z0sybFlldjh6UFpXelRLcUlSUjI1QVJtZGxVZG01NVlRTVd4QjNWMVZHcHlWOUdINXQzd2lLX1QzVQ?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "SBI, Axis Bank among banks hit by cyberattacks: 6 ways customers can keep their money safe Livemint",
-      "published": "2026-12-28T12:03:51Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "EXPLAINED | Axis Bank Reports Cyberattack. Why Are Indian Banks Shutting Down Digital Banking Services? - Open Magazine",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUFhUTEkxZ0Izemg1S2t3ZlZidDhTRHotWTlNWWkycmFuZWlkZlFua19fc1lMNExKOW1UeFAtUU1kUWU2d2lqU3plREI2a2NaczVFWlp1cU1mTERpQVZQSEw2Y29yVTJDVDVDZGR6bnhoVFV1VVBvU2djU2x4RmlwRUR0MDViR2g4LURUUDFwcHZKeThGbkZpODVmY3llLUg5dFBCaXV5dkhWUEl2OG5HcmZsR0Ffb3E5NkJTckc3dVV6djY2LVFmMnR4Z3Rpbmw2Wmc?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "EXPLAINED | Axis Bank Reports Cyberattack. Why Are Indian Banks Shutting Down Digital Banking Services? Open Magazine",
-      "published": "2026-12-28T10:39:35Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "Nine Indian banks report cyber incidents since Dec 14; Assocham calls for coordinated action - Fortune India",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZkE1TmFHQ1pfaWNlRDh5R24xNlpCSXpSLVVib0p2cld0TVllZGhuZ0lmS0UzVFdyRXJDR095Y3FJQnJKaXIzYjZkNUZyWnY3ZjFQYUlDM0QzNDJzQzBfaDNOTERuMWJYWHFjeVhPX0xhLWJhVWdwV2lWeVJRU29GUjlMZ3d0SGdFT01xLWdWSTNoZmRtektzQ0NYTUFRTGk1blkxZU1XN0s3VVZWSERSbThXQVV4aWM5aGprVUlDanJPTzB4SURyd2l1bW82RWdyb01YNjlsUW7SAeYBQVVfeXFMTUJ1Z0s1ZWRhSWloYmwtSHJ5RnBNdXFfY2tJak9VRWhQUVpkOFg0UnVBOWw3VWJkVER0VW5qWGYtbDgzM1JqaHZWZlV3a0JqMTlxczh5LThzaG45TUpROGtqdmxpeDFpUllrY3BSNms2NllWS0QxN2hzNlIwanN3a0VUUVRUODJmS29VNEc1TUZ6R2oyU05maVdzWmkwOTQ3YklNUXVHcmFXYUFtOGNESkNzRTFYTHNGN0hFTTJZd1hHZ3NtZU5JaGJHT0tXekZkemM0YUdyUDYwQVhadHNZLUsyVEZFVUE?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Nine Indian banks report cyber incidents since Dec 14; Assocham calls for coordinated action Fortune India",
-      "published": "2026-12-28T10:22:21Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "Cybersecurity in the Banking Sector - INSIGHTS IAS",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYmpMVW9aeEcyRTVDYTYyNjl0TEt4ZDdtck5GbmlpVmpWYl9sdTJuOVFhQkVJbV9PV21hQkp4MEY1ZG9yOEIxVnFyZVlEQ2hFS29JWTIxQkcxTHc4OHhSQnBrRDRVOEJldnVhNVpTV2p1UU5Dcy04dDR0cFBpdUVpRjlWT0UyQQ?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Cybersecurity in the Banking Sector INSIGHTS IAS",
-      "published": "2026-12-28T10:04:16Z",
-      "categories": [
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "Cyberattacks hit 8 Indian banks in 14 days: What happened at Axis, Saraswat, BOI and others? - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYlJNUklaSTgxeUlNR1FkWUVKVjU0alJiZGhGLXBBVWhScExuRkRsTDk5T3ZuaE84UFgxZHRQb1BDOTZXWE0wcUw2aVlKaUljTVNUZFN0TkIzY2M3a3NRa2tRamZYMkpxSlBacXFtbi10ZjNVZG1NZW9odHJsX0pFT1k5TlJlVVF5NXh0Z0xsSUVsZS1qeTlwUnJiaHpYYXByLUpIOTBDYTUzeEQ3R2c1OGp5QUl2RGdmQVZqeTNkbnFVWURDU2FOQm15WWd3TjFKOUgwVDNGeWxVN2VWdjhPRzNZSVE3U1IzRm5oUVhB0gHzAUFVX3lxTE5BQUVVcHkxZDg3bGg1dUZDQlkxMzhFeE9YOE9VSUNzdGJnY3FZMEZ3NGswZXpvbzVWRFgyR1VvZ0gzb3gtLTlPR3NnendYa1pDVU4tdnV1ZEkzYllXOHVfTUN4aFhvVFBvWUo5cW9QbW43WXc0djZjYnpGNF9aVGxUNkp2UjJkQmZxRmZtMUc3OWhhcTBDYUNCQTEzSUdIc01iMGU1aFJWYVhPYUVtNWVIMnV6SXFqV0JpRExWT1Z3X1hTbDdES1V3cGU0ZGwwS2RtYW5CUHplbUY0WTZ1eDY3eVFFWnZwZjltVDRMa0MxM0ItYw?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Cyberattacks hit 8 Indian banks in 14 days: What happened at Axis, Saraswat, BOI and others? Business Today",
-      "published": "2026-12-28T09:58:08Z",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
       ]
     },
     {
@@ -850,24 +462,308 @@
       ]
     },
     {
-      "title": "ASSOCHAM urges RBI, govt, banks to unite on banking cybersecurity - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcEFzWVQ3MEpHeU0tNHVGRjJybmFFZk1KOURzZ1Z1YzUxYTk5SUE0SnRtNlliTk83WmJNRFJUWWhaeURZckkzS3YtenlzQ3QyNVZEV1JlaWQtTlpEU3JqZVhVWl9tVlU3Y0IwWWFXaDd5LUhmcjhZblp0dHRYWS1IWGszNmdqU280Rml3SFJuaG90ZXYzNnRlLXRHd0l1ZEM0alVrazROVHVHU0RPaFhHSjM4bXNfTUh3eGFXOEFSWEloQdIBxwFBVV95cUxQSWVxY1JEdlEwanpuaUNDNkZ3dTA2UklCVzc3VThHeXBNWUc0eUxoVUlsc2QtMkZzSjZFNWVOVGVSb3hOMFFCRV81d244SFEtMW1LMndzZlBmRjFuNGNqcEVqeTdWN0RnWnNaX2JiNlYwQnB0dnY2azg1LWlMN3lhc0xnLUhCZnBRMnVJeVZuLWJtd2Z1SzMwUmFxajY4cjJJQlNSZ2QyOUhnbm40Q0hYWndqOWowOU8zMEo5dlNJVTRHNHJMQlZR?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "ASSOCHAM urges RBI, govt, banks to unite on banking cybersecurity bfsi.economictimes.indiatimes.com",
-      "published": "2026-12-28T09:56:15Z",
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+      "source": "SecurityWeek",
+      "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
+      "published": "2026-12-28T09:04:53Z",
       "categories": [
-        "India & banking",
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "source": "The Hacker News",
+      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+      "published": "2026-12-28T05:46:55Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "source": "The Hacker News",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+      "published": "2026-12-28T04:34:56Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "source": "The Hacker News",
+      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
+      "published": "2026-12-28T04:16:20Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "source": "The Hacker News",
+      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+      "published": "2026-12-28T03:49:24Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "source": "The Hacker News",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+      "published": "2026-12-28T03:04:29Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "source": "The Hacker News",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
+      "published": "2026-12-26T08:47:44Z",
+      "categories": [
         "Cyber fraud"
       ]
     },
     {
-      "title": "Cyber fraud compensation from 1 January: When do customers get full refund, and who can claim ₹25,000? | Explained - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZHJONnFOZzlZSllUS2NaV3p2VWxhdzBSSkYyYVFPQzc4ZXpqV2VPZExHTDE2V0wtRlJtenVaamo3QmdJQWM1MzhtS01kUlNHaHFaa2R1cFhoV1gxUS1IZDNVU2g2UEZNd2xRWUpOV0h0UEsxUXVWc0VkcGVtV2VmenlHU0REbFg4TUU5UzVrc0tlbms5aTBzTFJIbm1XUEs3cTcwRC1FdFV5Q3h4TjI1Q25IU1ZJdU9UMHZlUmk4THpXNlkxN2k2aHBDOVVndTJTZjJGOEppQVJZekViRTluTXlrLUV0Qm9IWG1OTlp2MTY4RTVfYjVYcXU5UUNsQ2NZXzVQdU91RdIBjAJBVV95cUxQWC12UWhFTUZqelgwOFRjd09ydjhBZW8xQnJYMVV5dWFMQXdUSmtYMF8xdVcyX0pVZU1rZkhnT2xxRE5Tc2c4UTRfV3dPT2hQT0tTLUswaEJNWUQ4UC1hbkJRZWJJUDJXTWh0Nlh2akN0SmM5M3pmcFlaSW8xRzlYc3Bpd0wzTGxwT0xxZUF6bmNCaDdYaVNhWmpOSnlUSEliR21Qd20tdjBibU11NlRBOURGcG1UU3NVSmpOSFNPWG5UZkZHNGU0QTFBRnJPTFFZaVVkNVhhRkwyWnNxel9kcS0za25pclo1MVFsaGktNUhUWmMxZVBMcVhNcFk4bUtkajgzdklLZWJRSGIw?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Cyber fraud compensation from 1 January: When do customers get full refund, and who can claim ₹25,000? | Explained Livemint",
-      "published": "2026-12-28T09:45:33Z",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "source": "The Hacker News",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
+      "published": "2026-12-26T06:46:11Z",
       "categories": [
-        "Cyber fraud"
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "source": "The Hacker News",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
+      "published": "2026-12-25T22:10:54Z",
+      "categories": [
+        "India & banking",
+        "Cyber fraud",
+        "Investigations"
+      ]
+    },
+    {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "source": "The Hacker News",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
+      "published": "2026-12-25T18:28:52Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "source": "The Hacker News",
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
+      "published": "2026-12-25T17:19:21Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source": "The Hacker News",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
+      "published": "2026-12-25T15:53:47Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "source": "The Hacker News",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
+      "published": "2026-12-25T10:01:01Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "source": "The Hacker News",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
+      "published": "2026-12-25T09:15:38Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "source": "The Hacker News",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
+      "published": "2026-12-25T06:53:34Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "source": "The Hacker News",
+      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+      "published": "2026-12-25T05:46:28Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "source": "The Hacker News",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
+      "published": "2026-12-24T16:02:30Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "source": "The Hacker News",
+      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
+      "published": "2026-12-24T14:09:37Z",
+      "categories": [
+        "Cyber fraud",
+        "Investigations"
+      ]
+    },
+    {
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "source": "The Hacker News",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
+      "published": "2026-12-24T14:06:20Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "source": "The Hacker News",
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
+      "published": "2026-12-24T09:24:19Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "source": "The Hacker News",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+      "published": "2026-12-24T09:24:16Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "source": "The Hacker News",
+      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+      "published": "2026-12-24T06:32:03Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "source": "The Hacker News",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
+      "published": "2026-12-24T05:48:28Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "source": "The Hacker News",
+      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+      "published": "2026-12-23T19:36:16Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "source": "The Hacker News",
+      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+      "published": "2026-12-23T16:50:51Z",
+      "categories": [
+        "Cyber fraud",
+        "Investigations"
+      ]
+    },
+    {
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "source": "The Hacker News",
+      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
+      "published": "2026-12-23T16:09:00Z",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "source": "The Hacker News",
+      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
+      "published": "2026-12-23T15:43:25Z",
+      "categories": [
+        "India & banking",
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "source": "The Hacker News",
+      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
+      "published": "2026-12-23T15:29:06Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "Recent Cyber Attacks: Confirmed Incidents (Till Dec 2026) - cyfirma",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CWlFtSjJxdGZBU2s3aUVQWmdRTHZJcXZLOF9NeVpwcnE3NmxiTWR4SENBWl9OWThHQ01wYW5QcVFxLTFmZG5rdUlhOWRRUmYtWjFiZGdrZ2xKTms1VWQ0TUJjX2pXTlE?oc=5",
+      "source": "Google News · vulnerabilities",
+      "summary": "Recent Cyber Attacks: Confirmed Incidents (Till Dec 2026) cyfirma",
+      "published": "2026-12-23T09:30:00Z",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "title": "Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities - StateScoop",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXlucGtUY3U5SUVFaHh5UFIxd2VFQm9LVHZIZzE4Zi11VUZhbTBZMmZLTzZFM2tuaDJNS0MxOWlOVzMwUnF2S2twNUVWcERqYTJsZDZwOTJsMzctUG1nZ1dvcEJxYWlaLXVzX0JpYlRiT0s3ajJudXZDR25hNEJiU2phMVM3Yl9vOU1yeDYtWGFJV0tjT0x1NU91SFJtNWtPNXBCMXhWakFHTG1LNGRqYQ?oc=5",
+      "source": "Google News · vulnerabilities",
+      "summary": "Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities StateScoop",
+      "published": "2026-12-22T18:13:51Z",
+      "categories": [
+        "Vulnerabilities"
       ]
     }
   ]
