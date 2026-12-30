@@ -408,10 +408,10 @@
       ctx.scale(2, 2); // Keep the existing 1024 × 512 equirectangular texture coordinates.
       const paintOcean = () => {
         const ocean = ctx.createLinearGradient(0, 0, 1024, 512);
-        ocean.addColorStop(0, '#126da0');
-        ocean.addColorStop(.42, '#07518b');
-        ocean.addColorStop(.72, '#0a3d72');
-        ocean.addColorStop(1, '#062a54');
+        ocean.addColorStop(0, '#06466c');
+        ocean.addColorStop(.42, '#04365f');
+        ocean.addColorStop(.72, '#03284d');
+        ocean.addColorStop(1, '#021a35');
         ctx.fillStyle = ocean;
         ctx.fillRect(0, 0, 1024, 512);
         // Subtle latitude/longitude guides stay beneath the real geographic outlines.
@@ -474,14 +474,14 @@
           const lon = coordCount ? lonTotal / coordCount : 0;
           const lat = coordCount ? latTotal / coordCount : 0;
           let landColor;
-          if (Math.abs(lat) > 68) landColor = '#b8d9dc';                 // polar ice
-          else if (Math.abs(lat) < 23 && lon > -20 && lon < 65) landColor = '#c77b45'; // Sahara / Arabian drylands
-          else if (Math.abs(lat) < 28 && lon > 65 && lon < 145) landColor = '#438c5a'; // tropical Asia
-          else if (Math.abs(lat) < 28 && lon > -115 && lon < -30) landColor = '#32895b'; // tropical Americas
-          else if (Math.abs(lat) < 32 && lon > 110) landColor = '#b85d42'; // Australia / dry southern zones
-          else if (Math.abs(lat) > 35 && lon > -15 && lon < 60) landColor = '#d07a43'; // Europe / West Asia warmer terrain
-          else if (Math.abs(lat) > 30 && lon < -15 && lon > -130) landColor = '#5e9856'; // North America
-          else landColor = ['#438d55', '#5b9b62', '#3b927b', '#b96d48', '#cf8b4e'][index % 5];
+          if (Math.abs(lat) > 68) landColor = '#647c83';                 // polar ice
+          else if (Math.abs(lat) < 23 && lon > -20 && lon < 65) landColor = '#70452d'; // Sahara / Arabian drylands
+          else if (Math.abs(lat) < 28 && lon > 65 && lon < 145) landColor = '#285a39'; // tropical Asia
+          else if (Math.abs(lat) < 28 && lon > -115 && lon < -30) landColor = '#214f39'; // tropical Americas
+          else if (Math.abs(lat) < 32 && lon > 110) landColor = '#713c2e'; // Australia / dry southern zones
+          else if (Math.abs(lat) > 35 && lon > -15 && lon < 60) landColor = '#75462d'; // Europe / West Asia warmer terrain
+          else if (Math.abs(lat) > 30 && lon < -15 && lon > -130) landColor = '#3a6036'; // North America
+          else landColor = ['#2f633e', '#3c7048', '#285e51', '#70442f', '#805632'][index % 5];
           const land = landColor;
           ctx.fillStyle = land;
           ctx.strokeStyle = 'rgba(207,238,224,.72)';
@@ -502,17 +502,17 @@
             geometry.type === 'MultiPolygon' ? geometry.coordinates : [];
           polygons.forEach(poly => poly.forEach(ring => {
             drawRing(ring);
-            ctx.strokeStyle = 'rgba(0,5,12,1)';
-            ctx.lineWidth = 2.35;
+            ctx.strokeStyle = 'rgba(0,0,5,1)';
+            ctx.lineWidth = 3.6;
             ctx.lineJoin = 'round';
             ctx.stroke();
             drawRing(ring);
-            ctx.strokeStyle = 'rgba(3,19,31,1)';
-            ctx.lineWidth = 1.25;
+            ctx.strokeStyle = 'rgba(0,8,18,1)';
+            ctx.lineWidth = 2.2;
             ctx.stroke();
             drawRing(ring);
-            ctx.strokeStyle = 'rgba(190,250,255,1)';
-            ctx.lineWidth = 1.15;
+            ctx.strokeStyle = 'rgba(125,235,255,1)';
+            ctx.lineWidth = 1.65;
             ctx.stroke();
           }));
         });
