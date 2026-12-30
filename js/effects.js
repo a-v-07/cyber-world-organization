@@ -730,7 +730,7 @@
           ctx.fillStyle = '#ff7580';
           ctx.shadowColor = 'rgba(255,75,95,.95)';
           ctx.shadowBlur = 12;
-          ctx.fillText('SECURE  /  EDUCATE  /  EMPOWER', 512, 284);
+          // Intentionally no lettering on the Earth texture.
           ctx.restore();
           texture.needsUpdate = true;
         } catch (error) {
@@ -744,7 +744,8 @@
     const core = new THREE.Group();
     core.position.set(1.4, 0, 0);
     world.add(core);
-    const globeGeometry = new THREE.SphereGeometry(3.05, 160, 128);
+    // A much larger, physically shaded Earth sphere; no text or graphic overlays on its surface.
+    const globeGeometry = new THREE.SphereGeometry(6.1, 192, 160);
     const globeMaterial = new THREE.MeshStandardMaterial({
       map: createWorldTexture(), color: 0xb4e8ff,
       roughness: .78, metalness: .04, emissive: 0x06101c, emissiveIntensity: .12
@@ -772,7 +773,7 @@
     core.add(globe);
     // Removed the decorative wireframe: it created the unwanted hard colour-separation lines.
     const atmosphere = new THREE.Mesh(
-      new THREE.SphereGeometry(3.22, 96, 64),
+      new THREE.SphereGeometry(6.42, 128, 96),
       new THREE.MeshBasicMaterial({color: 0x8ddfff, side: THREE.BackSide, transparent: true, opacity: .13, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(atmosphere);
@@ -808,7 +809,7 @@
       return cloudTexture;
     }
     const cloudShell = new THREE.Mesh(
-      new THREE.SphereGeometry(3.135, 128, 96),
+      new THREE.SphereGeometry(6.25, 160, 112),
       new THREE.MeshBasicMaterial({map: createCloudTexture(), color: 0xb8dcff, transparent: true, opacity: .72, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.FrontSide})
     );
     core.add(cloudShell);
@@ -833,10 +834,10 @@
       const texture = new THREE.CanvasTexture(canvas); texture.colorSpace = THREE.SRGBColorSpace; return texture;
     }
     const moon = new THREE.Mesh(
-      new THREE.SphereGeometry(.46, 48, 36),
-      new THREE.MeshStandardMaterial({map:createMoonTexture(), color:0xd7dfeb, roughness:.94, metalness:.02, emissive:0x182231, emissiveIntensity:.12})
+      new THREE.SphereGeometry(.72, 64, 48),
+      new THREE.MeshStandardMaterial({map:createMoonTexture(), color:0xe7edf5, roughness:.92, metalness:.06, emissive:0x252b36, emissiveIntensity:.10})
     );
-    moon.position.set(4.45, .72, .35);
+    moon.position.set(7.55, 1.05, .5);
     core.add(moon);
 
     const orbitA = new THREE.Mesh(
@@ -1352,7 +1353,7 @@
 
       if (autoMotion) {
         core.rotation.y += delta * .075;
-        moon.position.set(Math.cos(clock.elapsedTime * .19) * 4.35, .62 + Math.sin(clock.elapsedTime * .19) * .24, Math.sin(clock.elapsedTime * .19) * 4.35);
+        moon.position.set(Math.cos(clock.elapsedTime * .12) * 8.0, 1.0 + Math.sin(clock.elapsedTime * .12) * .42, Math.sin(clock.elapsedTime * .12) * 8.0);
         moon.rotation.y += delta * .045;
         cloudShell.rotation.y += delta * .035;
         shieldField.rotation.y -= delta * .026;
