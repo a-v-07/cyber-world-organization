@@ -1628,13 +1628,3 @@ body.notice-board-open{overflow:hidden}
   .cwo-transition-bridge:before,.cwo-transition-bridge:after,.cwo-bridge-orbit:before,.cwo-bridge-orbit:after,.cwo-bridge-track span{animation:none!important}
   .cwo-transition-bridge{transition:none}
 }
-
-
-/* Powder dissolve: the outgoing scene breaks into tiny fragments that fly away. */
-.cwo-powder-layer{position:fixed;inset:0;z-index:9999;pointer-events:none;overflow:hidden;visibility:hidden;opacity:1;contain:strict}
-.cwo-powder-layer.is-dispersing{visibility:visible}
-.cwo-powder{position:absolute;display:block;width:var(--size);height:var(--size);background:var(--powder-color);border-radius:1px;opacity:.92;box-shadow:0 0 7px var(--powder-color);transform:translate3d(0,0,0) scale(1);will-change:transform,opacity}
-.cwo-powder-layer.is-dispersing .cwo-powder{animation:cwo-powder-fly 620ms cubic-bezier(.12,.62,.22,1) var(--delay) forwards}
-@keyframes cwo-powder-fly{0%{opacity:.95;transform:translate3d(0,0,0) rotate(0) scale(1)}24%{opacity:1;transform:translate3d(calc(var(--dx)*.16),calc(var(--dy)*.16),0) rotate(calc(var(--spin)*.18)) scale(1.2)}100%{opacity:0;transform:translate3d(var(--dx),var(--dy),0) rotate(var(--spin)) scale(.12)}}
-.experience-scene.scene-exit{opacity:.42!important;filter:blur(2px) brightness(1.2)!important;transform:scale(.985)!important;transition:opacity .25s ease,filter .25s ease,transform .25s ease!important}
-@media(prefers-reduced-motion:reduce){.cwo-powder-layer{display:none!important}.experience-scene.scene-exit{opacity:0!important;filter:none!important;transition:none!important}}
