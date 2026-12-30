@@ -2056,3 +2056,49 @@ body.cinematic-mode { background: #000 !important; }
 .gradient-text,.hero-title,.scene-title,.section-title,.site-header .brand,.eyebrow,.scene-kicker,.hero-kicker,.domain-card h3,.division-card h3,.partner-card h3 { background-image:var(--cwo-spectrum)!important;background-size:320% 100%!important;background-position:0% 50%;color:transparent!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;text-shadow:0 0 12px rgba(200,230,255,.18);filter:drop-shadow(0 0 5px rgba(190,220,255,.18));animation:cwo-spectrum-flow 8s linear infinite; }
 @keyframes cwo-spectrum-flow { 0%{background-position:0% 50%}100%{background-position:320% 50%} }
 @media(prefers-reduced-motion:reduce){.gradient-text,.hero-title,.scene-title,.section-title,.site-header .brand,.eyebrow,.scene-kicker,.hero-kicker,.domain-card h3,.division-card h3,.partner-card h3{animation:none}}
+
+/* HOTFIX 2026-12-30: stop the About-scene logo/orbit motion and reduce mobile GPU glitches. */
+#about .about-core,
+#about .about-globe,
+#about .about-globe img,
+#about .about-ring,
+#about .about-ring::before,
+#about .about-ring::after {
+  animation: none !important;
+  -webkit-animation: none !important;
+}
+#about .about-ring {
+  rotate: none !important;
+  transform: none !important;
+}
+#about .about-globe img {
+  transform: none !important;
+  rotate: none !important;
+}
+/* On phones, keep the light star layer but disable the expensive continuously rendered 3D canvas. */
+@media (max-width: 760px) {
+  #cyberverse-canvas { display: none !important; }
+  #starfield { opacity: .38 !important; }
+  .cwo-static-glow { opacity: .08 !important; }
+  .cwo-static-glow img {
+    filter: drop-shadow(0 0 8px rgba(70,130,255,.38)) !important;
+  }
+  .experience-scene {
+    transition: opacity .24s ease, visibility .24s ease !important;
+    filter: none !important;
+  }
+  .experience-scene.is-active { transform: none !important; }
+  .scene-copy { animation: none !important; }
+  .gradient-text, .eyebrow, .scene-kicker, .hero-kicker {
+    animation-duration: 18s !important;
+  }
+  .glass-panel, .notice-card, .division-card, .partner-card, .orbit-card,
+  .site-header, .main-nav {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+}
+@media (max-width: 420px) {
+  #starfield { opacity: .24 !important; }
+  .scene-foot { letter-spacing: .4px !important; }
+}
