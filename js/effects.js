@@ -331,6 +331,9 @@
   let touchStartX = 0, touchStartY = 0;
   document.addEventListener('touchstart', event => { touchStartX = event.changedTouches[0].clientX; touchStartY = event.changedTouches[0].clientY; }, {passive:true});
   document.addEventListener('touchend', event => {
+    const target = event.target instanceof Element ? event.target : null;
+    // Horizontal gestures inside the collaboration strip should never navigate away from the page.
+    if (target && target.closest('.cwo-partner-strip, .cwo-partner-track, input, textarea, select, [contenteditable="true"]')) return;
     const dx = event.changedTouches[0].clientX - touchStartX, dy = event.changedTouches[0].clientY - touchStartY;
     if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.2) stepScene(dx < 0 ? 1 : -1);
   }, {passive:true});
