@@ -25,6 +25,8 @@
       phase: Math.random() * Math.PI * 2, speed: Math.random() * .009 + .002
     }));
   }
+  // A few extra spectral glints create a layered, iridescent cosmic field.
+  let prismTick = 0;
   function drawStars() {
     if (!starContext) return;
     starContext.clearRect(0, 0, starWidth, starHeight);
