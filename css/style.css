@@ -1584,47 +1584,29 @@ body.notice-board-open{overflow:hidden}
 }
 
 
-/* CWO scene-transition bridge: keep the screen alive while scenes switch. */
+/* Minimal CWO secure-route transition: brief, restrained, and mobile-friendly. */
 .cwo-transition-bridge{
   position:fixed;inset:0;z-index:9999;display:grid;place-items:center;
   overflow:hidden;pointer-events:none;opacity:0;visibility:hidden;
-  background:
-    radial-gradient(ellipse at 50% 48%,rgba(14,35,72,.74),rgba(3,7,17,.94) 62%,#030610 100%);
-  transition:opacity .22s ease,visibility .22s ease;
-  isolation:isolate;
+  background:rgba(3,7,18,.76);
+  -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);
+  transition:opacity .16s ease,visibility .16s ease;
 }
 .cwo-transition-bridge.is-visible{opacity:1;visibility:visible}
-.cwo-transition-bridge:before,.cwo-transition-bridge:after{
-  content:"";position:absolute;inset:-30%;pointer-events:none;
-}
-.cwo-transition-bridge:before{
-  background:repeating-linear-gradient(0deg,transparent 0 5px,rgba(88,151,255,.11) 6px,transparent 7px 12px);
-  animation:cwo-bridge-scan 1.3s linear infinite;opacity:.62;
-}
-.cwo-transition-bridge:after{
-  background:linear-gradient(105deg,transparent 35%,rgba(73,137,255,.13) 49%,rgba(255,64,95,.12) 51%,transparent 65%);
-  transform:translateX(-70%);animation:cwo-bridge-sweep .85s cubic-bezier(.2,.7,.2,1) infinite;
-}
-.cwo-bridge-core{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;width:min(88vw,360px);padding:24px 20px}
-.cwo-bridge-orbit{position:relative;width:96px;height:96px;margin-bottom:26px;display:grid;place-items:center}
-.cwo-bridge-orbit:before,.cwo-bridge-orbit:after,.cwo-bridge-orbit i{
-  content:"";position:absolute;border-radius:50%;border:1px solid rgba(94,159,255,.56);
-}
-.cwo-bridge-orbit:before{inset:0;border-top-color:#fff;border-right-color:rgba(255,67,95,.9);animation:cwo-bridge-spin .9s linear infinite}
-.cwo-bridge-orbit:after{inset:11px;border-bottom-color:#ff465f;border-left-color:rgba(111,171,255,.95);animation:cwo-bridge-spin 1.35s linear infinite reverse}
-.cwo-bridge-orbit i{inset:24px;border-color:rgba(107,165,255,.38);box-shadow:0 0 24px rgba(65,135,255,.28),inset 0 0 15px rgba(65,135,255,.2)}
-.cwo-bridge-orbit b{font:700 18px var(--font);letter-spacing:2px;color:#f1f6ff;text-shadow:0 0 18px rgba(84,152,255,.85)}
-.cwo-bridge-kicker{font:9px var(--mono);letter-spacing:3px;color:#8bb8ff;margin-bottom:10px}
-.cwo-bridge-title{font:500 clamp(18px,4vw,23px) var(--font);letter-spacing:1.6px;color:#f5f8ff;margin:0;text-transform:uppercase}
-.cwo-bridge-destination{font:10px var(--mono);letter-spacing:1.4px;color:#ff7183;margin-top:10px;max-width:100%;overflow-wrap:anywhere}
-.cwo-bridge-track{width:min(240px,70vw);height:2px;margin-top:25px;background:rgba(122,157,208,.2);overflow:hidden}
-.cwo-bridge-track span{display:block;width:38%;height:100%;background:linear-gradient(90deg,#5799ff,#f34b68);box-shadow:0 0 12px rgba(84,152,255,.85);animation:cwo-bridge-progress .85s ease-in-out infinite alternate}
-.cwo-bridge-foot{font:8px var(--mono);letter-spacing:1.8px;color:#6f86aa;margin-top:14px}
+.cwo-bridge-core{width:min(78vw,250px);display:flex;flex-direction:column;align-items:center;text-align:center;padding:16px}
+.cwo-bridge-orbit{width:38px;height:38px;margin-bottom:13px;display:grid;place-items:center;position:relative;border:1px solid rgba(100,164,255,.65);border-radius:50%;box-shadow:0 0 16px rgba(65,135,255,.12)}
+.cwo-bridge-orbit:before{content:"";position:absolute;inset:5px;border:1px solid rgba(255,70,95,.75);border-radius:50%;border-left-color:transparent;animation:cwo-bridge-spin 1.5s linear infinite}
+.cwo-bridge-orbit i{display:none}
+.cwo-bridge-orbit b{font:600 10px var(--mono);letter-spacing:1px;color:#f2f6ff}
+.cwo-bridge-kicker{font:8px var(--mono);letter-spacing:2px;color:#8dbaff;margin-bottom:7px}
+.cwo-bridge-title{font:500 13px var(--font);letter-spacing:.7px;color:#f4f7ff;margin:0;text-transform:uppercase}
+.cwo-bridge-destination{font:8px var(--mono);letter-spacing:1px;color:#ff8796;margin-top:7px;max-width:100%;overflow-wrap:anywhere}
+.cwo-bridge-track{width:100%;height:2px;margin-top:16px;background:rgba(122,157,208,.18);overflow:hidden}
+.cwo-bridge-track span{display:block;width:34%;height:100%;background:linear-gradient(90deg,#5799ff,#f34b68);animation:cwo-bridge-progress .7s ease-in-out infinite alternate}
+.cwo-bridge-foot{font:7px var(--mono);letter-spacing:1px;color:#8494b2;margin-top:9px}
 @keyframes cwo-bridge-spin{to{transform:rotate(360deg)}}
-@keyframes cwo-bridge-scan{to{transform:translateY(12px)}}
-@keyframes cwo-bridge-sweep{to{transform:translateX(70%)}}
-@keyframes cwo-bridge-progress{from{transform:translateX(-30%)}to{transform:translateX(210%)}}
+@keyframes cwo-bridge-progress{from{transform:translateX(-5%)}to{transform:translateX(205%)}}
 @media(prefers-reduced-motion:reduce){
-  .cwo-transition-bridge:before,.cwo-transition-bridge:after,.cwo-bridge-orbit:before,.cwo-bridge-orbit:after,.cwo-bridge-track span{animation:none!important}
+  .cwo-bridge-orbit:before,.cwo-bridge-track span{animation:none!important}
   .cwo-transition-bridge{transition:none}
 }
