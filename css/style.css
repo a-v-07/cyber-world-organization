@@ -1904,3 +1904,94 @@ body:before {
 .experience-scene:before {
   background: none !important;
 }
+
+
+/* CWO VISUAL POLISH / responsive depth, legibility, and touch-friendly controls */
+:root {
+  --cwo-ice: #a9efff;
+  --cwo-cyan: #58d9ff;
+  --cwo-blue: #397cff;
+  --cwo-red: #ff405d;
+  --cwo-space: #000;
+}
+html { background: #000; color-scheme: dark; }
+body.cinematic-mode { background: #000 !important; }
+.site-header {
+  padding-top: max(14px, env(safe-area-inset-top));
+}
+.brand.cwo-main-brand img {
+  object-fit: contain;
+  filter: drop-shadow(0 0 14px rgba(68, 171, 255, .16));
+  transition: filter .25s ease, transform .25s ease;
+}
+.brand.cwo-main-brand:hover img,
+.brand.cwo-main-brand:focus-visible img {
+  filter: drop-shadow(0 0 20px rgba(88, 217, 255, .36));
+}
+.main-nav button, .main-nav a, .btn, .notice-action, .directory-action {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+.main-nav button:focus-visible, .main-nav a:focus-visible,
+.btn:focus-visible, .orbit-card:focus-visible, .division-card:focus-visible,
+.partner-card:focus-visible, .notice-action:focus-visible {
+  outline: 2px solid var(--cwo-cyan);
+  outline-offset: 4px;
+}
+.glass-panel, .notice-card, .division-card, .partner-card, .orbit-card {
+  backdrop-filter: blur(16px) saturate(125%);
+  -webkit-backdrop-filter: blur(16px) saturate(125%);
+}
+.orbit-card, .division-card, .partner-card, .notice-card {
+  transition: transform .28s cubic-bezier(.2,.75,.25,1),
+              border-color .28s ease, box-shadow .28s ease,
+              background-color .28s ease;
+}
+.orbit-card:hover, .division-card:hover, .partner-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(88,217,255,.42);
+  box-shadow: 0 14px 44px rgba(0,0,0,.28), 0 0 24px rgba(57,124,255,.09);
+}
+.notice-card:hover {
+  border-color: rgba(255,64,93,.38);
+}
+.scene-copy p, .catalog-heading p, .notice-summary {
+  text-wrap: pretty;
+}
+::selection { color: #fff; background: rgba(57,124,255,.48); }
+@media (max-width: 760px) {
+  .site-header {
+    padding-left: max(16px, env(safe-area-inset-left));
+    padding-right: max(16px, env(safe-area-inset-right));
+  }
+  .header-status { display: none; }
+  .scene-copy-left {
+    max-width: min(92vw, 580px);
+  }
+  .scene-copy p, .catalog-heading p {
+    max-width: 42rem;
+  }
+  .scene-foot {
+    left: max(16px, env(safe-area-inset-left));
+    right: max(16px, env(safe-area-inset-right));
+  }
+  .notice-shell { margin-inline: 12px; }
+  .notice-cards { grid-template-columns: minmax(0, 1fr); }
+  .division-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .partner-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 420px) {
+  .brand.cwo-main-brand img { width: 112px; height: 42px; }
+  .division-grid { gap: 10px; }
+  .division-card { padding: 13px; }
+  .division-card strong { font-size: 13px; }
+  .division-card > span:not(.division-mark) { font-size: 11px; }
+  .notice-facts { gap: 10px; }
+  .notice-facts strong { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .brand.cwo-main-brand img, .orbit-card, .division-card, .partner-card, .notice-card {
+    transition: none !important;
+  }
+  .orbit-card:hover, .division-card:hover, .partner-card:hover { transform: none; }
+}
