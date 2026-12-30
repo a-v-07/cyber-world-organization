@@ -1658,3 +1658,6 @@ html{height:auto!important;min-height:100%;overflow-y:auto!important;scroll-beha
 .cwo-partner-item .cwo-partner-sub{font-size:10px;line-height:1.4;color:#94a9c6;font-weight:400}
 .cwo-partner-item .cwo-partner-mark{font-size:11px}
 @media(prefers-reduced-motion:reduce){.cwo-partner-track{animation:none!important}}
+
+/* Collaboration carousel: automatic motion only; each card opens a description page. */
+.cwo-partner-control{display:none!important}.collab-controls,.collab-dots{display:none!important}.collab-slide{cursor:pointer;transition:border-color .2s ease,transform .2s ease}.collab-slide:hover,.collab-slide:focus-visible{border-color:rgba(255,101,123,.8);transform:translateY(-2px);outline:2px solid rgba(84,152,255,.65);outline-offset:2px}.cwo-partner-item{cursor:pointer}
