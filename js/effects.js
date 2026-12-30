@@ -159,11 +159,11 @@
   transitionBridge.innerHTML = `
     <div class="cwo-bridge-core" role="status" aria-live="polite">
       <div class="cwo-bridge-orbit" aria-hidden="true"><i></i><b>CWO</b></div>
-      <div class="cwo-bridge-kicker">CYBER WORLD ORGANIZATION</div>
-      <h2 class="cwo-bridge-title">Re-aligning the Cyberverse</h2>
-      <div class="cwo-bridge-destination">ESTABLISHING SECURE ROUTE</div>
+      <div class="cwo-bridge-kicker">SECURE ROUTE</div>
+      <h2 class="cwo-bridge-title">Switching scene</h2>
+      <div class="cwo-bridge-destination">ESTABLISHING CONNECTION</div>
       <div class="cwo-bridge-track" aria-hidden="true"><span></span></div>
-      <div class="cwo-bridge-foot">PLEASE STAY CONNECTED · TRANSITION IN PROGRESS</div>
+      <div class="cwo-bridge-foot">CYBER WORLD ORGANIZATION</div>
     </div>`;
   document.body.appendChild(transitionBridge);
   const bridgeDestination = transitionBridge.querySelector('.cwo-bridge-destination');
