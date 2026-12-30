@@ -1152,3 +1152,8 @@ body.investigation-open{overflow:hidden}
   .network-scene .network-links{padding:8px 11px}
   .network-scene .scene-foot{bottom:8px}
 }
+
+@media(max-width:650px){
+  .network-scene .scene-foot{right:150px}
+  .network-scene .scene-foot .foot-line{min-width:12px}
+}
