@@ -205,7 +205,7 @@ body:before{position:fixed;inset:0;z-index:-3;background:radial-gradient(ellipse
   --bg:#050607;
   --line:rgba(190,216,255,.15);
   --text:#f4f6f8;
-  --muted:#9aa79d;
+  --muted:#9aa8bd;
   --cyan:#6aa6ff;
   --violet:#b2c6e5;
   --mint:#83b5ff;
@@ -222,10 +222,10 @@ body:before{
 .ambient-b{background:#3f659f;opacity:.10}
 .brand img{filter:drop-shadow(0 0 11px rgba(106,166,255,.25))}
 .brand-name>span{color:var(--cyan)}
-.main-nav{color:#c1ccc2}
+.main-nav{color:#c1cde0}
 .main-nav>a:hover,.main-nav>button:hover,.main-nav>button.is-active{color:var(--cyan)}
 .main-nav .nav-portal{border-color:rgba(106,166,255,.42);color:var(--cyan);background:rgba(106,166,255,.055)}
-.header-status{color:#a4b5a4}
+.header-status{color:#a4b6cf}
 .header-status i,.eyebrow i,.live-dot{background:var(--mint);box-shadow:0 0 12px var(--mint)}
 .gradient-text{
   background:linear-gradient(100deg,#f5f9ff 0%,#8dbbff 40%,#75a9f7 72%,#e5efff 100%);
