@@ -152,47 +152,57 @@
   }
   let mobileSceneTransitionToken = 0;
 
-  // A persistent animated bridge prevents a blank frame from looking like a hang.
-  const transitionBridge = document.createElement('div');
-  transitionBridge.className = 'cwo-transition-bridge';
-  transitionBridge.setAttribute('aria-hidden', 'true');
-  transitionBridge.innerHTML = `
-    <div class="cwo-bridge-core" role="status" aria-live="polite">
-      <div class="cwo-bridge-orbit" aria-hidden="true"><i></i><b>CWO</b></div>
-      <div class="cwo-bridge-kicker">CYBER WORLD ORGANIZATION</div>
-      <h2 class="cwo-bridge-title">Re-aligning the Cyberverse</h2>
-      <div class="cwo-bridge-destination">ESTABLISHING SECURE ROUTE</div>
-      <div class="cwo-bridge-track" aria-hidden="true"><span></span></div>
-      <div class="cwo-bridge-foot">PLEASE STAY CONNECTED · TRANSITION IN PROGRESS</div>
-    </div>`;
-  document.body.appendChild(transitionBridge);
-  const bridgeDestination = transitionBridge.querySelector('.cwo-bridge-destination');
-  let bridgeHideTimer = 0;
-  function showTransitionBridge(key) {
-    window.clearTimeout(bridgeHideTimer);
-    const label = destinations[key] ? destinations[key].label : 'ESTABLISHING SECURE ROUTE';
-    if (bridgeDestination) bridgeDestination.textContent = label;
-    transitionBridge.classList.add('is-visible');
-    transitionBridge.setAttribute('aria-hidden', 'false');
-  }
-  function hideTransitionBridge(delay = 360, token = mobileSceneTransitionToken) {
-    window.clearTimeout(bridgeHideTimer);
-    bridgeHideTimer = window.setTimeout(() => {
-      if (token !== mobileSceneTransitionToken) return;
-      transitionBridge.classList.remove('is-visible');
-      transitionBridge.setAttribute('aria-hidden', 'true');
-      document.body.classList.remove('mobile-scene-transition');
-    }, delay);
+  // Break the outgoing scene into screen-positioned particles, then reveal the next scene.
+  const powderLayer = document.createElement('div');
+  powderLayer.className = 'cwo-powder-layer';
+  powderLayer.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(powderLayer);
+  let powderHideTimer = 0;
+  function createPowder(scene) {
+    powderLayer.replaceChildren();
+    const width = window.innerWidth, height = window.innerHeight;
+    const cell = width < 650 ? 19 : 15;
+    const columns = Math.ceil(width / cell), rows = Math.ceil(height / cell);
+    const maxParticles = width < 650 ? 360 : 650;
+    const stride = Math.max(1, Math.floor(columns * rows / maxParticles));
+    let made = 0;
+    for (let index = 0; index < columns * rows && made < maxParticles; index += stride) {
+      const col = index % columns, row = Math.floor(index / columns);
+      const x = Math.min(width - 2, col * cell + Math.random() * cell);
+      const y = Math.min(height - 2, row * cell + Math.random() * cell);
+      let color = ['#4b93ff','#8dbaff','#f34d67','#d9e8ff'][Math.floor(Math.random()*4)];
+      const under = document.elementFromPoint(x, y);
+      if (under && scene.contains(under)) {
+        const style = getComputedStyle(under);
+        const candidate = style.color;
+        if (candidate && candidate !== 'rgba(0, 0, 0, 0)' && candidate !== 'transparent') color = candidate;
+        const bg = style.backgroundColor;
+        if (bg && bg !== 'rgba(0, 0, 0, 0)' && bg !== 'transparent' && Math.random() < .72) color = bg;
+      }
+      const particle = document.createElement('i');
+      particle.className = 'cwo-powder';
+      particle.style.left = x + 'px';
+      particle.style.top = y + 'px';
+      particle.style.setProperty('--size', (2 + Math.random() * (width < 650 ? 4 : 6)) + 'px');
+      particle.style.setProperty('--powder-color', color);
+      particle.style.setProperty('--dx', ((Math.random() - .5) * width * 1.1) + 'px');
+      particle.style.setProperty('--dy', ((Math.random() - .5) * height * 1.1) + 'px');
+      particle.style.setProperty('--spin', ((Math.random() - .5) * 1100) + 'deg');
+      particle.style.setProperty('--delay', (Math.random() * 170) + 'ms');
+      powderLayer.appendChild(particle);
+      made++;
+    }
+    powderLayer.classList.remove('is-dispersing');
+    void powderLayer.offsetWidth;
+    powderLayer.classList.add('is-dispersing');
   }
   function scrollToDestination(key) {
     const scene = document.getElementById(key);
     if (!scene || !scene.classList.contains('experience-scene')) return;
-
-    const mobile = window.matchMedia('(max-width: 650px)').matches;
     const currentScene = document.querySelector('.experience-scene.is-active');
     const token = ++mobileSceneTransitionToken;
-    showTransitionBridge(key);
-
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const differentScene = currentScene && currentScene !== scene;
     const applyDestination = () => {
       if (token !== mobileSceneTransitionToken) return;
       document.querySelectorAll('.experience-scene').forEach(item => {
@@ -210,13 +220,19 @@
       scene.classList.add('scene-enter');
       history.replaceState(null, '', '#' + key);
       window.dispatchEvent(new CustomEvent('cwo:scene-destination', {detail: {key}}));
-      hideTransitionBridge(420, token);
+      window.clearTimeout(powderHideTimer);
+      powderHideTimer = window.setTimeout(() => {
+        if (token !== mobileSceneTransitionToken) return;
+        powderLayer.classList.remove('is-dispersing');
+        powderLayer.replaceChildren();
+        document.body.classList.remove('mobile-scene-transition');
+      }, reduced ? 0 : 520);
     };
-
-    if (mobile && currentScene && currentScene !== scene) {
+    if (differentScene && !reduced) {
+      createPowder(currentScene);
       document.body.classList.add('mobile-scene-transition');
       currentScene.classList.add('scene-exit');
-      window.setTimeout(applyDestination, 340);
+      window.setTimeout(applyDestination, 280);
       return;
     }
     applyDestination();
