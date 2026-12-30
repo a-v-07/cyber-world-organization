@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#050713"><meta name="description" content="Enter the Cyberverse — Cyber World Organization. Explore cybersecurity through an immersive interactive universe.">
 <title>CWO — Enter the Cyberverse</title>
-<link rel="icon" href="/assets/cwo-symbol.svg" type="image/png">
+<link rel="icon" href="/assets/cwo-symbol.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css?v=official-cwo-wordmark-20261230">
@@ -311,11 +311,12 @@
 <script src="js/effects.js?v=cwo-final-qa-20261230-r2"></script>
 <!-- BRAND ASSET HANDLER: shows a clear text wordmark if an official logo image cannot load. -->
 <script src="js/brand-assets.js?v=official-wordmark-20261230" defer></script>
-<script>document.getElementById("cwo-scroll-year")?.replaceChildren(String(new Date().getFullYear()));</script>
+
 
 <script src="js/cwo-content.js?v=security-hardening-20261230-r1" defer></script>
 <script src="js/threat-intel.js?v=cwo-swipe-news-20261230-r4" defer></script>
 <script src="js/notice-rotator.js?v=notice-rotator-20261230-r1" defer></script>
 
 
-<script id="cwo-logo-error-handler">document.querySelectorAll('.cwo-partner-logo').forEach(img=>{const showFallback=()=>{if(img.dataset.fallbackShown)return;img.dataset.fallbackShown='1';img.hidden=true;const card=img.closest('.cwo-partner-item');if(!card)return;const fallback=document.createElement('div');fallback.className='cwo-logo-fallback';const alt=(img.alt||'Organisation').toLowerCase();const brand=alt.includes('udyam')?'UDYAM':alt.includes('msme')?'MSME':alt.includes('befojji')?'BeFojji':alt.includes('aicte')?'AICTE':alt.includes('cyber crime')?'CCA':alt.includes('forensic')?'DFOTL':alt.includes('suraksha')?'CYBER SURAKSHA':alt.includes('council')?'CSCI':alt.includes('ncs')?'NCS':alt.includes('dpiit')?'DPIIT':'PARTNER';fallback.innerHTML='<strong></strong><span>LOGO UNAVAILABLE</span>';fallback.querySelector('strong').textContent=brand;card.insertBefore(fallback,img.nextSibling);};img.addEventListener('error',showFallback);if(img.complete&&img.naturalWidth===0)showFallback();});</script><script id="cwo-exclude-host-from-collaborators">document.querySelectorAll('.cwo-partner-item').forEach(card=>{const title=(card.querySelector('strong')?.textContent||'').trim().toLowerCase();const src=(card.querySelector('img')?.getAttribute('src')||'').toLowerCase();if(title==='cwo'||title.includes('cyber world organization')||src.includes('/cwo-logo.'))card.remove();});</script></body></html>
+<script src="js/site-helpers.js?v=csp-inline-fix-20261230" defer></script>
+</body></html>
