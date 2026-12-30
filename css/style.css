@@ -1676,3 +1676,12 @@ html{height:auto!important;min-height:100%;overflow-y:auto!important;scroll-beha
 .collab-logo-wrap img{display:block;width:100%;max-width:220px;height:108px;max-height:108px;object-fit:contain;object-position:center;background:#fff;padding:4px;box-sizing:border-box}
 .cwo-partner-logo[alt*="Udyam"],.collab-logo-wrap img[alt*="Udyam"],.cwo-partner-logo[alt*="B4G"],.collab-logo-wrap img[alt*="B4G"]{max-width:200px}
 @media(max-width:650px){.cwo-partner-item{min-width:155px;min-height:132px;padding:12px}.cwo-partner-logo{height:78px;max-width:145px}.collab-logo-wrap{min-height:112px;height:112px;padding:9px}.collab-logo-wrap img{height:92px;max-height:92px}}
+
+
+/* Zoom logos out inside their frames so full marks remain visible on narrow cards. */
+.cwo-partner-logo{width:82%!important;max-width:150px!important;height:68px!important;padding:3px!important;object-fit:contain!important;object-position:center!important;transform:scale(.88);transform-origin:center;background:#fff}
+.cwo-partner-item{overflow:hidden}
+.collab-logo-wrap{padding:10px!important;overflow:hidden!important}
+.collab-logo-wrap img{width:84%!important;max-width:190px!important;height:86px!important;max-height:86px!important;padding:2px!important;object-fit:contain!important;object-position:center!important;transform:scale(.88);transform-origin:center;background:#fff}
+.cwo-partner-logo[alt*="Udyam"],.collab-logo-wrap img[alt*="Udyam"],.cwo-partner-logo[alt*="MSME"],.collab-logo-wrap img[alt*="MSME"]{width:76%!important;max-width:165px!important;transform:scale(.78)}
+@media(max-width:650px){.cwo-partner-logo{width:80%!important;height:60px!important;transform:scale(.84)}.collab-logo-wrap img{width:80%!important;height:78px!important;max-height:78px!important;transform:scale(.84)}}
