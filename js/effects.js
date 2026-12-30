@@ -5,7 +5,7 @@
   const starCanvas = document.getElementById('starfield');
   const starContext = starCanvas && starCanvas.getContext('2d');
   let stars = [], starWidth = 0, starHeight = 0, starFrame = 0, matrixColumns = [], matrixFont = 12, shootingStars = [];
-  const matrixGlyphs = '0123'.split('');
+  const matrixGlyphs = '01'.split('');
   function resizeStars() {
     if (!starCanvas || !starContext) return;
     const ratio = Math.min(window.devicePixelRatio || 1, 1.7);
@@ -21,7 +21,7 @@
     stars = Array.from({length: count}, () => ({
       x: Math.random() * starWidth, y: Math.random() * starHeight,
       r: Math.random() * 1.45 + .2, a: Math.random() * .66 + .14,
-      hue: [180, 165, 145, 0, 350, 195, 0][Math.floor(Math.random() * 7)],
+      hue: 0,
       phase: Math.random() * Math.PI * 2, speed: Math.random() * .009 + .002
     }));
   }
@@ -42,7 +42,7 @@
       if (star.r > 1.25 && Math.sin(star.phase * 1.7) > .985) {
         starContext.save();
         starContext.globalAlpha = .82;
-        starContext.strokeStyle = ['#f4ffff','#c9d5e8','#65fff0','#6dffb0','#ff7890'][Math.floor(star.phase * 10) % 5];
+        starContext.strokeStyle = '#ffffff';
         starContext.shadowColor = starContext.strokeStyle;
         starContext.shadowBlur = 9;
         starContext.lineWidth = .65;
@@ -59,7 +59,7 @@
         x: Math.random() * starWidth * .8, y: Math.random() * starHeight * .45,
         vx: 5 + Math.random() * 7, vy: 2 + Math.random() * 4,
         length: 45 + Math.random() * 90, life: 1,
-        hue: [180, 165, 145, 0, 350, 195, 0][Math.floor(Math.random() * 7)]
+        hue: 0
       });
     }
     for (let i = shootingStars.length - 1; i >= 0; i--) {
@@ -76,7 +76,7 @@
       if (meteor.life <= 0 || meteor.x > starWidth + 150 || meteor.y > starHeight + 150) shootingStars.splice(i, 1);
     }
     starContext.font = '11px monospace';
-    const matrixPalette = ['#20ff8a','#ff3158','#8bffb5','#ff174e','#00eaff','#ff526f'];
+    const matrixPalette = ['#20ff62','#ff2948'];
     for (let i = 0; i < matrixColumns.length; i++) {
       const column = matrixColumns[i];
       column.y += column.speed;
@@ -92,7 +92,7 @@
         const fade = 1 - j / column.chars.length;
         starContext.shadowBlur = j === 0 ? 10 : 2;
         starContext.shadowColor = hue;
-        starContext.fillStyle = j === 0 ? '#ffffff' : hue;
+        starContext.fillStyle = hue;
         starContext.globalAlpha = j === 0 ? .96 : .06 + fade * .28;
         starContext.fillText(column.chars[j], i * matrixFont, y);
       }
@@ -381,24 +381,21 @@
     }
 
     const scene = new THREE.Scene();
-    scene.fog = new THREE.FogExp2(0x050914, .0085);
+    scene.fog = new THREE.FogExp2(0x000000, .0085);
     const camera = new THREE.PerspectiveCamera(48, window.innerWidth / window.innerHeight, .1, 180);
-    renderer.setClearColor(0x050914, 0);
+    renderer.setClearColor(0x000000, 0);
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.9));
     renderer.setSize(window.innerWidth, window.innerHeight, false);
     renderer.outputColorSpace = THREE.SRGBColorSpace;
-    renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 1.18;
+    renderer.toneMapping = THREE.NoToneMapping;
 
-    scene.add(new THREE.AmbientLight(0x7394bc, 1.25));
-    const keyLight = new THREE.PointLight(0x75d9ff, 165, 55, 1.65);
+    scene.add(new THREE.AmbientLight(0xffffff, 1.0));
+    const keyLight = new THREE.PointLight(0xffffff, 120, 55, 1.65);
     keyLight.position.set(-4, 7, 10); scene.add(keyLight);
-    const rimLight = new THREE.PointLight(0x75d9ff, 145, 65, 1.65);
+    const rimLight = new THREE.PointLight(0x55c9ff, 65, 65, 1.65);
     rimLight.position.set(8, -3, -6); scene.add(rimLight);
-    const mintLight = new THREE.PointLight(0x75d9ff, 88, 48, 1.8);
+    const mintLight = new THREE.PointLight(0xffffff, 24, 48, 1.8);
     mintLight.position.set(-11, -5, 3); scene.add(mintLight);
-    const roseLight = new THREE.PointLight(0xff5964, 52, 42, 2);
-    roseLight.position.set(10, 7, -8); scene.add(roseLight);
 
     const world = new THREE.Group();
     scene.add(world);
@@ -411,16 +408,16 @@
       ctx.scale(2, 2); // Keep the existing 1024 × 512 equirectangular texture coordinates.
       const paintOcean = () => {
         const ocean = ctx.createLinearGradient(0, 0, 1024, 512);
-        ocean.addColorStop(0, '#092a46');
-        ocean.addColorStop(.42, '#071d35');
-        ocean.addColorStop(.72, '#0b2741');
-        ocean.addColorStop(1, '#04101f');
+        ocean.addColorStop(0, '#126da0');
+        ocean.addColorStop(.42, '#07518b');
+        ocean.addColorStop(.72, '#0a3d72');
+        ocean.addColorStop(1, '#062a54');
         ctx.fillStyle = ocean;
         ctx.fillRect(0, 0, 1024, 512);
         // Subtle latitude/longitude guides stay beneath the real geographic outlines.
         ctx.save();
-        ctx.strokeStyle = 'rgba(103,205,255,.13)';
-        ctx.lineWidth = .55;
+        ctx.strokeStyle = 'rgba(105,220,255,.09)';
+        ctx.lineWidth = .42;
         for (let lat = -75; lat <= 75; lat += 15) {
           const y = (90 - lat) / 180 * 512;
           ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(1024, y); ctx.stroke();
@@ -466,20 +463,31 @@
         geojson.features.forEach((feature, index) => {
           const geometry = feature && feature.geometry;
           if (!geometry) return;
-          // A restrained multi-hue relief palette: green/cyan in cooler zones,
-          // yellow/orange/red warmth across other longitudes, all within the CWO glow.
-          const palette = ['#3f8c55', '#659d49', '#c2a45b', '#9b8a5d', '#b9a66a', '#4c947e'];
-          const land = ctx.createLinearGradient(0, 0, 0, 512);
-          land.addColorStop(0, '#6f9b62');
-          land.addColorStop(.22, '#4d9254');
-          land.addColorStop(.48, palette[index % palette.length]);
-          land.addColorStop(.76, '#39734a');
-          land.addColorStop(1, '#274c3a');
+          // Regional map colors are assigned from each country's geographic centroid.
+          // The country geometry remains the base map; graph/orbit layers sit above it.
+          const polygons = geometry.type === 'Polygon' ? [geometry.coordinates] :
+            geometry.type === 'MultiPolygon' ? geometry.coordinates : [];
+          let lonTotal = 0, latTotal = 0, coordCount = 0;
+          polygons.forEach(poly => poly.forEach(ring => ring.forEach(point => {
+            lonTotal += point[0]; latTotal += point[1]; coordCount++;
+          })));
+          const lon = coordCount ? lonTotal / coordCount : 0;
+          const lat = coordCount ? latTotal / coordCount : 0;
+          let landColor;
+          if (Math.abs(lat) > 68) landColor = '#b8d9dc';                 // polar ice
+          else if (Math.abs(lat) < 23 && lon > -20 && lon < 65) landColor = '#c77b45'; // Sahara / Arabian drylands
+          else if (Math.abs(lat) < 28 && lon > 65 && lon < 145) landColor = '#438c5a'; // tropical Asia
+          else if (Math.abs(lat) < 28 && lon > -115 && lon < -30) landColor = '#32895b'; // tropical Americas
+          else if (Math.abs(lat) < 32 && lon > 110) landColor = '#b85d42'; // Australia / dry southern zones
+          else if (Math.abs(lat) > 35 && lon > -15 && lon < 60) landColor = '#d07a43'; // Europe / West Asia warmer terrain
+          else if (Math.abs(lat) > 30 && lon < -15 && lon > -130) landColor = '#5e9856'; // North America
+          else landColor = ['#438d55', '#5b9b62', '#3b927b', '#b96d48', '#cf8b4e'][index % 5];
+          const land = landColor;
           ctx.fillStyle = land;
-          ctx.strokeStyle = 'rgba(204,232,191,.56)';
-          ctx.lineWidth = .55;
-          ctx.shadowColor = 'rgba(48,150,91,.18)';
-          ctx.shadowBlur = 1.1;
+          ctx.strokeStyle = 'rgba(207,238,224,.72)';
+          ctx.lineWidth = .45;
+          ctx.shadowColor = 'rgba(0,0,0,0)';
+          ctx.shadowBlur = 0;
           if (geometry.type === 'Polygon') drawPolygon(geometry.coordinates, land);
           else if (geometry.type === 'MultiPolygon') geometry.coordinates.forEach(poly => drawPolygon(poly, land));
         });
@@ -499,7 +507,7 @@
         });
         // Polar ice caps and a restrained atmospheric wash; no logo plaque or oval text overlay.
         const ice = ctx.createLinearGradient(0, 0, 0, 38);
-        ice.addColorStop(0, 'rgba(233,250,255,.82)');
+        ice.addColorStop(0, 'rgba(236,250,255,.9)');
         ice.addColorStop(1, 'rgba(153,226,255,0)');
         ctx.fillStyle = ice; ctx.fillRect(0, 0, 1024, 38);
         ctx.save();
@@ -523,7 +531,7 @@
     const globeGeometry = new THREE.SphereGeometry(3.05, 160, 128);
     const globeMaterial = new THREE.MeshStandardMaterial({
       map: createWorldTexture(), color: 0xffffff,
-      roughness: .72, metalness: .08, emissive: 0x06130d, emissiveIntensity: .12
+      roughness: .88, metalness: .02, emissive: 0x000000, emissiveIntensity: 0
     });
     const globe = new THREE.Mesh(globeGeometry, globeMaterial);
     core.add(globe);
@@ -534,12 +542,12 @@
     core.add(wireGlobe);
     const atmosphere = new THREE.Mesh(
       new THREE.SphereGeometry(3.22, 96, 64),
-      new THREE.MeshBasicMaterial({color: 0x75d9ff, side: THREE.BackSide, transparent: true, opacity: .2, blending: THREE.AdditiveBlending, depthWrite: false})
+      new THREE.MeshBasicMaterial({color: 0x4ebdff, side: THREE.BackSide, transparent: true, opacity: .07, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(atmosphere);
     const cloudShell = new THREE.Mesh(
       new THREE.SphereGeometry(3.13, 96, 64),
-      new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .018, blending: THREE.AdditiveBlending, depthWrite: false})
+      new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .012, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(cloudShell);
 
