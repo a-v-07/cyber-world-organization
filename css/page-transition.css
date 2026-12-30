@@ -1,0 +1,17 @@
+/* CWO cinematic navigation transition — blue/purple with restrained red accents */
+#cwo-page-transition{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 48%,rgba(38,74,150,.30),rgba(5,8,24,.97) 62%,#03050d 100%);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .24s ease,visibility .24s ease;overflow:hidden;color:#f4f7ff;font-family:inherit}
+#cwo-page-transition.is-active{opacity:1;visibility:visible;pointer-events:all}
+#cwo-page-transition .cwo-pt-stars,#cwo-page-transition .cwo-pt-grid{position:absolute;inset:0;pointer-events:none}
+#cwo-page-transition .cwo-pt-grid{opacity:.18;background-image:linear-gradient(rgba(93,144,255,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(93,144,255,.13) 1px,transparent 1px);background-size:42px 42px;mask-image:radial-gradient(ellipse at center,#000 0%,transparent 72%);animation:cwoGridDrift 7s linear infinite}
+#cwo-page-transition .cwo-pt-core{position:relative;display:grid;place-items:center;width:min(58vw,230px);aspect-ratio:1}
+#cwo-page-transition .cwo-pt-ring{position:absolute;inset:7%;border:1px solid rgba(112,166,255,.68);border-radius:50%;box-shadow:0 0 24px rgba(66,117,255,.18),inset 0 0 24px rgba(66,117,255,.12);animation:cwoSpin 2.8s linear infinite}
+#cwo-page-transition .cwo-pt-ring:before,#cwo-page-transition .cwo-pt-ring:after{content:"";position:absolute;border-radius:50%;border:2px solid transparent;inset:-8%;border-top-color:#72a8ff;border-right-color:rgba(170,103,255,.72);filter:drop-shadow(0 0 7px #558bff);animation:cwoSpin 1.7s linear infinite}
+#cwo-page-transition .cwo-pt-ring:after{inset:16%;border-top-color:#e65d83;border-right-color:rgba(100,135,255,.75);animation-direction:reverse;animation-duration:2.2s}
+#cwo-page-transition .cwo-pt-logo{font-size:clamp(24px,6vw,38px);font-weight:800;letter-spacing:.12em;background:linear-gradient(120deg,#fff,#9dc5ff 45%,#c3a1ff);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 30px rgba(95,139,255,.2)}
+#cwo-page-transition .cwo-pt-label{position:relative;margin-top:24px;text-align:center;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#dbe7ff}
+#cwo-page-transition .cwo-pt-sub{margin-top:10px;text-align:center;font-size:12px;color:#a7b7d8;letter-spacing:.04em}
+#cwo-page-transition .cwo-pt-progress{width:min(220px,58vw);height:2px;margin:22px auto 0;background:rgba(150,180,255,.15);overflow:hidden;border-radius:5px}
+#cwo-page-transition .cwo-pt-progress:after{content:"";display:block;width:38%;height:100%;background:linear-gradient(90deg,transparent,#77b4ff,#bd8dff,#f06b8b,transparent);animation:cwoProgress 1.15s ease-in-out infinite}
+#cwo-page-transition .cwo-pt-corner{position:absolute;bottom:20px;left:0;right:0;text-align:center;font-size:9px;letter-spacing:.2em;color:rgba(177,198,238,.55)}
+@keyframes cwoSpin{to{transform:rotate(360deg)}}@keyframes cwoProgress{0%{transform:translateX(-120%)}100%{transform:translateX(330%)}}@keyframes cwoGridDrift{to{background-position:42px 42px}}
+@media(prefers-reduced-motion:reduce){#cwo-page-transition *,#cwo-page-transition *:before,#cwo-page-transition *:after{animation-duration:2.8s!important;transition-duration:.01ms!important}}
