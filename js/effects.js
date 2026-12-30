@@ -468,24 +468,25 @@
           if (!geometry) return;
           // A restrained multi-hue relief palette: green/cyan in cooler zones,
           // yellow/orange/red warmth across other longitudes, all within the CWO glow.
-          const palette = ['#2f8d79', '#3c9b9a', '#d0b75d', '#d78b4c', '#b84f58', '#418d9f'];
-          const color = palette[index % palette.length];
-          const land = ctx.createLinearGradient(0, 0, 1024, 512);
-          land.addColorStop(0, color);
-          land.addColorStop(.45, '#397e83');
-          land.addColorStop(1, '#173c55');
+          const palette = ['#3f8c55', '#659d49', '#c2a45b', '#9b8a5d', '#b9a66a', '#4c947e'];
+          const land = ctx.createLinearGradient(0, 0, 0, 512);
+          land.addColorStop(0, '#6f9b62');
+          land.addColorStop(.22, '#4d9254');
+          land.addColorStop(.48, palette[index % palette.length]);
+          land.addColorStop(.76, '#39734a');
+          land.addColorStop(1, '#274c3a');
           ctx.fillStyle = land;
-          ctx.strokeStyle = 'rgba(211,246,255,.84)';
-          ctx.lineWidth = .78;
-          ctx.shadowColor = 'rgba(81,206,255,.48)';
-          ctx.shadowBlur = 2.4;
+          ctx.strokeStyle = 'rgba(204,232,191,.56)';
+          ctx.lineWidth = .55;
+          ctx.shadowColor = 'rgba(48,150,91,.18)';
+          ctx.shadowBlur = 1.1;
           if (geometry.type === 'Polygon') drawPolygon(geometry.coordinates, land);
           else if (geometry.type === 'MultiPolygon') geometry.coordinates.forEach(poly => drawPolygon(poly, land));
         });
         ctx.shadowBlur = 0;
         // Bright but fine country borders remain legible without obscuring the geography.
-        ctx.strokeStyle = 'rgba(224,248,255,.78)';
-        ctx.lineWidth = .58;
+        ctx.strokeStyle = 'rgba(210,235,198,.72)';
+        ctx.lineWidth = .42;
         geojson.features.forEach(feature => {
           const geometry = feature && feature.geometry;
           if (!geometry) return;
@@ -506,13 +507,6 @@
         southIce.addColorStop(0, 'rgba(153,226,255,0)');
         southIce.addColorStop(1, 'rgba(220,247,255,.78)');
         ctx.fillStyle = southIce; ctx.fillRect(0, 474, 1024, 38);
-        const aurora = ctx.createLinearGradient(0, 60, 1024, 450);
-        aurora.addColorStop(0, 'rgba(37,208,173,.07)');
-        aurora.addColorStop(.28, 'rgba(57,192,255,.09)');
-        aurora.addColorStop(.52, 'rgba(255,220,74,.07)');
-        aurora.addColorStop(.76, 'rgba(255,130,45,.08)');
-        aurora.addColorStop(1, 'rgba(255,55,82,.07)');
-        ctx.fillStyle = aurora; ctx.fillRect(0, 0, 1024, 512);
         ctx.restore();
         texture.needsUpdate = true;
       };
@@ -528,14 +522,14 @@
     world.add(core);
     const globeGeometry = new THREE.SphereGeometry(3.05, 160, 128);
     const globeMaterial = new THREE.MeshStandardMaterial({
-      map: createWorldTexture(), color: 0xb4e8ff,
-      roughness: .34, metalness: .42, emissive: 0x0a3650, emissiveIntensity: .48
+      map: createWorldTexture(), color: 0xffffff,
+      roughness: .72, metalness: .08, emissive: 0x06130d, emissiveIntensity: .12
     });
     const globe = new THREE.Mesh(globeGeometry, globeMaterial);
     core.add(globe);
     const wireGlobe = new THREE.Mesh(
       new THREE.SphereGeometry(3.09, 48, 32),
-      new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .075})
+      new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .018})
     );
     core.add(wireGlobe);
     const atmosphere = new THREE.Mesh(
@@ -545,7 +539,7 @@
     core.add(atmosphere);
     const cloudShell = new THREE.Mesh(
       new THREE.SphereGeometry(3.13, 96, 64),
-      new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .075, blending: THREE.AdditiveBlending, depthWrite: false})
+      new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .018, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(cloudShell);
 
