@@ -1030,7 +1030,7 @@
         });
         divisionWorlds.forEach((group, i) => {
           const d = group.userData;
-          const a = d.angle + clock.elapsedTime * (.055 + i * .002);
+          const a = d.angle + clock.elapsedTime * .055; // Shared angular speed preserves equal spacing.
           group.position.set(1.4 + Math.cos(a) * d.radius, d.baseY + Math.sin(clock.elapsedTime * .7 + i) * .16, Math.sin(a) * d.radius - 1.1);
           d.planet.rotation.y += delta * (.19 + i * .025);
           d.planet.rotation.x = Math.sin(clock.elapsedTime * .22 + i) * .08;
