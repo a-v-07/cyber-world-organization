@@ -31,6 +31,7 @@
   };
   function updateFreshness() {
     if (generatedNode) generatedNode.textContent = generatedAt ? 'Feed built '+ageLabel(generatedAt)+' · '+fullDate(generatedAt) : 'Feed generation time unavailable';
+    storiesNode.querySelectorAll('.intel-story time[data-age-date] .intel-age').forEach(node => { node.textContent = ageLabel(node.parentElement.dataset.ageDate); });
     if (updatedNode && !isLoading) updatedNode.textContent = (stories.length ? stories.length+' STORIES LOADED' : 'Waiting for feed')+(lastSuccess?' · checked '+ageLabel(lastSuccess):'');
   }
   function render() {
@@ -83,7 +84,7 @@
   }));
   loadFeed();
   // The visible age/freshness labels tick every second; the actual static feed is checked once a minute.
-  window.setInterval(()=>{updateFreshness();render();},1000);
+  window.setInterval(updateFreshness,1000);
   window.setInterval(()=>loadFeed(false),60000);
   window.addEventListener('cwo:scene-destination',event=>{if(event.detail&&event.detail.key==='threat-intelligence'&&Date.now()-lastSuccess>60000)loadFeed(false);});
 })();
