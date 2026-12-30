@@ -1,0 +1,29 @@
+/* Static, restrained CWO logo glow behind the main experience. No rotation or layout overrides. */
+.cwo-static-glow{
+  position:fixed;
+  inset:0;
+  display:grid;
+  place-items:center;
+  pointer-events:none;
+  user-select:none;
+  z-index:0;
+  opacity:.16;
+  overflow:hidden;
+}
+.cwo-static-glow img{
+  display:block;
+  width:min(46vw,60vh,600px);
+  max-width:78vw;
+  height:auto;
+  object-fit:contain;
+  opacity:.78;
+  filter:grayscale(1) brightness(1.65) contrast(.86)
+    drop-shadow(0 0 8px rgba(190,225,255,.66))
+    drop-shadow(0 0 28px rgba(40,125,255,.54))
+    drop-shadow(0 0 44px rgba(255,50,80,.18));
+  mix-blend-mode:screen;
+}
+@media(max-width:650px){
+  .cwo-static-glow{opacity:.12}
+  .cwo-static-glow img{width:min(70vw,48vh);max-width:86vw}
+}
