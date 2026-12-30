@@ -164,8 +164,8 @@ def main():
             deduped[key] = item
         else:
             old = deduped[key]
-            old_date = old.get("published") or ""
-            new_date = item.get("published") or ""
+            old_date = old.get("published") or old.get("feedDate") or ""
+            new_date = item.get("published") or item.get("feedDate") or ""
             if new_date > old_date:
                 deduped[key] = item
     stories = list(deduped.values())
