@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T07:54:06.973081Z",
-  "nextScheduledUpdate": "2026-12-30T12:00:00Z",
+  "generatedAt": "2026-12-30T07:54:41.785333Z",
+  "nextScheduledUpdate": "2026-12-30T08:00:00Z",
   "updateFrequency": "hourly feed refresh; browser checks every 60 seconds",
   "sourcesChecked": [
     {
