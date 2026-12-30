@@ -163,6 +163,7 @@
       <h2 class="cwo-bridge-title">Switching scene</h2>
       <div class="cwo-bridge-destination">ESTABLISHING CONNECTION</div>
       <div class="cwo-bridge-track" aria-hidden="true"><span></span></div>
+      <div class="cwo-bridge-glitch" aria-hidden="true"><span></span><span></span><span></span><span>SYNC</span></div>
       <div class="cwo-bridge-foot">CYBER WORLD ORGANIZATION</div>
     </div>`;
   document.body.appendChild(transitionBridge);
