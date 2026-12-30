@@ -888,6 +888,14 @@
     );
     scene.add(particleField);
 
+    // Minimal hero composition: keep the Earth and deep-space starfield only.
+    // Orbital bodies, their satellites, routes, scan rings and alert markers stay hidden,
+    // while their existing animation code can remain safely untouched.
+    [orbitA, orbitB, orbitC, orbitD, divisionOrbit, perimeter, shieldField, scanRing, breachPulse].forEach(object => { object.visible = false; });
+    divisionWorlds.forEach(object => { object.visible = false; });
+    stationGroups.forEach(object => { object.visible = false; });
+    alertBeacons.forEach(object => { object.visible = false; });
+
     const travelParticles = travelCurves.map(item => {
       const particle = new THREE.Mesh(
         new THREE.SphereGeometry(.055, 10, 8),
@@ -896,6 +904,8 @@
       world.add(particle);
       return {...item, particle};
     });
+
+    travelParticles.forEach(item => { item.particle.visible = false; });
 
     const target = new THREE.Vector3(...destinations.home.target);
     const desiredTarget = target.clone();
