@@ -15,10 +15,10 @@
     starCanvas.style.width = starWidth + 'px';
     starCanvas.style.height = starHeight + 'px';
     starContext.setTransform(ratio, 0, 0, ratio, 0, 0);
-    const count = Math.min(105, Math.floor(starWidth * starHeight / 12000));
+    const count = Math.min(38, Math.floor(starWidth * starHeight / 32000));
     matrixFont = starWidth < 600 ? 10 : 12;
     // Sparse Matrix rain: reserve most of the view for the starfield and celestial events.
-    const matrixCount = Math.max(3, Math.floor(starWidth / matrixFont * 0.055));
+    const matrixCount = Math.max(2, Math.floor(starWidth / matrixFont * 0.045));
     matrixColumns = Array.from({length: matrixCount}, (_, i) => ({x: (i + Math.random() * .7) * starWidth / matrixCount, y: Math.random() * starHeight, speed: .65 + Math.random() * 1.5, chars: Array.from({length: 7 + Math.floor(Math.random() * 7)}, () => matrixGlyphs[Math.floor(Math.random() * matrixGlyphs.length)])}));
     stars = Array.from({length: count}, () => ({
       x: Math.random() * starWidth, y: Math.random() * starHeight,
@@ -32,8 +32,8 @@
     starContext.clearRect(0, 0, starWidth, starHeight);
     // Projector-like deep-space nebulae: soft layered gas clouds and distant suns.
     const nebulae = [
-      {x:.18,y:.27,r:.34,h:222,a:.052}, {x:.76,y:.19,r:.27,h:198,a:.045},
-      {x:.68,y:.76,r:.36,h:350,a:.032}, {x:.34,y:.72,r:.25,h:215,a:.028}
+      {x:.18,y:.27,r:.34,h:222,a:.028}, {x:.76,y:.19,r:.27,h:198,a:.024},
+      {x:.68,y:.76,r:.36,h:350,a:.018}, {x:.34,y:.72,r:.25,h:215,a:.016}
     ];
     for (const n of nebulae) {
       const x=starWidth*n.x, y=starHeight*n.y, radius=Math.max(starWidth,starHeight)*n.r;
@@ -45,22 +45,22 @@
       starContext.fillStyle=fog; starContext.fillRect(x-radius,y-radius,radius*2,radius*2);
     }
     // A few distant suns, with restrained diffraction glints.
-    const distantSuns=[{x:.86,y:.23,r:1.5,h:215},{x:.13,y:.66,r:1.2,h:195}];
+    const distantSuns=[{x:.86,y:.23,r:1.1,h:215}];
     for(const sun of distantSuns){const x=starWidth*sun.x,y=starHeight*sun.y; const halo=starContext.createRadialGradient(x,y,0,x,y,38);halo.addColorStop(0,'hsla('+sun.h+',100%,90%,.34)');halo.addColorStop(.15,'hsla('+sun.h+',100%,70%,.12)');halo.addColorStop(1,'hsla('+sun.h+',100%,60%,0)');starContext.fillStyle=halo;starContext.fillRect(x-38,y-38,76,76);starContext.fillStyle='rgba(245,250,255,.85)';starContext.fillRect(x-sun.r,y-sun.r,sun.r*2,sun.r*2);}
     for (const star of stars) {
       star.phase += star.speed;
       starContext.beginPath();
       starContext.arc(star.x, star.y, star.r, 0, Math.PI * 2);
       starContext.fillStyle = 'hsla(' + star.hue + ',88%,88%,' + (star.a * (.58 + .42 * Math.sin(star.phase))).toFixed(3) + ')';
-      starContext.shadowColor = 'rgba(225,242,255,.9)'; starContext.shadowBlur = star.r > 1.05 ? 3 : 0.8;
+      starContext.shadowColor = 'rgba(225,242,255,.9)'; starContext.shadowBlur = star.r > 1.05 ? 1.2 : 0;
       starContext.fill();
-      if (star.r > 1.38 && Math.sin(star.phase * 1.7) > .965) { starContext.save(); starContext.globalAlpha = Math.min(.82, star.a); starContext.strokeStyle = 'rgba(245,250,255,.96)'; starContext.lineWidth = .7; starContext.beginPath(); starContext.moveTo(star.x-4.2,star.y); starContext.lineTo(star.x+4.2,star.y); starContext.moveTo(star.x,star.y-4.2); starContext.lineTo(star.x,star.y+4.2); starContext.stroke(); starContext.restore(); }
+      if (star.r > 1.42 && Math.sin(star.phase * 1.7) > .992) { starContext.save(); starContext.globalAlpha = Math.min(.82, star.a); starContext.strokeStyle = 'rgba(245,250,255,.96)'; starContext.lineWidth = .7; starContext.beginPath(); starContext.moveTo(star.x-4.2,star.y); starContext.lineTo(star.x+4.2,star.y); starContext.moveTo(star.x,star.y-4.2); starContext.lineTo(star.x,star.y+4.2); starContext.stroke(); starContext.restore(); }
       starContext.shadowBlur = 0;
     }
-    if (!reduceMotion && novas.length < 1 && performance.now() - lastNovaAt > 22000 && Math.random() < .0018) { novas.push({x:starWidth*(.12+Math.random()*.76),y:starHeight*(.12+Math.random()*.62),r:2,life:1,hue:[190,215,285,330,35][Math.floor(Math.random()*5)]}); lastNovaAt=performance.now(); }
-    for (let i=novas.length-1;i>=0;i--) { const n=novas[i]; n.r+=1.8; n.life-=.008; starContext.save(); starContext.globalAlpha=Math.max(0,n.life)*.22; const g=starContext.createRadialGradient(n.x,n.y,0,n.x,n.y,n.r*3); g.addColorStop(0,'hsla('+n.hue+',100%,95%,.85)'); g.addColorStop(.25,'hsla('+n.hue+',100%,70%,.28)'); g.addColorStop(1,'hsla('+n.hue+',100%,55%,0)'); starContext.fillStyle=g; starContext.beginPath(); starContext.arc(n.x,n.y,n.r*3,0,Math.PI*2); starContext.fill(); starContext.strokeStyle='hsla('+n.hue+',100%,88%,'+Math.max(0,n.life*.5)+')'; starContext.lineWidth=1; starContext.beginPath(); starContext.arc(n.x,n.y,n.r,0,Math.PI*2); starContext.stroke(); starContext.restore(); if(n.life<=0) novas.splice(i,1); }
+    if (!reduceMotion && novas.length < 1 && performance.now() - lastNovaAt > 90000 && Math.random() < .00012) { novas.push({x:starWidth*(.12+Math.random()*.76),y:starHeight*(.12+Math.random()*.62),r:2,life:1,hue:[190,215,285,330,35][Math.floor(Math.random()*5)]}); lastNovaAt=performance.now(); }
+    for (let i=novas.length-1;i>=0;i--) { const n=novas[i]; n.r+=1.2; n.life-=.018; starContext.save(); starContext.globalAlpha=Math.max(0,n.life)*.22; const g=starContext.createRadialGradient(n.x,n.y,0,n.x,n.y,n.r*3); g.addColorStop(0,'hsla('+n.hue+',100%,95%,.85)'); g.addColorStop(.25,'hsla('+n.hue+',100%,70%,.28)'); g.addColorStop(1,'hsla('+n.hue+',100%,55%,0)'); starContext.fillStyle=g; starContext.beginPath(); starContext.arc(n.x,n.y,n.r*3,0,Math.PI*2); starContext.fill(); starContext.strokeStyle='hsla('+n.hue+',100%,88%,'+Math.max(0,n.life*.5)+')'; starContext.lineWidth=1; starContext.beginPath(); starContext.arc(n.x,n.y,n.r,0,Math.PI*2); starContext.stroke(); starContext.restore(); if(n.life<=0) novas.splice(i,1); }
     // Celestial events: meteors, occasional satellite passes, and a faint orbital glint.
-    if (!reduceMotion && shootingStars.length < 3 && Math.random() < .0028) {
+    if (!reduceMotion && shootingStars.length < 1 && Math.random() < .00045) {
       shootingStars.push({
         x: Math.random() * starWidth * .85, y: Math.random() * starHeight * .42,
         vx: 4 + Math.random() * 7, vy: 1.5 + Math.random() * 3.2,
@@ -69,7 +69,7 @@
       });
     }
     const now = performance.now();
-    if (!reduceMotion && satellites.length < 1 && now - lastSatelliteAt > 18000 && Math.random() < .004) {
+    if (!reduceMotion && satellites.length < 1 && now - lastSatelliteAt > 35000 && Math.random() < .001) {
       satellites.push({x: -50, y: starHeight * (.14 + Math.random() * .48), vx: 1.1 + Math.random() * .7, phase: Math.random() * Math.PI * 2, life: 1});
       lastSatelliteAt = now;
     }
