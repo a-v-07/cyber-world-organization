@@ -1841,3 +1841,76 @@ html{height:auto!important;min-height:100%;overflow-y:auto!important;scroll-beha
 .about-globe .cwo-brand-text-fallback{justify-content:center;text-align:center;font-size:clamp(14px,2vw,20px)}
 .domain-orbit-core .cwo-brand-text-fallback{justify-content:center;text-align:center;font-size:12px}
 .directory-brand .cwo-brand-text-fallback,.cwo-footer-logo .cwo-brand-text-fallback{max-width:210px;font-size:16px}
+
+
+/* CWO cyber-planet mission update — blue/red palette, box-free logo, accessible orbit destinations. */
+.about-core{isolation:isolate;overflow:visible}
+.about-globe{
+  position:relative;z-index:1;
+  background:
+    radial-gradient(ellipse at 28% 23%,rgba(113,177,255,.48),transparent 23%),
+    radial-gradient(ellipse at 70% 76%,rgba(255,54,83,.18),transparent 35%),
+    radial-gradient(circle at 35% 30%,#173d70 0%,#0a1d38 48%,#030813 76%);
+  border:1px solid rgba(91,153,255,.52);
+  box-shadow:inset -24px -20px 42px rgba(0,0,0,.78),inset 9px 7px 25px rgba(115,174,255,.18),0 0 38px rgba(54,125,255,.2),0 0 80px rgba(255,47,72,.08);
+  overflow:hidden;
+}
+.about-globe:before{
+  content:"";position:absolute;inset:-15%;border-radius:50%;pointer-events:none;
+  background:repeating-linear-gradient(14deg,transparent 0 18px,rgba(87,151,255,.13) 19px 20px,transparent 21px 31px);
+  transform:rotate(-18deg);mask-image:radial-gradient(circle,#000 25%,transparent 73%);
+  animation:cwo-planet-surface 36s linear infinite;
+}
+.about-globe:after{
+  content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;
+  background:linear-gradient(112deg,rgba(255,255,255,.12),transparent 24% 58%,rgba(255,43,69,.13) 78%,transparent);
+}
+.about-globe img{
+  position:relative;z-index:2;width:76%;height:76%;object-fit:contain;
+  border:0!important;border-radius:50%;background:transparent!important;
+  box-shadow:none!important;padding:0!important;
+  filter:drop-shadow(0 0 10px rgba(92,160,255,.7));
+  mix-blend-mode:screen;
+}
+.about-ring{border-color:rgba(67,139,255,.48);filter:drop-shadow(0 0 5px rgba(55,126,255,.2))}
+.ring-b{border-color:rgba(255,57,78,.42)}
+.ring-c{border-color:rgba(111,169,255,.27)}
+.orbital-label{
+  z-index:3;appearance:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;
+  color:#e9f2ff;background:rgba(5,13,28,.88);border:1px solid rgba(77,145,255,.48);
+  border-radius:999px;padding:11px 15px;backdrop-filter:blur(12px);
+  font:9px var(--mono);letter-spacing:1.2px;
+  box-shadow:0 0 18px rgba(54,125,255,.1);
+  transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease,background .25s ease;
+}
+.orbital-label span{color:#ff586c}
+.orbital-label:hover,.orbital-label:focus-visible{
+  transform:translateY(-3px);border-color:#ff586c;background:rgba(10,22,42,.97);
+  box-shadow:0 0 24px rgba(255,55,79,.2);outline:2px solid transparent;
+}
+.orbital-label:focus-visible{outline:2px solid #8ab9ff;outline-offset:4px}
+.label-a{top:8%;left:0}
+.label-b{right:-8%;top:45%}
+.label-c{bottom:8%;left:10%}
+.planet-tagline{
+  position:absolute;z-index:2;left:50%;bottom:-12%;width:max-content;max-width:90%;
+  transform:translateX(-50%);margin:0;text-align:center;
+  color:#a8c8f8;font:8px var(--mono);letter-spacing:1.35px;
+  text-shadow:0 0 12px rgba(62,135,255,.45);
+}
+@keyframes cwo-planet-surface{to{transform:rotate(342deg)}}
+@media(max-width:850px){
+  .about-core{right:50%;top:auto;bottom:7%;width:min(370px,72vw);transform:translateX(50%)}
+  .planet-tagline{bottom:-11%;font-size:7px;letter-spacing:.8px}
+  .label-b{right:-3%}
+}
+@media(max-width:560px){
+  .about-core{width:min(300px,76vw);bottom:6%}
+  .about-globe img{width:72%;height:72%}
+  .orbital-label{padding:9px 10px;font-size:8px;letter-spacing:.7px}
+  .label-a{left:-2%}.label-b{right:-5%}.label-c{left:5%}
+}
+@media(prefers-reduced-motion:reduce){
+  .about-globe,.about-globe:before,.about-ring{animation:none!important}
+  .orbital-label{transition:none}
+}
