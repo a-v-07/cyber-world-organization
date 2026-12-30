@@ -2166,3 +2166,49 @@ body{background:#000!important}
   #starfield{filter:none!important}
   .home-notice-shell,.notice-shell,#notice-title .gradient-text,.home-notice-shell .notice-card h3,.notice-shell .notice-card h3{animation:none!important}
 }
+
+/* FINAL UI FINISH — glass clarity, typography rhythm, icon alignment, and responsive balance. */
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body.cinematic-mode{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;font-kerning:normal}
+body.cinematic-mode button,body.cinematic-mode a{ -webkit-tap-highlight-color:transparent }
+body.cinematic-mode :is(button,a,[role=button]){touch-action:manipulation}
+body.cinematic-mode :is(button,a,[role=button]):focus-visible{outline:2px solid rgba(133,224,255,.95);outline-offset:3px;box-shadow:0 0 0 5px rgba(105,173,255,.13)}
+body.cinematic-mode svg{display:block;flex-shrink:0;vector-effect:non-scaling-stroke}
+body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-shell,.notice-shell,.glass-panel,.threat-console,.orbit-card,.division-card,.partner-card,.notice-card){-webkit-backdrop-filter:blur(22px) saturate(145%)}
+.site-header.cinematic-header{min-height:72px;height:clamp(72px,8vh,84px);gap:clamp(12px,2vw,28px);background:rgba(4,9,19,.78);border-bottom:1px solid rgba(194,218,255,.17);box-shadow:0 1px 0 rgba(255,255,255,.035),0 10px 34px rgba(0,0,0,.2)}
+.site-header.cinematic-header .brand.cwo-main-brand{flex:0 1 auto;min-width:0}
+.site-header.cinematic-header .brand.cwo-main-brand img{filter:drop-shadow(0 2px 8px rgba(94,175,255,.2));transition:filter .3s ease,transform .3s ease}
+.site-header.cinematic-header .brand.cwo-main-brand:hover img{filter:drop-shadow(0 2px 12px rgba(105,215,255,.38));transform:translateY(-1px)}
+.header-status{font-size:9px;letter-spacing:1.25px;white-space:nowrap;opacity:.9}
+.main-nav{gap:clamp(7px,.9vw,15px);font-size:clamp(10px,.78vw,12px);line-height:1.2}
+.main-nav>a,.main-nav>button{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:8px 10px;border:1px solid transparent;border-radius:11px;color:#c1cee2;white-space:nowrap;transition:color .22s ease,background .22s ease,border-color .22s ease,transform .22s ease,box-shadow .22s ease}
+.main-nav>a:hover,.main-nav>button:hover,.main-nav>a:focus-visible,.main-nav>button:focus-visible{color:#fff;background:linear-gradient(120deg,rgba(89,165,255,.13),rgba(255,83,113,.08));border-color:rgba(173,207,255,.2);box-shadow:inset 0 1px rgba(255,255,255,.08),0 4px 18px rgba(0,0,0,.12);transform:translateY(-1px)}
+.main-nav .nav-portal,.main-nav .nav-cybernexus{border-radius:12px;min-height:36px}
+.menu-toggle{border-radius:12px!important;background:rgba(255,255,255,.045)!important;box-shadow:inset 0 1px rgba(255,255,255,.1);transition:background .2s ease,border-color .2s ease,box-shadow .2s ease}
+.menu-toggle:hover{background:rgba(100,165,255,.12)!important;border-color:rgba(176,210,255,.34)!important}
+.scene-copy h1,.scene-copy h2{font-weight:600;line-height:1.02;letter-spacing:-.045em;text-wrap:balance}
+.scene-copy p{line-height:1.72;max-width:42ch;text-wrap:pretty}
+.scene-copy .eyebrow{line-height:1.5;letter-spacing:clamp(1px,.13vw,1.8px)}
+.gradient-text{background-size:220% 100%;text-shadow:0 0 28px rgba(112,175,255,.08)}
+.btn,.scene-cta,.catalog-actions .btn{min-height:44px;border-radius:14px;padding:12px 17px;gap:12px;line-height:1.2;letter-spacing:.35px;font-weight:600;transition:transform .22s cubic-bezier(.2,.7,.2,1),box-shadow .22s ease,border-color .22s ease,background .22s ease}
+.btn.primary,.scene-cta{box-shadow:inset 0 1px rgba(255,255,255,.82),0 5px 22px rgba(71,139,255,.16),0 0 0 1px rgba(255,255,255,.06)}
+.btn.ghost{border-color:rgba(210,228,255,.2);background:linear-gradient(135deg,rgba(255,255,255,.085),rgba(255,255,255,.018));box-shadow:inset 0 1px rgba(255,255,255,.1)}
+.btn:hover,.scene-cta:hover,.catalog-actions .btn:hover{transform:translateY(-2px);box-shadow:inset 0 1px rgba(255,255,255,.32),0 10px 26px rgba(70,139,255,.17)}
+.glass-panel,.threat-console,.orbit-card,.division-card,.partner-card{border-color:rgba(191,216,255,.18);box-shadow:inset 0 1px rgba(255,255,255,.14),inset 0 -1px rgba(255,255,255,.025),0 18px 52px rgba(0,0,0,.2)}
+.home-notice-shell,.notice-shell{border-radius:22px!important;overflow:hidden}
+.home-notice-shell .notice-header h2,.notice-shell .notice-header h2{letter-spacing:-.045em;line-height:1.08;text-wrap:balance}
+.notice-meta{min-height:34px;line-height:1.4}
+.notice-card{border-radius:15px;gap:10px;transition:transform .24s ease,border-color .24s ease,background .24s ease,box-shadow .24s ease}
+.notice-card h3{line-height:1.25;letter-spacing:-.018em;text-wrap:balance}
+.notice-summary{line-height:1.6;text-wrap:pretty}
+.notice-card a,.notice-action{min-height:36px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:10px;transition:transform .2s ease,background .2s ease,border-color .2s ease}
+.scene-navigation{gap:10px;padding:7px;border-radius:18px;background:rgba(7,13,26,.72);border-color:rgba(201,224,255,.2);box-shadow:inset 0 1px rgba(255,255,255,.11),0 14px 40px rgba(0,0,0,.3)}
+.scene-navigation>button{width:38px;height:38px;border-radius:13px;display:grid;place-items:center;line-height:1;transition:transform .2s ease,background .2s ease,border-color .2s ease}
+.scene-navigation>button:hover{transform:translateY(-1px);background:rgba(102,168,255,.13);border-color:rgba(174,212,255,.36)}
+.scene-dots button{width:7px;height:7px;min-width:7px;border-radius:99px;transition:width .22s ease,background .22s ease,box-shadow .22s ease}
+.scene-dots button.is-active{width:20px;background:linear-gradient(90deg,#75caff,#ff647c);box-shadow:0 0 12px rgba(114,183,255,.35)}
+@media(min-width:1051px){.site-header.cinematic-header{padding-inline:clamp(22px,3.2vw,58px)}.main-nav{gap:clamp(5px,.55vw,10px)}.main-nav>a,.main-nav>button{padding-inline:clamp(6px,.65vw,10px)}}
+@media(max-width:1050px) and (min-width:651px){.site-header.cinematic-header{padding-inline:20px;gap:12px}.main-nav{gap:5px}.main-nav>a,.main-nav>button{padding:8px 7px;font-size:9px}.header-status{display:none}}
+@media(max-width:650px){.site-header.cinematic-header{height:68px;min-height:68px;padding:0 14px;gap:8px}.site-header.cinematic-header .brand.cwo-main-brand{max-width:calc(100vw - 80px)}.site-header.cinematic-header .brand.cwo-main-brand img{height:48px!important;max-height:50px!important;width:clamp(142px,43vw,184px)!important;max-width:100%!important}.menu-toggle{width:42px;height:42px;padding:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}.main-nav{gap:7px;padding:12px!important;border-radius:18px!important;background:rgba(5,10,22,.94)!important;box-shadow:0 18px 48px rgba(0,0,0,.4),inset 0 1px rgba(255,255,255,.1)}.main-nav>a,.main-nav>button{min-height:38px;border-radius:11px;padding:9px 10px;font-size:10px}.scene-copy h1,.scene-copy h2{letter-spacing:-.04em}.scene-copy p{line-height:1.55}.btn,.scene-cta,.catalog-actions .btn{min-height:42px;padding:11px 14px;border-radius:13px}.home-notice-shell,.notice-shell{border-radius:18px!important}.home-notice-shell .notice-card,.notice-shell .notice-card{border-radius:12px}.scene-navigation{right:12px;bottom:calc(14px + env(safe-area-inset-bottom));gap:7px;padding:6px}.scene-navigation>button{width:34px;height:34px;border-radius:11px}.scene-dots{gap:5px!important}}
+@media(max-width:370px){.site-header.cinematic-header .brand.cwo-main-brand img{width:clamp(126px,40vw,145px)!important;height:44px!important}.site-header.cinematic-header .brand.cwo-main-brand{max-width:calc(100vw - 70px)}.menu-toggle{width:38px;height:38px}.scene-navigation{gap:5px}.scene-navigation>button{width:31px;height:31px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.site-header.cinematic-header .brand.cwo-main-brand img,.main-nav>a,.main-nav>button,.btn,.scene-cta,.notice-card,.scene-navigation>button,.scene-dots button{transition:none!important}.site-header.cinematic-header .brand.cwo-main-brand:hover img,.btn:hover,.scene-cta:hover,.catalog-actions .btn:hover{transform:none!important}}
