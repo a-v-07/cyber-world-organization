@@ -555,6 +555,143 @@
       const texture = new THREE.CanvasTexture(mapCanvas);
       texture.colorSpace = THREE.SRGBColorSpace;
       texture.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 16);
+
+      // Replace the illustrative continent silhouettes with real Natural Earth
+      // country geometry. The 1:110m dataset is appropriate for a full-globe view.
+      // If the network is unavailable, the original procedural map remains as fallback.
+      (async () => {
+        try {
+          const [topojson, response] = await Promise.all([
+            import('https://cdn.jsdelivr.net/npm/topojson-client@3/+esm'),
+            fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json', {cache: 'force-cache'})
+          ]);
+          if (!response.ok) throw new Error('World boundary dataset unavailable');
+          const topology = await response.json();
+          const countries = topojson.feature(topology, topology.objects.countries);
+          const project = ([longitude, latitude]) => [
+            (longitude + 180) / 360 * 1024,
+            (90 - Math.max(-90, Math.min(90, latitude))) / 180 * 512
+          ];
+          const traceRing = ring => {
+            ring.forEach((coordinate, index) => {
+              const [x, y] = project(coordinate);
+              if (index === 0) ctx.moveTo(x, y);
+              else {
+                const [prevX] = project(ring[index - 1]);
+                // Avoid drawing a long false segment across the map seam.
+                if (Math.abs(x - prevX) > 512) { ctx.stroke(); ctx.beginPath(); ctx.moveTo(x, y); }
+                else ctx.lineTo(x, y);
+              }
+            });
+          };
+
+          // Redraw the texture cleanly so no hand-drawn coastlines show beneath
+          // the real geographic data.
+          ctx.save();
+          ctx.setTransform(2, 0, 0, 2, 0, 0);
+          ctx.clearRect(0, 0, 1024, 512);
+          const accurateOcean = ctx.createLinearGradient(0, 0, 1024, 512);
+          accurateOcean.addColorStop(0, '#173b66');
+          accurateOcean.addColorStop(.22, '#087f91');
+          accurateOcean.addColorStop(.38, '#42d9c0');
+          accurateOcean.addColorStop(.50, '#1261a4');
+          accurateOcean.addColorStop(.68, '#12345b');
+          accurateOcean.addColorStop(.84, '#071827');
+          accurateOcean.addColorStop(1, '#02040c');
+          ctx.fillStyle = accurateOcean;
+          ctx.fillRect(0, 0, 1024, 512);
+
+          const accurateLand = ctx.createLinearGradient(0, 35, 0, 470);
+          accurateLand.addColorStop(0, '#e8fbff');
+          accurateLand.addColorStop(.12, '#63e6d0');
+          accurateLand.addColorStop(.28, '#2baf91');
+          accurateLand.addColorStop(.43, '#398c55');
+          accurateLand.addColorStop(.57, '#a9c94b');
+          accurateLand.addColorStop(.70, '#f0c34d');
+          accurateLand.addColorStop(.82, '#e98942');
+          accurateLand.addColorStop(.93, '#a92f3d');
+          accurateLand.addColorStop(1, '#5b172e');
+
+          // Draw all country polygons from the same global dataset; outlines
+          // follow actual coastlines and international boundaries, not sketches.
+          countries.features.forEach(feature => {
+            const geometry = feature.geometry;
+            if (!geometry) return;
+            const polygons = geometry.type === 'Polygon' ? [geometry.coordinates] :
+              geometry.type === 'MultiPolygon' ? geometry.coordinates : [];
+            polygons.forEach(polygon => {
+              const outer = polygon[0];
+              if (!outer || outer.length < 3) return;
+              ctx.beginPath();
+              traceRing(outer);
+              ctx.closePath();
+              ctx.fillStyle = accurateLand;
+              ctx.fill();
+              ctx.strokeStyle = 'rgba(226,250,255,.82)';
+              ctx.lineWidth = .72;
+              ctx.shadowColor = 'rgba(64,224,255,.42)';
+              ctx.shadowBlur = 4;
+              ctx.stroke();
+            });
+          });
+          ctx.shadowBlur = 0;
+
+          // Fine, subtle topographic-style lines add terrain texture without
+          // changing the underlying geographic borders.
+          ctx.save();
+          ctx.globalAlpha = .16;
+          ctx.strokeStyle = '#fff1a8';
+          ctx.lineWidth = .7;
+          for (let y = 55; y < 470; y += 9) {
+            ctx.beginPath();
+            ctx.moveTo(0, y);
+            ctx.bezierCurveTo(260, y - 18, 620, y + 21, 1024, y - 5);
+            ctx.stroke();
+          }
+          ctx.restore();
+
+          const auroraGrade = ctx.createLinearGradient(0, 40, 1024, 470);
+          auroraGrade.addColorStop(0, 'rgba(87,246,222,.10)');
+          auroraGrade.addColorStop(.22, 'rgba(0,190,170,.08)');
+          auroraGrade.addColorStop(.40, 'rgba(55,155,255,.10)');
+          auroraGrade.addColorStop(.62, 'rgba(177,220,62,.055)');
+          auroraGrade.addColorStop(.78, 'rgba(255,155,52,.08)');
+          auroraGrade.addColorStop(.92, 'rgba(183,27,48,.09)');
+          auroraGrade.addColorStop(1, 'rgba(5,6,12,.12)');
+          ctx.fillStyle = auroraGrade;
+          ctx.fillRect(0, 0, 1024, 512);
+
+          // Keep the original CWO identity plaque over the accurate map.
+          ctx.textAlign = 'center';
+          ctx.fillStyle = 'rgba(2,10,20,.68)';
+          ctx.beginPath();
+          ctx.ellipse(512, 268, 190, 35, 0, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.shadowColor = 'rgba(82,165,255,.92)';
+          ctx.shadowBlur = 24;
+          ctx.strokeStyle = 'rgba(117,217,255,.98)';
+          ctx.lineWidth = 2.5;
+          ctx.beginPath();
+          ctx.ellipse(512, 268, 190, 35, 0, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.shadowBlur = 0;
+          ctx.font = '700 27px "Space Grotesk", Arial, sans-serif';
+          ctx.fillStyle = '#f5fbff';
+          ctx.shadowColor = 'rgba(92,174,255,.98)';
+          ctx.shadowBlur = 22;
+          ctx.fillText('Cyber World Organization', 512, 263, 352);
+          ctx.font = 'bold 12px monospace';
+          ctx.fillStyle = '#ff7580';
+          ctx.shadowColor = 'rgba(255,75,95,.95)';
+          ctx.shadowBlur = 12;
+          ctx.fillText('SECURE  /  EDUCATE  /  EMPOWER', 512, 284);
+          ctx.restore();
+          texture.needsUpdate = true;
+        } catch (error) {
+          console.warn('Accurate country outlines could not load; keeping the fallback globe texture.', error);
+        }
+      })();
+
       return texture;
     }
 
