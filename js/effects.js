@@ -21,7 +21,7 @@
     stars = Array.from({length: count}, () => ({
       x: Math.random() * starWidth, y: Math.random() * starHeight,
       r: Math.random() * 1.45 + .2, a: Math.random() * .66 + .14,
-      hue: [190, 207, 220, 350, 0][Math.floor(Math.random() * 5)],
+      hue: [180, 165, 145, 0, 350, 195, 0][Math.floor(Math.random() * 7)],
       phase: Math.random() * Math.PI * 2, speed: Math.random() * .009 + .002
     }));
   }
@@ -35,6 +35,21 @@
       starContext.fillStyle = 'hsla(' + star.hue + ',100%,82%,' + (star.a * (.68 + .32 * Math.sin(star.phase))).toFixed(3) + ')';
       starContext.fill();
     }
+    // Fine silver/cyan/emerald/red glitter: occasional bright starbursts, kept lightweight.
+    for (const star of stars) {
+      if (star.r > 1.25 && Math.sin(star.phase * 1.7) > .985) {
+        starContext.save();
+        starContext.globalAlpha = .82;
+        starContext.strokeStyle = ['#f4ffff','#c9d5e8','#65fff0','#6dffb0','#ff7890'][Math.floor(star.phase * 10) % 5];
+        starContext.shadowColor = starContext.strokeStyle;
+        starContext.shadowBlur = 9;
+        starContext.lineWidth = .65;
+        starContext.beginPath();
+        starContext.moveTo(star.x - 3.5, star.y); starContext.lineTo(star.x + 3.5, star.y);
+        starContext.moveTo(star.x, star.y - 3.5); starContext.lineTo(star.x, star.y + 3.5);
+        starContext.stroke(); starContext.restore();
+      }
+    }
     // Binary Matrix rain: numeric-only 0/1/2/3 streams with fading neon trails.
     // Rare shooting stars add visible astronomical events behind the cyber scenes.
     if (!reduceMotion && shootingStars.length < 3 && Math.random() < .004) {
@@ -42,7 +57,7 @@
         x: Math.random() * starWidth * .8, y: Math.random() * starHeight * .45,
         vx: 5 + Math.random() * 7, vy: 2 + Math.random() * 4,
         length: 45 + Math.random() * 90, life: 1,
-        hue: [195, 210, 225, 350, 0][Math.floor(Math.random() * 5)]
+        hue: [180, 165, 145, 0, 350, 195, 0][Math.floor(Math.random() * 7)]
       });
     }
     for (let i = shootingStars.length - 1; i >= 0; i--) {
@@ -59,7 +74,7 @@
       if (meteor.life <= 0 || meteor.x > starWidth + 150 || meteor.y > starHeight + 150) shootingStars.splice(i, 1);
     }
     starContext.font = '11px monospace';
-    const matrixPalette = ['#4b93ff','#ff5964','#78aeff','#ff405f','#9cc4ff'];
+    const matrixPalette = ['#20ff8a','#ff3158','#8bffb5','#ff174e','#00eaff','#ff526f'];
     for (let i = 0; i < matrixColumns.length; i++) {
       const column = matrixColumns[i];
       column.y += column.speed;
