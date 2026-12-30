@@ -1477,3 +1477,25 @@ body.notice-board-open{overflow:hidden}
  .directory-archive-heading p{font-size:11px}
  .directory-legacy-list{gap:8px}
 }
+
+
+/* CWO legacy archive timeline, source links and quick filters */
+.directory-legacy-filters{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 15px}
+.directory-legacy-filter{appearance:none;border:1px solid rgba(104,163,255,.3);border-radius:999px;background:rgba(16,31,62,.66);color:#c8d9f7;padding:8px 12px;font:500 10px/1.2 "DM Mono",monospace;cursor:pointer;transition:background .2s ease,border-color .2s ease,transform .2s ease}
+.directory-legacy-filter:hover{border-color:rgba(227,75,92,.75);transform:translateY(-1px)}
+.directory-legacy-filter.is-active{background:linear-gradient(100deg,rgba(38,100,184,.42),rgba(130,34,61,.28));border-color:#e34b5c;color:#fff}
+.directory-legacy-card[hidden]{display:none!important}
+.directory-legacy-card{padding-top:15px}
+.directory-legacy-card .directory-legacy-tag{display:inline-block;margin:5px 0 0;padding:4px 7px;border:1px solid rgba(89,151,255,.24);border-radius:5px;color:#b8d4ff;font:500 9px/1.2 "DM Mono",monospace;letter-spacing:.55px}
+.directory-legacy-card h4{margin:8px 0}
+.directory-legacy-card p{line-height:1.65}
+.directory-legacy-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.directory-legacy-links a{display:inline-flex;align-items:center;border:1px solid rgba(88,151,255,.28);border-radius:8px;padding:8px 10px;color:#d8e6ff;text-decoration:none;font-size:11px}
+.directory-legacy-links a:hover{border-color:#e34b5c;background:rgba(120,28,54,.2)}
+@media(max-width:650px){
+ .directory-legacy-filters{gap:6px}
+ .directory-legacy-filter{font-size:9px;padding:8px 10px}
+ .directory-legacy-card .directory-legacy-tag{font-size:8px}
+ .directory-legacy-links{gap:6px}
+ .directory-legacy-links a{font-size:10px}
+}
