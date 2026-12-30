@@ -1265,3 +1265,12 @@
   }, true);
 
 })();
+  // Toggle the dedicated below-the-fold organisation/policy area without changing
+  // the original full-screen Cyberverse scenes. Scroll back to the top to restore it.
+  (() => {
+    const threshold = Math.max(240, window.innerHeight * 0.78);
+    const update = () => document.body.classList.toggle('cwo-below-fold', window.scrollY >= threshold);
+    window.addEventListener('scroll', update, {passive:true});
+    window.addEventListener('resize', update, {passive:true});
+    update();
+  })();
