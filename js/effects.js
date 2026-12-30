@@ -110,7 +110,7 @@
         column.speed = 1.35 + Math.random() * 2.8;
         column.chars = Array.from({length: 13 + Math.floor(Math.random() * 8)}, () => matrixGlyphs[Math.floor(Math.random() * matrixGlyphs.length)]);
       }
-      const hue = matrixPalette[i % matrixPalette.length];
+      const hue = matrixPalette[Math.floor(i / 2) % matrixPalette.length];
       for (let j = 0; j < column.chars.length; j++) {
         const y = column.y - j * 13;
         if (y < 0 || y > starHeight) continue;
@@ -406,20 +406,21 @@
     }
 
     const scene = new THREE.Scene();
-    scene.fog = new THREE.FogExp2(0x000000, .0085);
+    scene.fog = new THREE.FogExp2(0x000000, .0075);
     const camera = new THREE.PerspectiveCamera(48, window.innerWidth / window.innerHeight, .1, 180);
     renderer.setClearColor(0x000000, 0);
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.9));
     renderer.setSize(window.innerWidth, window.innerHeight, false);
     renderer.outputColorSpace = THREE.SRGBColorSpace;
-    renderer.toneMapping = THREE.NoToneMapping;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.12;
 
-    scene.add(new THREE.AmbientLight(0xffffff, 1.0));
-    const keyLight = new THREE.PointLight(0xffffff, 120, 55, 1.65);
+    scene.add(new THREE.AmbientLight(0xffffff, 1.3));
+    const keyLight = new THREE.PointLight(0xffffff, 155, 60, 1.55);
     keyLight.position.set(-4, 7, 10); scene.add(keyLight);
-    const rimLight = new THREE.PointLight(0x55c9ff, 65, 65, 1.65);
+    const rimLight = new THREE.PointLight(0x55c9ff, 88, 70, 1.5);
     rimLight.position.set(8, -3, -6); scene.add(rimLight);
-    const mintLight = new THREE.PointLight(0xffffff, 24, 48, 1.8);
+    const mintLight = new THREE.PointLight(0xff5964, 32, 52, 1.7);
     mintLight.position.set(-11, -5, 3); scene.add(mintLight);
 
     const world = new THREE.Group();
@@ -590,45 +591,45 @@
     const globeGeometry = new THREE.SphereGeometry(3.05, 160, 128);
     const globeMaterial = new THREE.MeshStandardMaterial({
       map: createWorldTexture(), color: 0xffffff,
-      roughness: .88, metalness: .02, emissive: 0x000000, emissiveIntensity: 0
+      roughness: .82, metalness: .04, emissive: 0x123a70, emissiveIntensity: .22
     });
     const globe = new THREE.Mesh(globeGeometry, globeMaterial);
     core.add(globe);
     const wireGlobe = new THREE.Mesh(
       new THREE.SphereGeometry(3.09, 48, 32),
-      new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .018})
+      new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .006})
     );
     core.add(wireGlobe);
     const atmosphere = new THREE.Mesh(
       new THREE.SphereGeometry(3.22, 96, 64),
-      new THREE.MeshBasicMaterial({color: 0x4ebdff, side: THREE.BackSide, transparent: true, opacity: .07, blending: THREE.AdditiveBlending, depthWrite: false})
+      new THREE.MeshBasicMaterial({color: 0x4ebdff, side: THREE.BackSide, transparent: true, opacity: .13, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(atmosphere);
     const cloudShell = new THREE.Mesh(
       new THREE.SphereGeometry(3.13, 96, 64),
-      new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .012, blending: THREE.AdditiveBlending, depthWrite: false})
+      new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .018, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(cloudShell);
 
     const orbitA = new THREE.Mesh(
       new THREE.TorusGeometry(4.05, .018, 8, 180),
-      new THREE.MeshBasicMaterial({color: 0x75d9ff, transparent: true, opacity: .58})
+      new THREE.MeshBasicMaterial({color: 0x75d9ff, transparent: true, opacity: 0})
     );
     orbitA.rotation.set(.95, .15, -.35); core.add(orbitA);
     const orbitB = new THREE.Mesh(
       new THREE.TorusGeometry(4.55, .009, 6, 180),
-      new THREE.MeshBasicMaterial({color: 0xff5964, transparent: true, opacity: .46})
+      new THREE.MeshBasicMaterial({color: 0xff5964, transparent: true, opacity: 0})
     );
     orbitB.rotation.set(1.28, -.3, .2); core.add(orbitB);
 
     const orbitC = new THREE.Mesh(
       new THREE.TorusGeometry(5.05, .012, 6, 220),
-      new THREE.MeshBasicMaterial({color: 0x75d9ff, transparent: true, opacity: .36, blending: THREE.AdditiveBlending})
+      new THREE.MeshBasicMaterial({color: 0x75d9ff, transparent: true, opacity: 0, blending: THREE.AdditiveBlending})
     );
     orbitC.rotation.set(.72, .6, .65); core.add(orbitC);
     const orbitD = new THREE.Mesh(
       new THREE.TorusGeometry(3.72, .007, 6, 220),
-      new THREE.MeshBasicMaterial({color: 0xff5964, transparent: true, opacity: .29, blending: THREE.AdditiveBlending})
+      new THREE.MeshBasicMaterial({color: 0xff5964, transparent: true, opacity: 0, blending: THREE.AdditiveBlending})
     );
     orbitD.rotation.set(1.42, .1, -.52); core.add(orbitD);
 
@@ -688,7 +689,7 @@
       group.userData = {speed:.12 + i*.012, shell, ring, planet, planetMaterial, shellMaterial, ringMaterial, color:spec.color, angle:spec.angle, radius:spec.radius, baseY:spec.y};
       divisionWorlds.push(group);
     });
-    const divisionOrbit = new THREE.Mesh(new THREE.TorusGeometry(6.55,.012,6,180),new THREE.MeshBasicMaterial({color:0x3e9bff,transparent:true,opacity:.18}));
+    const divisionOrbit = new THREE.Mesh(new THREE.TorusGeometry(6.55,.012,6,180),new THREE.MeshBasicMaterial({color:0x3e9bff,transparent:true,opacity:0}));
     divisionOrbit.rotation.set(1.15,.1,.2); core.add(divisionOrbit);
 
     // Living cyber systems: rotating shield field, scan sweep, and a perimeter of moving satellites.
@@ -699,7 +700,7 @@
     core.add(shieldField);
     const scanRing = new THREE.Mesh(
       new THREE.TorusGeometry(3.32, .025, 8, 220),
-      new THREE.MeshBasicMaterial({color: 0x75d9ff, transparent: true, opacity: .8, blending: THREE.AdditiveBlending})
+      new THREE.MeshBasicMaterial({color: 0x75d9ff, transparent: true, opacity: 0, blending: THREE.AdditiveBlending})
     );
     scanRing.rotation.set(.7, .15, .2);
     core.add(scanRing);
@@ -852,7 +853,7 @@
       ]);
       const line = new THREE.Line(
         new THREE.BufferGeometry().setFromPoints(curve.getPoints(90)),
-        new THREE.LineDashedMaterial({color: definition.color, dashSize: .12, gapSize: .11, transparent: true, opacity: .34})
+        new THREE.LineDashedMaterial({color: definition.color, dashSize: .12, gapSize: .11, transparent: true, opacity: 0})
       );
       line.computeLineDistances(); world.add(line);
       travelCurves.push({curve, color: definition.color, phase: index * .36});
@@ -865,7 +866,7 @@
       const beacon = new THREE.Mesh(new THREE.OctahedronGeometry(.095,1),new THREE.MeshBasicMaterial({color:0xff5964,transparent:true,opacity:.75}));
       beacon.position.set(Math.cos(angle)*(12.5+(i%3)), Math.sin(angle*1.7)*5.4, -4-Math.sin(angle)*3);
       beacon.userData.phase = i*.7; scene.add(beacon); alertBeacons.push(beacon);
-      const trace = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(beacon.position.x*.7,beacon.position.y*.65,beacon.position.z),beacon.position.clone()]),new THREE.LineBasicMaterial({color:0xff5964,transparent:true,opacity:.13}));
+      const trace = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(beacon.position.x*.7,beacon.position.y*.65,beacon.position.z),beacon.position.clone()]),new THREE.LineBasicMaterial({color:0xff5964,transparent:true,opacity:0}));
       scene.add(trace);
     }
     // Floating particles are arranged in a spherical shell around the system.
