@@ -1711,3 +1711,9 @@ html{height:auto!important;min-height:100%;overflow-y:auto!important;scroll-beha
   .collab-logo-wrap .collab-logo-fallback{min-height:126px}
   .collab-slide{min-height:305px!important}
 }
+
+
+/* Partner-logo fidelity fix: display the supplied artwork without extra scaling or inset padding. */
+.cwo-partner-logo{transform:none!important;width:100%!important;max-width:168px!important;height:86px!important;padding:0!important;object-fit:contain!important;object-position:center!important;background:#fff!important}
+.collab-logo-wrap img{transform:none!important;width:100%!important;max-width:220px!important;height:108px!important;max-height:108px!important;padding:0!important;object-fit:contain!important;object-position:center!important;background:#fff!important}
+@media(max-width:650px){.cwo-partner-logo{max-width:145px!important;height:78px!important}.collab-logo-wrap img{max-width:100%!important;height:92px!important;max-height:92px!important}}
