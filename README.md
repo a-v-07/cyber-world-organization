@@ -1,69 +1,105 @@
-# Cyber World Organization — Independent Public Website
+# Cyber World Organization — Cyberverse Website
 
-The independent CWO Cyberverse is the public-facing website. It combines the cinematic interactive Three.js experience with an independently managed public-content database.
+A cinematic, interactive public website for **Cyber World Organization (CWO)**, built to showcase the organization, its divisions, learning pathways, events, and public resources.
 
-- Public website: https://cyber-world-organization.pages.dev/
-- Moodle student portal: https://cwo.gnomio.com/login/index.php
-- Source: https://github.com/a-v-07/cyber-world-organization
+**Live website:** https://cyber-world-organization.pages.dev/  
+**Learning portal:** https://cwo.gnomio.com/login/index.php  
+**Source code:** https://github.com/a-v-07/cyber-world-organization
+
+## Project highlights
+
+- **Interactive Cyberverse:** a Three.js-powered, multi-scene experience with animated navigation.
+- **Responsive interface:** designed for desktop and mobile, with reduced-motion support.
+- **CWO directory:** public-facing division and learning-path information.
+- **Event and resource surfaces:** structured places for announcements, FAQs, partners, and public links.
+- **Progressive content loading:** static fallback content keeps the core website usable when the database service is unavailable.
+- **Security-conscious separation:** the public website and content API are separate from Moodle authentication and learner records.
+
+## Technology
+
+| Area | Technology |
+| --- | --- |
+| Interface | HTML, CSS, JavaScript |
+| 3D experience | Three.js / WebGL |
+| Hosting | Cloudflare Pages |
+| Dynamic public content | Cloudflare Pages Functions + D1 |
+| Learning management | Moodle, hosted separately |
+| Source control | Git and GitHub |
+
+## Repository map
+
+```text
+.
+├── index.html                 # Main Cyberverse experience
+├── cybernexus.html            # CyberNexus initiative
+├── cybernexus-ctf.html        # CyberNexus CTF experience
+├── cybernexus-story-mode.html # CyberNexus story mode
+├── css/                       # Responsive styles and visual system
+├── js/                        # Scene effects and client-side features
+├── assets/                    # Local visual assets
+├── functions/api/             # Public read-only Pages Function endpoints
+├── migrations/                # D1 schema and starter content
+├── CWO_CONTENT_OPERATIONS.md  # Database setup and publishing notes
+├── _headers                   # Static response security headers
+├── robots.txt
+└── 404.html
+```
 
 ## Architecture
 
-- **Cloudflare Pages:** hosts the CWO public website and Pages Functions.
-- **Cloudflare D1:** stores public organization content such as divisions, learning paths, partners, leadership profiles, events, social links, FAQs and public resources.
-- **Pages Functions:** expose read-only endpoints at /api/health and /api/content.
-- **Moodle:** remains the independent learning management system for student login, courses, enrolments, assessments, learner progress and controlled access.
+- **Cloudflare Pages** serves the public site and runs its Pages Functions.
+- **Cloudflare D1** is intended for published public content such as divisions, learning paths, events, FAQs, and resources.
+- **Pages Functions** expose read-only endpoints at `/api/health` and `/api/content`.
+- **Moodle** remains a separate learning platform for student accounts, enrolments, assessments, and learner progress.
 
-The CWO D1 database does not replace Moodle and must never store Moodle passwords, student records or enrolment data. Public API responses include only records marked as published. There are no public write endpoints.
+The public content API is not an administrative write interface. Do not place passwords, API keys, private contact details, student records, or applicant submissions in this repository or the public content database.
 
-## Project structure
+## Current status and known setup requirement
 
-- index.html — six-scene Cyberverse, directory and public navigation.
-- css/style.css — cinematic glass UI, responsive layout, blue/red palette and scene transitions.
-- js/effects.js — Three.js scene, Earth texture, preserved equirectangular land polygons, orbiting division planets, scene navigation and in-site directory.
-- js/cwo-content.js — loads published CWO content from the same-origin D1 API; keeps the static site usable while D1 is not configured.
-- js/threat-intel.js — threat-intelligence view.
-- assets/cwo-symbol.svg — existing local CWO vector mark and favicon.
-- functions/api/health.js — D1 binding/schema health endpoint.
-- functions/api/content.js — read-only public content API.
-- migrations/0001_cwo_content.sql — initial D1 schema and safe starter content.
-- CWO_CONTENT_OPERATIONS.md — D1 setup, content publication and security boundaries.
-- _headers — baseline static response security headers.
+The website includes static fallback content so the main experience can remain available without a configured database. **Database-backed content requires a Cloudflare D1 database, the initial SQL migration, and a Pages binding named `CWO_DB`.** Until that setup is complete, dynamic content endpoints may report that the database is unavailable.
 
-## Globe and motion
+See [CWO_CONTENT_OPERATIONS.md](CWO_CONTENT_OPERATIONS.md) for the setup and publishing procedure.
 
-- The central globe uses a locally generated Earth-like map texture. Its continent polygon coordinates and the global map layout are preserved.
-- The map texture and division-planet labels render at higher resolution; the globe geometry has more segments.
-- Central branding reads **Cyber World Organization** with blue neon glow and a red accent tagline.
-- Division worlds retain their existing orbital paths and labels. Their animated rainbow colour cycling was removed in favour of fixed blue/red colours.
-- The WebGL canvas is rendered at a capped device-pixel ratio to balance image quality and GPU load.
-- The project prefers a full-screen cinematic experience and supports reduced-motion preferences.
+## Run locally
 
-## Activate the D1 database
+This is a static-first website. From the repository root, start a local static server, then open the local URL it prints. For example:
 
-Follow CWO_CONTENT_OPERATIONS.md. In summary: create a D1 database, run the SQL migration, add a D1 database binding to the Cloudflare Pages project with the exact variable name CWO_DB, and redeploy.
+```bash
+python -m http.server 8000
+```
 
-Before that binding is configured, /api/health reports that the database is not configured and the site remains on its built-in fallback content. The GitHub Pages backup is static-only and does not run Pages Functions or the D1 binding.
+Open `http://localhost:8000`. Some Cloudflare Pages Function and D1 features will not run in a basic static server.
 
-## Content awaiting CWO confirmation
+## Deployment
 
-The database includes the six division records, three learning paths, basic partner/resource entries, FAQs and page content. The following remain draft/unpublished until verified information is supplied:
+For Cloudflare Pages, use:
 
-- Three principal administrator profiles, designations and approved contact details.
-- Official CWO LinkedIn, Instagram and other social profile URLs.
-- AICTE internship application URL.
-- Full details for the 14 January 2027 workshop (topic, time, venue/format, poster and registration link).
-- Original full CWO, division and partner logo files. Only assets/cwo-symbol.svg is currently local in this repository; remaining image assets must be imported before publishing their paths.
+- **Production branch:** `main`
+- **Build command:** none
+- **Build output directory:** `/` (repository root)
 
-## Deploy
+Pages Functions in `functions/` are handled by Cloudflare Pages. A GitHub Pages backup, if enabled, is static-only and does not provide the D1-backed API.
 
-Cloudflare Pages should use this GitHub repository, branch main, no build command, and repository root / as the build output directory. Pages Functions under functions/ are automatically used by the Cloudflare Pages deployment.
+## Security and responsible operation
 
-The repository also includes a GitHub Actions workflow for a static GitHub Pages backup. The backup does not include D1 functionality.
+- Keep secrets in platform environment variables; never commit tokens or credentials.
+- Keep Moodle authentication and student data within Moodle.
+- Publish only information and assets approved for public release.
+- Keep public endpoints read-only unless a separately authenticated administrative workflow is designed.
+- Treat external intelligence, links, and reputation data as leads that require verification.
 
-## Safety and release checks
+## Roadmap / release checks
 
-- Do not store passwords, API keys, private contact data, student records or applicant submissions in the public content database.
-- Keep administrator writes inside authenticated Cloudflare account access until a separate secured admin interface has been designed.
-- Verify public contact links and logos before publishing.
-- Keep Moodle login and approval controls intact.
-- Test all six scenes, directory navigation, keyboard controls, mobile layout, reduced-motion behavior, /api/health, /api/content and Moodle links after deployment.
+Before a public release, verify:
+
+- [ ] All scene navigation and interactive controls work.
+- [ ] Mobile layout and reduced-motion behavior are usable.
+- [ ] Event registration, social, and external links point to approved destinations.
+- [ ] Local logos and image assets are present and correctly attributed.
+- [ ] Cloudflare D1 binding and migrations are configured if dynamic content is required.
+- [ ] `/api/health` and `/api/content` return expected responses when D1 is configured.
+- [ ] No secrets, private records, or unapproved personal information are included.
+
+---
+
+*Cyber World Organization (CWO) is the organization behind the public Cyberverse website. CyberNexus is presented as a CWO initiative, not as an unrelated organization.*
