@@ -66,7 +66,6 @@ jobs:
           ]
           for value in required_headers:
               assert value in headers, f"Missing security header/directive: {value}"
-          assert not re.search(r"(?m)^\s*#?\s*Content-Security-Policy:", headers) is None or "Content-Security-Policy:" in headers
           assert "unsafe-eval" not in headers, "CSP must not allow unsafe-eval"
 
           content_js = Path("js/cwo-content.js").read_text(encoding="utf-8")
@@ -79,6 +78,9 @@ jobs:
           for path in api_files:
               source = path.read_text(encoding="utf-8")
               assert not re.search(r"export\s+(?:async\s+)?function\s+onRequest(?:Post|Put|Patch|Delete)\b", source), f"Unexpected public write handler in {path}"
+
+          content_api = Path("functions/api/content.js").read_text(encoding="utf-8")
+          assert "WHERE key IN ('organization_name', 'tagline')" in content_api, "Public settings must be explicitly allowlisted"
 
           feed = json.loads(Path("data/threat-news.json").read_text(encoding="utf-8"))
           assert isinstance(feed.get("stories"), list), "Threat feed stories must be a list"
