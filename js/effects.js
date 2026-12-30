@@ -373,15 +373,21 @@
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.18;
 
-    scene.add(new THREE.AmbientLight(0x7394bc, 1.25));
-    const keyLight = new THREE.PointLight(0x75d9ff, 165, 55, 1.65);
+    // Cinematic multi-colour grading lights: ice-cyan, turquoise, blue,
+    // sea-green, warm white, amber and blood-red, balanced for a dark space scene.
+    scene.add(new THREE.AmbientLight(0xa5d6d7, 1.05));
+    const keyLight = new THREE.PointLight(0x7fffea, 150, 58, 1.65);
     keyLight.position.set(-4, 7, 10); scene.add(keyLight);
-    const rimLight = new THREE.PointLight(0x75d9ff, 145, 65, 1.65);
+    const rimLight = new THREE.PointLight(0x368cff, 155, 68, 1.65);
     rimLight.position.set(8, -3, -6); scene.add(rimLight);
-    const mintLight = new THREE.PointLight(0x75d9ff, 88, 48, 1.8);
+    const mintLight = new THREE.PointLight(0x55e7a4, 92, 52, 1.8);
     mintLight.position.set(-11, -5, 3); scene.add(mintLight);
-    const roseLight = new THREE.PointLight(0xff5964, 52, 42, 2);
+    const roseLight = new THREE.PointLight(0xb51235, 60, 44, 2);
     roseLight.position.set(10, 7, -8); scene.add(roseLight);
+    const amberLight = new THREE.PointLight(0xffa63b, 42, 38, 2);
+    amberLight.position.set(-7, -2, 7); scene.add(amberLight);
+    const polarLight = new THREE.PointLight(0xffffff, 24, 34, 2);
+    polarLight.position.set(0, 9, -1); scene.add(polarLight);
 
     const world = new THREE.Group();
     scene.add(world);
@@ -393,7 +399,13 @@
       const ctx = mapCanvas.getContext('2d');
       ctx.scale(2, 2); // 2x texture resolution; all existing map coordinates remain unchanged.
       const ocean = ctx.createLinearGradient(0, 0, 1024, 512);
-      ocean.addColorStop(0, '#174d86'); ocean.addColorStop(.48, '#0a2c4c'); ocean.addColorStop(1, '#07172f');
+      ocean.addColorStop(0, '#173b66');
+      ocean.addColorStop(.22, '#087f91');
+      ocean.addColorStop(.38, '#42d9c0');
+      ocean.addColorStop(.50, '#1261a4');
+      ocean.addColorStop(.68, '#12345b');
+      ocean.addColorStop(.84, '#071827');
+      ocean.addColorStop(1, '#02040c');
       ctx.fillStyle = ocean; ctx.fillRect(0, 0, 1024, 512);
       // Recognisable stylised Earth continents, not arbitrary circuit polygons.
       const shapes = [
@@ -407,14 +419,55 @@
         [[910,142],[936,124],[961,131],[977,150],[968,174],[946,185],[925,168]],
         [[311,338],[329,329],[341,340],[337,354],[322,360]]
       ];
-      const landGradient = ctx.createLinearGradient(0, 60, 0, 430);
-      landGradient.addColorStop(0, '#8bbdff'); landGradient.addColorStop(.45, '#426fa9'); landGradient.addColorStop(1, '#17375e');
+      // Multispectral terrain grade: cyan coastlines, sea-green lowlands, green
+      // forests, yellow highlands, orange ridges and restrained blood-red hotspots.
+      const landGradient = ctx.createLinearGradient(0, 45, 0, 445);
+      landGradient.addColorStop(0, '#e8fbff');
+      landGradient.addColorStop(.12, '#63e6d0');
+      landGradient.addColorStop(.28, '#2baf91');
+      landGradient.addColorStop(.43, '#398c55');
+      landGradient.addColorStop(.57, '#a9c94b');
+      landGradient.addColorStop(.70, '#f0c34d');
+      landGradient.addColorStop(.82, '#e98942');
+      landGradient.addColorStop(.93, '#a92f3d');
+      landGradient.addColorStop(1, '#5b172e');
       ctx.fillStyle = landGradient;
-      ctx.strokeStyle = 'rgba(218,235,255,.72)'; ctx.lineWidth = 1.8;
-      ctx.shadowColor = 'rgba(75,141,255,.55)'; ctx.shadowBlur = 10;
-      shapes.forEach(points => {
+      ctx.strokeStyle = 'rgba(225,250,255,.82)'; ctx.lineWidth = 1.25;
+      ctx.shadowColor = 'rgba(64,224,255,.52)'; ctx.shadowBlur = 12;
+      shapes.forEach((points, shapeIndex) => {
         ctx.beginPath(); points.forEach((point, index) => index ? ctx.lineTo(point[0], point[1]) : ctx.moveTo(point[0], point[1]));
         ctx.closePath(); ctx.fill(); ctx.stroke();
+
+        // Clip each continent so elevation bands stay on land, like a topographic map.
+        ctx.save();
+        ctx.clip();
+        const bounds = points.reduce((b, point) => ({
+          minX: Math.min(b.minX, point[0]), maxX: Math.max(b.maxX, point[0]),
+          minY: Math.min(b.minY, point[1]), maxY: Math.max(b.maxY, point[1])
+        }), {minX:1024,maxX:0,minY:512,maxY:0});
+        for (let ridge = 0; ridge < 18; ridge++) {
+          const y = bounds.minY + (bounds.maxY - bounds.minY) * ridge / 18;
+          ctx.beginPath();
+          ctx.moveTo(bounds.minX - 12, y);
+          ctx.bezierCurveTo(bounds.minX + (bounds.maxX-bounds.minX)*.28, y - 15 - shapeIndex,
+            bounds.minX + (bounds.maxX-bounds.minX)*.68, y + 17 + shapeIndex,
+            bounds.maxX + 12, y - 2);
+          ctx.strokeStyle = ridge % 6 === 0 ? 'rgba(255,246,187,.48)' :
+            ridge % 3 === 0 ? 'rgba(255,172,89,.25)' : 'rgba(3,27,40,.22)';
+          ctx.lineWidth = ridge % 6 === 0 ? 1.35 : .7;
+          ctx.stroke();
+        }
+        // Sparse highlight peaks and darker valleys add visual elevation cues.
+        for (let peak = 0; peak < 22; peak++) {
+          const px = bounds.minX + ((peak * 37 + shapeIndex * 19) % 101) / 101 * (bounds.maxX - bounds.minX);
+          const py = bounds.minY + ((peak * 53 + shapeIndex * 11) % 97) / 97 * (bounds.maxY - bounds.minY);
+          const glow = ctx.createRadialGradient(px, py, 0, px, py, 5 + peak % 7);
+          glow.addColorStop(0, peak % 4 === 0 ? 'rgba(255,247,208,.72)' : 'rgba(6,35,42,.34)');
+          glow.addColorStop(1, 'rgba(0,0,0,0)');
+          ctx.fillStyle = glow;
+          ctx.fillRect(px - 12, py - 12, 24, 24);
+        }
+        ctx.restore();
       });
       ctx.shadowBlur = 0;
 
@@ -471,12 +524,17 @@
       }
       ctx.globalAlpha = 1;
       // Preserve the Earth-like map and restore a restrained CWO identity plaque on the central world.
-      const aurora = ctx.createLinearGradient(0, 80, 1024, 420);
-      aurora.addColorStop(0, 'rgba(20,58,112,.12)');
-      aurora.addColorStop(.28, 'rgba(35,96,190,.12)');
-      aurora.addColorStop(.52, 'rgba(65,150,255,.10)');
-      aurora.addColorStop(.76, 'rgba(255,89,100,.08)');
-      aurora.addColorStop(1, 'rgba(100,20,45,.10)');
+      // Global colour grade blends turquoise, blue, sea-green, amber and blood-red
+      // highlights over the dark oceans without flattening the terrain relief.
+      const aurora = ctx.createLinearGradient(0, 40, 1024, 470);
+      aurora.addColorStop(0, 'rgba(87,246,222,.13)');
+      aurora.addColorStop(.18, 'rgba(0,190,170,.10)');
+      aurora.addColorStop(.34, 'rgba(55,155,255,.14)');
+      aurora.addColorStop(.50, 'rgba(255,255,255,.035)');
+      aurora.addColorStop(.64, 'rgba(177,220,62,.085)');
+      aurora.addColorStop(.77, 'rgba(255,155,52,.11)');
+      aurora.addColorStop(.90, 'rgba(183,27,48,.13)');
+      aurora.addColorStop(1, 'rgba(5,6,12,.12)');
       ctx.fillStyle = aurora; ctx.fillRect(0, 0, 1024, 512);
       ctx.save();
       ctx.textAlign = 'center';
