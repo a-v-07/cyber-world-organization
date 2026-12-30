@@ -529,8 +529,9 @@
         ctx.restore();
         texture.needsUpdate = true;
       };
-      // Try two public copies so a single CDN/network failure cannot leave the globe unmarked.
+      // Prefer the GeoJSON bundled with this site: country borders must not depend on a third-party CDN.
       const countryMapSources = [
+        new URL('./data/world.geojson', document.baseURI).href,
         'https://raw.githubusercontent.com/holtzy/D3-graph-gallery/master/DATA/world.geojson',
         'https://cdn.jsdelivr.net/gh/holtzy/D3-graph-gallery@master/DATA/world.geojson'
       ];
@@ -539,19 +540,20 @@
         for (const url of countryMapSources) {
           try {
             const response = await fetch(url, { cache: 'force-cache' });
-            if (!response.ok) throw new Error('HTTP ' + response.status);
+            if (!response.ok) throw new Error('HTTP ' + response.status + ' for ' + url);
             const geojson = await response.json();
             if (!geojson || !Array.isArray(geojson.features) || !geojson.features.length) {
-              throw new Error('Invalid country boundary data');
+              throw new Error('Invalid country boundary data from ' + url);
             }
             renderCountries(geojson);
             console.info('[CWO globe] Country borders rendered:', geojson.features.length, 'features');
             return;
           } catch (error) {
             lastError = error;
+            console.warn('[CWO globe] Map source failed:', url, error);
           }
         }
-        console.error('[CWO globe] Could not load country boundaries from either source:', lastError);
+        console.error('[CWO globe] Country borders failed to load from all sources:', lastError);
       };
       loadCountryMap();
       return texture;
