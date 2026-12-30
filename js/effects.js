@@ -417,6 +417,41 @@
         ctx.closePath(); ctx.fill(); ctx.stroke();
       });
       ctx.shadowBlur = 0;
+
+      // HD surface pass: deterministic fine-grain ocean relief and terrain shading.
+      // Kept procedural so the planet has no fragile third-party image dependency.
+      let terrainSeed = 41723;
+      const terrainRandom = () => {
+        terrainSeed = (terrainSeed * 16807) % 2147483647;
+        return (terrainSeed - 1) / 2147483646;
+      };
+      for (let i = 0; i < 1900; i++) {
+        const x = terrainRandom() * 1024;
+        const y = 30 + terrainRandom() * 452;
+        const radius = 1.2 + terrainRandom() * 8.5;
+        const oceanMark = terrainRandom() > .36;
+        ctx.beginPath();
+        ctx.ellipse(x, y, radius * (1.2 + terrainRandom()), radius * .28, terrainRandom() * Math.PI, 0, Math.PI * 2);
+        ctx.fillStyle = oceanMark
+          ? (terrainRandom() > .5 ? 'rgba(83,164,226,.055)' : 'rgba(0,5,20,.09)')
+          : (terrainRandom() > .5 ? 'rgba(184,218,255,.12)' : 'rgba(3,20,42,.16)');
+        ctx.fill();
+      }
+      // Fine coast-following striations suggest elevation instead of flat vector land.
+      ctx.save();
+      ctx.globalAlpha = .2;
+      ctx.lineWidth = .65;
+      for (let i = 0; i < 420; i++) {
+        const x = terrainRandom() * 1024;
+        const y = 65 + terrainRandom() * 385;
+        ctx.beginPath();
+        ctx.moveTo(x, y);
+        ctx.bezierCurveTo(x + 4, y - 3, x + 7, y + 5, x + 12, y + 1);
+        ctx.strokeStyle = i % 3 === 0 ? '#c7e2ff' : '#102f54';
+        ctx.stroke();
+      }
+      ctx.restore();
+
       // Polar ice and blue ocean relief add depth while keeping the map readable.
       ctx.fillStyle = 'rgba(220,239,255,.68)';
       ctx.beginPath(); ctx.ellipse(512, 22, 160, 17, 0, 0, Math.PI*2); ctx.fill();
@@ -485,9 +520,40 @@
       new THREE.MeshBasicMaterial({color: 0x75d9ff, side: THREE.BackSide, transparent: true, opacity: .2, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(atmosphere);
+    // Separate translucent cloud layer gives the Earth depth and gentle atmospheric motion.
+    function createCloudTexture() {
+      const cloudCanvas = document.createElement('canvas');
+      cloudCanvas.width = 2048; cloudCanvas.height = 1024;
+      const cloudCtx = cloudCanvas.getContext('2d');
+      cloudCtx.scale(2, 2);
+      cloudCtx.clearRect(0, 0, 1024, 512);
+      let cloudSeed = 91271;
+      const cloudRandom = () => {
+        cloudSeed = (cloudSeed * 48271) % 2147483647;
+        return (cloudSeed - 1) / 2147483646;
+      };
+      for (let i = 0; i < 260; i++) {
+        const x = cloudRandom() * 1024;
+        const y = 35 + cloudRandom() * 442;
+        const w = 12 + cloudRandom() * 72;
+        const h = 1.5 + cloudRandom() * 8;
+        const cloud = cloudCtx.createLinearGradient(x - w / 2, y, x + w / 2, y);
+        cloud.addColorStop(0, 'rgba(215,239,255,0)');
+        cloud.addColorStop(.5, 'rgba(215,239,255,' + (0.025 + cloudRandom() * .11).toFixed(3) + ')');
+        cloud.addColorStop(1, 'rgba(215,239,255,0)');
+        cloudCtx.fillStyle = cloud;
+        cloudCtx.beginPath();
+        cloudCtx.ellipse(x, y, w / 2, h, (cloudRandom() - .5) * .28, 0, Math.PI * 2);
+        cloudCtx.fill();
+      }
+      const cloudTexture = new THREE.CanvasTexture(cloudCanvas);
+      cloudTexture.colorSpace = THREE.SRGBColorSpace;
+      cloudTexture.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 8);
+      return cloudTexture;
+    }
     const cloudShell = new THREE.Mesh(
-      new THREE.SphereGeometry(3.13, 96, 64),
-      new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .075, blending: THREE.AdditiveBlending, depthWrite: false})
+      new THREE.SphereGeometry(3.135, 128, 96),
+      new THREE.MeshBasicMaterial({map: createCloudTexture(), color: 0xb8dcff, transparent: true, opacity: .72, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.FrontSide})
     );
     core.add(cloudShell);
 
