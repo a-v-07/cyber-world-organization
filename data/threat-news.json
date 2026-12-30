@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T07:53:16.433416Z",
+  "generatedAt": "2026-12-30T07:54:06.973081Z",
   "nextScheduledUpdate": "2026-12-30T12:00:00Z",
   "updateFrequency": "hourly feed refresh; browser checks every 60 seconds",
   "sourcesChecked": [
@@ -352,9 +352,9 @@
       "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
       "source": "BleepingComputer",
       "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
-      "published": "2026-12-29T15:00:16Z",
+      "published": null,
       "feedDate": "2026-12-29T15:00:16Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
       ]
@@ -377,9 +377,9 @@
       "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
       "source": "SecurityWeek",
       "summary": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
-      "published": "2026-12-29T13:02:30Z",
+      "published": null,
       "feedDate": "2026-12-29T13:02:30Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
       ]
@@ -389,9 +389,9 @@
       "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
       "source": "SecurityWeek",
       "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
-      "published": "2026-12-29T13:00:19Z",
+      "published": null,
       "feedDate": "2026-12-29T13:00:19Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Cyber fraud",
         "Vulnerabilities",
@@ -427,9 +427,9 @@
       "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
       "source": "BleepingComputer",
       "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-      "published": "2026-12-29T12:28:42Z",
+      "published": null,
       "feedDate": "2026-12-29T12:28:42Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Investigations"
       ]
@@ -475,9 +475,9 @@
       "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
       "source": "SecurityWeek",
       "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
-      "published": "2026-12-29T10:50:00Z",
+      "published": null,
       "feedDate": "2026-12-29T10:50:00Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
       ]
@@ -499,9 +499,9 @@
       "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
       "source": "SecurityWeek",
       "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
-      "published": "2026-12-29T10:25:43Z",
+      "published": null,
       "feedDate": "2026-12-29T10:25:43Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
       ]
@@ -511,9 +511,9 @@
       "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
       "source": "BleepingComputer",
       "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
-      "published": "2026-12-29T09:16:32Z",
+      "published": null,
       "feedDate": "2026-12-29T09:16:32Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
       ]
@@ -523,9 +523,9 @@
       "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
       "source": "SecurityWeek",
       "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
-      "published": "2026-12-29T08:42:00Z",
+      "published": null,
       "feedDate": "2026-12-29T08:42:00Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
       ]
