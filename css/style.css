@@ -2267,3 +2267,35 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
 @media(prefers-reduced-motion:reduce){
   #about .black-hole-disc,#about .black-hole-glow{animation:none!important}
 }
+
+
+/* Official CWO mark, rendered as prismatic chrome at the black hole's centre. */
+#about .black-hole-logo-wrap{
+  position:absolute;left:50%;top:50%;z-index:5;
+  width:29%;aspect-ratio:1;transform:translate(-50%,-50%);
+  display:grid;place-items:center;overflow:hidden;border-radius:50%;
+  background:radial-gradient(circle at 35% 24%,rgba(255,255,255,.22),rgba(8,12,26,.62) 58%,rgba(0,0,0,.94) 78%);
+  border:1px solid rgba(221,239,255,.72);
+  box-shadow:0 0 8px rgba(220,239,255,.9),0 0 18px rgba(99,160,255,.68),0 0 26px rgba(255,61,115,.38),inset 0 0 10px rgba(255,255,255,.2);
+  isolation:isolate;
+}
+#about .black-hole-cwo-logo{
+  position:relative;z-index:1;width:88%;height:88%;object-fit:contain;
+  filter:grayscale(1) brightness(1.75) contrast(1.25) drop-shadow(0 0 3px rgba(255,255,255,.9));
+  mix-blend-mode:screen;
+}
+#about .black-hole-logo-wrap::after{
+  content:"";position:absolute;z-index:2;inset:-35%;
+  background:linear-gradient(112deg,transparent 30%,rgba(70,178,255,.1) 39%,rgba(255,255,255,.95) 46%,rgba(255,67,145,.65) 51%,rgba(105,94,255,.65) 56%,rgba(83,232,255,.72) 61%,transparent 70%);
+  transform:translateX(-85%) rotate(8deg);
+  mix-blend-mode:screen;pointer-events:none;
+  animation:cwo-prismatic-chrome-sweep 3.6s ease-in-out infinite;
+}
+@keyframes cwo-prismatic-chrome-sweep{
+  0%,12%{transform:translateX(-90%) rotate(8deg);opacity:.25}
+  48%{opacity:1}
+  78%,100%{transform:translateX(90%) rotate(8deg);opacity:.2}
+}
+@media(prefers-reduced-motion:reduce){
+  #about .black-hole-logo-wrap::after{animation:none!important;transform:translateX(0);opacity:.35}
+}
