@@ -15,15 +15,15 @@
     starCanvas.style.width = starWidth + 'px';
     starCanvas.style.height = starHeight + 'px';
     starContext.setTransform(ratio, 0, 0, ratio, 0, 0);
-    const count = Math.min(150, Math.floor(starWidth * starHeight / 8500));
+    const count = Math.min(190, Math.floor(starWidth * starHeight / 6800));
     matrixFont = starWidth < 600 ? 10 : 12;
     // Sparse Matrix rain: reserve most of the view for the starfield and celestial events.
-    const matrixCount = Math.max(2, Math.floor(starWidth / matrixFont * 0.045));
+    const matrixCount = Math.max(3, Math.floor(starWidth / matrixFont * 0.075));
     matrixColumns = Array.from({length: matrixCount}, (_, i) => ({x: (i + Math.random() * .7) * starWidth / matrixCount, y: Math.random() * starHeight, speed: .65 + Math.random() * 1.5, chars: Array.from({length: 7 + Math.floor(Math.random() * 7)}, () => matrixGlyphs[Math.floor(Math.random() * matrixGlyphs.length)])}));
     stars = Array.from({length: count}, () => ({
       x: Math.random() * starWidth, y: Math.random() * starHeight,
       r: Math.random() * 1.45 + .2, a: Math.random() * .66 + .14,
-      hue: [190, 207, 220, 350, 0][Math.floor(Math.random() * 5)],
+      hue: [0, 32, 48, 165, 190, 205, 220, 285, 320, 350][Math.floor(Math.random() * 10)],
       phase: Math.random() * Math.PI * 2, speed: Math.random() * .009 + .002
     }));
   }
@@ -34,8 +34,11 @@
       star.phase += star.speed;
       starContext.beginPath();
       starContext.arc(star.x, star.y, star.r, 0, Math.PI * 2);
-      starContext.fillStyle = 'hsla(' + star.hue + ',100%,82%,' + (star.a * (.68 + .32 * Math.sin(star.phase))).toFixed(3) + ')';
+      starContext.fillStyle = 'hsla(' + star.hue + ',88%,88%,' + (star.a * (.58 + .42 * Math.sin(star.phase))).toFixed(3) + ')';
+      starContext.shadowColor = 'rgba(225,242,255,.9)'; starContext.shadowBlur = star.r > 1.05 ? 8 : 2;
       starContext.fill();
+      if (star.r > 1.28 && Math.sin(star.phase * 1.7) > .91) { starContext.save(); starContext.globalAlpha = Math.min(.82, star.a); starContext.strokeStyle = 'rgba(245,250,255,.96)'; starContext.lineWidth = .7; starContext.beginPath(); starContext.moveTo(star.x-4.2,star.y); starContext.lineTo(star.x+4.2,star.y); starContext.moveTo(star.x,star.y-4.2); starContext.lineTo(star.x,star.y+4.2); starContext.stroke(); starContext.restore(); }
+      starContext.shadowBlur = 0;
     }
     // Celestial events: meteors, occasional satellite passes, and a faint orbital glint.
     if (!reduceMotion && shootingStars.length < 3 && Math.random() < .0028) {
@@ -80,7 +83,7 @@
       if (meteor.life <= 0 || meteor.x > starWidth + 150 || meteor.y > starHeight + 150) shootingStars.splice(i, 1);
     }
     starContext.font = '11px monospace';
-    const matrixPalette = ['#4b93ff','#ff5964','#78aeff','#ff405f','#9cc4ff'];
+    const matrixPalette = ['#37ff91','#ff4058','#ff9c38','#ffe35c','#52e6ff','#ff6b35','#b8ff62'];
     for (let i = 0; i < matrixColumns.length; i++) {
       const column = matrixColumns[i];
       column.y += column.speed;
@@ -752,12 +755,12 @@
     core.add(globe);
     const wireGlobe = new THREE.Mesh(
       new THREE.SphereGeometry(3.09, 48, 32),
-      new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .075})
+      new THREE.MeshBasicMaterial({color: 0x9edfff, wireframe: true, transparent: true, opacity: .018, depthWrite: false})
     );
     core.add(wireGlobe);
     const atmosphere = new THREE.Mesh(
       new THREE.SphereGeometry(3.22, 96, 64),
-      new THREE.MeshBasicMaterial({color: 0x75d9ff, side: THREE.BackSide, transparent: true, opacity: .2, blending: THREE.AdditiveBlending, depthWrite: false})
+      new THREE.MeshBasicMaterial({color: 0x8ddfff, side: THREE.BackSide, transparent: true, opacity: .13, blending: THREE.AdditiveBlending, depthWrite: false})
     );
     core.add(atmosphere);
     // Separate translucent cloud layer gives the Earth depth and gentle atmospheric motion.
@@ -799,35 +802,35 @@
 
     const orbitA = new THREE.Mesh(
       new THREE.TorusGeometry(4.05, .018, 8, 180),
-      new THREE.MeshBasicMaterial({color: 0x75d9ff, transparent: true, opacity: .58})
+      new THREE.MeshBasicMaterial({color: 0xa9e7ff, transparent: true, opacity: .36})
     );
     orbitA.rotation.set(.95, .15, -.35); core.add(orbitA);
     const orbitB = new THREE.Mesh(
       new THREE.TorusGeometry(4.55, .009, 6, 180),
-      new THREE.MeshBasicMaterial({color: 0xff5964, transparent: true, opacity: .46})
+      new THREE.MeshBasicMaterial({color: 0xff8b91, transparent: true, opacity: .24})
     );
     orbitB.rotation.set(1.28, -.3, .2); core.add(orbitB);
 
     const orbitC = new THREE.Mesh(
       new THREE.TorusGeometry(5.05, .012, 6, 220),
-      new THREE.MeshBasicMaterial({color: 0x75d9ff, transparent: true, opacity: .36, blending: THREE.AdditiveBlending})
+      new THREE.MeshBasicMaterial({color: 0x75d9ff, transparent: true, opacity: .12, blending: THREE.AdditiveBlending})
     );
     orbitC.rotation.set(.72, .6, .65); core.add(orbitC);
     const orbitD = new THREE.Mesh(
       new THREE.TorusGeometry(3.72, .007, 6, 220),
-      new THREE.MeshBasicMaterial({color: 0xff5964, transparent: true, opacity: .29, blending: THREE.AdditiveBlending})
+      new THREE.MeshBasicMaterial({color: 0xffa36c, transparent: true, opacity: .09, blending: THREE.AdditiveBlending})
     );
     orbitD.rotation.set(1.42, .1, -.52); core.add(orbitD);
 
     // Six named division worlds orbit the central CWO world; each is a real 3D planet, not a flat decoration.
     const divisionWorlds = [];
     const divisionSpecs = [
-      {name:'CCA', sub:'CYBER CRIME AGENCY', color:0xff5964, land:'#56101d', radius:5.9, angle:-.15, y:1.35, size:.48},
-      {name:'DFOT LAB', sub:'DIGITAL FORENSICS', color:0x75d9ff, land:'#173d6c', radius:6.7, angle:1.0, y:-1.45, size:.43},
-      {name:'N00B HACK3R', sub:'COMMUNITY', color:0x4b8dff, land:'#15386a', radius:6.3, angle:2.15, y:1.05, size:.46},
-      {name:'CODERS FLOW AI', sub:'AI / ENGINEERING', color:0x67b8ff, land:'#174b72', radius:7.0, angle:3.2, y:-1.2, size:.47},
-      {name:'CYBER SURAKSHA', sub:'SAFETY / AWARENESS', color:0xff405f, land:'#4c0c1b', radius:6.2, angle:4.25, y:1.4, size:.45},
-      {name:'CSCI', sub:'SECURITY COUNCIL', color:0x4a92ff, land:'#153a64', radius:6.8, angle:5.25, y:-1.0, size:.4}
+      {name:'CCA', sub:'CYBER CRIME AGENCY', color:0xff5964, land:'#4e1029', radius:6.05, angle:-.15, y:1.35, size:.48},
+      {name:'DFOT LAB', sub:'DIGITAL FORENSICS', color:0x65e7ff, land:'#075b76', radius:6.55, angle:1.0, y:-1.45, size:.43},
+      {name:'N00B HACK3R', sub:'COMMUNITY', color:0x9a8bff, land:'#28205f', radius:6.35, angle:2.15, y:1.05, size:.46},
+      {name:'CODERS FLOW AI', sub:'AI / ENGINEERING', color:0xffc15e, land:'#70411a', radius:6.85, angle:3.2, y:-1.2, size:.47},
+      {name:'CYBER SURAKSHA', sub:'SAFETY / AWARENESS', color:0x67f0a0, land:'#14543d', radius:6.2, angle:4.25, y:1.4, size:.45},
+      {name:'CSCI', sub:'SECURITY COUNCIL', color:0xff9c6e, land:'#663020', radius:6.7, angle:5.25, y:-1.0, size:.4}
     ];
     divisionSpecs.forEach((spec, i) => {
       const group = new THREE.Group();
@@ -838,12 +841,12 @@
       c.scale(2, 2); // Render division labels at 2x without changing their layout.
       const g = c.createLinearGradient(0, 0, 512, 256);
       g.addColorStop(0, spec.land);
-      g.addColorStop(.18, '#234d82');
-      g.addColorStop(.31, '#173c6a');
-      g.addColorStop(.43, '#96cfff');
-      g.addColorStop(.55, '#ff5964');
-      g.addColorStop(.68, '#456bce');
-      g.addColorStop(.81, '#8e1730');
+      g.addColorStop(.18, spec.color === 0xff5964 ? '#9d315b' : '#287b99');
+      g.addColorStop(.31, spec.land);
+      g.addColorStop(.43, '#a7eaff');
+      g.addColorStop(.55, spec.color === 0xff5964 ? '#ff9cba' : '#a7b8ff');
+      g.addColorStop(.68, spec.land);
+      g.addColorStop(.81, '#121a35');
       g.addColorStop(1, '#080d22');
       c.fillStyle = g; c.fillRect(0, 0, 512, 256);
       c.globalCompositeOperation = 'screen';
