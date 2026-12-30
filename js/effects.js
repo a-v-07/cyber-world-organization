@@ -1182,10 +1182,11 @@
   }
   function refreshStandaloneEvents() {
     if (!eventsSceneContent || !directoryContent) return;
+    const previousPage = activeDirectoryPage;
     renderDirectoryPage('events');
     eventsSceneContent.innerHTML = directoryContent.innerHTML;
     wireStandaloneEventFilters();
-    renderDirectoryPage('home');
+    renderDirectoryPage(previousPage || 'home');
   }
   refreshStandaloneEvents();
   if (directoryOpenButton) directoryOpenButton.addEventListener('click', () => openDirectory('home'));
