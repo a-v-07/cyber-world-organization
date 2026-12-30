@@ -408,77 +408,118 @@
       const mapCanvas = document.createElement('canvas');
       mapCanvas.width = 2048; mapCanvas.height = 1024;
       const ctx = mapCanvas.getContext('2d');
-      ctx.scale(2, 2); // 2x texture resolution; all existing map coordinates remain unchanged.
-      const ocean = ctx.createLinearGradient(0, 0, 1024, 512);
-      ocean.addColorStop(0, '#174d86'); ocean.addColorStop(.48, '#0a2c4c'); ocean.addColorStop(1, '#07172f');
-      ctx.fillStyle = ocean; ctx.fillRect(0, 0, 1024, 512);
-      // Recognisable stylised Earth continents, not arbitrary circuit polygons.
-      const shapes = [
-        [[74,106],[102,76],[142,65],[170,83],[195,91],[213,116],[205,139],[229,151],[215,176],[187,185],[175,210],[151,218],[134,198],[117,179],[95,170],[81,145]],
-        [[177,224],[203,232],[224,258],[229,292],[215,326],[202,362],[185,398],[168,377],[158,342],[151,309],[143,276],[155,246]],
-        [[385,100],[409,82],[435,86],[455,103],[479,98],[497,116],[487,134],[461,141],[443,160],[419,153],[402,132]],
-        [[423,164],[451,169],[470,195],[477,224],[466,258],[451,294],[433,327],[416,311],[408,278],[399,248],[404,218],[395,190]],
-        [[514,111],[544,88],[577,78],[610,89],[637,83],[666,96],[691,108],[720,104],[750,118],[778,131],[805,151],[791,171],[765,176],[742,165],[718,186],[694,201],[670,194],[651,214],[628,203],[609,183],[587,179],[572,157],[547,149],[529,134]],
-        [[648,211],[674,219],[695,240],[700,266],[684,287],[670,313],[649,324],[631,303],[626,275],[633,246]],
-        [[760,263],[789,244],[820,248],[849,265],[865,293],[850,318],[825,336],[796,326],[778,302]],
-        [[910,142],[936,124],[961,131],[977,150],[968,174],[946,185],[925,168]],
-        [[311,338],[329,329],[341,340],[337,354],[322,360]]
-      ];
-      const landGradient = ctx.createLinearGradient(0, 60, 0, 430);
-      landGradient.addColorStop(0, '#8bbdff'); landGradient.addColorStop(.45, '#426fa9'); landGradient.addColorStop(1, '#17375e');
-      ctx.fillStyle = landGradient;
-      ctx.strokeStyle = 'rgba(218,235,255,.72)'; ctx.lineWidth = 1.8;
-      ctx.shadowColor = 'rgba(75,141,255,.55)'; ctx.shadowBlur = 10;
-      shapes.forEach(points => {
-        ctx.beginPath(); points.forEach((point, index) => index ? ctx.lineTo(point[0], point[1]) : ctx.moveTo(point[0], point[1]));
-        ctx.closePath(); ctx.fill(); ctx.stroke();
-      });
-      ctx.shadowBlur = 0;
-      // Polar ice and blue ocean relief add depth while keeping the map readable.
-      ctx.fillStyle = 'rgba(220,239,255,.68)';
-      ctx.beginPath(); ctx.ellipse(512, 22, 160, 17, 0, 0, Math.PI*2); ctx.fill();
-      ctx.beginPath(); ctx.ellipse(512, 489, 190, 13, 0, 0, Math.PI*2); ctx.fill();
-      ctx.strokeStyle = 'rgba(117,217,255,.18)'; ctx.lineWidth = 1;
-      for (let y = 32; y < 512; y += 32) {
-        ctx.beginPath(); ctx.ellipse(512, y, 510, 23, 0, 0, Math.PI * 2); ctx.stroke();
-      }
-      for (let x = 0; x < 1024; x += 64) {
-        ctx.beginPath(); ctx.ellipse(x, 256, 20, 256, 0, 0, Math.PI * 2); ctx.stroke();
-      }
-      ctx.fillStyle = '#75d9ff';
-      for (let i = 0; i < 90; i++) {
-        const x = (i * 137) % 1024, y = (i * 73) % 512;
-        ctx.globalAlpha = .2 + (i % 5) * .1;
-        ctx.fillRect(x, y, 2, 2);
-      }
-      ctx.globalAlpha = 1;
-      // Preserve the Earth-like map and restore a restrained CWO identity plaque on the central world.
-      const aurora = ctx.createLinearGradient(0, 80, 1024, 420);
-      aurora.addColorStop(0, 'rgba(20,58,112,.12)');
-      aurora.addColorStop(.28, 'rgba(35,96,190,.12)');
-      aurora.addColorStop(.52, 'rgba(65,150,255,.10)');
-      aurora.addColorStop(.76, 'rgba(255,89,100,.08)');
-      aurora.addColorStop(1, 'rgba(100,20,45,.10)');
-      ctx.fillStyle = aurora; ctx.fillRect(0, 0, 1024, 512);
-      ctx.save();
-      ctx.textAlign = 'center';
-      ctx.fillStyle = 'rgba(2,10,20,.68)';
-      ctx.beginPath(); ctx.ellipse(512, 268, 190, 35, 0, 0, Math.PI * 2); ctx.fill();
-      ctx.shadowColor = 'rgba(82,165,255,.92)'; ctx.shadowBlur = 28;
-      ctx.strokeStyle = 'rgba(117,217,255,.98)'; ctx.lineWidth = 2.5;
-      ctx.beginPath(); ctx.ellipse(512, 268, 190, 35, 0, 0, Math.PI * 2); ctx.stroke();
-      ctx.shadowBlur = 0;
-      ctx.font = '700 27px "Space Grotesk", Arial, sans-serif';
-      ctx.fillStyle = '#f5fbff'; ctx.shadowColor = 'rgba(92,174,255,.98)'; ctx.shadowBlur = 24;
-      ctx.fillText('Cyber World Organization', 512, 263, 352);
-      ctx.font = 'bold 12px monospace'; ctx.fillStyle = '#ff7580';
-      ctx.shadowColor = 'rgba(255,75,95,.95)'; ctx.shadowBlur = 15;
-      ctx.fillText('SECURE  /  EDUCATE  /  EMPOWER', 512, 284);
-      ctx.shadowBlur = 0;
-      ctx.restore();
+      ctx.scale(2, 2); // Keep the existing 1024 × 512 equirectangular texture coordinates.
+      const paintOcean = () => {
+        const ocean = ctx.createLinearGradient(0, 0, 1024, 512);
+        ocean.addColorStop(0, '#092a46');
+        ocean.addColorStop(.42, '#071d35');
+        ocean.addColorStop(.72, '#0b2741');
+        ocean.addColorStop(1, '#04101f');
+        ctx.fillStyle = ocean;
+        ctx.fillRect(0, 0, 1024, 512);
+        // Subtle latitude/longitude guides stay beneath the real geographic outlines.
+        ctx.save();
+        ctx.strokeStyle = 'rgba(103,205,255,.13)';
+        ctx.lineWidth = .55;
+        for (let lat = -75; lat <= 75; lat += 15) {
+          const y = (90 - lat) / 180 * 512;
+          ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(1024, y); ctx.stroke();
+        }
+        for (let lon = -180; lon <= 180; lon += 15) {
+          const x = (lon + 180) / 360 * 1024;
+          ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, 512); ctx.stroke();
+        }
+        ctx.restore();
+      };
       const texture = new THREE.CanvasTexture(mapCanvas);
       texture.colorSpace = THREE.SRGBColorSpace;
       texture.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 16);
+      paintOcean();
+
+      // Load actual country polygons instead of the previous hand-drawn continent approximations.
+      // GeoJSON coordinates are longitude/latitude, projected equirectangularly onto the sphere.
+      const drawRing = (ring) => {
+        if (!ring || ring.length < 3) return;
+        ctx.beginPath();
+        ring.forEach((coordinate, index) => {
+          const x = (coordinate[0] + 180) / 360 * 1024;
+          const y = (90 - coordinate[1]) / 180 * 512;
+          if (index === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+        });
+        ctx.closePath();
+      };
+      const drawPolygon = (polygon, fillStyle) => {
+        if (!polygon || !polygon.length) return;
+        ctx.fillStyle = fillStyle;
+        polygon.forEach((ring, index) => {
+          drawRing(ring);
+          if (index === 0) ctx.fill(); // Outer country boundary; holes remain ocean.
+        });
+        polygon.forEach((ring) => {
+          drawRing(ring);
+          ctx.stroke();
+        });
+      };
+      const renderCountries = (geojson) => {
+        if (!geojson || !Array.isArray(geojson.features)) throw new Error('Country map data unavailable');
+        paintOcean();
+        geojson.features.forEach((feature, index) => {
+          const geometry = feature && feature.geometry;
+          if (!geometry) return;
+          // A restrained multi-hue relief palette: green/cyan in cooler zones,
+          // yellow/orange/red warmth across other longitudes, all within the CWO glow.
+          const palette = ['#2f8d79', '#3c9b9a', '#d0b75d', '#d78b4c', '#b84f58', '#418d9f'];
+          const color = palette[index % palette.length];
+          const land = ctx.createLinearGradient(0, 0, 1024, 512);
+          land.addColorStop(0, color);
+          land.addColorStop(.45, '#397e83');
+          land.addColorStop(1, '#173c55');
+          ctx.fillStyle = land;
+          ctx.strokeStyle = 'rgba(211,246,255,.84)';
+          ctx.lineWidth = .78;
+          ctx.shadowColor = 'rgba(81,206,255,.48)';
+          ctx.shadowBlur = 2.4;
+          if (geometry.type === 'Polygon') drawPolygon(geometry.coordinates, land);
+          else if (geometry.type === 'MultiPolygon') geometry.coordinates.forEach(poly => drawPolygon(poly, land));
+        });
+        ctx.shadowBlur = 0;
+        // Bright but fine country borders remain legible without obscuring the geography.
+        ctx.strokeStyle = 'rgba(224,248,255,.78)';
+        ctx.lineWidth = .58;
+        geojson.features.forEach(feature => {
+          const geometry = feature && feature.geometry;
+          if (!geometry) return;
+          const polygons = geometry.type === 'Polygon' ? [geometry.coordinates] :
+            geometry.type === 'MultiPolygon' ? geometry.coordinates : [];
+          polygons.forEach(poly => poly.forEach(ring => {
+            drawRing(ring);
+            ctx.stroke();
+          }));
+        });
+        // Polar ice caps and a restrained atmospheric wash; no logo plaque or oval text overlay.
+        const ice = ctx.createLinearGradient(0, 0, 0, 38);
+        ice.addColorStop(0, 'rgba(233,250,255,.82)');
+        ice.addColorStop(1, 'rgba(153,226,255,0)');
+        ctx.fillStyle = ice; ctx.fillRect(0, 0, 1024, 38);
+        ctx.save();
+        const southIce = ctx.createLinearGradient(0, 474, 0, 512);
+        southIce.addColorStop(0, 'rgba(153,226,255,0)');
+        southIce.addColorStop(1, 'rgba(220,247,255,.78)');
+        ctx.fillStyle = southIce; ctx.fillRect(0, 474, 1024, 38);
+        const aurora = ctx.createLinearGradient(0, 60, 1024, 450);
+        aurora.addColorStop(0, 'rgba(37,208,173,.07)');
+        aurora.addColorStop(.28, 'rgba(57,192,255,.09)');
+        aurora.addColorStop(.52, 'rgba(255,220,74,.07)');
+        aurora.addColorStop(.76, 'rgba(255,130,45,.08)');
+        aurora.addColorStop(1, 'rgba(255,55,82,.07)');
+        ctx.fillStyle = aurora; ctx.fillRect(0, 0, 1024, 512);
+        ctx.restore();
+        texture.needsUpdate = true;
+      };
+      fetch('https://raw.githubusercontent.com/holtzy/D3-graph-gallery/master/DATA/world.geojson')
+        .then(response => { if (!response.ok) throw new Error('Country map request failed'); return response.json(); })
+        .then(renderCountries)
+        .catch(error => console.warn('[CWO globe] Accurate country boundaries could not be loaded:', error));
       return texture;
     }
 
