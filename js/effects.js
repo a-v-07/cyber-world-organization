@@ -492,9 +492,9 @@
           else if (geometry.type === 'MultiPolygon') geometry.coordinates.forEach(poly => drawPolygon(poly, land));
         });
         ctx.shadowBlur = 0;
-        // Bright but fine country borders remain legible without obscuring the geography.
-        ctx.strokeStyle = 'rgba(210,235,198,.72)';
-        ctx.lineWidth = .42;
+        // Engrave the actual country boundaries into the map texture itself:
+        // a narrow dark recessed groove, then a restrained cyan/ice bevel highlight.
+        // This is painted directly onto the sphere's map texture, not a separate shell.
         geojson.features.forEach(feature => {
           const geometry = feature && feature.geometry;
           if (!geometry) return;
@@ -502,6 +502,17 @@
             geometry.type === 'MultiPolygon' ? geometry.coordinates : [];
           polygons.forEach(poly => poly.forEach(ring => {
             drawRing(ring);
+            ctx.strokeStyle = 'rgba(0,8,17,.88)';
+            ctx.lineWidth = 1.55;
+            ctx.lineJoin = 'round';
+            ctx.stroke();
+            drawRing(ring);
+            ctx.strokeStyle = 'rgba(8,32,45,.96)';
+            ctx.lineWidth = .88;
+            ctx.stroke();
+            drawRing(ring);
+            ctx.strokeStyle = 'rgba(167,237,239,.82)';
+            ctx.lineWidth = .34;
             ctx.stroke();
           }));
         });
