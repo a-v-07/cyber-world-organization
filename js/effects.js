@@ -102,10 +102,22 @@
       const opened = navigation.classList.toggle('open');
       menuButton.setAttribute('aria-expanded', String(opened));
     });
-    navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    const closeMobileNavigation = () => {
       navigation.classList.remove('open');
       menuButton.setAttribute('aria-expanded', 'false');
-    }));
+    };
+    navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMobileNavigation));
+
+    // On phones, tapping anywhere outside the open menu dismisses it.
+    document.addEventListener('pointerdown', event => {
+      if (!navigation.classList.contains('open')) return;
+      if (navigation.contains(event.target) || menuButton.contains(event.target)) return;
+      if (window.matchMedia('(max-width: 650px)').matches) closeMobileNavigation();
+    }, { passive: true });
+
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && navigation.classList.contains('open')) closeMobileNavigation();
+    });
   }
   const revealItems = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && !reduceMotion) {
