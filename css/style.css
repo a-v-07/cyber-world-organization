@@ -1822,3 +1822,22 @@ html{height:auto!important;min-height:100%;overflow-y:auto!important;scroll-beha
 
 /* MAINTENANCE NOTE: add new component styles in the relevant section above;
    avoid piling on duplicate end-of-file overrides. See DEVELOPMENT.md. */
+
+
+/* Clear text fallback for the official brand only; never draw a fake logo badge. */
+.cwo-brand-text-fallback{
+  display:inline-flex;
+  align-items:center;
+  justify-content:flex-start;
+  max-width:100%;
+  color:#f1f6ff;
+  font:700 clamp(15px,2vw,22px) 'Space Grotesk',sans-serif;
+  letter-spacing:.04em;
+  line-height:1.1;
+  text-decoration:none;
+  overflow-wrap:anywhere;
+}
+.cwo-main-brand .cwo-brand-text-fallback{width:clamp(118px,13vw,170px);min-height:42px}
+.about-globe .cwo-brand-text-fallback{justify-content:center;text-align:center;font-size:clamp(14px,2vw,20px)}
+.domain-orbit-core .cwo-brand-text-fallback{justify-content:center;text-align:center;font-size:12px}
+.directory-brand .cwo-brand-text-fallback,.cwo-footer-logo .cwo-brand-text-fallback{max-width:210px;font-size:16px}
