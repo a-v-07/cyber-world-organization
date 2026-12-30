@@ -2289,3 +2289,22 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
 @media(prefers-reduced-motion:reduce){
   #about .black-hole-logo-wrap::after{animation:none!important;transform:translateX(0);opacity:.25}
 }
+
+/* ONE WORLD / MANY FRONTIERS — oversized, box-free CWO logo with the header's soft glow. */
+#programs .domain-orbit-core{
+  width:124px;height:124px;gap:0;
+  background:transparent!important;border:0!important;border-radius:0!important;
+  box-shadow:none!important;overflow:visible;
+}
+#programs .domain-orbit-core img{
+  display:block;width:99px!important;height:99px!important;max-width:none;
+  object-fit:contain;border:0!important;outline:0!important;border-radius:0!important;
+  background:transparent!important;
+  filter:drop-shadow(0 2px 8px rgba(94,175,255,.2))!important;
+  transition:filter .3s ease,transform .3s ease;
+}
+#programs .domain-orbit-core:hover img{
+  filter:drop-shadow(0 2px 12px rgba(105,215,255,.38))!important;
+  transform:translateY(-1px);
+}
+#programs .domain-orbit-core span{display:none!important}
