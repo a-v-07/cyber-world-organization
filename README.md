@@ -103,3 +103,18 @@ Before a public release, verify:
 ---
 
 *Cyber World Organization (CWO) is the organization behind the public Cyberverse website. CyberNexus is presented as a CWO initiative, not as an unrelated organization.*
+
+
+## Code organisation and contributor guidelines
+
+Read **[DEVELOPMENT.md](DEVELOPMENT.md)** before making substantial visual or structural changes. The site is intentionally static-first; preserve its existing scene navigation and responsive behaviour.
+
+### Editing rules
+
+- Keep HTML semantic and group related regions with descriptive comments (header, scenes, directory, footer).
+- Keep CSS grouped by component/feature. Prefer editing the component's existing rule over adding another override at the bottom of the stylesheet.
+- Add a short comment for non-obvious layout, animation, accessibility, and fallback behaviour.
+- Use the original approved organisation/division logo assets. Never create a replacement logo or circular placeholder to imitate a missing brand image.
+- Keep JavaScript features in their relevant `js/` module where possible; use descriptive function names and explain non-obvious state or event handling.
+- Preserve keyboard access, responsive layouts, reduced-motion support, and meaningful image alt text.
+- Before committing, check the changed page at desktop and mobile widths, inspect the browser console, and verify every image URL.
