@@ -1206,7 +1206,22 @@
     directoryOverlay.classList.remove('is-open');
     directoryOverlay.setAttribute('aria-hidden','true');
     document.body.classList.remove('directory-open');
-    if (directoryOpenButton) directoryOpenButton.focus();
+    if (directoryOpenButton && document.contains(directoryOpenButton)) directoryOpenButton.focus();
+  }
+  // Defensive initial state: the full-screen directory must never remain over
+  // the Cyberverse after a reload or when browser history restores the page.
+  if (directoryOverlay && directoryOverlay.getAttribute('aria-hidden') !== 'false') {
+    directoryOverlay.classList.remove('is-open');
+    directoryOverlay.setAttribute('aria-hidden','true');
+    document.body.classList.remove('directory-open');
+  }
+  if (directoryOverlay) {
+    directoryOverlay.addEventListener('click', event => {
+      if (event.target === directoryOverlay) closeDirectory();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && directoryOverlay.classList.contains('is-open')) closeDirectory();
+    });
   }
   let activeDirectoryPage = 'home';
   // Keep the Events archive available as a real seventh full-screen destination,
