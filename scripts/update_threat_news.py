@@ -110,15 +110,42 @@ def extract_items(xml_bytes, fallback_source):
         source = fallback_source
         if "news.google.com" in link:
             source = fallback_source
+        feed_date = published.isoformat().replace("+00:00", "Z") if published else None
         found.append({
             "title": title[:260],
             "url": link,
             "source": source,
             "summary": summary,
-            "published": published.isoformat().replace("+00:00", "Z") if published else None,
+            "published": None,
+            "feedDate": feed_date,
+            "dateConfidence": "feed",
             "categories": categorize(title, summary),
         })
     return found
+def article_publication_date(url):
+    """Read publisher metadata; RSS update timestamps can differ from first publication."""
+    try:
+        request = urllib.request.Request(url, headers=HEADERS)
+        with urllib.request.urlopen(request, timeout=8) as response:
+            page = response.read(450_000).decode("utf-8", errors="replace")
+        patterns = [
+            r'<meta[^>]+(?:property|name)=["\']article:published_time["\'][^>]+content=["\']([^"\']+)["\']',
+            r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\']article:published_time["\']',
+            r'<meta[^>]+(?:name|property)=["\']datePublished["\'][^>]+content=["\']([^"\']+)["\']',
+            r'"datePublished"\s*:\s*"([^"]+)"',
+            r'<time[^>]+datetime=["\']([^"\']+)["\'][^>]*itemprop=["\']datePublished["\']',
+            r'<time[^>]+itemprop=["\']datePublished["\'][^>]*datetime=["\']([^"\']+)["\']',
+        ]
+        for pattern in patterns:
+            match = re.search(pattern, page, re.I)
+            if match:
+                parsed = parse_date(match.group(1))
+                if parsed and parsed <= NOW + timedelta(hours=12) and parsed >= NOW - timedelta(days=3650):
+                    return parsed
+        return None
+    except Exception:
+        return None
+
 def main():
     all_items, source_health = [], []
     for source, url in FEEDS:
@@ -142,12 +169,19 @@ def main():
             if new_date > old_date:
                 deduped[key] = item
     stories = list(deduped.values())
-    stories.sort(key=lambda item: item.get("published") or "", reverse=True)
-    stories = stories[:80]
+    stories.sort(key=lambda item: item.get("feedDate") or "", reverse=True)
+    stories = stories[:60]
+    # Verify first-publication metadata for the newest 40 stories.
+    for item in stories[:40]:
+        published = article_publication_date(item["url"])
+        if published:
+            item["published"] = published.isoformat().replace("+00:00", "Z")
+            item["dateConfidence"] = "article"
+    stories.sort(key=lambda item: (item.get("published") or item.get("feedDate") or ""), reverse=True)
     payload = {
         "generatedAt": NOW.isoformat().replace("+00:00", "Z"),
         "nextScheduledUpdate": (NOW.replace(minute=0, second=0, microsecond=0) + timedelta(hours=6 - NOW.hour % 6)).isoformat().replace("+00:00", "Z"),
-        "updateFrequency": "every 6 hours",
+        "updateFrequency": "hourly feed refresh; browser checks every 60 seconds",
         "sourcesChecked": source_health,
         "stories": stories,
     }
