@@ -126,7 +126,7 @@ def article_publication_date(url):
     """Read publisher metadata; RSS update timestamps can differ from first publication."""
     try:
         request = urllib.request.Request(url, headers=HEADERS)
-        with urllib.request.urlopen(request, timeout=8) as response:
+        with urllib.request.urlopen(request, timeout=6) as response:
             page = response.read(450_000).decode("utf-8", errors="replace")
         patterns = [
             r'<meta[^>]+(?:property|name)=["\']article:published_time["\'][^>]+content=["\']([^"\']+)["\']',
@@ -172,7 +172,7 @@ def main():
     stories.sort(key=lambda item: item.get("feedDate") or "", reverse=True)
     stories = stories[:60]
     # Verify first-publication metadata for the newest 40 stories.
-    for item in stories[:40]:
+    for item in stories[:20]:
         published = article_publication_date(item["url"])
         if published:
             item["published"] = published.isoformat().replace("+00:00", "Z")
