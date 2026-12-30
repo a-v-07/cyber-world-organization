@@ -1762,15 +1762,16 @@ html{height:auto!important;min-height:100%;overflow-y:auto!important;scroll-beha
    is presented as a logo. Keep the compact SVG symbol only for the favicon.
    ========================================================================== */
 
-/* The About scene uses a clean wordmark panel instead of a decorative orb. */
+/* About scene logo: no oval, frame, background, or border on any viewport. */
 .about-globe{
   width:clamp(220px, 30vw, 330px);
   height:auto;
-  aspect-ratio: 3 / 1;
-  border-radius:16px;
-  background:rgba(5,12,27,.72);
-  border:1px solid rgba(116,172,255,.28);
-  box-shadow:0 12px 38px rgba(0,0,0,.22);
+  aspect-ratio:3 / 1;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  overflow:visible!important;
   animation:none;
 }
 .about-globe img{
@@ -1780,6 +1781,11 @@ html{height:auto!important;min-height:100%;overflow-y:auto!important;scroll-beha
   height:auto;
   max-height:90px;
   object-fit:contain;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  clip-path:none!important;
   filter:drop-shadow(0 0 10px rgba(116,172,255,.2));
 }
 
@@ -1814,9 +1820,10 @@ html{height:auto!important;min-height:100%;overflow-y:auto!important;scroll-beha
   filter:drop-shadow(0 0 10px rgba(87,154,255,.2));
 }
 @media(max-width:650px){
-  /* Keep the CWO glow circular on mobile; a rounded rectangle here creates the unwanted box. */
-  .about-globe{width:min(72vw,260px);border-radius:50%;background:transparent;border:0;box-shadow:none}
-  .about-globe img{width:88%;max-height:70px}
+  /* Keep the official CWO wordmark unframed on mobile and desktop. */
+  .about-globe{width:min(72vw,260px);aspect-ratio:3 / 1;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;overflow:visible!important}
+  .about-globe:before,.about-globe:after{content:none!important;display:none!important}
+  .about-globe img{width:88%;height:auto;max-height:70px;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;clip-path:none!important;mix-blend-mode:normal}
   .domain-orbit-core{width:105px;height:48px;padding:5px 7px;border-radius:10px}
   .domain-orbit-core img{max-width:88px;max-height:34px}
   .directory-brand img{width:100px;max-height:42px}
@@ -1845,34 +1852,26 @@ html{height:auto!important;min-height:100%;overflow-y:auto!important;scroll-beha
 .directory-brand .cwo-brand-text-fallback,.cwo-footer-logo .cwo-brand-text-fallback{max-width:210px;font-size:16px}
 
 
-/* CWO cyber-planet mission update — blue/red palette, box-free logo, accessible orbit destinations. */
+/* CWO logo: retain the blue/red glow around the scene, but never frame or crop the logo. */
 .about-core{isolation:isolate;overflow:visible}
 .about-globe{
   position:relative;z-index:1;
-  background:
-    radial-gradient(ellipse at 28% 23%,rgba(113,177,255,.48),transparent 23%),
-    radial-gradient(ellipse at 70% 76%,rgba(255,54,83,.18),transparent 35%),
-    radial-gradient(circle at 35% 30%,#173d70 0%,#0a1d38 48%,#030813 76%);
-  border:1px solid rgba(91,153,255,.52);
-  box-shadow:inset -24px -20px 42px rgba(0,0,0,.78),inset 9px 7px 25px rgba(115,174,255,.18),0 0 38px rgba(54,125,255,.2),0 0 80px rgba(255,47,72,.08);
-  overflow:hidden;
+  width:clamp(220px,30vw,330px);
+  height:auto;aspect-ratio:3 / 1;
+  background:transparent!important;
+  border:0!important;border-radius:0!important;
+  box-shadow:none!important;overflow:visible!important;
+  animation:none;
 }
-.about-globe:before{
-  content:"";position:absolute;inset:-15%;border-radius:50%;pointer-events:none;
-  background:repeating-linear-gradient(14deg,transparent 0 18px,rgba(87,151,255,.13) 19px 20px,transparent 21px 31px);
-  transform:rotate(-18deg);mask-image:radial-gradient(circle,#000 25%,transparent 73%);
-  animation:cwo-planet-surface 36s linear infinite;
-}
-.about-globe:after{
-  content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;
-  background:linear-gradient(112deg,rgba(255,255,255,.12),transparent 24% 58%,rgba(255,43,69,.13) 78%,transparent);
-}
+.about-globe:before,.about-globe:after{content:none!important;display:none!important}
 .about-globe img{
-  position:relative;z-index:2;width:76%;height:76%;object-fit:contain;
-  border:0!important;border-radius:50%;background:transparent!important;
-  box-shadow:none!important;padding:0!important;
-  filter:drop-shadow(0 0 10px rgba(92,160,255,.7));
-  mix-blend-mode:screen;
+  position:relative;z-index:2;
+  display:block;width:86%;max-width:270px;height:auto;max-height:90px;
+  object-fit:contain;padding:0!important;
+  border:0!important;border-radius:0!important;
+  background:transparent!important;box-shadow:none!important;
+  clip-path:none!important;mix-blend-mode:normal;
+  filter:drop-shadow(0 0 10px rgba(92,160,255,.45));
 }
 .about-ring{border-color:rgba(67,139,255,.48);filter:drop-shadow(0 0 5px rgba(55,126,255,.2))}
 .ring-b{border-color:rgba(255,57,78,.42)}
@@ -1903,7 +1902,8 @@ html{height:auto!important;min-height:100%;overflow-y:auto!important;scroll-beha
 }
 @media(max-width:560px){
   .about-core{width:min(300px,76vw);bottom:6%}
-  .about-globe img{width:72%;height:72%}
+  .about-globe{width:min(72vw,260px);aspect-ratio:3 / 1}
+  .about-globe img{width:88%;height:auto;max-height:70px}
   .orbital-label{padding:9px 10px;font-size:8px;letter-spacing:.7px}
   .label-a{left:-2%}.label-b{right:-5%}.label-c{left:5%}
 }
