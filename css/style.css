@@ -2069,3 +2069,12 @@ h1,h2,h3,.scene-copy,.brand-name{
   outline:0!important;
   border-radius:50%!important;
 }
+
+
+/* CWO globe refinement: pure-black space, no ambient color grading or decorative background overlays. */
+body:before{background:#000!important}
+body{background:#000!important}
+.ambient{display:none!important}
+.scanlines,.cyber-grid,.light-streak{display:none!important}
+#cyberverse-canvas{filter:none!important;opacity:1!important}
+#starfield{opacity:.72!important}
