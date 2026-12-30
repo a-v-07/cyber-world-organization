@@ -36,7 +36,7 @@ export async function onRequestGet({ env }) {
       faqsResult,
       pagesResult
     ] = await Promise.all([
-      db.prepare("SELECT key, value FROM site_settings ORDER BY key").all(),
+      db.prepare("SELECT key, value FROM site_settings WHERE key IN ('organization_name', 'tagline') ORDER BY key").all(),
       db.prepare("SELECT slug, name, focus, description, logo_path, display_order FROM divisions WHERE is_published = 1 ORDER BY display_order, name").all(),
       db.prepare("SELECT slug, title, category, description, display_order FROM learning_paths WHERE is_published = 1 ORDER BY display_order, title").all(),
       db.prepare("SELECT slug, name, description, website_url, logo_path, display_order FROM partners WHERE is_published = 1 ORDER BY display_order, name").all(),
