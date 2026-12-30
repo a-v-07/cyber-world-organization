@@ -426,6 +426,69 @@
     const world = new THREE.Group();
     scene.add(world);
 
+    // Animated chrome-silver overlay restricted to India's actual GeoJSON boundary.
+    const indiaSilverCanvas = document.createElement('canvas');
+    indiaSilverCanvas.width = 2048; indiaSilverCanvas.height = 1024;
+    const indiaSilverCtx = indiaSilverCanvas.getContext('2d');
+    indiaSilverCtx.scale(2, 2);
+    const indiaSilverTexture = new THREE.CanvasTexture(indiaSilverCanvas);
+    indiaSilverTexture.colorSpace = THREE.SRGBColorSpace;
+    indiaSilverTexture.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 16);
+    let indiaSilverPolygons = [];
+    let indiaSilverLastDraw = 0;
+    function drawIndiaSilver(timeSeconds) {
+      if (!indiaSilverPolygons.length) return;
+      indiaSilverCtx.clearRect(0, 0, 1024, 512);
+      const shineX = ((timeSeconds * 150) % 1300) - 150;
+      indiaSilverCtx.save();
+      indiaSilverCtx.beginPath();
+      indiaSilverPolygons.forEach(poly => poly.forEach(ring => {
+        ring.forEach((point, index) => {
+          const x = (point[0] + 180) / 360 * 1024;
+          const y = (90 - point[1]) / 180 * 512;
+          if (index === 0) indiaSilverCtx.moveTo(x, y); else indiaSilverCtx.lineTo(x, y);
+        });
+        indiaSilverCtx.closePath();
+      }));
+      indiaSilverCtx.clip();
+      const silver = indiaSilverCtx.createLinearGradient(shineX - 180, 0, shineX + 180, 0);
+      silver.addColorStop(0, '#5b6875');
+      silver.addColorStop(.24, '#b9c5d0');
+      silver.addColorStop(.42, '#f8fdff');
+      silver.addColorStop(.5, '#ffffff');
+      silver.addColorStop(.58, '#dce8f2');
+      silver.addColorStop(.78, '#8f9eac');
+      silver.addColorStop(1, '#536171');
+      indiaSilverCtx.fillStyle = silver;
+      indiaSilverCtx.fillRect(0, 0, 1024, 512);
+      // Soft moving specular streak for a polished, liquid-metal shine.
+      const streak = indiaSilverCtx.createLinearGradient(shineX - 45, 0, shineX + 45, 0);
+      streak.addColorStop(0, 'rgba(255,255,255,0)');
+      streak.addColorStop(.5, 'rgba(255,255,255,.72)');
+      streak.addColorStop(1, 'rgba(255,255,255,0)');
+      indiaSilverCtx.fillStyle = streak;
+      indiaSilverCtx.fillRect(0, 0, 1024, 512);
+      indiaSilverCtx.restore();
+      // Bright, thin outline remains confined to India's border.
+      indiaSilverCtx.save();
+      indiaSilverCtx.beginPath();
+      indiaSilverPolygons.forEach(poly => poly.forEach(ring => {
+        ring.forEach((point, index) => {
+          const x = (point[0] + 180) / 360 * 1024;
+          const y = (90 - point[1]) / 180 * 512;
+          if (index === 0) indiaSilverCtx.moveTo(x, y); else indiaSilverCtx.lineTo(x, y);
+        });
+        indiaSilverCtx.closePath();
+      }));
+      indiaSilverCtx.strokeStyle = 'rgba(255,255,255,.98)';
+      indiaSilverCtx.lineWidth = 1.15;
+      indiaSilverCtx.shadowColor = 'rgba(205,235,255,.95)';
+      indiaSilverCtx.shadowBlur = 5;
+      indiaSilverCtx.stroke();
+      indiaSilverCtx.restore();
+      indiaSilverTexture.needsUpdate = true;
+    }
+
     // Procedural equirectangular map: no external image assets needed.
     function createWorldTexture() {
       const mapCanvas = document.createElement('canvas');
@@ -521,6 +584,16 @@
         // Engrave the actual country boundaries into the map texture itself:
         // a narrow dark recessed groove, then a restrained cyan/ice bevel highlight.
         // This is painted directly onto the sphere's map texture, not a separate shell.
+        const indiaFeature = geojson.features.find(feature => {
+          const name = feature && feature.properties && String(feature.properties.name || feature.properties.ADMIN || '');
+          return /^india$/i.test(name.trim());
+        });
+        if (indiaFeature && indiaFeature.geometry) {
+          const g = indiaFeature.geometry;
+          indiaSilverPolygons = g.type === 'Polygon' ? [g.coordinates] :
+            g.type === 'MultiPolygon' ? g.coordinates : [];
+          drawIndiaSilver(performance.now() / 1000);
+        }
         geojson.features.forEach(feature => {
           const geometry = feature && feature.geometry;
           if (!geometry) return;
@@ -595,6 +668,11 @@
     });
     const globe = new THREE.Mesh(globeGeometry, globeMaterial);
     core.add(globe);
+    const indiaSilverOverlay = new THREE.Mesh(
+      new THREE.SphereGeometry(3.815, 160, 128),
+      new THREE.MeshBasicMaterial({map: indiaSilverTexture, transparent: true, opacity: .98, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -1})
+    );
+    core.add(indiaSilverOverlay);
     const wireGlobe = new THREE.Mesh(
       new THREE.SphereGeometry(3.85, 48, 32),
       new THREE.MeshBasicMaterial({color: 0x75d9ff, wireframe: true, transparent: true, opacity: .006})
@@ -1018,6 +1096,10 @@
       camera.position.copy(scratchPosition);
       camera.lookAt(target);
 
+      if (indiaSilverPolygons.length && performance.now() - indiaSilverLastDraw > 55) {
+        drawIndiaSilver(clock.elapsedTime);
+        indiaSilverLastDraw = performance.now();
+      }
       if (autoMotion) {
         core.rotation.y += delta * .075;
         wireGlobe.rotation.y -= delta * .018;
