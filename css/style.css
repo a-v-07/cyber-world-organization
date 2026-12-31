@@ -2308,3 +2308,63 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
   transform:translateY(-1px);
 }
 #programs .domain-orbit-core span{display:none!important}
+
+
+/* CWO WEBSITE ADMINISTRATION — official IT credit and administrative contact in the global footer. */
+.cwo-admin-credit{
+  display:grid;
+  grid-template-columns:minmax(0,1.25fr) minmax(250px,.75fr);
+  gap:clamp(22px,4vw,52px);
+  align-items:center;
+  margin:clamp(24px,4vw,42px) 0 22px;
+  padding:clamp(20px,3vw,30px);
+  border:1px solid rgba(135,190,255,.2);
+  border-radius:20px;
+  background:linear-gradient(125deg,rgba(23,44,79,.36),rgba(25,12,28,.28));
+  box-shadow:inset 0 1px rgba(255,255,255,.06),0 12px 34px rgba(0,0,0,.16);
+}
+.cwo-admin-kicker,.cwo-admin-label{
+  display:block;
+  color:#ff7b8b;
+  font:500 10px/1.5 "DM Mono",monospace;
+  letter-spacing:1.35px;
+  text-transform:uppercase;
+}
+.cwo-admin-credit-heading h2{
+  margin:8px 0 10px;
+  color:#edf5ff;
+  font:600 clamp(21px,2.5vw,30px)/1.15 "Space Grotesk",sans-serif;
+  letter-spacing:-.035em;
+}
+.cwo-admin-credit-heading p{
+  max-width:58ch;
+  margin:0;
+  color:#b9c8de;
+  font-size:14px;
+  line-height:1.7;
+}
+.cwo-admin-credit-heading p strong{color:#f1f6ff;font-weight:600}
+.cwo-admin-contact{
+  display:flex;
+  flex-direction:column;
+  gap:7px;
+  padding-left:clamp(18px,3vw,30px);
+  border-left:1px solid rgba(143,190,255,.2);
+}
+.cwo-admin-name{color:#f5f8ff;font:600 21px/1.25 "Space Grotesk",sans-serif}
+.cwo-admin-role{color:#aebed5;font-size:12px;line-height:1.5}
+.cwo-admin-links{display:flex;flex-direction:column;align-items:flex-start;gap:7px;margin-top:6px}
+.cwo-admin-links a{
+  color:#9fdcff;
+  font-size:13px;
+  line-height:1.5;
+  text-decoration:none;
+  overflow-wrap:anywhere;
+  transition:color .2s ease;
+}
+.cwo-admin-links a:hover{color:#ff8795;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:650px){
+  .cwo-admin-credit{grid-template-columns:minmax(0,1fr);gap:20px;padding:19px;border-radius:16px}
+  .cwo-admin-contact{padding:17px 0 0;border-left:0;border-top:1px solid rgba(143,190,255,.2)}
+}
+@media(prefers-reduced-motion:reduce){.cwo-admin-links a{transition:none}}
