@@ -21,7 +21,7 @@
     stars = Array.from({length: count}, () => ({
       x: Math.random() * starWidth, y: Math.random() * starHeight,
       r: Math.random() < .08 ? Math.random() * 1.9 + 1.15 : Math.random() * 1.25 + .2, a: Math.random() * .7 + .18,
-      hue: [0, 28, 45, 125, 155, 180, 195, 215, 235, 265, 285, 315, 335, 350][Math.floor(Math.random() * 14)],
+      hue: 43,
       phase: Math.random() * Math.PI * 2, speed: Math.random() * .022 + .004
     }));
   }
@@ -58,12 +58,12 @@
       if (supernovaCooldown <= 0) {
         const x = starWidth * (.12 + Math.random() * .76);
         const y = starHeight * (.08 + Math.random() * .48);
-        supernovaBursts.push({x, y, life: 1, hue: [0, 28, 45, 125, 155, 180, 195, 215, 235, 265, 285, 315, 335, 350][Math.floor(Math.random() * 14)]});
+        supernovaBursts.push({x, y, life: 1, hue: 43});
         supernovaCooldown = 330 + Math.floor(Math.random() * 430);
         for (let n = 0; n < 14; n++) {
           const a = Math.random() * Math.PI * 2;
           const speed = 1.5 + Math.random() * 5;
-          shootingStars.push({x, y, vx: Math.cos(a) * speed, vy: Math.sin(a) * speed, length: 12 + Math.random() * 55, life: .65 + Math.random() * .35, hue: [190, 205, 215, 38, 0][Math.floor(Math.random() * 5)]});
+          shootingStars.push({x, y, vx: Math.cos(a) * speed, vy: Math.sin(a) * speed, length: 12 + Math.random() * 55, life: .65 + Math.random() * .35, hue: 43});
         }
       }
     }
@@ -92,9 +92,9 @@
       meteor.x += meteor.vx; meteor.y += meteor.vy; meteor.life -= .012;
       const trail = starContext.createLinearGradient(meteor.x, meteor.y, meteor.x - meteor.length, meteor.y - meteor.length * .42);
       trail.addColorStop(0, 'hsla(' + meteor.hue + ',100%,98%,' + Math.max(0, meteor.life) + ')');
-      trail.addColorStop(.16, 'hsla(' + ((meteor.hue + 36) % 360) + ',100%,78%,' + Math.max(0, meteor.life * .9) + ')');
-      trail.addColorStop(.48, 'hsla(' + ((meteor.hue + 92) % 360) + ',100%,68%,' + Math.max(0, meteor.life * .58) + ')');
-      trail.addColorStop(1, 'hsla(' + ((meteor.hue + 145) % 360) + ',100%,65%,0)');
+      trail.addColorStop(.16, 'hsla(43,100%,78%,' + Math.max(0, meteor.life * .9) + ')');
+      trail.addColorStop(.48, 'hsla(43,100%,68%,' + Math.max(0, meteor.life * .58) + ')');
+      trail.addColorStop(1, 'hsla(43,100%,65%,0)');
       starContext.beginPath(); starContext.moveTo(meteor.x, meteor.y);
       starContext.lineTo(meteor.x - meteor.length, meteor.y - meteor.length * .42);
       starContext.strokeStyle = trail; starContext.lineWidth = 1.5 + (1 - meteor.life) * 1.7;
