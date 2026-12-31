@@ -2468,7 +2468,7 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
 }
 @keyframes cwo-mobile-wordmark-pingpong{
   0%,10%{transform:translateX(0)}
-  45%,55%{transform:translateX(min(0px, calc(100vw - 310px)))}
+  45%,55%{transform:translateX(-20px)}
   90%,100%{transform:translateX(0)}
 }
 @media(max-width:430px){
