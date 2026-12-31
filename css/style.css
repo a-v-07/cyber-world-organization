@@ -2449,3 +2449,33 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
 @media(prefers-reduced-motion:reduce){
   .cwo-header-wordmark{animation:none!important;transform:none!important}
 }
+
+
+/* Mobile wordmark marquee: keep the logo and menu fixed while the long name glides left, then right. */
+.cwo-header-wordmark{
+  overflow:hidden;min-width:0;
+}
+.cwo-header-wordmark-track{
+  display:inline-block;width:max-content;max-width:none;
+  background:linear-gradient(105deg,#ff5b78 0%,#ffb84d 17%,#fff27a 30%,#58f0ff 48%,#7b8dff 66%,#d879ff 82%,#ff6b9b 100%);
+  background-size:220% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:cwo-prismatic-wordmark 8s linear infinite;
+}
+@media(max-width:650px){
+  .cwo-header-wordmark{flex:1 1 auto;display:block;white-space:nowrap;max-width:none}
+  .cwo-header-wordmark-track{animation:cwo-prismatic-wordmark 8s linear infinite,cwo-mobile-wordmark-pingpong 6s ease-in-out infinite}
+}
+@keyframes cwo-mobile-wordmark-pingpong{
+  0%,10%{transform:translateX(0)}
+  45%,55%{transform:translateX(min(0px, calc(100vw - 310px)))}
+  90%,100%{transform:translateX(0)}
+}
+@media(max-width:430px){
+  .site-header.cinematic-header .brand.cwo-main-brand{gap:7px;max-width:calc(100vw - 66px)}
+  .site-header.cinematic-header .brand.cwo-main-brand img{width:clamp(72px,21vw,88px)!important;height:46px!important}
+  .cwo-header-wordmark{font-size:clamp(13px,3.7vw,15px)}
+}
+@media(prefers-reduced-motion:reduce){
+  .cwo-header-wordmark-track{animation:none!important;transform:none!important}
+}
