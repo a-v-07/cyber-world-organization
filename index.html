@@ -7,7 +7,7 @@
 <link rel="icon" href="/assets/cwo-symbol.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=desktop-wordmark-large-20270102">
+<link rel="stylesheet" href="css/style.css?v=cwo-visual-terminal-update-20270102">
 </head>
 <body class="cinematic-mode">
 <canvas id="starfield" aria-hidden="true"></canvas><canvas id="cyberverse-canvas" aria-hidden="true"></canvas>
@@ -60,7 +60,47 @@
 <!-- SCENE 02: THREATSCAPE — defensive cybersecurity visualisation. -->
 <section id="domains" class="experience-scene" data-scene-destination="domains" aria-label="Cybersecurity threatscape">
 <div class="scene-copy scene-copy-left"><div class="eyebrow red"><i></i> THE DIGITAL THREATSCAPE</div><h2>EVERY SIGNAL<br>HAS A <span class="gradient-text">STORY.</span></h2><p>Explore the patterns behind breaches, phishing, malware, identity abuse, exposed systems, and emerging AI risks—through defensive, educational visualisations.</p><div class="threat-tags"><span>BREACH SIMULATION</span><span>THREAT INTELLIGENCE</span><span>INCIDENT RESPONSE</span></div><button class="btn ghost scene-cta" type="button" data-scene-destination="programs">Explore defence systems <span>→</span></button></div>
-<div class="glass-panel threat-console"><div class="console-top"><span><i></i> THREAT MONITOR / SIMULATION</span><span>DEMO DATA</span></div><div class="signal-map"><div class="signal-core"></div><i class="signal-node n1"></i><i class="signal-node n2"></i><i class="signal-node n3"></i><i class="signal-node n4"></i><i class="signal-node n5"></i><b class="signal-line l1"></b><b class="signal-line l2"></b><b class="signal-line l3"></b><b class="signal-line l4"></b></div><div class="threat-readouts"><div><small>ATTACK SURFACE</small><strong>VISUALISED</strong></div><div><small>INCIDENT FLOW</small><strong class="mint">TRACEABLE</strong></div><div><small>MODE</small><strong class="rose">SIMULATION</strong></div></div><p class="console-note">Illustrative scenarios only · no live targets or real incident claims</p></div>
+<div class="glass-panel threat-console" aria-label="Global threat monitor">
+  <div class="console-top"><span><i></i> GLOBAL THREAT MONITOR</span><span>ATTACK PANEL</span></div>
+  <div class="signal-map world-map-panel" aria-label="World map showing attack signals by region">
+    <div class="world-map-grid" aria-hidden="true"></div>
+    <svg class="world-map-svg" viewBox="0 0 640 320" role="img" aria-label="Cyan and green world map with red attack paths">
+      <defs>
+        <linearGradient id="worldLandFill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#54f0ef" stop-opacity=".72"/><stop offset="1" stop-color="#1b8c9b" stop-opacity=".35"/></linearGradient>
+        <linearGradient id="worldAttackLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff465f" stop-opacity=".12"/><stop offset=".5" stop-color="#ff465f"/><stop offset="1" stop-color="#ff9c9c" stop-opacity=".15"/></linearGradient>
+      </defs>
+      <g class="world-continents" fill="url(#worldLandFill)" stroke="#73f8ef" stroke-opacity=".65" stroke-width="1.4">
+        <path d="M45 67 70 43 104 35 131 46 149 41 168 57 157 76 139 80 128 101 109 111 102 135 83 141 74 126 56 118 48 96Z"/>
+        <path d="M132 145 154 153 169 178 163 203 178 224 168 252 151 282 140 266 137 240 121 214 116 186Z"/>
+        <path d="M211 62 231 48 257 52 268 67 290 64 304 76 291 91 267 91 253 109 234 103 221 84Z"/>
+        <path d="M250 112 278 111 298 129 306 157 293 186 281 216 264 238 251 216 247 189 233 166 237 140Z"/>
+        <path d="M296 73 327 52 366 48 393 59 425 53 453 66 480 65 507 84 537 91 553 111 535 125 514 120 499 135 476 132 461 151 440 145 422 159 405 145 384 150 368 130 349 126 337 105 314 100Z"/>
+        <path d="M351 155 375 151 393 166 400 190 388 211 373 226 357 214 349 190Z"/>
+        <path d="M465 181 490 174 511 184 525 201 515 217 496 212 480 201Z"/>
+        <path d="M542 237 556 231 568 240 565 252 551 254Z"/>
+        <path d="M184 36 193 28 203 34 200 44 190 46Z"/>
+      </g>
+      <g class="world-attack-paths" fill="none" stroke="url(#worldAttackLine)" stroke-width="2">
+        <path d="M91 88 Q240 12 383 92"/><path d="M146 184 Q288 66 443 112"/><path d="M387 95 Q468 42 516 104"/><path d="M270 160 Q360 205 496 198"/><path d="M92 88 Q120 190 151 224"/><path d="M443 112 Q455 153 495 198"/>
+      </g>
+      <g class="world-attack-points">
+        <circle cx="91" cy="88" r="5"/><circle cx="146" cy="184" r="4"/><circle cx="383" cy="92" r="5"/><circle cx="443" cy="112" r="4"/><circle cx="496" cy="198" r="5"/><circle cx="151" cy="224" r="3"/>
+      </g>
+      <g class="world-map-labels" fill="#a8ffff" font-family="DM Mono,monospace" font-size="10" letter-spacing="1">
+        <text x="60" y="158">N. AMERICA</text><text x="232" y="257">S. AMERICA</text><text x="333" y="40">EUROPE</text><text x="390" y="168">ASIA</text><text x="346" y="243">AFRICA</text><text x="502" y="226">OCEANIA</text>
+      </g>
+    </svg>
+    <div class="world-scan-beam" aria-hidden="true"></div>
+    <span class="world-map-status"><i></i> GLOBAL SIGNAL SCAN</span>
+  </div>
+  <div class="attack-feed-heading"><span>INBOUND ATTACK SIGNALS</span><span class="attack-feed-live">MONITORING <i></i></span></div>
+  <div class="attack-feed" aria-live="polite">
+    <div class="attack-feed-row"><span class="attack-feed-dot"></span><code>185.220.101.47</code><strong>US → DE</strong><em>Credential probing</em></div>
+    <div class="attack-feed-row"><span class="attack-feed-dot"></span><code>45.155.205.233</code><strong>RU → GB</strong><em>Port scanning</em></div>
+    <div class="attack-feed-row"><span class="attack-feed-dot"></span><code>103.152.18.91</code><strong>IN → SG</strong><em>Botnet signal</em></div>
+  </div>
+  <div class="threat-readouts"><div><small>REGIONS</small><strong>06 TRACKED</strong></div><div><small>ALERTS</small><strong class="rose">ELEVATED</strong></div><div><small>NETWORK</small><strong class="mint">SCANNING</strong></div></div>
+</div>
 <div class="scene-foot"><span>02 <i>/</i> 08</span><span class="foot-line"></span><span>OBSERVE · UNDERSTAND · DEFEND</span></div>
 </section>
 <!-- SCENE 03: EXPLORE — domain cards and orbit artwork. -->
@@ -336,4 +376,15 @@
 
 
 <script src="js/site-helpers.js?v=csp-inline-fix-20261230" defer></script>
+
+<div class="cwo-terminal-launcher-wrap">
+  <button type="button" class="cwo-terminal-launcher" id="cwo-terminal-open" aria-controls="cwo-terminal" aria-expanded="false"><span class="cwo-terminal-prompt">›_</span><span>CWO CLI</span></button>
+</div>
+<section class="cwo-terminal" id="cwo-terminal" aria-label="CWO website command terminal" aria-hidden="true">
+  <header class="cwo-terminal-header"><div><span class="cwo-terminal-kicker">CYBER WORLD ORGANIZATION</span><strong>Website Terminal</strong></div><button type="button" id="cwo-terminal-close" aria-label="Close terminal">×</button></header>
+  <div class="cwo-terminal-output" id="cwo-terminal-output" role="log" aria-live="polite"><p class="cwo-terminal-line cwo-terminal-muted">CWO SITE INTERFACE · READY</p><p class="cwo-terminal-line">Type <code>help</code> to view supported commands.</p></div>
+  <form class="cwo-terminal-form" id="cwo-terminal-form" autocomplete="off"><label for="cwo-terminal-input" aria-label="Enter a website command">cwo@site <span>~</span> $</label><input id="cwo-terminal-input" name="command" type="text" spellcheck="false" autocapitalize="off" placeholder="help, open threatscape…" aria-label="Website command"><button type="submit" aria-label="Run command">↵</button></form>
+  <p class="cwo-terminal-foot">Website controls only · no server shell access</p>
+</section>
+<script src="js/virtual-terminal.js?v=cwo-cli-20270102" defer></script>
 </body></html>
