@@ -2879,3 +2879,20 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
 #domains .attack-feed-row.is-entering{animation:attack-feed-rise .42s cubic-bezier(.2,.75,.25,1) both}
 @keyframes attack-feed-rise{from{opacity:0;transform:translateY(18px);filter:blur(2px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
 @media(max-width:650px){#network .network-status-note{grid-column:1;grid-row:auto;margin-top:0;font-size:6px}#network .network-links{grid-template-rows:auto}}
+
+/* Accurate geographic map layer + unmistakably moving scan sweep. */
+#domains .world-map-panel{position:relative;overflow:hidden;isolation:isolate}
+#domains .world-map-svg{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:1;overflow:hidden}
+#domains .world-country-shapes path{fill:url(#worldLandFill);stroke:#8efff5;stroke-opacity:.7;stroke-width:.72;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+#domains .world-country-shapes path:hover{fill:#79fff4;fill-opacity:.85}
+#domains .world-attack-paths{stroke-dasharray:10 9;animation:accurate-attack-flow 1.45s linear infinite}
+#domains .world-attack-points circle{fill:#ff405d;stroke:#ffc1c9;stroke-width:1.5;filter:drop-shadow(0 0 6px rgba(255,58,83,.95));transform-box:fill-box;transform-origin:center;animation:world-attack-pulse .85s ease-in-out infinite alternate}
+#domains .world-attack-points circle:nth-child(2n){animation-delay:-.45s}
+#domains .world-scan-beam{position:absolute;z-index:3;top:0;bottom:0;left:-35%;width:32%;pointer-events:none;background:linear-gradient(90deg,transparent 0%,rgba(73,255,245,.05) 18%,rgba(73,255,245,.25) 48%,rgba(73,255,245,.68) 50%,rgba(73,255,245,.22) 58%,rgba(73,255,245,.04) 82%,transparent 100%);filter:blur(1px);border-right:1px solid rgba(124,255,250,.75);box-shadow:8px 0 26px rgba(44,255,244,.2);animation:accurate-scan-sweep 2.7s linear infinite!important}
+#domains .world-scan-beam:after{content:"";position:absolute;inset:0 -18px;background:linear-gradient(90deg,transparent,rgba(56,255,244,.12),transparent)}
+#domains .world-map-grid{z-index:0}
+#domains .world-map-status{z-index:4}
+#domains .world-map-panel.is-rescanning .world-scan-beam{animation-duration:1.05s!important}
+@keyframes accurate-scan-sweep{0%{left:-35%;opacity:.4}8%{opacity:1}92%{opacity:1}100%{left:105%;opacity:.35}}
+@keyframes accurate-attack-flow{to{stroke-dashoffset:-38}}
+@media(prefers-reduced-motion:reduce){#domains .world-scan-beam{animation:accurate-scan-sweep 7s linear infinite!important}#domains .world-attack-paths{animation:accurate-attack-flow 7s linear infinite}}
