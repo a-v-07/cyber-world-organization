@@ -2717,3 +2717,155 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
 @media(prefers-reduced-motion:reduce){
   #domains .world-attack-paths,#domains .world-attack-points circle,#domains .world-scan-beam,.cwo-terminal-launcher,.cwo-terminal{animation:none!important;transition:none!important}
 }
+
+
+/* CWO POLISH PASS 02 — consistent rounded surfaces, compact logo, responsive content flow. */
+:where(.glass-panel,.threat-console,.threat-intel-shell,.division-card,.partner-card,.orbit-card,.learning-path-strip button,.network-links,.network-link-list a,.network-link-list button,.threat-intel-shell .intel-filters button,.intel-search,.intel-story,.intel-empty,.directory-feature-grid>div,.directory-db-card,.events-content,.notice-card){
+  border-image:none!important;
+  outline:0!important;
+  border-radius:18px!important;
+  box-sizing:border-box;
+}
+:where(.glass-panel,.threat-console,.threat-intel-shell,.division-card,.partner-card,.orbit-card,.learning-path-strip button,.network-links,.network-link-list a,.network-link-list button,.intel-filters button,.intel-search,.intel-story,.intel-empty,.directory-feature-grid>div,.directory-db-card){
+  box-shadow:0 10px 30px rgba(0,0,0,.17),inset 0 1px rgba(255,255,255,.055)!important;
+}
+#programs .domain-orbit-menu{width:min(470px,43vw);height:min(470px,62vh)}
+#programs .domain-orbit-core{width:132px!important;height:132px!important}
+#programs .domain-orbit-core img{width:118px!important;height:118px!important;max-width:118px!important;max-height:118px!important}
+#programs .orbit-card{width:clamp(142px,14vw,164px);min-height:100px;padding:12px 13px;border-radius:18px!important}
+#programs .orbit-card small{font-size:8px;letter-spacing:.8px}
+#programs .orbit-card strong{font-size:clamp(11px,.92vw,13px);line-height:1.25;overflow-wrap:anywhere}
+#programs .orbit-card>span:last-child{font-size:9px;line-height:1.35;overflow-wrap:anywhere}
+#programs .domain-symbol{font-size:19px}
+#domains .world-map-panel{overflow:hidden;border-radius:20px!important}
+#domains .world-map-svg{overflow:hidden}
+#domains .world-country-borders{fill:none;stroke:#a1fffb;stroke-opacity:.48;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+#domains .world-map-grid{opacity:.65}
+#domains .attack-feed-live{gap:6px;white-space:nowrap}
+#domains .attack-feed-live b{font-weight:400;color:#9ab6ca;font-size:7px;letter-spacing:.4px}
+#domains .attack-feed{position:relative;overflow:hidden;min-height:116px;max-height:154px;mask-image:linear-gradient(180deg,transparent 0,#000 10%,#000 90%,transparent 100%)}
+#domains .attack-feed-row{transition:opacity .35s,transform .35s;will-change:transform;grid-template-columns:6px minmax(92px,1.1fr) auto minmax(86px,1fr);border-radius:12px!important;border-image:none!important}
+#domains .attack-feed-row.is-entering{animation:attack-feed-enter .42s cubic-bezier(.2,.75,.25,1) both}
+#domains .attack-feed-row.is-exiting{opacity:0;transform:translateY(14px) scale(.98)}
+#domains .attack-feed-row:nth-child(odd){background:linear-gradient(90deg,rgba(255,62,92,.075),rgba(5,14,27,.62))}
+#domains .attack-feed-row:nth-child(even){background:linear-gradient(90deg,rgba(50,166,255,.07),rgba(5,14,27,.62))}
+#domains .attack-feed-row.is-glitching{animation:attack-row-glitch .24s steps(2,end) 1}
+#domains .world-map-panel.is-rescanning .world-scan-beam{animation-duration:1.1s}
+#domains .world-map-panel.is-rescanning .world-attack-points circle{animation-duration:.5s}
+#domains .world-map-panel.is-glitching{filter:saturate(1.3) contrast(1.08)}
+#domains .world-map-panel.is-glitching:after{content:"";position:absolute;z-index:4;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,transparent 0 9px,rgba(255,70,95,.08) 10px,transparent 11px);animation:threat-glitch .16s steps(2,end) 1}
+#domains .threat-feed-note{margin:8px 2px 0;color:#718ba8;font:7px/1.45 var(--mono);letter-spacing:.2px}
+@keyframes attack-feed-enter{from{opacity:0;transform:translateY(-18px);filter:blur(2px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@keyframes attack-row-glitch{0%,100%{transform:translateX(0);filter:none}30%{transform:translateX(2px);filter:hue-rotate(25deg)}65%{transform:translateX(-2px);filter:contrast(1.7)}}
+@keyframes threat-glitch{0%{opacity:.1;transform:translateX(-3px)}50%{opacity:.75;transform:translateX(2px)}100%{opacity:0;transform:translateX(0)}}
+#divisions.experience-scene{overflow-y:auto;overflow-x:hidden;gap:clamp(12px,1.7vh,18px);padding-top:clamp(86px,10vh,108px);padding-bottom:76px}
+#divisions .catalog-heading h2{font-size:clamp(28px,3.3vw,43px);line-height:1.04;letter-spacing:-.9px;margin:7px 0 8px}
+#divisions .catalog-heading p{font-size:clamp(11px,.9vw,13px);line-height:1.5}
+#divisions .division-grid{flex:0 0 auto;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:minmax(118px,auto);gap:12px}
+#divisions .division-card{grid-template-columns:44px minmax(0,1fr);grid-template-rows:auto auto auto;align-content:center;align-items:start;column-gap:12px;row-gap:6px;min-height:118px;padding:15px;border-radius:18px!important;border:1px solid rgba(117,177,245,.16)!important;text-align:left;overflow:hidden}
+#divisions .division-card img{grid-column:1;grid-row:1/4;width:42px;height:42px;border-radius:12px;align-self:start}
+#divisions .division-card small{font-size:8px;line-height:1.3;letter-spacing:.9px}
+#divisions .division-card strong{font-size:clamp(11px,.95vw,13px);line-height:1.3;overflow-wrap:anywhere}
+#divisions .division-card>span:not(.division-mark){font-size:clamp(10px,.8vw,11px);line-height:1.45;overflow-wrap:anywhere}
+#divisions .catalog-actions{gap:9px;margin-top:0}
+#divisions .catalog-actions .btn{min-height:36px;padding:9px 13px;border-radius:999px!important;font-size:9px}
+#network.experience-scene{height:auto;min-height:100svh;max-height:none;overflow-y:auto;overflow-x:hidden;justify-content:flex-start;gap:clamp(10px,1.3vh,16px);padding-top:clamp(82px,9vh,104px);padding-bottom:82px}
+#network .catalog-heading h2{font-size:clamp(27px,3.1vw,42px);line-height:1.03;letter-spacing:-.8px;margin:7px 0 8px}
+#network .catalog-heading p{font-size:clamp(11px,.9vw,13px);line-height:1.5;max-width:650px}
+#network .learning-path-strip{gap:10px}
+#network .learning-path-strip button{min-height:70px;display:grid;grid-template-columns:64px minmax(0,1fr);align-content:center;align-items:center;column-gap:12px;row-gap:4px;padding:12px 15px;text-align:left;border:1px solid rgba(117,177,245,.16)!important;border-radius:17px!important}
+#network .learning-path-strip button small{grid-row:1/3;align-self:center;font-size:8px;letter-spacing:.9px}
+#network .learning-path-strip button strong{font-size:clamp(11px,.9vw,13px);line-height:1.25}
+#network .learning-path-strip button span{font-size:clamp(9px,.75vw,11px);line-height:1.35}
+#network .partner-grid{gap:10px}
+#network .partner-card{min-height:98px;padding:10px;gap:5px;border-radius:17px!important;border:1px solid rgba(117,177,245,.15)!important}
+#network .partner-card img{height:36px;max-width:125px;border-radius:9px}
+#network .partner-card strong{font-size:clamp(10px,.82vw,12px);line-height:1.25;overflow-wrap:anywhere}
+#network .partner-card small{font-size:8px;line-height:1.3}
+#network .network-links{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:16px;padding:16px 18px;border-radius:20px!important;border:1px solid rgba(117,177,245,.15)!important}
+#network .network-links>div:first-child{min-width:0;gap:7px}
+#network .network-links small{font-size:8px;letter-spacing:1px}
+#network .network-links strong{font-size:clamp(14px,1.2vw,17px);line-height:1.3}
+#network .network-links span{font-size:clamp(10px,.8vw,11px);line-height:1.45}
+#network .directory-open{grid-column:1;justify-self:start;min-height:32px!important;width:auto!important;max-width:max-content;padding:7px 11px!important;margin-top:5px;font-size:8px!important;border-radius:999px!important}
+#network .network-link-list{grid-column:2;grid-row:1/3;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+#network .network-link-list button,#network .network-link-list a{min-height:32px;display:flex;align-items:center;justify-content:center;padding:8px 9px;font-size:clamp(8px,.68vw,9px);line-height:1.3;border-radius:12px!important;overflow-wrap:anywhere}
+#network .social-links{min-height:22px}
+#network .social-pending{font-size:8px;color:#6f86a5;text-align:center}
+#threat-intelligence.experience-scene{height:100svh;min-height:100svh;overflow-y:auto;overflow-x:hidden;padding:clamp(82px,9vh,104px) clamp(14px,3vw,36px) 74px}
+#threat-intelligence .threat-intel-shell{width:min(1100px,100%);max-height:none;margin:0 auto;border:1px solid rgba(117,177,245,.16)!important;border-radius:22px!important;overflow:hidden}
+#threat-intelligence .intel-header h2{font-size:clamp(26px,3.4vw,42px);line-height:1.08}
+#threat-intelligence .intel-header p{font-size:clamp(11px,.9vw,13px);line-height:1.5}
+#threat-intelligence .intel-filters button,#threat-intelligence .intel-search,#threat-intelligence .intel-stories>*{border-image:none!important;border-radius:14px!important}
+#threat-intelligence .intel-story{min-width:0;overflow-wrap:anywhere}
+#threat-intelligence .intel-story h3{font-size:clamp(12px,.95vw,15px);line-height:1.35;overflow-wrap:anywhere}
+#threat-intelligence .intel-story p{font-size:clamp(10px,.8vw,12px);line-height:1.5}
+@media(max-width:1050px){
+ #programs .domain-orbit-menu{width:min(100%,470px);height:440px}
+ #programs .domain-orbit-core{width:132px!important;height:132px!important}
+ #programs .domain-orbit-core img{width:118px!important;height:118px!important}
+ #divisions.experience-scene{height:auto;min-height:100svh;overflow-y:auto;padding:86px 22px 78px}
+ #divisions .division-grid{grid-auto-rows:minmax(120px,auto)}
+ #network.experience-scene{height:auto;min-height:100svh;overflow-y:auto;padding:84px 22px 80px}
+ #network .network-links{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ #threat-intelligence.experience-scene{height:auto;min-height:100svh;padding:84px 20px 78px}
+}
+@media(max-width:650px){
+ #programs .domain-orbit-menu{width:min(100%,400px);height:410px}
+ #programs .domain-orbit-core{width:116px!important;height:116px!important}
+ #programs .domain-orbit-core img{width:104px!important;height:104px!important}
+ #programs .orbit-card{width:clamp(130px,38vw,150px);min-height:88px;padding:9px}
+ #programs .orbit-card strong{font-size:10px}
+ #programs .orbit-card>span:last-child{font-size:8px}
+ #programs .card-web,#programs .card-forensics{top:5%}
+ #programs .card-ctf,#programs .card-osint{bottom:3%}
+ #programs .card-ai{top:0}
+ #domains .attack-feed-row{grid-template-columns:6px minmax(0,1fr) auto;gap:7px}
+ #domains .attack-feed-row em{grid-column:2/4;text-align:left}
+ #domains .attack-feed-live{font-size:6px}
+ #divisions.experience-scene{padding:80px 13px 74px;gap:12px}
+ #divisions .catalog-heading h2{font-size:clamp(25px,7vw,34px);letter-spacing:-.5px}
+ #divisions .catalog-heading p{font-size:10px}
+ #divisions .division-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(138px,auto);gap:8px}
+ #divisions .division-card{grid-template-columns:30px minmax(0,1fr);column-gap:8px;row-gap:5px;min-height:138px;padding:10px;border-radius:15px!important}
+ #divisions .division-card img{width:28px;height:28px;border-radius:8px}
+ #divisions .division-card small{font-size:7px;letter-spacing:.4px}
+ #divisions .division-card strong{font-size:10px;line-height:1.25}
+ #divisions .division-card>span:not(.division-mark){font-size:9px;line-height:1.35}
+ #divisions .catalog-actions .btn{min-height:32px;padding:7px 9px;font-size:8px}
+ #network.experience-scene{padding:78px 13px 76px;gap:12px}
+ #network .catalog-heading h2{font-size:clamp(24px,6.5vw,32px);letter-spacing:-.45px}
+ #network .catalog-heading p{font-size:10px;line-height:1.4}
+ #network .learning-path-strip{grid-template-columns:1fr;gap:7px}
+ #network .learning-path-strip button{grid-template-columns:54px minmax(0,1fr);min-height:56px;padding:9px 11px;column-gap:9px}
+ #network .learning-path-strip button strong{font-size:11px}
+ #network .learning-path-strip button span{font-size:9px}
+ #network .partner-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ #network .partner-card{min-height:86px;padding:8px}
+ #network .partner-card img{height:29px;max-width:112px}
+ #network .partner-card strong{font-size:10px}
+ #network .partner-card small{font-size:7px}
+ #network .network-links{grid-template-columns:1fr;gap:10px;padding:13px;border-radius:17px!important}
+ #network .network-links>div:first-child{grid-column:1}
+ #network .network-links strong{font-size:14px}
+ #network .network-links span{font-size:10px;line-height:1.45}
+ #network .directory-open{grid-column:1;grid-row:auto;min-height:30px!important}
+ #network .network-link-list{grid-column:1;grid-row:auto;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ #network .network-link-list button,#network .network-link-list a{min-height:30px;padding:7px 6px;font-size:8px}
+ #network .social-links{margin-top:0}
+ #threat-intelligence.experience-scene{padding:76px 11px 74px}
+ #threat-intelligence .threat-intel-shell{padding:13px;border-radius:18px!important}
+ #threat-intelligence .intel-header h2{font-size:26px}
+ #threat-intelligence .intel-header p{font-size:10px}
+ #threat-intelligence .intel-toolbar{gap:8px;flex-wrap:wrap}
+ #threat-intelligence .intel-filters{gap:5px}
+ #threat-intelligence .intel-filters button{font-size:8px;padding:7px 8px}
+ #threat-intelligence .intel-search{min-height:38px}
+ #threat-intelligence .intel-summary{gap:7px;flex-wrap:wrap;font-size:8px}
+ #threat-intelligence .intel-story{padding:11px;border-radius:14px!important}
+ #threat-intelligence .intel-story h3{font-size:12px}
+ #threat-intelligence .intel-story p{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){
+ #domains .attack-feed-row.is-entering,#domains .attack-feed-row.is-glitching,#domains .world-map-panel.is-glitching:after{animation:none!important}
+}
