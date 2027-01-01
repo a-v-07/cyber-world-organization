@@ -17,16 +17,32 @@ NOW = datetime.now(timezone.utc)
 HEADERS = {"User-Agent": "CWO-Threat-Intelligence/1.0 (+https://cyber-world-organization.pages.dev/)"}
 
 GOOGLE_QUERIES = [
-    "India cyber attack bank cyber fraud",
-    "ransomware cyberattack data breach investigation",
-    "cybersecurity vulnerability exploit incident",
-    "United States cyberattack data breach ransomware 2027",
-    "global cyber attack incident breach Europe Asia Australia 2027",
+    "India cyber attack bank cyber fraud UPI digital arrest",
+    "ransomware cyberattack data breach investigation malware",
+    "cybersecurity vulnerability exploit CVE security advisory patch",
+    "United States cyberattack data breach ransomware",
+    "global cyber attack incident breach Europe Asia Australia Africa",
+    "CERT-In cybersecurity advisory vulnerability",
+    "CISA cybersecurity advisory exploited vulnerability",
+    "phishing scam fraud identity theft payment app banking",
+    "cloud SaaS supply chain cyber incident data leak",
+    "OT ICS industrial control system cybersecurity advisory",
+    "data breach exposed database account takeover credential theft",
+    "botnet DDoS malware infostealer cybercrime investigation",
 ]
 FEEDS = [
     ("BleepingComputer", "https://www.bleepingcomputer.com/feed/"),
     ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews"),
     ("SecurityWeek", "https://feeds.feedburner.com/securityweek"),
+    ("Krebs on Security", "https://krebsonsecurity.com/feed/"),
+    ("SANS Internet Storm Center", "https://isc.sans.edu/rssfeed.xml"),
+    ("Google News · CERT-In advisories", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[5]) + "&hl=en-IN&gl=IN&ceid=IN:en"),
+    ("Google News · CISA advisories", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[6]) + "&hl=en&gl=US&ceid=US:en"),
+    ("Google News · phishing & financial fraud", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[7]) + "&hl=en&gl=US&ceid=US:en"),
+    ("Google News · cloud & supply chain", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[8]) + "&hl=en&gl=US&ceid=US:en"),
+    ("Google News · OT / ICS security", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[9]) + "&hl=en&gl=US&ceid=US:en"),
+    ("Google News · data exposure & identity", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[10]) + "&hl=en&gl=US&ceid=US:en"),
+    ("Google News · botnets & malware", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[11]) + "&hl=en&gl=US&ceid=US:en"),
     ("Google News · India & banking", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[0]) + "&hl=en-IN&gl=IN&ceid=IN:en"),
     ("Google News · incidents", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[1]) + "&hl=en&gl=US&ceid=US:en"),
     ("Google News · vulnerabilities", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[2]) + "&hl=en&gl=US&ceid=US:en"),
@@ -229,9 +245,9 @@ def main():
                 deduped[key] = item
     stories = list(deduped.values())
     stories.sort(key=lambda item: item.get("feedDate") or "", reverse=True)
-    stories = stories[:60]
+    stories = stories[:120]
     # Verify first-publication metadata for the newest 40 stories.
-    for item in stories[:20]:
+    for item in stories[:35]:
         published = article_publication_date(item["url"])
         if published:
             item["published"] = published.isoformat().replace("+00:00", "Z")
