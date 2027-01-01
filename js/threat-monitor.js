@@ -100,77 +100,83 @@
   function drawNewsDots() {
     if(!mapLoaded)return;
     svg.querySelector('.news-country-dots')?.remove();
-    const layer=el('g',{class:'news-country-dots','aria-label':'Country markers from public cyber news'});
+    const layer=el('g',{class:'news-country-dots','aria-label':'Markers for countries mentioned in recent cyber reports'});
     svg.appendChild(layer);
-    const countries=currentCountries();
-    if(!countries.length){
-      panel.classList.add('no-news-country-signals');
-      updateStatus();
-      return;
-    }
+    const counts=new Map();
+    signals.forEach(s=>{const c=String(s.country||'').toUpperCase();if(countryMeta[c])counts.set(c,(counts.get(c)||0)+1);});
+    const countries=Array.from(counts,([code,count])=>({...countryMeta[code],code,count}));
+    if(!countries.length){panel.classList.add('no-news-country-signals');updateStatus();return;}
     panel.classList.remove('no-news-country-signals');
-    // A handful of independent dots; there are deliberately no connecting lines.
-    const count=Math.min(12,Math.max(5,countries.length+2));
-    for(let i=0;i<count;i++){
-      const country=countries[Math.floor(Math.random()*countries.length)];
-      const [x,y]=markerPoint(country);
-      const dot=el('circle',{cx:x,cy:y,r:3.4+Math.random()*1.8,class:'news-attack-dot',fill:'#ff304f','data-country':country.code,'aria-label':'News mention: '+country.name});
-      const halo=el('circle',{cx:x,cy:y,r:7,class:'news-attack-halo','data-country':country.code});
-      layer.append(halo,dot);
-      moveDot(dot,halo,countries,1800+Math.random()*3200);
-    }
-    updateStatus();
-  }
-  function moveDot(dot,halo,countries,delay) {
-    window.setTimeout(()=>{
-      if(!dot.isConnected)return;
-      const options=countries.filter(c=>c.code!==dot.dataset.country);
-      const target=options.length?options[Math.floor(Math.random()*options.length)]:countries[Math.floor(Math.random()*countries.length)];
-      if(!target)return;
-      const [x0,y0]=[Number(dot.getAttribute('cx')),Number(dot.getAttribute('cy'))];
-      const [x1,y1]=markerPoint(target);
-      const start=performance.now(),duration=1600+Math.random()*1800;
-      dot.dataset.country=target.code;halo.dataset.country=target.code;
-      function step(now){
-        if(!dot.isConnected)return;
-        const t=Math.min(1,(now-start)/duration),e=t*t*(3-2*t);
-        const x=x0+(x1-x0)*e,y=y0+(y1-y0)*e;
-        dot.setAttribute('cx',x);dot.setAttribute('cy',y);halo.setAttribute('cx',x);halo.setAttribute('cy',y);
-        dot.setAttribute('opacity',String(.4+.6*Math.sin(Math.PI*t)));
-        halo.setAttribute('opacity',String(.7*(1-t)));
-        if(t<1)requestAnimationFrame(step);
-        else{dot.setAttribute('opacity','1');halo.setAttribute('opacity','.75');moveDot(dot,halo,countries,700+Math.random()*1800);}
+    countries.forEach(c=>{
+      const [x,y]=project(c.lon,c.lat),n=Math.min(3,Math.max(1,Math.ceil(c.count/3)));
+      for(let i=0;i<n;i++){
+        const px=x+(i-(n-1)/2)*4,py=y+(i%2?3:-3);
+        const halo=el('circle',{cx:px,cy:py,r:7,class:'news-attack-halo','data-country':c.code});
+        const dot=el('circle',{cx:px,cy:py,r:3.8,class:'news-attack-dot',fill:'#ff304f','data-country':c.code,'aria-label':c.name+' mentioned in '+c.count+' reports'});
+        layer.append(halo,dot);
+        pulseDot(dot,halo,px,py,Math.random()*700);
       }
-      requestAnimationFrame(step);
+    });updateStatus();
+  }
+  function pulseDot(dot,halo,x,y,delay) {
+    window.setTimeout(()=>{if(!dot.isConnected)return;const phase=Math.random()*6.28,start=performance.now();
+      function frame(now){if(!dot.isConnected)return;const t=(now-start)/1000,p=.5+.5*Math.sin(t*1.5+phase);
+        const dx=Math.sin(t*.65+phase)*1.1,dy=Math.cos(t*.7+phase)*1.1;
+        dot.setAttribute('cx',x+dx);dot.setAttribute('cy',y+dy);dot.setAttribute('r',3.1+p*1.8);dot.setAttribute('opacity',.6+p*.4);
+        halo.setAttribute('cx',x+dx);halo.setAttribute('cy',y+dy);halo.setAttribute('r',7+p*4);halo.setAttribute('opacity',.15+p*.45);
+        requestAnimationFrame(frame);
+      }requestAnimationFrame(frame);
     },delay);
   }
-  function renderFeed() {
-    if(!feed)return;
-    const source=stories.filter(s=>Array.isArray(s.countries)&&s.countries.length).slice(0,5);
-    const rows=(source.length?source:stories.slice(0,5));
-    feed.replaceChildren();
-    if(!rows.length){
-      const empty=document.createElement('div');empty.className='attack-feed-empty';empty.textContent='Waiting for the next published cyber-news update…';feed.appendChild(empty);return;
-    }
-    rows.forEach(item=>{
-      const row=document.createElement('article');row.className='attack-feed-row is-entering';
-      const dot=document.createElement('span');dot.className='attack-feed-dot';dot.setAttribute('aria-hidden','true');
-      const content=document.createElement('div');content.className='attack-feed-story';
-      const link=document.createElement('a');link.href=safeUrl(item.url)||'#';link.target='_blank';link.rel='noopener noreferrer';link.textContent=item.title||'Cybersecurity report';
-      const meta=document.createElement('small');
-      const countryNames=(item.countries||[]).map(code=>countryMeta[code]?.name).filter(Boolean);
-      meta.textContent=[item.source||'Public news source',countryNames.length?countryNames.join(', ')+' mentioned':'no country identified',age(item)].join(' · ');
-      content.append(link,meta);row.append(dot,content);feed.appendChild(row);
-    });
+  function severityOf(item){
+    const t=[item.title,item.summary,(item.categories||[]).join(' ')].join(' ').toLowerCase();
+    if(/critical|massive breach|millions of records|ransomware|data exfiltrat|confirmed data theft|zero.day exploited/.test(t))return {label:'HIGH',rank:3};
+    if(/breach|stolen|compromis|cyberattack|fraud|ransom|extortion|unauthori[sz]ed access|credential theft/.test(t))return {label:'ELEVATED',rank:2};
+    if(/vulnerab|patch|advisory|security flaw|investigation|attempted intrusion/.test(t))return {label:'MODERATE',rank:1};
+    return {label:'LOW',rank:0};
   }
-  function updateStatus() {
-    const countries=currentCountries();
+  function fraudIp(item){
+    const m=([item.title,item.summary].join(' ').match(/\b(?:(?:25[0-5]|2[0-4]\d|1?\d?\d)\.){3}(?:25[0-5]|2[0-4]\d|1?\d?\d)\b/g)||[]);
+    const valid=m.filter(ip=>{const a=ip.split('.').map(Number);return !(a[0]===0||a[0]===10||a[0]===127||a[0]>=224||(a[0]===192&&a[1]===168)||(a[0]===172&&a[1]>=16&&a[1]<=31)||(a[0]===192&&a[1]===0&&a[2]===2)||(a[0]===198&&a[1]===51&&a[2]===100)||(a[0]===203&&a[1]===0&&a[2]===113));});
+    return valid.length?Array.from(new Set(valid)).slice(0,2).join(', '):'Not reported';
+  }
+  function compactDetail(item){
+    const txt=String(item.summary||'').replace(/\s+/g,' ').trim(),cat=(item.categories||[]).slice(0,2).join(' / ');
+    const short=txt?txt.slice(0,115)+(txt.length>115?'…':''):'Incident reported';
+    return cat&&short.toLowerCase().indexOf(cat.toLowerCase())<0?cat+' · '+short:short;
+  }
+  function recentStories(){return stories.slice().sort((a,b)=>(dateOf(b)?.getTime()||0)-(dateOf(a)?.getTime()||0)).slice(0,30);}
+  function renderFeed(){
+    if(!feed)return;const rows=recentStories();feed.replaceChildren();
+    if(!rows.length){const empty=document.createElement('div');empty.className='attack-feed-empty';empty.textContent='Waiting for recent public cyber reports…';feed.appendChild(empty);return;}
+    const head=document.createElement('div');head.className='attack-feed-table-head';
+    ['COUNTRY','FRAUD IP / IOC','SHORT DETAILS','SEVERITY'].forEach(t=>{const c=document.createElement('span');c.textContent=t;head.appendChild(c);});feed.appendChild(head);
+    const track=document.createElement('div');track.className='attack-feed-track';
+    const addRow=item=>{
+      const row=document.createElement('div');row.className='attack-feed-row';
+      const countries=Array.from(new Set((item.countries||[]).map(code=>countryMeta[String(code).toUpperCase()]?.name).filter(Boolean)));
+      const values=[countries.length?countries.join(', '):'Unspecified',fraudIp(item),compactDetail(item),severityOf(item).label];
+      values.forEach((value,i)=>{const cell=document.createElement(i===0?'strong':'span');cell.className=['attack-feed-country','attack-feed-ip','attack-feed-detail','attack-feed-severity severity-'+severityOf(item).label.toLowerCase()][i];cell.textContent=value;row.appendChild(cell);});
+      row.title=[item.source||'Public source',age(item),item.title||''].join(' · ');track.appendChild(row);
+    };
+    rows.forEach(addRow);rows.forEach(item=>{const before=track.children.length;addRow(item);track.children[before].setAttribute('aria-hidden','true');});
+    track.style.setProperty('--feed-scroll-duration',Math.max(48,rows.length*2.4)+'s');feed.appendChild(track);
+  }
+  function updateStatus(){
+    const countries=currentCountries(),cutoff=Date.now()-86400000;
+    const past24=stories.filter(item=>{const d=dateOf(item);return d&&d.getTime()>=cutoff&&d.getTime()<=Date.now()+43200000;});
+    const targetCounts=new Map();let maxSeverity=null;
+    past24.forEach(item=>{const sev=severityOf(item);if(!maxSeverity||sev.rank>maxSeverity.rank)maxSeverity=sev;
+      (item.countries||[]).forEach(code=>{const c=countryMeta[String(code).toUpperCase()];if(c)targetCounts.set(c.name,(targetCounts.get(c.name)||0)+1);});
+    });
+    const target=Array.from(targetCounts.entries()).sort((a,b)=>b[1]-a[1])[0];
     if(clock)clock.textContent=nowClock();
-    if(regionsNode)regionsNode.textContent=String(countries.length).padStart(2,'0')+' IN NEWS';
-    if(levelNode)levelNode.textContent=String(signals.length).padStart(2,'0')+' REPORTS';
-    if(networkNode)networkNode.textContent=signals.length?'RSS UPDATED':'WAITING';
-    const status=panel.querySelector('.world-map-status');
-    if(status)status.lastChild.textContent=signals.length?' NEWS-LINKED COUNTRIES':' WAITING FOR COUNTRY NEWS';
+    if(regionsNode)regionsNode.textContent=String(countries.length).padStart(2,'0');
+    if(levelNode)levelNode.textContent=String(past24.length).padStart(2,'0');
+    const sevNode=document.getElementById('threat-severity');if(sevNode)sevNode.textContent=maxSeverity?maxSeverity.label:'--';
+    const targetNode=document.getElementById('threat-target');if(targetNode)targetNode.textContent=target?target[0]+' · '+target[1]:'--';
+    if(networkNode)networkNode.textContent=stories.length?'ONLINE':'WAITING';
+    const status=panel.querySelector('.world-map-status');if(status)status.lastChild.textContent=signals.length?' NEWS-LINKED COUNTRIES':' WAITING FOR COUNTRY NEWS';
   }
   async function loadNews() {
     if(refreshing)return;
