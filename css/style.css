@@ -2527,3 +2527,20 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
 @media(prefers-reduced-motion:reduce){
   .site-header.cinematic-header .cwo-header-wordmark-track{animation:none!important;transform:none!important}
 }
+
+
+/* DESKTOP WORDMARK EMPHASIS — larger full name, logo reduced by 25%. */
+@media(min-width:1051px){
+  .site-header.cinematic-header .brand.cwo-main-brand img{
+    width:clamp(75px,6.4vw,92px)!important;
+    height:40px!important;
+  }
+  .site-header.cinematic-header .cwo-header-wordmark{
+    font-size:clamp(22px,2.1vw,31px)!important;
+    line-height:1.02;letter-spacing:-.045em;
+    max-width:clamp(290px,30vw,430px);
+  }
+  .site-header.cinematic-header .brand.cwo-main-brand{
+    gap:clamp(8px,1vw,14px);
+  }
+}
