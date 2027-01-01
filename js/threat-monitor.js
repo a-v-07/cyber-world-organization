@@ -138,26 +138,28 @@
     return {label:'MODERATE',rank:1,color:'yellow'};
   }
   function attackTypeOf(item){
+    if(item.attackType && item.attackType !== 'Cybersecurity incident') return item.attackType.toUpperCase();
     const t=[item.title,item.summary,(item.categories||[]).join(' ')].join(' ').toLowerCase();
-    if(/ransomware|ransom|extortion/.test(t))return 'RANSOMWARE';
+    if(/ransomware|ransom|extortion/.test(t))return 'RANSOMWARE / EXTORTION';
     if(/phish|smish|vish|spoof|social engineering/.test(t))return 'PHISHING / SOCIAL ENGINEERING';
-    if(/upi|bank fraud|payment fraud|investment scam|cyber fraud|financial fraud|scam|fraud/.test(t))return 'CYBER FRAUD';
-    if(/ddos|denial.of.service/.test(t))return 'DDoS';
-    if(/vulnerab|cve-\d{4}-\d+|zero.day|security flaw|patch|advisory/.test(t))return 'VULNERABILITY / ADVISORY';
+    if(/ddos|denial.of.service/.test(t))return 'DENIAL-OF-SERVICE (DDoS)';
+    if(/vulnerab|cve-\d{4}-\d+|zero.day|security flaw|patch|advisory|exploit kit/.test(t))return 'VULNERABILITY / ADVISORY';
+    if(/malware|trojan|spyware|botnet|infostealer/.test(t))return 'MALWARE / CREDENTIAL THEFT';
+    if(/data breach|data leak|exfiltrat|exposed database|breach exposes/.test(t))return 'DATA EXPOSURE / BREACH';
+    if(/\b(?:financial fraud|bank fraud|payment fraud|investment scam|cyber fraud|fraud scheme|scam campaign|fraudsters|scammers)\b/.test(t))return 'FINANCIAL FRAUD / SCAM';
     if(/credential|account takeover|identity theft|password/.test(t))return 'IDENTITY / CREDENTIAL ABUSE';
-    if(/malware|trojan|spyware|botnet|infostealer/.test(t))return 'MALWARE';
-    if(/data breach|data leak|exfiltrat|exposed database/.test(t))return 'DATA EXPOSURE / BREACH';
     if(/investigat|arrest|police|law enforcement/.test(t))return 'CYBERCRIME INVESTIGATION';
     return 'CYBERSECURITY INCIDENT';
   }
   function affectedEntity(item){
-    if(item.affectedOrganization && item.affectedOrganization !== 'Not identified in report') return item.affectedOrganization;
-    const text=[item.title,item.summary].join(' ');
-    const patterns=[
-      /\b(?:HDFC Bank|ICICI Bank|State Bank of India|SBI|Axis Bank|Bank of Baroda|Punjab National Bank|Canara Bank|Kotak Mahindra Bank|Paytm|PhonePe|Google Pay|NPCI|RBI|CERT-In|CISA|Microsoft|Apple|Google|Amazon Web Services|AWS|Cloudflare|Cisco|Fortinet|Palo Alto Networks|Ivanti|ServiceNow|Oracle|SAP|Adobe|Meta|Facebook|WhatsApp|Telegram|Salesforce|Okta|Snowflake|CrowdStrike|MGM Resorts|Change Healthcare|UnitedHealth Group|Marriott|Toyota|Qantas|British Airways|NHS|European Commission|Shawnee|Wyoming|Virginia)\b/i,
-      /\b([A-Z][A-Za-z0-9&.'-]*(?:\s+[A-Z][A-Za-z0-9&.'-]*){0,4}\s+(?:Bank|Hospital|University|Agency|Ministry|Department|Council|Authority|Airport|Airlines|Telecom|Health|Insurance|Police|City|County|District))\b/
-    ];
-    for(const pattern of patterns){const m=text.match(pattern);if(m)return m[0].replace(/\bSBI\b/,'State Bank of India').replace(/\bAWS\b/,'Amazon Web Services');}
+    if(item.affectedOrganization && item.affectedOrganization !== 'Not identified in report' && item.affectedOrganization !== 'Organization not named in source') return item.affectedOrganization;
+    const title=String(item.title||'');
+    const text=[title,item.summary].join(' ');
+    const known=/\b(?:HDFC Bank|ICICI Bank|State Bank of India|SBI|Axis Bank|Bank of Baroda|Punjab National Bank|Canara Bank|Kotak Mahindra Bank|Paytm|PhonePe|Google Pay|NPCI|RBI|CERT-In|CISA|Microsoft|Apple|Google|Amazon Web Services|AWS|Cloudflare|Cisco|Fortinet|Palo Alto Networks|Ivanti|ServiceNow|Oracle|SAP|Adobe|Meta|Facebook|WhatsApp|Telegram|Salesforce|Okta|Snowflake|CrowdStrike|MGM Resorts|Change Healthcare|UnitedHealth Group|Marriott|Toyota|Qantas|British Airways|NHS|European Commission|ProjectDiscovery|Anthropic|Sift|Foxit|Zapier|Chemist Warehouse|HaloPSA|iOS|iPhone|Android|Windows|Linux|Chrome|Firefox)\b/i.exec(text);
+    if(known) return known[0].replace(/\bSBI\b/i,'State Bank of India').replace(/\bAWS\b/i,'Amazon Web Services').replace(/\biPhone\b|\biOS\b/i,'iOS / iPhone users');
+    const lead=/^([A-Z][A-Za-z0-9&.'’-]*(?:\s+[A-Z][A-Za-z0-9&.'’-]*){0,3})(?=\s+(?:Confirms|Admits|Reports|Discloses|Says|Suffers|Breach|Hack|Warns|Urges|Fixes|Patches|Exposes|Faces|Investigates|Targets|Launches|Finds|Reveals|Orders|Pushes|Own|Hit|Shuts|Affected|Customers|Users)\b)/.exec(title);
+    if(lead && !/^(New Year|Security Researchers|Cybersecurity Researchers|New iOS)$/i.test(lead[1])) return lead[1];
+    if(/\b(?:iOS|iPhone|Android|Windows|Linux|Chrome|Firefox)\b/i.test(text))return 'Affected platform / users';
     return 'Organization not named in source';
   }
   function countryNames(item){
@@ -165,8 +167,9 @@
     const names=Array.from(new Set(codes.map(code=>countryMeta[String(code).toUpperCase()]?.name||String(code)).filter(Boolean)));
     if(names.length)return names.join(', ');
     const text=[item.title,item.summary].join(' ').toLowerCase();
-    if(/global|worldwide|multi.region|international|across (?:the )?globe|security advisory|vulnerability|cve-\d{4}-\d+/i.test(text))return 'Global / multi-region';
-    return 'Country not stated in report';
+    if(/global|worldwide|multi.region|international|across (?:the )?globe/i.test(text))return 'Global / multi-region';
+    if(/vulnerab|security advisory|cve-\d{4}-\d+|exploit kit|security flaw|patch|advisory/.test(text))return 'Not country-specific';
+    return 'Location not specified by source';
   }
   function severityText(item){return severityOf(item).label;}
   function recentStories(){return stories.slice().sort((a,b)=>(dateOf(b)?.getTime()||0)-(dateOf(a)?.getTime()||0)).slice(0,60);}
