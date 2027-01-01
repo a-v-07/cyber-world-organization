@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:30:51.358155Z",
+  "generatedAt": "2027-01-01T23:36:11.882872Z",
   "nextScheduledUpdate": "2027-01-02T00:00:00Z",
   "updateFrequency": "hourly feed refresh; browser checks every 60 seconds",
   "sourcesChecked": [
@@ -348,21 +348,6 @@
       "countryName": "India",
       "lon": 78.96,
       "lat": 20.59,
-      "title": "Bank of Maharashtra accounts show zero balance despite salary credits - Mathrubhumi English",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTFN6MTlnbi13cUQ1b0FKZmwycWx6RTRfRkE0a1RtWWxKV1ZpWk1WZlEyV3BWTzVJak1xZXBhVDVVblotYVRxNU1JQm9VQTJGVmV3RU52SzRiNGRMVUtBYVpJWGdIRmNOZ0hmWmtTMEdPcHBXWUd5YkNNZXp3X3lwOVRtMTJWWjlReXctYVpNM0hKNWNXLTdzUzRwalBmWjAzUGZYOGFwbDNtNjdZZnVWUkdrYkJUUdIBuwFBVV95cUxPYnhXLWFpc3RkSG83WWVmeVh6ZTRDX1JDLTBiZUZnZ0NYMlh4cVFkMDgxOHl4Smx3YmlmV21mWjZHcHlja2xvM2pibWszSHJZYXlYMDB1S3VobzdsSGRrTlVLVFZCY3VlS25wY0lkd05TdEhQelZ6cGFaaXlGb2w0Y0U2Wm9taVQxbDBXZENzWmlJRENLQmVIaEtIUkxXbFRFOG5lVkJ6YTdNRUJkSkVnQzFPNFVtaFFlQkUw?oc=5",
-      "source": "Google News · India & banking",
-      "published": null,
-      "feedDate": "2027-01-01T09:47:51Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cyber fraud"
-      ]
-    },
-    {
-      "country": "IN",
-      "countryName": "India",
-      "lon": 78.96,
-      "lat": 20.59,
       "title": "Another cyber attack at Bank of Maharashtra? Govt employees say accounts showed 'zero' despite salary deposit - The Week",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONEpyTVB0cktqUUpmM0RKakdqZGdra2dzLUdNbWZPWVducmMyelN1LXhHbGN0UmQxQy1zdFJJYWJ0ZmhseEF6Y1NWZm1kMGc0dHlwRzI3dncyRGk0Ym1Kekg2ZmR0WTIxMzV2SGFKWVhDSkFjNDdiSHNQM3pQN1FzeTZ5bnBlY2VLc0tZSEVuRXZ3RjlENWFLa2MyUkZMM1pIbFVEb1ZrdUoteWFEVlBWdk8xLUlaU1ZGVV91SVlFdlRnRGc0bzgyYmYwTTlUUmRTdzF6RHNUc0ZDaVIzZVlMMVI3RHNsakRGaVFOMU54SUlZZmV5UjdRVtIB_gFBVV95cUxPLVlXcGtycm9NdkxCeW92OUFiaktyUnBuemxleW5sa1RXRmRneWhLSUZub3g5WXBmRXJsTFluV2lZT3l3eFNWWDBFd2ExYkJXNXEwWm9VeGxGc2hxc2o1eXBSU2lIdXRuRTRZdzREbkwwMGF0R25IOHMweWExdUpkRGRxMDQ5NTJCdXZvOHp3NjgzdzhlZ2hvWndmY1FwVG9Ed09sWm9CUzZpZE1uT2ZUNEduallFOERGUjhQWDhWdGZiYUJJTHVYT29CQVg2WGlSMDY1OGU1VFYtRmRYTG5TZDY0MVBILTdBRXdUQmd5NGpHOVNEZmZZeUswNG5Ldw?oc=5",
       "source": "Google News · India & banking",
@@ -623,6 +608,22 @@
       "dateConfidence": "feed",
       "categories": [
         "India & banking"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "Bank Cyber Fraud: RBI, Govt Step Up Monitoring; Banks Asked To Strengthen Security - News18",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMFJHM3o5STI0MmNxeHg5Y0tyY3RsdGV5YW9yMkdrLVVmUlFJQzBmZGxJTGN4UnhPeUtzdkZSZjBtZ254S3FJV2FmeWltS19IZlVhLXZlSGR1V2d6NU9WMU1hOWdvWDc1Y3VjVjhJNVJtMlFYMzY3SFo2X0hZZW00NTNaYmQwSG9vZ3puRDUtWHIwX3djdkowMmlvOWRkMHlBU3QyUl9GV09WT0ZqQ18tSEkxYWFDQ3BKNlJpU3BJZWhadGdhaXZERnFrTFdpRkVXY3NnbGtpTHLSAd4BQVVfeXFMT3dnSlBYUmdrcnJBSkplTHhSdHBJZ3JMQW9yaC1fVEhwaU9yNzkyXzhkeFRndC1NeHZMcml4VFRLWDE1bWhzSHRMQ2paRVRNWk43UXpzTUlRTDF2cEF3Uldaajl1UUFTRXhia3VPaWxydGw4YWh1TVNVM0I0Nk5OTDhDZ2VCUVFkVXZtRUxYLXZyU1gwNmNQMHRFcGhCQTl0bG9ZNjQwY0dDRW0xRGVsNXlPWFZoSldDUWdEblRReUxCbXlKUnR0UHpCc0QxYW9CVFA1RDZzU3g0azFWZThn?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2026-12-31T07:00:26Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
       ]
     }
   ],
@@ -887,21 +888,6 @@
         "Cyber fraud"
       ],
       "countries": []
-    },
-    {
-      "title": "Bank of Maharashtra accounts show zero balance despite salary credits - Mathrubhumi English",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTFN6MTlnbi13cUQ1b0FKZmwycWx6RTRfRkE0a1RtWWxKV1ZpWk1WZlEyV3BWTzVJak1xZXBhVDVVblotYVRxNU1JQm9VQTJGVmV3RU52SzRiNGRMVUtBYVpJWGdIRmNOZ0hmWmtTMEdPcHBXWUd5YkNNZXp3X3lwOVRtMTJWWjlReXctYVpNM0hKNWNXLTdzUzRwalBmWjAzUGZYOGFwbDNtNjdZZnVWUkdrYkJUUdIBuwFBVV95cUxPYnhXLWFpc3RkSG83WWVmeVh6ZTRDX1JDLTBiZUZnZ0NYMlh4cVFkMDgxOHl4Smx3YmlmV21mWjZHcHlja2xvM2pibWszSHJZYXlYMDB1S3VobzdsSGRrTlVLVFZCY3VlS25wY0lkd05TdEhQelZ6cGFaaXlGb2w0Y0U2Wm9taVQxbDBXZENzWmlJRENLQmVIaEtIUkxXbFRFOG5lVkJ6YTdNRUJkSkVnQzFPNFVtaFFlQkUw?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Bank of Maharashtra accounts show zero balance despite salary credits Mathrubhumi English",
-      "published": null,
-      "feedDate": "2027-01-01T09:47:51Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cyber fraud"
-      ],
-      "countries": [
-        "IN"
-      ]
     },
     {
       "title": "Another cyber attack at Bank of Maharashtra? Govt employees say accounts showed 'zero' despite salary deposit - The Week",
@@ -1500,6 +1486,22 @@
         "Vulnerabilities"
       ],
       "countries": []
+    },
+    {
+      "title": "Bank Cyber Fraud: RBI, Govt Step Up Monitoring; Banks Asked To Strengthen Security - News18",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMFJHM3o5STI0MmNxeHg5Y0tyY3RsdGV5YW9yMkdrLVVmUlFJQzBmZGxJTGN4UnhPeUtzdkZSZjBtZ254S3FJV2FmeWltS19IZlVhLXZlSGR1V2d6NU9WMU1hOWdvWDc1Y3VjVjhJNVJtMlFYMzY3SFo2X0hZZW00NTNaYmQwSG9vZ3puRDUtWHIwX3djdkowMmlvOWRkMHlBU3QyUl9GV09WT0ZqQ18tSEkxYWFDQ3BKNlJpU3BJZWhadGdhaXZERnFrTFdpRkVXY3NnbGtpTHLSAd4BQVVfeXFMT3dnSlBYUmdrcnJBSkplTHhSdHBJZ3JMQW9yaC1fVEhwaU9yNzkyXzhkeFRndC1NeHZMcml4VFRLWDE1bWhzSHRMQ2paRVRNWk43UXpzTUlRTDF2cEF3Uldaajl1UUFTRXhia3VPaWxydGw4YWh1TVNVM0I0Nk5OTDhDZ2VCUVFkVXZtRUxYLXZyU1gwNmNQMHRFcGhCQTl0bG9ZNjQwY0dDRW0xRGVsNXlPWFZoSldDUWdEblRReUxCbXlKUnR0UHpCc0QxYW9CVFA1RDZzU3g0azFWZThn?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Bank Cyber Fraud: RBI, Govt Step Up Monitoring; Banks Asked To Strengthen Security News18",
+      "published": null,
+      "feedDate": "2026-12-31T07:00:26Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
+      ]
     }
   ]
 }
