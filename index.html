@@ -7,7 +7,7 @@
 <link rel="icon" href="/assets/cwo-symbol.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=cwo-polish-pass-20270102">
+<link rel="stylesheet" href="css/style.css?v=accurate-world-map-scan-20270102">
 </head>
 <body class="cinematic-mode">
 <canvas id="starfield" aria-hidden="true"></canvas><canvas id="cyberverse-canvas" aria-hidden="true"></canvas>
@@ -64,41 +64,7 @@
   <div class="console-top"><span><i></i> GLOBAL THREAT MONITOR</span><span>ATTACK PANEL</span></div>
   <div class="signal-map world-map-panel" aria-label="World map showing attack signals by region">
     <div class="world-map-grid" aria-hidden="true"></div>
-    <svg class="world-map-svg" viewBox="0 0 640 320" role="img" aria-label="Cyan and green world map with red attack paths">
-      <defs>
-        <linearGradient id="worldLandFill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#54f0ef" stop-opacity=".72"/><stop offset="1" stop-color="#1b8c9b" stop-opacity=".35"/></linearGradient>
-        <linearGradient id="worldAttackLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff465f" stop-opacity=".12"/><stop offset=".5" stop-color="#ff465f"/><stop offset="1" stop-color="#ff9c9c" stop-opacity=".15"/></linearGradient>
-      </defs>
-      <g class="world-continents" fill="url(#worldLandFill)" stroke="#73f8ef" stroke-opacity=".65" stroke-width="1.4">
-        <path d="M45 67 70 43 104 35 131 46 149 41 168 57 157 76 139 80 128 101 109 111 102 135 83 141 74 126 56 118 48 96Z"/>
-        <path d="M132 145 154 153 169 178 163 203 178 224 168 252 151 282 140 266 137 240 121 214 116 186Z"/>
-        <path d="M211 62 231 48 257 52 268 67 290 64 304 76 291 91 267 91 253 109 234 103 221 84Z"/>
-        <path d="M250 112 278 111 298 129 306 157 293 186 281 216 264 238 251 216 247 189 233 166 237 140Z"/>
-        <path d="M296 73 327 52 366 48 393 59 425 53 453 66 480 65 507 84 537 91 553 111 535 125 514 120 499 135 476 132 461 151 440 145 422 159 405 145 384 150 368 130 349 126 337 105 314 100Z"/>
-        <path d="M351 155 375 151 393 166 400 190 388 211 373 226 357 214 349 190Z"/>
-        <path d="M465 181 490 174 511 184 525 201 515 217 496 212 480 201Z"/>
-        <path d="M542 237 556 231 568 240 565 252 551 254Z"/>
-        <path d="M184 36 193 28 203 34 200 44 190 46Z"/>
-      </g>
-      <g class="world-country-borders" aria-hidden="true">
-        <path d="M62 69 88 77 104 66 124 78 145 70 M52 92 79 98 98 91 118 103 138 92 M74 119 92 109 111 119 127 108 M92 58 98 81 91 99 102 121 M121 48 116 72 128 91 118 111"/>
-        <path d="M125 155 145 166 159 181 M119 183 143 192 164 188 M133 212 154 215 170 205 M143 236 159 237 169 225 M150 259 158 246"/>
-        <path d="M219 64 238 72 253 61 269 74 287 77 M225 82 247 88 262 80 281 88 M241 53 246 73 241 95"/>
-        <path d="M246 123 267 134 289 128 M239 145 264 152 298 147 M244 169 271 172 299 164 M253 193 275 192 291 181 M260 216 277 205"/>
-        <path d="M310 77 330 84 348 70 366 82 389 71 410 84 434 74 458 87 480 80 505 94 530 99 M329 100 351 94 368 108 389 100 410 116 432 101 454 117 477 105 498 116 518 108 M350 56 356 78 348 96 363 119 M380 54 384 79 375 100 388 125 M413 59 407 84 418 104 409 129 M444 67 439 91 451 111 439 137 M476 73 469 97 482 116"/>
-        <path d="M353 164 371 174 391 168 M350 184 372 191 396 184 M358 205 378 205 389 195"/>
-        <path d="M474 188 493 193 507 205 M486 180 488 198 501 211 M546 240 557 245"/>
-      </g>
-      <g class="world-attack-paths" fill="none" stroke="url(#worldAttackLine)" stroke-width="2">
-        <path d="M91 88 Q240 12 383 92"/><path d="M146 184 Q288 66 443 112"/><path d="M387 95 Q468 42 516 104"/><path d="M270 160 Q360 205 496 198"/><path d="M92 88 Q120 190 151 224"/><path d="M443 112 Q455 153 495 198"/>
-      </g>
-      <g class="world-attack-points">
-        <circle cx="91" cy="88" r="5"/><circle cx="146" cy="184" r="4"/><circle cx="383" cy="92" r="5"/><circle cx="443" cy="112" r="4"/><circle cx="496" cy="198" r="5"/><circle cx="151" cy="224" r="3"/>
-      </g>
-      <g class="world-map-labels" fill="#a8ffff" font-family="DM Mono,monospace" font-size="10" letter-spacing="1">
-        <text x="60" y="158">N. AMERICA</text><text x="232" y="257">S. AMERICA</text><text x="333" y="40">EUROPE</text><text x="390" y="168">ASIA</text><text x="346" y="243">AFRICA</text><text x="502" y="226">OCEANIA</text>
-      </g>
-    </svg>
+    <svg class="world-map-svg" viewBox="0 0 960 480" role="img" aria-label="World map with accurate country boundaries, moving scan line and animated attack routes"><defs><linearGradient id="worldLandFill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#54f0ef" stop-opacity=".76"/><stop offset="1" stop-color="#117b8e" stop-opacity=".45"/></linearGradient><linearGradient id="worldAttackLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff465f" stop-opacity=".12"/><stop offset=".5" stop-color="#ff465f"/><stop offset="1" stop-color="#ff9c9c" stop-opacity=".18"/></linearGradient></defs><g class="world-country-shapes"></g><path class="world-equator" d="M20 240H940" fill="none" stroke="#7bffff" stroke-opacity=".12" stroke-dasharray="3 8"/><g class="world-attack-paths" fill="none" stroke="url(#worldAttackLine)" stroke-width="2.5"><path d="M155 142 Q420 20 590 140"/><path d="M220 270 Q480 55 680 170"/><path d="M590 140 Q740 70 790 205"/><path d="M450 275 Q620 340 790 205"/><path d="M155 142 Q180 280 250 335"/><path d="M680 170 Q710 210 790 205"/></g><g class="world-attack-points"><circle cx="155" cy="142" r="6"/><circle cx="220" cy="270" r="5"/><circle cx="590" cy="140" r="6"/><circle cx="680" cy="170" r="5"/><circle cx="790" cy="205" r="6"/><circle cx="250" cy="335" r="4"/></g></svg>
     <div class="world-scan-beam" aria-hidden="true"></div>
     <span class="world-map-status"><i></i> GLOBAL SIGNAL SCAN</span>
   </div>
@@ -396,5 +362,7 @@
   <p class="cwo-terminal-foot">Website controls only · no server shell access</p>
 </section>
 <script src="js/virtual-terminal.js?v=cwo-cli-20270102" defer></script>
-<script src="js/threat-monitor.js?v=live-visual-feed-20270102" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/d3-geo@3/dist/d3-geo.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js" defer></script>
+<script src="js/threat-monitor.js?v=accurate-world-map-scan-20270102" defer></script>
 </body></html>
