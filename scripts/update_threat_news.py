@@ -321,7 +321,6 @@ def main():
     all_items, source_health = [], []
     # Fetch public feeds concurrently so a slow publisher cannot block global coverage.
     with ThreadPoolExecutor(max_workers=10) as pool:
-        pending = {pool.submit(extract_items, fetch(url), source): (source, url) for source, url in []}
         # Submit fetch + parse as a single task; source names remain attached to each result.
         pending = {pool.submit(fetch_and_extract, source, url): (source, url) for source, url in FEEDS}
         for future in as_completed(pending):
