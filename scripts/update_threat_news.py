@@ -145,18 +145,36 @@ def categorize(title, summary):
     return cats[:3]
 
 def attack_classification(title, summary):
-    blob = title + " " + summary
-    rules = [
+    title_text = title or ""
+    title_lower = title_text.lower()
+    blob = title_text + " " + (summary or "")
+    # Prefer the headline's stated incident type; broad article wording can mention
+    # fraud, exploits, or advisories without describing the incident itself.
+    title_rules = [
+        ("Ransomware / extortion", re.compile(r"ransomware|ransom|extortion", re.I)),
+        ("Phishing / social engineering", re.compile(r"phish|smish|vish|spoof|social engineering", re.I)),
+        ("Denial-of-service (DDoS)", re.compile(r"ddos|denial.of.service", re.I)),
+        ("Malware / credential theft", re.compile(r"malware|trojan|spyware|botnet|infostealer|credential.stealing|exploit kit|malicious code", re.I)),
+        ("Data breach / exposure", re.compile(r"data breach|breach exposes|breach exposed|data leak|records exposed|customer records|unauthorized access|unauthorised access|admin console breach", re.I)),
+        ("Data privacy / disclosure", re.compile(r"sharing .* data|exposes .* chat|discloses .* data|privacy incident|data disclosure|shared .* titles", re.I)),
+        ("Vulnerability / security advisory", re.compile(r"vulnerab|CVE-\d{4}-\d+|security flaw|security advisory|zero.day|patch(?:es)?\b|advisory|exploit(?:s|ed)?\b", re.I)),
+        ("Financial fraud / scam", re.compile(r"\b(?:financial fraud|bank fraud|payment fraud|investment scam|cyber fraud|fraud scheme|scam campaign|fraudsters|scammers|cyber scams?)\b", re.I)),
+        ("Cybercrime investigation", INVEST),
+    ]
+    for label, pattern in title_rules:
+        if pattern.search(title_text):
+            return label
+    summary_rules = [
         ("Ransomware / extortion", RANSOM),
         ("Phishing / social engineering", re.compile(r"phish|smish|vish|spoof|social engineering", re.I)),
         ("Denial-of-service (DDoS)", re.compile(r"ddos|denial.of.service", re.I)),
-        ("Malware / credential theft", re.compile(r"malware|trojan|spyware|botnet|infostealer|credential theft|exploit kit", re.I)),
-        ("Data breach / exposure", re.compile(r"data breach|data leak|exfiltrat|exposed database|breach exposes|records exposed", re.I)),
-        ("Vulnerability / security advisory", re.compile(r"vulnerab|CVE-\d{4}-\d+|security flaw|security advisory|actively exploited|exploit kit|zero.day|patch|advisory", re.I)),
-        ("Financial fraud / scam", re.compile(r"\b(?:financial fraud|bank fraud|payment fraud|investment scam|cyber fraud|fraud scheme|scam campaign|fraudsters|scammers)\b", re.I)),
+        ("Malware / credential theft", re.compile(r"malware|trojan|spyware|botnet|infostealer|credential.stealing|exploit kit|malicious code", re.I)),
+        ("Data breach / exposure", re.compile(r"data breach|data leak|exfiltrat|exposed database|breach exposes|records exposed|unauthorized access|unauthorised access", re.I)),
+        ("Data privacy / disclosure", re.compile(r"privacy incident|data disclosure|sharing .* data|shared .* titles", re.I)),
+        ("Vulnerability / security advisory", re.compile(r"vulnerab|CVE-\d{4}-\d+|security flaw|security advisory|zero.day|patch|advisory", re.I)),
         ("Cybercrime investigation", INVEST),
     ]
-    for label, pattern in rules:
+    for label, pattern in summary_rules:
         if pattern.search(blob):
             return label
     return "Cybersecurity incident"
