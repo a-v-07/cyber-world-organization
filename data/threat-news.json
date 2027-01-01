@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T07:54:16.883966Z",
-  "nextScheduledUpdate": "2027-01-01T08:00:00Z",
+  "generatedAt": "2027-01-01T16:25:41.174555Z",
+  "nextScheduledUpdate": "2027-01-01T17:00:00Z",
   "updateFrequency": "hourly feed refresh; browser checks every 60 seconds",
   "sourcesChecked": [
     {
@@ -21,7 +21,7 @@
     {
       "name": "Google News · India & banking",
       "status": "ok",
-      "items": 94
+      "items": 99
     },
     {
       "name": "Google News · incidents",
@@ -36,6 +36,195 @@
   ],
   "stories": [
     {
+      "title": "Cyber fraud refund guide: Who qualifies under RBI's 2027 banking rules - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZWJ1S3NEM09OU1duUnJOcHlnSEw5T0wwS3ZFSVZZNUFxWlJQZjVLb3hhaG12bTVucGJ0SzFBd1J0S0lWTlc5dDBvak9QVU92dGxlc2FiQXd1aGRXTW1jakl6d1NmaS1FUW5xQXU0cVlfMEJZSmtOeDRsRHl5Q2N0QzdWOFdYay1sT0hieXdzYndYU2h3LTQ2VnhpQzBSR2xMNHhzTnFNaXZqRDlfaFFDY09WMWdrZlRrLTJZMEJPeGRCdUNHSzgtR01VUHBOUlZiMWs1WVRyN1hQLXRiXzdISGhR0gHnAUFVX3lxTE9NbUhkcjU2MmVFV2lpbDhGRFBFV05ra0Q4amplRHRPWG5XSmVOVzJFQUtGS0tySGpqdjZ6N1hWMm9jbE9oUTRJUEZWN1FOTVVhTjFfSDJjRU51bl91N0VVYkZld1Y1WkUtSGNGM0lkdzdObTc0akNSZHpOVktrcmNESVNfb1VldFhaUEtER25neVh1TFVCUVUzZkc3YkpWOG00c3hkeU9KbTBfanc4ZUJoWTYtWk5xQTJ2UHAzVnRxWG5QVEpwS1FpWU8wTkx3NVBwNFpUU3ZHMHZ2Z2RXQWwtVS1mLWs1WQ?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Cyber fraud refund guide: Who qualifies under RBI's 2027 banking rules Business Standard",
+      "published": null,
+      "feedDate": "2027-01-01T15:05:51Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Probe into ₹92-crore cyber fraud involving Bank of Maharashtra exposes Chinese links: Here is what we know so far - OpIndia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORm9pamlWb2E0QzVWTWprV203YU9qSTZtclEzLTRlVkhoR1R0d1ZnanRRMGxSaHhWUnNVU2pMbDlqbVI2TWVTSlJCcjktZzM1S3g1bUhvX3dSa1czTVV3Y2N0VmJHRmNuelFWRnd4Rlllel9TV0FVVkxfck9zUGY5OC1iZjlpNmRIWUtxTEJaZ2hHNFpvNURXWk4xZ0RVaFh1eVg0SzhBSmdJaXpQamgzM05IZGdaZjZlbTV6eHIwOFFLdw?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Probe into ₹92-crore cyber fraud involving Bank of Maharashtra exposes Chinese links: Here is what we know so far OpIndia",
+      "published": null,
+      "feedDate": "2027-01-01T14:01:25Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "source": "BleepingComputer",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "published": "2027-01-01T13:31:39Z",
+      "feedDate": "2027-01-01T13:31:39Z",
+      "dateConfidence": "article",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "How does India plan to tackle cyber threats and digital fraud? RBI Governor says, 'We have put in...' - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSEFPVVotWVp5NzZRU0xuNXFHYzR4a3lrS0dUUTZtSTE3a21URHY5S1pyQVVHaUhOUUx5Y1V5dVRYX29IZTI5N2ZGUzZuNDN5N2FOZHBkVU9SaUxsNFAxb2U1bDgwSDgtcUxlU21PWHhteldldUlwaVNsVVhWLWIyVlpMNHFjRXVGYU9uMDBKNHkxT25nRk9ENzN2ZnJiWVJMNGIzUmM0SVIyRl9KV2VONFJZOUNYRE9jcGdqT1BKRS1XUGlDYWh2eFZOT1dkbUFpU1JyYzFBdHdkYm1lV1hlWVBxUzPSAeoBQVVfeXFMTUN6dHhFR3UxdnNRN3pKRjBWbkltVDItODI5M2lOeWlDZEpob1lYVW8xVEZLX3piZHNFdWVfMDBMeW15MmVnVUVUX3hzZGVaNkU2SmFMZFd6MWliSjZReXlpYWxxSGJHQlNjUGY5LXJLbTRxandWZF94V0dtMlQ3MktWbW5zTnFWTmVpVmdWckhpM3BnZVB6Uk4tTUNlOXJjUWNFWU1iN3JHYVpVaVVjeDJnZ29NNWMtZmVWeGZ4Qi1NX2M2UlFDYno4TXRUc2JZak5SSjh3WWhRTl9TSWU2RnRJaGhEb1RjR1h3?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "How does India plan to tackle cyber threats and digital fraud? RBI Governor says, 'We have put in...' Livemint",
+      "published": null,
+      "feedDate": "2027-01-01T13:11:40Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Bank of Maharashtra 92.54cr cyber fraud: Indian woman shared account details with Chinese nationals in exchange for crypto - WION",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ1JKRlpaZDdXTHRSWkE1YnZTWFFyQktWMVZmVTlmV19BcHZRVDN5SC1fenNUTDBFLVFPLVBVTDRKdHp2LVVCdGFQTlJaM2ZSbl9xSmFDb0pEUkRoby1keFVYNzNZUGZBa3BvNVUwcnB6MFlhMUhqN2s1cUExcm5kZ2k0MXZqYW5JQTFPYnFvTTZ0Ml95Wkc4NnpEMndDZ2x3U2g5Q3RIdnEyZldfcFQ1RmJzQUpDcW8zYjM4RWI3LVUtUm9WRTlyNFJCanpGaTBkWEYwaGdfaVJKSGswaDBhc3NjT2ZQYWNFZUJZS1ZoSXZXdWpobGY0SkNRQzVEYm_SAYQCQVVfeXFMTURPbEJOd1pjQ2E5Tjl1VC1jMTlnTGZ4NFN2NjRkNEdDX0NELXdQaUFLNmNhN01QOGNNczVrZnFuenJYZkFPaWR4VjJuOThmMmlIN08xNExPelJMNjNYY1VYdGRDZEJheEx4azdXTjYxYnlhb19UekFuMFBLWGdLRktWMVhXQkNlMjBxUXowRUxyS3FkY1F0Zl82X0hxRk9fdjV5LXBnWVRza0FxTzZva3dVZmRoZzBTZTJLUUt1QUNHOXpfYzBKWmJrYU9KdFJFT1cteTRXSHlLZ0xuNG1jVk9DLTc1eXNnRzhDM3BVcGNVb2tEbTg4S2V4WnNZTmNiQW1wOFc?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Bank of Maharashtra 92.54cr cyber fraud: Indian woman shared account details with Chinese nationals in exchange for crypto WION",
+      "published": null,
+      "feedDate": "2027-01-01T12:03:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "New RBI rules from January 1, 2027: What changes for bank customers on cyber fraud, SMS alerts and insurance sales - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWmNFeG4yVzBrcGs2eGxxaWpoOTRZNWhwbVd3X0xycDhDYUxSMVNqVWJjOWIwWHo0RVZRa0pIYWs2T3hWcTJTUEZYR0x1c3ZCa2dMQTFzcE1DRmRGaW5WdjlWRUVuREtYUTU2NGo1cHl5dE0xYXZaRHhqQ0Z0NjZrTXJjY1paSEE3XzNzZmtqY3NaV290UEdDamYzQWt0WW50ZE53QU5Ga0V4eFI4X1hRcEVwVkxSQm0zeXdKTnJOZXhEdW14YmVGSFhfZVZ5RTg1YjBVcUcyQW5RUHdnRTBkaDM5eXpta0ZyYjgzTWMyeElWWjBI0gH6AUFVX3lxTE9mRTl3em9vUXBWY05wSThJbEtJZy1Da3BYdG5kVHljd050Rm5xR0lXSzUzOWlRS2dMTWxuM1pqakNEZVZXczhBcVpjYWoyZy1wQ2stV2FwZnpKQk55SVQ0U3VYa0dFcWg3Z2M5Y2hyQ2UwVFdCNEZqTnptYktJSTlZNWtzVzVDLXpRTmRPSmZzX1BvZFRxdmFCX09NSlJ2SFFwQ2dWRUN4SHA1NUpmQ20wRXhOdDRDaWlhNlNfWGJYMXpreDlMWlA0QkJUU3FwMFNIalB5aU8tQ2stNDEtUXJ1eWRzWmM3eTNvS3J4S3NfMUk2OGU5SzNhU3c?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "New RBI rules from January 1, 2027: What changes for bank customers on cyber fraud, SMS alerts and insurance sales Livemint",
+      "published": null,
+      "feedDate": "2027-01-01T11:44:15Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Foreign links emerge in Rs 92-crore Bank of Maharashtra cyber fraud case; cops intensify probe - The Pioneer",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWDVCY0JMcFByRGduZUxfV2pUUGNqU1JZQUIxQlpyOHpoVktOOTBpbGR2T1I3M21UUl9ITWdxX29aZkZ3TUVKWUNxc0JMUk11bjlRUURmeFBEQ1lVaWpmZURKS18zdlhUbnNiSi1jODBPelFmaTdLd2YzRkpocFR1bkxHbmQ5cm1nejE0U0xlczY4U09UN2UxZjV5ZVhVdE8zSHItZ255XzBvcngySm5VNWNraWFRaDY0YjluTTBRdGJ5d9IBzwFBVV95cUxOWGowb05rZXhycFpUQmpWWWF3bWpPQUJLWGxoaEo1VWotZ003QkZlVWh6Y3laT092cjlPU1JfcldNNnI3SF9aeklKZjBfNFBHMjlvOTdMNEp6bjAtVEowTWxRS20xOFphdktNTlc3NFZCVjZHMWprblVjczFxNTZ2NENuTFNPNnpmY0pEV1JTdnBXRkQ4NVFsaktmVkJDQXhvZmNPY0lNTkxxdnpSWldSWEVTNDR3YzBDZ2h4bll6TlhXbnd2LTdFdlM2MGtVTmM?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Foreign links emerge in Rs 92-crore Bank of Maharashtra cyber fraud case; cops intensify probe The Pioneer",
+      "published": null,
+      "feedDate": "2027-01-01T11:32:01Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "source": "The Hacker News",
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
+      "published": null,
+      "feedDate": "2027-01-01T11:30:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "source": "The Hacker News",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and",
+      "published": null,
+      "feedDate": "2027-01-01T11:20:28Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cyber fraud",
+        "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Bank of Maharashtra cyber fraud accused linked to Chinese national, crypto trail emerges - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNXdOcTlGVmxUS3g0Wkw0UWVHV0xmbUR5WkhYZDFXaFhjMEtVejVVTjVxbjYzX0EzTU5KYXh4bHlENzRBbTA2ekVRdGlUcEVLY2tzR20yUDRnVm9VTVpZTXRmS2dUbXVReWJ0dllDbUhpakFfM00zWTRwVTNURWc3b00zNlFjaHMzYkJCVjFoaGdyUm1PSklVb09DYnpzYWhWWWdWVmc3bmZEbUJNTm90WGNyRS1yTXZpeVp2V1Y1WEIxZUZKNmVVWEhCRDFBTDlGU0FnN1RFbXc1LVFmZkJDRnAybzNtbGZYUmR2NlJtakRLSS1zSVIzR3FB0gH_AUFVX3lxTE11bGtmVGU0cUw0MV8zX2ZCU3QzR256QlE2aWQtZFdsVk1LN25Ta1FLdGJhRzR5WHAxSVdRMXhaU1Y5eGRTRjlURGlVelduYTg2bkNVb2dhVTU5VF81cGlYNmdTT2h3TEJ5bWxBY25QZ0o4RlJ0SEp4c3N6T0FYX3l0N1U1OVZVS2RpNXljaXZLck9IZlpoRlhPZWRuSzh5eGgtdVVLSUZ1RnhaSTdBRUNOYVExVm9uekYtV3BSWmxQVnY1ckEwMVUxUC1Pb2JySllPNmR0V2xjNXVvU0V4TTVycHJERzJFd0F4d1pMd2pqcnhVRmtZUW84aEw1ZEhwcw?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Bank of Maharashtra cyber fraud accused linked to Chinese national, crypto trail emerges India Today",
+      "published": null,
+      "feedDate": "2027-01-01T10:51:56Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "source": "The Hacker News",
+      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial",
+      "published": null,
+      "feedDate": "2027-01-01T10:32:44Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Bank of Maharashtra accounts show zero balance despite salary credits - Mathrubhumi English",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTFN6MTlnbi13cUQ1b0FKZmwycWx6RTRfRkE0a1RtWWxKV1ZpWk1WZlEyV3BWTzVJak1xZXBhVDVVblotYVRxNU1JQm9VQTJGVmV3RU52SzRiNGRMVUtBYVpJWGdIRmNOZ0hmWmtTMEdPcHBXWUd5YkNNZXp3X3lwOVRtMTJWWjlReXctYVpNM0hKNWNXLTdzUzRwalBmWjAzUGZYOGFwbDNtNjdZZnVWUkdrYkJUUdIBuwFBVV95cUxPYnhXLWFpc3RkSG83WWVmeVh6ZTRDX1JDLTBiZUZnZ0NYMlh4cVFkMDgxOHl4Smx3YmlmV21mWjZHcHlja2xvM2pibWszSHJZYXlYMDB1S3VobzdsSGRrTlVLVFZCY3VlS25wY0lkd05TdEhQelZ6cGFaaXlGb2w0Y0U2Wm9taVQxbDBXZENzWmlJRENLQmVIaEtIUkxXbFRFOG5lVkJ6YTdNRUJkSkVnQzFPNFVtaFFlQkUw?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Bank of Maharashtra accounts show zero balance despite salary credits Mathrubhumi English",
+      "published": null,
+      "feedDate": "2027-01-01T09:47:51Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Another cyber attack at Bank of Maharashtra? Govt employees say accounts showed 'zero' despite salary deposit - The Week",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONEpyTVB0cktqUUpmM0RKakdqZGdra2dzLUdNbWZPWVducmMyelN1LXhHbGN0UmQxQy1zdFJJYWJ0ZmhseEF6Y1NWZm1kMGc0dHlwRzI3dncyRGk0Ym1Kekg2ZmR0WTIxMzV2SGFKWVhDSkFjNDdiSHNQM3pQN1FzeTZ5bnBlY2VLc0tZSEVuRXZ3RjlENWFLa2MyUkZMM1pIbFVEb1ZrdUoteWFEVlBWdk8xLUlaU1ZGVV91SVlFdlRnRGc0bzgyYmYwTTlUUmRTdzF6RHNUc0ZDaVIzZVlMMVI3RHNsakRGaVFOMU54SUlZZmV5UjdRVtIB_gFBVV95cUxPLVlXcGtycm9NdkxCeW92OUFiaktyUnBuemxleW5sa1RXRmRneWhLSUZub3g5WXBmRXJsTFluV2lZT3l3eFNWWDBFd2ExYkJXNXEwWm9VeGxGc2hxc2o1eXBSU2lIdXRuRTRZdzREbkwwMGF0R25IOHMweWExdUpkRGRxMDQ5NTJCdXZvOHp3NjgzdzhlZ2hvWndmY1FwVG9Ed09sWm9CUzZpZE1uT2ZUNEduallFOERGUjhQWDhWdGZiYUJJTHVYT29CQVg2WGlSMDY1OGU1VFYtRmRYTG5TZDY0MVBILTdBRXdUQmd5NGpHOVNEZmZZeUswNG5Ldw?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Another cyber attack at Bank of Maharashtra? Govt employees say accounts showed 'zero' despite salary deposit The Week",
+      "published": null,
+      "feedDate": "2027-01-01T09:40:30Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "Bandhan Bank Cyber Fraud: Rs 8.13 Crore Stolen in 24 Transactions Without OTP - The Hans India",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWVBiZWJFTTFZSHBka1NabkZpN0RodnZqVm5BaE92NjVDWm1jZUVjdElmdkJQZ0dXcWR5LWp6Yk9GRFI3LXB3VUswNEd2VE1sTFZVQl9ab3d4enVOMGZhQ293a2xCWW5iTXFsSDQ4bEdfUEVTa1IwaHhTNDRuV1NRZHF4UmY3UGlieF9fc1RNYl96amp1RS1KTG5keUdfY0hrTkc4THNGRlhqQUwwMGJKamRmVUNQdm5t0gG-AUFVX3lxTE9sRHYzTzVWQzZ5T082cjlFMFlDLWVqSmR2NDhoenJuak1CcmFNNHJRUmpMNzhCblFfdnQ0S0JEai1KandCOVRoSkhkaVVrQWZZbFk1M25zaUFUdFdBQTM0UkdhcU94aHQ2N0RIcF9VZm8wTEFrTzJsRUZGSVAxMzNSNnZLUTlqS0NNeE1ncjVVNHNuU05OVWE1SldmWl9rcEdXd21ZUFpVNXBIWEVfdkg2Z2JsMlBHUHctbEgwMHc?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Bandhan Bank Cyber Fraud: Rs 8.13 Crore Stolen in 24 Transactions Without OTP The Hans India",
+      "published": null,
+      "feedDate": "2027-01-01T08:12:37Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "title": "ICICI Bank restores iMobile, internet banking after outage - Tech Observer Magazine",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORnlYLU96UzMtMEhGZS0tdW1EWTB1d2NlbGs5WjhJc3lEcDBESXFTVGFpWHZDaWNxSnBPd0c4WUc1cjU0TmNNR3hFUmF2b3p5QkpMcnM5SFhUaWhaQXM1ZEE0aFRJNTJFNUVQV2RVMGNlZW9fUlY4MXdNbVBna0hfYnFjNEg2NzY1eTd5WXN5bHRlSnhpTXM4UXFIYUV2Zkd6?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "ICICI Bank restores iMobile, internet banking after outage Tech Observer Magazine",
+      "published": null,
+      "feedDate": "2027-01-01T07:58:20Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
       "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
       "source": "The Hacker News",
@@ -46,6 +235,18 @@
       "categories": [
         "Cyber fraud",
         "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Should You Keep Over Rs 5 Lakh In Bank Amid Spate Of Cyberattacks? - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ0JUdndsRTVtOUd4UUs1TVpsZmVaX1FRS1NiZ2RQcHFGUTVGX0t0cTd4SktmUkMwYk45NlBTTXUxSGVaNXJ2Q0pQcFhwRjQzeE9zZHpfZnNhS0phUTdzd0FuR2djWVJkd3hSeWlRSFB4MEhvU3lyTGNNQ2lKOG9hZW9MOXVBNlJSeUgwSXJiZE9NUW1nYnZjbGFBVFJNTC0tb0dncHhoWld2TXR6YXE3U25Ya3ZmZ212WW9sczdPV1Z0alV2NU9UQ3BmbUtIbnBMdktPVW1aRlMtb0htemFWUjFKUU1ELWZS?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Should You Keep Over Rs 5 Lakh In Bank Amid Spate Of Cyberattacks? NDTV",
+      "published": null,
+      "feedDate": "2027-01-01T07:00:49Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cyber fraud"
       ]
     },
     {
@@ -82,19 +283,6 @@
       "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
-      ]
-    },
-    {
-      "title": "Tech issues put India’s banking system on edge as RBI flags emerging risks - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTW5NZU1zamJ2dUxISXN5MXdJTlFkV2cwTVB5blZzZzB6RkRIS2VGd3FyN296dEp0Zzh4TWhweW8zRWJFVWNuVURLdTZEbTJ6cmdWS2pBcjFfMk1oX3Rwc3VNaTRfRXdZdXFsdmREbm5NZDQ3OXltbVNxVm03ZURReXFMSGE5Mk5ydW1pZlJuZ0I5Vk83blRlUmpoUGh3Y3VzN3hjZmdjTzlCUTVaaHZLeGVWMV_SAbsBQVVfeXFMT0t0UDVUdTNwM0dHNVFhMm9qeFQyaGVpRmZFOEZXczN0c3Y0NFBkd3dEVU1ZbG00ak5uaFZLMTZFYnNJUGhNYXlteVNLak14TjQ1V1dqNzZhZU9hQW5oY3lsU1FvUm11R1AzOEg3VGxQNXlsRlNpemVoNnVFaTBDYlpFMFpGaldWMzFxU3c1cHA3N0cxc2VlLU85aTBKeFJpMkxPalJJYWN0bHNCT0ZyZjFSdDVZZTIwSGsxZw?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Tech issues put India’s banking system on edge as RBI flags emerging risks The Indian Express",
-      "published": null,
-      "feedDate": "2027-01-01T05:38:39Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
       ]
     },
     {
@@ -147,13 +335,25 @@
       ]
     },
     {
+      "title": "New Year, New Rules: From Cyber Frauds To Loans, 12 Rules You Can't Ignore - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRTgwTi1TWGt2NXRSVUczbEFyYmUwSnhQQUJ5MWFQMS1VdEZRS0x2TlU4bE5JWF9mX3dTR1FnaWE2UnQ1U2hOSWtueGlkNzBSTG5NWXFGanZ1enFuRlNMVENIdnpCel96Sm1aRVlTbVFZdDNOSXF4TnNYdEEwekhQQ3UzQlVjZHFidnQwWWdmZE9OSUIyM0NXWW1jcVJLTXJUTjJ4YTBESmJDT2h3WFR5a3JiR3VwNkU3eThFMFR3ZGM0d2VJelNLTTZqUEFWNUUwNGNqLWgxa9IB3wFBVV95cUxOUE9SVW5qeDZxRmhhZ2lHUWF3WmplUFo0c0R1WE5tTmRaTUVPUHdENm1rQnlVNlp3WGxPZzlsVkdBTEx1T0dOX2FJYjBMUTRKcG4zaXdLeW5YaHcyUWZHOHl1WU5NTHoxaWZ5M2Rib0ZQdERyYnRaQmQzN1daU3M0QzRTN3lKTHN3aVZDb2NXa1lRM3hNd2RISjJkaWtibkhNSlhfSXo3T01vSS0zOUpuXzlOTnFQaXdvcktKejZUTXlZc1d5VUU5b0pzLTI5bHVsQ1UxblhCeUltZ1RoTS1r?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "New Year, New Rules: From Cyber Frauds To Loans, 12 Rules You Can't Ignore NDTV",
+      "published": null,
+      "feedDate": "2027-01-01T02:00:40Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
       "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
       "source": "BleepingComputer",
       "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
-      "published": "2026-12-31T20:56:54Z",
+      "published": null,
       "feedDate": "2026-12-31T20:56:54Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
       ]
@@ -171,6 +371,19 @@
       ]
     },
     {
+      "title": "Tech issues put India’s banking system on edge as RBI flags emerging risks - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTW5NZU1zamJ2dUxISXN5MXdJTlFkV2cwTVB5blZzZzB6RkRIS2VGd3FyN296dEp0Zzh4TWhweW8zRWJFVWNuVURLdTZEbTJ6cmdWS2pBcjFfMk1oX3Rwc3VNaTRfRXdZdXFsdmREbm5NZDQ3OXltbVNxVm03ZURReXFMSGE5Mk5ydW1pZlJuZ0I5Vk83blRlUmpoUGh3Y3VzN3hjZmdjTzlCUTVaaHZLeGVWMV_SAbsBQVVfeXFMT0t0UDVUdTNwM0dHNVFhMm9qeFQyaGVpRmZFOEZXczN0c3Y0NFBkd3dEVU1ZbG00ak5uaFZLMTZFYnNJUGhNYXlteVNLak14TjQ1V1dqNzZhZU9hQW5oY3lsU1FvUm11R1AzOEg3VGxQNXlsRlNpemVoNnVFaTBDYlpFMFpGaldWMzFxU3c1cHA3N0cxc2VlLU85aTBKeFJpMkxPalJJYWN0bHNCT0ZyZjFSdDVZZTIwSGsxZw?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Tech issues put India’s banking system on edge as RBI flags emerging risks The Indian Express",
+      "published": null,
+      "feedDate": "2026-12-31T16:22:22Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
       "title": "DCB Bank detects cyber security incident, says no impact on customer accounts or banking services - bfsi.economictimes.indiatimes.com",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQWZVdGJDVWM5UVBFeS1fc0tXbUJ4by1ZOWlWM3NjZGRyUVZQRVhuQTBhQlIxZ0hqRndBUDhWajhIeWZVRjg3dXRnQ1dlZHg0a1UydHI1TjZHeWxJZ0wtY0o4N2cyaEJaWml6V3hfQk5McmFpZ1lxbWk5eUFwWldvMzAyQ1RxUW83ZmVnS0ZDeGR0d2RHaVB4ZGE3eDB4MFNtNkRXeDNqcm02VTluSlp6blhrTWhrQUdCOVlfVHJvUmpDZnFMc3cxUjN3cC14NGRMRktZMG9NbXhqUlhjTWJ1YkgzOW83bkVleXQzWV9B0gHzAUFVX3lxTE9Hdi1oQTZvMmlKM25pVkFpNzNMcjl1OWF5MU94clVHTldvX0RTZmYzaHQ0dmktNm5nd2JHYWRXOWRvNW1rY2lnelVjdlRmMTRWZUFyMkJEazhNMG9uUHRseHBWRkQ1aU5VRmNpOVpBSzZ4bkh3SjRZMnJOLWp5VG9qNHF1NlFLbnpuQ1psM184eUhxYnhnOG5fb2UzMmxxdm9Wb3RrY01aR1lpWEpLM0I3WEtkc0ZVdGVERHhCNU5WV05JV056ZncwcGRFSmZsbkF6NkFwbGF5Y2c5WlNsaVRjR3pOcDUzUWhxT3JiRkJhMHVIOA?oc=5",
       "source": "Google News · India & banking",
@@ -184,27 +397,28 @@
       ]
     },
     {
+      "title": "New RBI rules from Jan 1: Cyber fraud compensation up to Rs 25,000, stricter loan recovery norms and more - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRVktUHpNMzBBdER6REd0QVh0OXgzdHdyX3Z4X2prdS13V193ZGxrS2tmNmdrWWpUX2NHeEJpSFl5LWwtSTZyMnBHeXVtXzNROEhfbzRXR3pJTDJESzVpcWVBSjU5S2UwTU4tYW5RSDdrT0N3bFBfal9fUXZRZ0IwdWxuSWVLVWhxZFVYX3JMXzZOYnBrZzZxaTZVOTJ6NVZ0TkZXc2xsX2VqcS0wanEyd2Uzb0pLa0ZBc1RqRnhlMjJMbWd0d3doZ3JXOTZzSTQzTUY0a2REY2dpSkpfZWdoNkh2ZGY1TG1IalpkTWRCTlhQNGUw0gH6AUFVX3lxTFB0eWZqSVZqQy1TczltUElXdmZMVVNvQWROVm9iakpiejVsNjBHNVNqNGZjWmlscVBiS3AwQ2tSSURPN3N4U19yUmJ6Zl9iQWxHU2ppT0haYk1yZFdISHJrRlVULUpqZTlsM3U0TmZkVF9XOWQ0YUY3NEZ1YUVTemNGdWZaVTVJMWNITVRWMWh6ek9mdmxvUDNIdC1qNTA5aFJsbW1kLTFONUNCYlVnN0swNDdyeDQtaXhvWGtVOXpiWTNvTFRZUXQ3R1otVG50MzBXQ3p1ZklQQzZyWGE5Ym1Sd2tGSXJRenphUHdIU2JZTVFhcnE2U2Z5YXc?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "New RBI rules from Jan 1: Cyber fraud compensation up to Rs 25,000, stricter loan recovery norms and more Moneycontrol.com",
+      "published": null,
+      "feedDate": "2026-12-31T16:15:33Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
       "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
       "source": "BleepingComputer",
       "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
-      "published": "2026-12-31T16:14:11Z",
-      "feedDate": "2026-12-31T16:14:11Z",
-      "dateConfidence": "article",
-      "categories": [
-        "Cybersecurity"
-      ]
-    },
-    {
-      "title": "Foreign links emerge in Rs 92-crore Bank of Maharashtra cyber fraud case; cops intensify probe - thekashmirimages.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRUluMlZVd2FvUktmVGR6eFN2cXEwVExpenNhOWhQMTRfQ1huX1U2MzBER0w4cFgyWlZqc1dCY3RoQ2FmbS1PanRCR0JpdzNkWFp4S2ZRQVZ3YndWV1VpZ0I0OVpGTHlBR3RELVZ0S0owdWFHa3R0MGNJR1FNZkpQUlo2NUVXYlBHMXdtYzZIdldaZG8yM2NuUDJIOFlZdHZSbE50Z2JNTnpkeV9lbjVXNzlZNmpkXzR1cXNiMWVaR244NEFGc0pjbWZXd2Z6eTQ?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Foreign links emerge in Rs 92-crore Bank of Maharashtra cyber fraud case; cops intensify probe thekashmirimages.com",
       "published": null,
-      "feedDate": "2026-12-31T16:12:01Z",
+      "feedDate": "2026-12-31T16:14:11Z",
       "dateConfidence": "feed",
       "categories": [
-        "Cyber fraud"
+        "Cybersecurity"
       ]
     },
     {
@@ -212,9 +426,9 @@
       "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
       "source": "BleepingComputer",
       "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
-      "published": "2026-12-31T15:49:47Z",
+      "published": null,
       "feedDate": "2026-12-31T15:49:47Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Ransomware"
       ]
@@ -248,62 +462,11 @@
       "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
       "source": "BleepingComputer",
       "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
-      "published": "2026-12-31T14:45:30Z",
+      "published": null,
       "feedDate": "2026-12-31T14:45:30Z",
-      "dateConfidence": "article",
-      "categories": [
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "Indian Banks Face Outages & Cyber Incidents; RBI Steps Up - Rediff MoneyWiz",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYndXVEN6d3Q5eXMtVF9hRnBFZ1lKNDN5NXdYMG9vWUY5YmJ6TlVqMHRrWXhYeS1lU3QwZXdxTE1XaFhFNmRkQTljSXVXMWtJUFF0Z3FkSDBkWW51UHlhWVJvUmszRFhCZzFrV3dSaGZzYVIxaHBya1l0amhpMFEwcWg3LXdjWnJNdWJCVGNDOUdrN2l2b0x2QjhyVTZNNmcyUnpzQWRHWGRJXzNCbTVHZURkQdIBuAFBVV95cUxPQk9PU1E5WVlOTjdZTkl1THVXZWI2WkhGZU1KcXdERUg2TFEzd1U3M0RxZTA3OVRKVDA1OTJJSHhZcWU3RkM5YVNVZEgzSW5FUGJUbmRPbWwzTFhpbjFxRkM4UEhuTlZRRHBUbWtXaUJIWS0tTXcxRnpsVmdPTUdkUktwZ0hsSE1pdnhiLWlXajNDZHhUUTk1Vm9WSHRCV1ZSc3RwYnNJMXkyMXpKR1E5a3B5Rkpva3JX?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Indian Banks Face Outages & Cyber Incidents; RBI Steps Up Rediff MoneyWiz",
-      "published": null,
-      "feedDate": "2026-12-31T14:31:01Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "ICICI Bank app, net banking down: Bank shares update; says: 'This incident is not linked to...' - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZkpjaHIzLWZoWEZDMGhIZ1JmRHRnUDFxNjBYYUFDaE9KR3I1TVFvRVhGUElPRkM5OVA2RHRVbUJ1eHNWejNBLTFiLUl2bzVzdi0wVkhTcWtKMnVnS1lQUXU2d1NfNWtrU29INXdmUXRUTHJoZnJOYXduZ2d5NXgtUnZjcnEtYXNoS2JvLWJycTd5LXlSeTJraVlCX2ZaZktfbTYyR3B6T2QtcUx3R2VwdXNMUmFYTlVxNUUyZmNzZzVQczA0b3V2TkdRQXBQVDJiMy0wZFlfSVktbnl4TjY3MjVGX1Y2SFlscHJoU1M3d0Yzamo1bk9XMG5vdXhBNzDSAYQCQVVfeXFMTTlsSUZxVTZXM095T2E5dkI1UVpiR0Fnb0Q4cUV3S1B5dGhrQldVM2JUZnZibjRaaGhsV3VNcjdjbUNSYld2TDkyYTdfX0xuMWRNU3YyYV9odktTTTBOU0loel84N2JIR3ZGVkdvczBOZU4yMEZ4YkdweWRxWWxtR2ZuRUhuTENuVGwzVkpCcktKcm1zaUhnekZCZW1VX2wxbU1WVl92QTBLeGEzdC1BblBfNGNHNks5U3RWLWN4TlFtNUo3MjB0b0JSakgtOV9SWEdQT25fLWZUWEpUbXN5SEdWbHpfaGpRa1Z5ZWhldFZwc25PUzI1Rko1bHF3ZDlzSnlBUFc?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "ICICI Bank app, net banking down: Bank shares update; says: 'This incident is not linked to...' The Times of India",
-      "published": null,
-      "feedDate": "2026-12-31T14:07:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "AI-Driven Cyberattacks On Banks Could Spread To Critical Infrastructure, Warns Maharashtra Cyber Chief - News18",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLW5HMzdpRDkwMlJxdlZmNUF0NDRsbkN5WWh5STg2RVVyQ3lkdW5VaWdfb3lrUEdTcW56S250MFI2VUV5VU1ZWWpDRllicjRoNVczdnpBbWR4bFRUS0Z4RUh3R2JzMVpybWVDT1p0dDcyTzdoaWNwU3dqUzJIUmlpRXlvMUNKbGkxQXduWlA1SnIxSjd0aUpiN2VrcmJodWRFSGpz0gGoAUFVX3lxTE9HOXNXV19LRkZITkRURnlBZE9iZzlCLVpUdkpvN2ZoaS0tQVIwUno1OGtGZFkxLWY2VFoxY1RGdEkwQzNwdWNTSmJaRTlFRWpfcWdfZXRtaXF2cV9DTnNITURmM2l2bk5rRGZlQy1XbTBqd2tfVlpCdWdxLVF6MmdXS1hTa1dlMnNnclA5c0EyUjFmT3hJcmtjMW13eFpxbEJpTHJvcmVzRg?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "AI-Driven Cyberattacks On Banks Could Spread To Critical Infrastructure, Warns Maharashtra Cyber Chief News18",
-      "published": null,
-      "feedDate": "2026-12-31T13:59:14Z",
       "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
-      ]
-    },
-    {
-      "title": "Pune Police Uncover International Connections In Rs 92.54 Crore Bank Of Maharashtra Cyber Fraud - Rediff.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTTY5MG4yWWR3VFdvQnMyMGtDcXNvVS12eTdCOFFtekIwN09BeUh1Qk9CWVQ3aFFIZERxQlpNM0V4M0ZMeFAzcnhrNkFMUS1JOWVYLWJUUW5LQVg5U1VnU1pCOVZVXzAtYURKcHFPbFJuVDhqdDEwaWw1d0FySDFEQ2RVRU1LS0NURU9jS3loQmtndWRnMVloZHI3YjZoaHJ3NFRmQU5n0gGoAUFVX3lxTFBaYXV6eGlkSzY4emJvXy13ZWg5TXJlYmlWM3Ntcm1IVWxseng5eXFwRVB1VVBRbzI5dXlpc3F3N1haaUFBck9nRm5rUGdwamVoZFhrMktiYkVqTEVRSWxsMEU3Rkxsb2VKM3BrQ3pUalhTSXI1bXp0d0xNZUZRdFVBS3pIbFpRZmN5dnpLZDV6OTd3Xzh4R1NNaDJWT3loUVJiVHJyUXEweA?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Pune Police Uncover International Connections In Rs 92.54 Crore Bank Of Maharashtra Cyber Fraud Rediff.com",
-      "published": null,
-      "feedDate": "2026-12-31T13:36:48Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cyber fraud",
-        "Investigations"
       ]
     },
     {
@@ -343,20 +506,6 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
-      ]
-    },
-    {
-      "title": "From Voice Cloning to Digital Arrest: Tackling AI-Driven Cyber Fraud - DD India",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLWY2cmlZaXE1SkdRVHBIVWFRWlBVc3RDYlV4TDNKWGo1aW5FcjlRQXBpUllZUGpNb3U4Njl3dkdZdjJxb3BJR2JYaVczNW16eE5DU0pkd0hDdUw3SUQwZERaM1drR0JtSHlVbmpJaDg5bWxieDJVV0FsS0ttcXprX1NFVTFOVzJHUXZqQnlTblNtbWFFcnFCZjVPYkNCdWc?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "From Voice Cloning to Digital Arrest: Tackling AI-Driven Cyber Fraud DD India",
-      "published": null,
-      "feedDate": "2026-12-31T11:40:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud",
-        "Investigations"
       ]
     },
     {
@@ -463,19 +612,6 @@
       ]
     },
     {
-      "title": "ICICI Bank app down: What the ‘DDOS Attack Detected’ error means, and what to do now - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZ2lwa1NPU1pvaXNTeWVncFNfa3lWV1E0ZXhFWUlvcDVGYkVBVkh1R25uNjE1WllSYXRTcnc0d1FRd1pHeGNhZm91LVdic25waHVPaFYzTUV5NHQ2QV9BR3BOZGphZ25NU1JfbTRtZjRBaURGalc1NE0wRWh6WDlZdWtWTXNNXzNEVUNUNTJleVZLbWZNdGxMTG56NV9PaVRQWGdyNmY0S2dFVEVJeTVHemZ2c0gyUGQzQk1YZlZOUFVrU09DUDBsRHJkTmhjaXZTX2swdkRyZml4dTIyWW42NWp4YlRaZ1lNeHpoYVk1WS1Id3g0eVHSAfsBQVVfeXFMTTI3M1U1MS1pTE90YVFJVjVNbVg5WUUtRWZKTE0tMEJsODllTlJXMkoyU2tEemRRWE1OUzN0WmRZM2MtUE1ZZ0NXNWJoTDg5aEowdGotMlNCMC0xdWZnMFI0TkV1emRwdkhnNTVlU2hfbk8zM0lOOUtKclpFUWVrN3o4T3BkbFRsS3ZSZXhnSHhPY08tYzBuWEVLUktyNm5nVXNfVUEzbWlDZTJIMmdRTDZ0d0RpLXhsT0trNlh5YUJPaVgyNU45T2M4U0M0S0xiejJ5bHkxdVNVdEpjNTNabVN4YkdrX1ZBRUVxWGpjWkV0QjhJVU5GT2N6OGc?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "ICICI Bank app down: What the ‘DDOS Attack Detected’ error means, and what to do now The Times of India",
-      "published": null,
-      "feedDate": "2026-12-31T09:05:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
       "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
       "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
       "source": "The Hacker News",
@@ -538,6 +674,19 @@
       ]
     },
     {
+      "title": "Bank Cyber Fraud: RBI, Govt Step Up Monitoring; Banks Asked To Strengthen Security - News18",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMFJHM3o5STI0MmNxeHg5Y0tyY3RsdGV5YW9yMkdrLVVmUlFJQzBmZGxJTGN4UnhPeUtzdkZSZjBtZ254S3FJV2FmeWltS19IZlVhLXZlSGR1V2d6NU9WMU1hOWdvWDc1Y3VjVjhJNVJtMlFYMzY3SFo2X0hZZW00NTNaYmQwSG9vZ3puRDUtWHIwX3djdkowMmlvOWRkMHlBU3QyUl9GV09WT0ZqQ18tSEkxYWFDQ3BKNlJpU3BJZWhadGdhaXZERnFrTFdpRkVXY3NnbGtpTHLSAd4BQVVfeXFMT3dnSlBYUmdrcnJBSkplTHhSdHBJZ3JMQW9yaC1fVEhwaU9yNzkyXzhkeFRndC1NeHZMcml4VFRLWDE1bWhzSHRMQ2paRVRNWk43UXpzTUlRTDF2cEF3Uldaajl1UUFTRXhia3VPaWxydGw4YWh1TVNVM0I0Nk5OTDhDZ2VCUVFkVXZtRUxYLXZyU1gwNmNQMHRFcGhCQTl0bG9ZNjQwY0dDRW0xRGVsNXlPWFZoSldDUWdEblRReUxCbXlKUnR0UHpCc0QxYW9CVFA1RDZzU3g0azFWZThn?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Bank Cyber Fraud: RBI, Govt Step Up Monitoring; Banks Asked To Strengthen Security News18",
+      "published": null,
+      "feedDate": "2026-12-31T07:00:26Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
       "title": "As RBI issues 'urgent call' to banks after Bank of India, Axis Bank, Bandhan Bank, Saraswat Bank, Bank of - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPUFZvVkdOTEN1NFJldnIzc1lPbE1xOFlJYUZKOTBxcldOWEVybmF1bndqNjhpaWNKckluOXY4WW10SExaOTlEN1M2UlF4Qi1UcjBjblpqUW1zSGljdFNZZHYzWGZMR29NaGplSzU0UFhxaGd1WDl2aTNvdTBWeUdKOHhqT2tqSlN1SmZ6YVZ3VURacThhMVliMVE0TXcxd2VJRklvRVJHZWdVbjVaRWoxdkFST1dQaXFLbUhiNms1THgtdkpBYTU0Y3FpRFBIdE1tRGlwMmJmdHVRaWRuaHA0VlRpMUc3blRVVGwyTy1UNGpxVWFmSGY4VTdvc0tWY2s3MXM0d0x5Yy1scko1TEduLVZrZGdqazk5M19JcFVvVVlIYjF4Q0s1WEFJVXZrakFKRjRGZDdjRTEzOUZkOF9kdlNxcjJlT2QwQTRBalBQeDZpSnlLTkRrMGJzRnlmRGRfMHpyeEdLV0ZvUk9qMTlERGJwQ1FGb213UUVad21zb1RmTEJZakx5WGJEX3JMbDl5a2hmU2xkLWJqOTlMRTVMZ01QbnZwNk5XN3c4Mmswb2k3WG_SAbgDQVVfeXFMTVBld21mUUhaMVdOZTJ4YncwT1lEc0xGUEFRME1NTG9fSldvdjRxazlsamFQaDYxOG5DUGZUNnFqWXhNcWN6elZpdHA4SktYcW1wbmlYS1lKMlI5cTl6LXFjaWVMRDVacENIOFdQMjctNUNyRUE0bThaQWxuZ2R1MFQ0Z083Ry1rWVNZUnJ5MUJZY3ZOZGphb0EtckxBczdMYjNrTVV1a0lxc1kxVVFYMDdwajF0QUtGUDJXbC1JVmNJV1Z4M1RmVmZTeTQ4MHAzaUg5QTd0eTBkSlJFNnhTWXNmZGNOMGs5UW9fOWZ6MXNvV0I5Qm1WWE5NNmV4Sy1uUVMyVGpNM3JBVGhDSWNZek45ZlZ1ekpjUm83Y3dKNjlxYTFLb0dGMDN0bV9OTGFUWHJqa3h0MUFueU9scWFVbTY3cWlxcXhuQkVGb1cxazBaTWJUbll3cEc1N3Z4ZVJOWVBSRHF0d09CM1ZRc0NVQWJhWDFteUo0dmlZMmsxeFc1cVFvOHRMYzBueWhIbTVWOXBaOGZvMTRVdTZwTFZ2VEZfVUJhaG5hZldlTzNuZTlWd183LWpmX2Y?oc=5",
       "source": "Google News · India & banking",
@@ -551,16 +700,15 @@
       ]
     },
     {
-      "title": "Bank Of India Cyber Fraud: 67 Customers Hit, Digital Transactions Halted - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVURWTnJja1JaaUpMMVJLVHk4RnF1RDB3NlpNMTJVYUh1RFROSGJSdDg0SUd1ZW4yU25tQ1hDWkYyWTBOQnMwb1A2UGk5a1kxMDhBZWFRakVDdmhER2lMd2ZlMWQzNEw0aUZiS3gxWXdfTmFfWE9oTzk0T0tsY1RMTVZaTnFzZGdsM2lkdmZTYmROdENpS3VFOVo4dGVyQXIwZkxma3lNU1Q0blB5Q05hUEFyajV1cGYtQ190bEVwZjh1Yy02RnJRZzdFLS1ORlF0cmR4djc4d1dPUdIB3wFBVV95cUxPSEpMenU0WjNlLUZxb0laaXhzWmtjbDNEWlA2bnBPZjFkUnFEMEJNcHRHRXZ3QjN1cWZKRzRmSzBnd0pEeEV0TDU4dHE3b0lJVnFXNHU0RVQwZG5CVVhrTHRMSkpIeF8tMVJXNnpNWnhsYm1QdkV0TFI4WWs5dUVKSnZ3WXY5YXpfXzd3SDJKSHBMYUlmejRMMTFST2ZUZGRybEh6c2s2NTBEZkFMcDdOWDd5RjR3X0xSVkZhLUJab2NRekZNdWJfdC0yeUg1ZGRPb012NmxuRVRnWkdsNFM4?oc=5",
+      "title": "Asian financial firms tighten online controls amid cyber threats over holidays - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHk0ZzJ0WGlNNlFqRDlUN2FJLU9VUVhKdHRYNVJRMHR5TFF0X0QyeHNJUUxMcUpjVXdIc0NMeEkyLVlnbnJkc01ucE8yUS0yYjJCMlVIM296NDZPNFoyQk00cnBBQmhIWk9DOWhkRFlQWEdGTTNaRXN3NEhiUlVyV0Q3ZUwzUWp2ZHdfUjdNQ2lfZjZFc2pIYzZWT1ZsWllqQUdZVG1TdzBKaEFQWXZBanJfRXFtdGFvRmU0SVpTcnUzX2V0VEhONmZGcw?oc=5",
       "source": "Google News · India & banking",
-      "summary": "Bank Of India Cyber Fraud: 67 Customers Hit, Digital Transactions Halted Business Today",
+      "summary": "Asian financial firms tighten online controls amid cyber threats over holidays Reuters",
       "published": null,
-      "feedDate": "2026-12-31T05:37:38Z",
+      "feedDate": "2026-12-31T06:16:38Z",
       "dateConfidence": "feed",
       "categories": [
-        "India & banking",
-        "Cyber fraud"
+        "Cybersecurity"
       ]
     },
     {
@@ -633,155 +781,6 @@
       "feedDate": "2026-12-30T16:31:42Z",
       "dateConfidence": "feed",
       "categories": [
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-      "source": "BleepingComputer",
-      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
-      "published": null,
-      "feedDate": "2026-12-30T15:26:18Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ]
-    },
-    {
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "source": "The Hacker News",
-      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
-      "published": null,
-      "feedDate": "2026-12-30T15:18:58Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ]
-    },
-    {
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "source": "The Hacker News",
-      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
-      "published": null,
-      "feedDate": "2026-12-30T15:07:26Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ]
-    },
-    {
-      "title": "Apache Software Foundation discloses breach, resets credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-      "source": "BleepingComputer",
-      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
-      "published": null,
-      "feedDate": "2026-12-30T13:58:29Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "Webinar: Why protecting passwords is no longer enough",
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
-      "source": "BleepingComputer",
-      "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
-      "published": null,
-      "feedDate": "2026-12-30T13:10:18Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ]
-    },
-    {
-      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-      "source": "BleepingComputer",
-      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
-      "published": null,
-      "feedDate": "2026-12-30T12:51:52Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ]
-    },
-    {
-      "title": "Your OTP may be safe, but your bank may now be in the hackers' crosshairs - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNN20zVndzREhJWmZxd1hoMmJsQ1dmLWR3TG5oY1RjYklRLTVLbnI0SG8xejNPa0RCdFRTbW80Q0o0TTdpd0hLTlViVmtPM2lidDh4NHFKWTktVlRzSEVrcGdNNTNwRHowX0JnQnFNeUxJcDdFTEhBR2dBN3BXZU9aUDhZX2RFdk5qcmVHNjFuWUlFNmNGLXQ5OWFZS01waEpJWGhZTG40SE5Sek1MWjZZOFJUY18zcWdFeTR1OEZOUUVleW1GZmszY1owQld3T1hYT3FEQW5aakk1LXlVMzUyY3dlR0xLT3M3N0pXd3h3?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Your OTP may be safe, but your bank may now be in the hackers' crosshairs The Times of India",
-      "published": null,
-      "feedDate": "2026-12-30T12:08:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "Bank of India reports ₹5.22 crore cyber fraud across 67 customer accounts - Vartha Bharati",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTjBBNi1GUUlNZDhoY3hFaXQ2RGlwbGh3RXpLLXZLQ0VRbkNsUGdRbGN4a0RlRnRSWDhIWUdXUGxZVnEyTTRwRXNCYzY5NlhSc01LVDU5MTRXYi1MeVNBNHI3QjdacnVWX2ktNy1mUnRsLWZfQ05ScUsyTnVQbDhzNjZqajNMV0w2bW5sVzY2WDEwQTRSTFJwNFJoQjNCSlZZUVBOajJSelBic0xNbFFGZW9CTXRlbEJKLUHSAb8BQVVfeXFMTXQtLWFWN0t3QjByRXNUMWdveFVxQ1M2dzVROURvUWF0dkZjVDFoQkE4amhKWGZUQ3kzdVJ5NmF0aEpsWWNraTkySFF5VVBwMjFZcXN2aXFEbW5GSEVHQWNsT0pucDdKLVA2dk1PM095bXF1Uk5KNWJuMDZ2UHpJZDlzZ09mMjhzb0tfN1MxWnliY09yVG5uU0tpaVJDbWRtaWhnamhNSGJ4WlVBeF9IRGhPdExveUpKUXEzbzFUVzA?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Bank of India reports ₹5.22 crore cyber fraud across 67 customer accounts Vartha Bharati",
-      "published": null,
-      "feedDate": "2026-12-30T11:45:04Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "source": "The Hacker News",
-      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
-      "published": null,
-      "feedDate": "2026-12-30T11:42:48Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "RBI directs banks to simulate cyberattacks amid rising AI-powered threats - Free Press Kashmir",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYkpxT3lramdWdmhLZGQyZ1lYRmFxcTVnMGtzVVZoaEtPU2p0dHVMdDhNZW5ibFhEb2Vid2RRbnowU2s5X0RWY2Q3YWJqMXFXQ2RHYktqZHF4VV9ZbjE0R3pKaXQzbld5ZHVzUjJKcXdDUzU1a1BvTzE5cldXcEUzQjZsRjdxaGsxa2VUX185VERqVzZxaTczeFM1YWtIbkc5ejN1eFN3SUJBYXkxeUltNkFQdEl3QdIBuwFBVV95cUxOQU1UT0gxVHBQZGQ2RFZ1b29PTjhObTBfeS13MEVNSjhLNW9JdnpJdzJkLW4yMGp1UURQNzAzTDFTNHk1X2N5QnRkNlZkQnk3c1paNDY2d1RMN2hfWFVndHNheGZkTTZ3M3p1VEsxeFNEbGpmT1J1b1FSTEVtSHFfcHBrYkJjM2V3ZVBfdTRkVlMtRzBsYlZyUUYxVWFTMWVGLU9ENUNCeDhhZkxtMzBIdDRNV3hNSlViUkpV?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "RBI directs banks to simulate cyberattacks amid rising AI-powered threats Free Press Kashmir",
-      "published": null,
-      "feedDate": "2026-12-30T11:09:47Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "Bank Of India Cyber Fraud: Rs 5.22 Crore Stolen From 67 Accounts In Two Hours - Outlook Money",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWkFHOG1BNkIxNzJZMmdFZThacFdpTkM5OVFvWE5NWDhKZ2dEb1cxdVVxaTV6WFFvMW14WWJEc3JSR2hwMmlMaW9WS2owaE5LM196RDJJZ2ZUNktwVllrRHFCc1d1R1hkYWM4NWhZOEs2MWczY0tjWllKUEE1WS1seWZKcF83MVdBUnRYS3BxZ19aQ2FxbDJjdzE3ckxOZ3l1R0I2LTg4X0V3MXYxQ1JmSGtn0gG_AUFVX3lxTE54aDJmZkJqRlNuYnM4bVNsTmt1US1xdlVCZDNuLWpFRnVUal9yRUxVejVPWk5yLVM0Z2Y1NzhCTE9vZ2NJRkxuOHhvNGZJNHZzZnpQNHZ4elhIX3JVWTFod25XbTQtVDBMNjZjNDk5cEZIQ3c5SDkwOFNVc2N2cDMxVkE3enZqeUlJUzc1SFlUWnhiU1N2ZGNKVGRhaWE2bzlLS1czS3ZxSmVVWE55WmZ3U0FhamNNX2NmTkRYa0F3?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Bank Of India Cyber Fraud: Rs 5.22 Crore Stolen From 67 Accounts In Two Hours Outlook Money",
-      "published": null,
-      "feedDate": "2026-12-30T10:58:04Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "Bank of India cyberattack drains Rs 5.22 crore from 67 accounts - Free Press Kashmir",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUUlmM1ZSZlNSMTVQR282cGY3MFM3X3dqVmZiOXZCbUJtRktDQnFGaGNpckx2T3VjVGdEVVZtR1MtLVAzUjVoR2R6amdOZkhQQ0MxT3ByTXQyY1h4UTJzQ1MwZGNFU1JmNlpWcU9zd09XZGk1Mk9NU0xBRUxsaEgxdXUwblJlYlQ1UnQ5WXVsZ0ZJZW1BVjdYSUhTWGdRaUJWcDY0U1VocTnSAa4BQVVfeXFMUDM5NkJhU1Baa0UyNVRKV0RyRk05SURtSmkybXAzc3htSGZJMUdpUmdPUGNyWi11ZmcwZjhDekticDZ4bk9mQ1ktUzNlY0VsV3BSUVlVR1FOTHhUV1VnaERYN0VMdjJDMmJLamFWVXBreXJpcmhmNkxQY1V2TWFjcDluWmlYblZvZ09aQlVibWlMcnlsT2ZjRkpSNkNGSEVFelZvZDNQUVV5VUgyc2p3?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Bank of India cyberattack drains Rs 5.22 crore from 67 accounts Free Press Kashmir",
-      "published": null,
-      "feedDate": "2026-12-30T10:30:20Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
         "Cyber fraud"
       ]
     }
