@@ -23,8 +23,8 @@ function makeRow(){
 }
 function tick(){
  if(clock)clock.textContent=nowClock();
- const row=makeRow();feed.prepend(row);
- while(feed.children.length>5){const old=feed.lastElementChild;old.classList.add('is-exiting');old.remove();}
+ const row=makeRow();feed.append(row);
+ while(feed.children.length>5){const old=feed.firstElementChild;old.classList.add('is-exiting');old.remove();}
  if(Math.random()<.28){row.classList.add('is-glitching');window.setTimeout(()=>row.classList.remove('is-glitching'),260);}
  if(Math.random()<.23){panel.classList.add('is-glitching');window.setTimeout(()=>panel.classList.remove('is-glitching'),180+Math.random()*180);}
  if(Math.random()<.18){panel.classList.add('is-rescanning');window.setTimeout(()=>panel.classList.remove('is-rescanning'),1200);}
