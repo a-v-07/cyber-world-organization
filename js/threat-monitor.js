@@ -197,10 +197,24 @@
   }
   async function loadMap(){
     try{
-      const response=await fetch('data/world.geojson?map=local-v2',{cache:'force-cache'});
-      if(!response.ok)throw new Error('Local country GeoJSON unavailable');
-      const geo=await response.json();
-      if(!geo||geo.type!=='FeatureCollection'||!Array.isArray(geo.features))throw new Error('Invalid country GeoJSON');
+      // Use the exact same country-boundary dataset as the main CWO globe.
+      // Prefer the copy bundled with this site; then use the globe's same public mirrors.
+      const sources=[
+        new URL('./data/world.geojson',document.baseURI).href,
+        'https://raw.githubusercontent.com/holtzy/D3-graph-gallery/master/DATA/world.geojson',
+        'https://cdn.jsdelivr.net/gh/holtzy/D3-graph-gallery@master/DATA/world.geojson'
+      ];
+      let geo=null,lastError=null;
+      for(const source of sources){
+        try{
+          const response=await fetch(source,{cache:'force-cache'});
+          if(!response.ok)throw new Error('HTTP '+response.status);
+          const candidate=await response.json();
+          if(!candidate||candidate.type!=='FeatureCollection'||!Array.isArray(candidate.features)||!candidate.features.length)throw new Error('Invalid country GeoJSON');
+          geo=candidate;break;
+        }catch(error){lastError=error;console.warn('[CWO Threat Monitor] Country data source failed:',source,error);}
+      }
+      if(!geo)throw lastError||new Error('All country map sources unavailable');
       renderMap(geo);
     }catch(error){
       panel.classList.add('map-data-fallback');
