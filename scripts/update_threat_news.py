@@ -56,7 +56,7 @@ FEEDS = [
     ("NCSC UK", "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"),
     ("CERT-EU Advisories", "https://cert.europa.eu/publications/security-advisories-rss"),
     ("CERT/CC Vulnerability Notes", "https://www.kb.cert.org/vuls/atomfeed/"),
-    ("Australian Cyber Security Centre", "https://www.cyber.gov.au/rss/alerts"),
+    ("Canadian Centre for Cyber Security", "https://www.cyber.gc.ca/api/cccs/atom/v1/get?feed=alerts_advisories&lang=en"),
     ("JPCERT/CC English", "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf"),
     ("BSI Germany Advisories", "https://wid.cert-bund.de/content/public/securityAdvisory/rss"),
     ("NCSC Netherlands", "https://advisories.ncsc.nl/rss/advisories"),
@@ -273,7 +273,12 @@ def extract_items(xml_bytes, fallback_source):
         ):
             continue
         summary = clean_html(summary)[:420]
-        if not TERMS.search(title + " " + summary):
+        combined_text = title + " " + summary
+        if not TERMS.search(combined_text):
+            continue
+        # Keep the feed incident-focused; generic dark-web directory/listicle articles
+        # are not incident reports unless they also describe a concrete threat event.
+        if re.search(r"\\b(?:top \\d+|best \\d+|list of|guide to|what is|how to|forums? in \\d{4}|channels? in \\d{4})\\b", title, re.I) and re.search(r"dark web|deep web|telegram groups?|forums?", title, re.I) and not re.search(r"breach|leak|stolen|ransomware|attack|hacked|compromis|victim|malware|fraud|scam|extortion|credentials? for sale", combined_text, re.I):
             continue
         if published and published > NOW + timedelta(hours=12):
             continue
