@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:47:31.058025Z",
+  "generatedAt": "2027-01-01T23:48:59.634104Z",
   "nextScheduledUpdate": "2027-01-02T00:00:00Z",
   "updateFrequency": "every 30 minutes; browser checks every 60 seconds",
   "sourcesChecked": [
@@ -36,7 +36,7 @@
     {
       "name": "Google News · CISA advisories",
       "status": "ok",
-      "items": 5
+      "items": 0
     },
     {
       "name": "Google News · phishing & financial fraud",
@@ -123,7 +123,7 @@
         "Cyber fraud",
         "Investigations"
       ],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybercrime investigation",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -141,23 +141,6 @@
         "Investigations"
       ],
       "attackType": "Cybercrime investigation",
-      "affectedOrganization": "Not identified in report"
-    },
-    {
-      "country": "NG",
-      "countryName": "Nigeria",
-      "lon": 8.68,
-      "lat": 9.08,
-      "title": "AI Cyber War: : Hackers Besiege Nigeria, 15 Countries, Expose 248.8m Records In 2026 - Platform Times",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTkZFLTFlN01oa1NCaFdUVWFTdzBkdkx6NTZNY0VkRU82akdCMnc3ZGVqMXBVekJiT3pRTVFESXpCa1gwSTNSVHdMaTBja2hUdHphMFhVczdhMExwWjc3cEd3TUdEXzVqWmpkem82VzI1TWZHM3pFT1poRXFheFZiR0V4LWVMcldFODlNOFg5RHlLUkdLM0xqRmN3VF9WcmF3U0gwclpLME5vcW1BZFE?oc=5",
-      "source": "Google News · global incidents",
-      "published": null,
-      "feedDate": "2026-12-30T20:56:24Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -297,7 +280,7 @@
         "India & banking",
         "Vulnerabilities"
       ],
-      "attackType": "Vulnerability / security advisory",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "CERT-In"
     },
     {
@@ -419,7 +402,7 @@
       "categories": [
         "Cyber fraud"
       ],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Data breach / exposure",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -663,7 +646,7 @@
         "Vulnerabilities"
       ],
       "countries": [],
-      "attackType": "Vulnerability / security advisory",
+      "attackType": "Malware / credential theft",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -709,7 +692,7 @@
         "Vulnerabilities"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Vulnerability / security advisory",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -724,7 +707,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -740,7 +723,7 @@
         "Vulnerabilities"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Vulnerability / security advisory",
       "affectedOrganization": "Microsoft"
     },
     {
@@ -755,7 +738,7 @@
         "Cybersecurity"
       ],
       "countries": [],
-      "attackType": "Cybersecurity incident",
+      "attackType": "Data breach / exposure",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -770,7 +753,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -881,7 +864,7 @@
       "countries": [
         "IN"
       ],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybercrime investigation",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -915,21 +898,6 @@
       "affectedOrganization": "Not identified in report"
     },
     {
-      "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix - CyberSecurityNews",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbHk0Qm5Md25hMXNwUURLempSNVVOVDN1VmNzbDN4X2F1bnRnTUQ1Y19pVTZIUXBvUXB2UHF3RHJxTEJtdkxqTnpJTHJnVHo5UmhWUW5fRmhRNUhUX2NoeVJ6bzZmTXVSY0hxN2pNWVdjMWt4SGN2ckdB0gF_QVVfeXFMUGhJRmcySGFlbkdnQXNnZkZRX3luMHZ3VklmcTNrZENYTWtJSVhWSjFpanQzRS11N3BHQXFfVHJsWlZRMHJNSkZsM0w2ZGxZM3VLV1M1OXZOUjFOZHpqNFZ2M204ajdBLURaTHJXSUJiNFF2XzJjSm94VGJkVktnVQ?oc=5",
-      "source": "Google News · CISA advisories",
-      "summary": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix CyberSecurityNews",
-      "published": null,
-      "feedDate": "2026-12-31T11:12:33Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "CISA"
-    },
-    {
       "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
       "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
       "source": "SecurityWeek",
@@ -957,7 +925,7 @@
         "Vulnerabilities"
       ],
       "countries": [],
-      "attackType": "Vulnerability / security advisory",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -1069,23 +1037,6 @@
       "affectedOrganization": "Not identified in report"
     },
     {
-      "title": "AI Cyber War: : Hackers Besiege Nigeria, 15 Countries, Expose 248.8m Records In 2026 - Platform Times",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTkZFLTFlN01oa1NCaFdUVWFTdzBkdkx6NTZNY0VkRU82akdCMnc3ZGVqMXBVekJiT3pRTVFESXpCa1gwSTNSVHdMaTBja2hUdHphMFhVczdhMExwWjc3cEd3TUdEXzVqWmpkem82VzI1TWZHM3pFT1poRXFheFZiR0V4LWVMcldFODlNOFg5RHlLUkdLM0xqRmN3VF9WcmF3U0gwclpLME5vcW1BZFE?oc=5",
-      "source": "Google News · global incidents",
-      "summary": "AI Cyber War: : Hackers Besiege Nigeria, 15 Countries, Expose 248.8m Records In 2026 Platform Times",
-      "published": null,
-      "feedDate": "2026-12-30T20:56:24Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [
-        "NG"
-      ],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Not identified in report"
-    },
-    {
       "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
       "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
       "source": "SecurityWeek",
@@ -1127,7 +1078,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -1187,7 +1138,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -1195,9 +1146,9 @@
       "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
       "source": "BleepingComputer",
       "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
-      "published": null,
+      "published": "2026-12-30T13:10:18Z",
       "feedDate": "2026-12-30T13:10:18Z",
-      "dateConfidence": "feed",
+      "dateConfidence": "article",
       "categories": [
         "Cybersecurity"
       ],
@@ -1210,14 +1161,14 @@
       "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
       "source": "BleepingComputer",
       "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
-      "published": null,
+      "published": "2026-12-30T12:51:52Z",
       "feedDate": "2026-12-30T12:51:52Z",
-      "dateConfidence": "feed",
+      "dateConfidence": "article",
       "categories": [
         "Vulnerabilities"
       ],
       "countries": [],
-      "attackType": "Vulnerability / security advisory",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -1232,7 +1183,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Malware / credential theft",
       "affectedOrganization": "Google"
     },
     {
@@ -1386,7 +1337,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -1449,7 +1400,7 @@
         "Vulnerabilities"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Vulnerability / security advisory",
       "affectedOrganization": "Google"
     },
     {
@@ -1464,7 +1415,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -1565,7 +1516,7 @@
     {
       "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws - The Hacker News",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZThQOFBQc28weVVJWGdheHpXYTZIYWt1TjhCVE1BeTItbGlGMGR4UjNKWTB1NWFHQVlpRzZ2Qk13VWVGbWpod0E5Q3hUTW9vYUhFa3pVV2U1N2VsUnI3STBSZE5ZUldqMXQzSXNsWmJMZmtfSmJqeXBQSXFmd2tibg?oc=5",
-      "source": "Google News · CISA advisories",
+      "source": "Google News · vulnerabilities",
       "summary": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws The Hacker News",
       "published": null,
       "feedDate": "2026-12-29T12:03:00Z",
@@ -1574,7 +1525,7 @@
         "Vulnerabilities"
       ],
       "countries": [],
-      "attackType": "Vulnerability / security advisory",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "CISA"
     },
     {
@@ -1644,21 +1595,6 @@
       "affectedOrganization": "Not identified in report"
     },
     {
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks - BleepingComputer",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjJHS0hNR2NNamhEQ0NHcllXd3RVaXhpaFVvUHlLQldMM1ZMQzNQOFhSZzBMTEdmbUpRZHVFTUJTN3lmS25NLWtjc1ZGRlVxWUdVNkxPRkk0aHBuYnUyR0FBZ1d3OTllaWlIMzBSWnNkWTBkS2F4eXVwclNtU1hmWjZIemFSblYydWE2dlFsVUstRmI2WUl0OHpFQzhWczBhSmJJcTJPX2xHVjRz?oc=5",
-      "source": "Google News · CISA advisories",
-      "summary": "CISA confirms SonicWall auth bypass now exploited in attacks BleepingComputer",
-      "published": null,
-      "feedDate": "2026-12-29T09:16:32Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "CISA"
-    },
-    {
       "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack - SecurityWeek",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR2s1VTBxUGRvcDRPWXoxUnNGSUFMWnpWeV85VkpkT0lKVkdfVnMyeVVvLUZ2Q3FnQ2NacU5rTXJab2lSR0NnZUplV1gweDNmMDVmdkswaTJMSHNFVUdwUkRBY2ZSRFJ5QTJDWmd0VkpfU2Q1Y2ZnLTUyUm1RVE5Ib19od2VqNms3c3ZYSDlzS2UwZVdPOXE40gGcAUFVX3lxTE12TXNxMTVHOE8yRnJqdkZoTDNGWThzUHpIS053a0Z2ajNjY2pGSGp4eVh4aTI2cWhUV2dMV2tHTjUtNTRiZVJ5djBSTjRMUnczQTdyblNaQlFEdi1xSzNoLVdZWmxMTjg2QXp4cjNMTGxDQjAzdHhnV1lPQnQ2M1hJMDdBQWtsZklvSUZCRDU0UkZ6c3ZxSERGVGpNcg?oc=5",
       "source": "Google News · US incidents",
@@ -1704,7 +1640,7 @@
       "countries": [
         "IN"
       ],
-      "attackType": "Vulnerability / security advisory",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "CERT-In"
     },
     {
@@ -1766,7 +1702,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -1811,7 +1747,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -1826,7 +1762,7 @@
         "Vulnerabilities"
       ],
       "countries": [],
-      "attackType": "Vulnerability / security advisory",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -1857,7 +1793,7 @@
         "Vulnerabilities"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -1872,7 +1808,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -1887,7 +1823,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -1921,6 +1857,21 @@
       ],
       "attackType": "Cybersecurity incident",
       "affectedOrganization": "Apple"
+    },
+    {
+      "title": "Standard Chartered denies cyberattack behind latest outage in Asia, Africa - Business Day",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdTdfd0JZb2lOajlMWmNHS19DMTY2U21qdHljOGtVMExLNWVsTWlUUktkbzRKaVI5a2RjZ1JHVGpSWWNVQkxJUngyWnFtU3hiLXhmX1hEeklHdmFWTUh6X1JwZW5ld3hYZmdHREdjbE1kbU1CRTBORnZvbi04UVh3bUdmdVdHN1lBcnFEUDJSNWZ3aTdXa21LLWVFekZCbmJTYVdwbHU4SEVTVEE3N0s2bFM1NGVzRVQtOU1saVBhblk4aEpybHFsVFA5NWJDdkR1dVR0MDlqeE1FZU02eXc?oc=5",
+      "source": "Google News · global incidents",
+      "summary": "Standard Chartered denies cyberattack behind latest outage in Asia, Africa Business Day",
+      "published": null,
+      "feedDate": "2026-12-28T15:34:37Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Wasp lists 24 targets as three report incidents without naming the group - Hacked.com",
@@ -2003,7 +1954,7 @@
         "Cybersecurity"
       ],
       "countries": [],
-      "attackType": "Cybersecurity incident",
+      "attackType": "Vulnerability / security advisory",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -2050,7 +2001,7 @@
         "Vulnerabilities"
       ],
       "countries": [],
-      "attackType": "Vulnerability / security advisory",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -2112,7 +2063,7 @@
       "countries": [
         "IT"
       ],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Data breach / exposure",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -2178,7 +2129,7 @@
         "Vulnerabilities"
       ],
       "countries": [],
-      "attackType": "Vulnerability / security advisory",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -2215,21 +2166,6 @@
       "affectedOrganization": "CERT-In"
     },
     {
-      "title": "ServiceNow AI Platform: critical flaw and active attacks - KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUzBoRmpxMWdNRG9fWm1HdF9jT0VaYVNlb1JYcExSVVNjRmZTYVItMHQzVDFrWTZXZVRLejQ4QmlnVDdGLXBGdWRJMTc3ZXd2NEFBSVFaWXhGVmZEUjI0YWFweHhoallrTi1LZXdjdzc3S1BESGxXcTEtV3YwUHZvZ19BOG9BZl90SjhzUTFNT3NLQUlsM0dGNDdMamRSWHBONG1zVjJLbFE0WVlpXzQ2UUdJTWcyWHBkS2JVTA?oc=5",
-      "source": "Google News · CISA advisories",
-      "summary": "ServiceNow AI Platform: critical flaw and active attacks KarloBag.eu",
-      "published": null,
-      "feedDate": "2026-12-23T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "ServiceNow"
-    },
-    {
       "title": "Deleted Isn’t Revoked: December’s Provider Breaches and Customer Credentials - Cloud Security Alliance (CSA)",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX0NKNWlhOWV0bkEyYzBsSU9wYWk0YnRsdVJxN3FTUHRGSDZWQWxSSkpjaXFPYXdRczFDa2EybWc1clo2ckZEMVpfRGs0aWRTOU43NDd1YTVmOG1sTW1RRlR6ZFZhekFWcnZ1bkpfZEhxOVpISjBvRTE3UGw5Tl9uOFp5U2pHRi1XN2g1enZ0a0t1S3cwWVFaLWF4cXZJWXR6SnBKREw2MHF4WXZwUFE?oc=5",
       "source": "Google News · cloud & supply chain",
@@ -2241,7 +2177,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -2307,7 +2243,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Not identified in report"
     },
     {
@@ -2446,21 +2382,6 @@
       ],
       "attackType": "Cybersecurity incident",
       "affectedOrganization": "Not identified in report"
-    },
-    {
-      "title": "CISA gives agencies three days to patch eight exploited Mitel flaws - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSmFJNnBiMm1Jb1pPcmx5YnoxRVZqcDA5ekN1NDRsZXg4bHhfbExMVHRNYWZXVzl1TkVIVXlaMVVLY3lLYWV0ckxHQVg5MEZXdnljbnU0Y3phY1pnbVlKZ1RCUEFlQXFOMTFqaENZbHh2a0hpNXppYS1VbURuNEowbC1vVHg3cWdtNHN4ZVRfS3lpZw?oc=5",
-      "source": "Google News · CISA advisories",
-      "summary": "CISA gives agencies three days to patch eight exploited Mitel flaws MLQ.ai",
-      "published": null,
-      "feedDate": "2026-12-19T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "CISA"
     }
   ]
 }
