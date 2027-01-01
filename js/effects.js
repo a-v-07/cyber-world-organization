@@ -25,8 +25,6 @@
       phase: Math.random() * Math.PI * 2, speed: Math.random() * .022 + .004
     }));
   }
-  // A few extra spectral glints create a layered, iridescent cosmic field.
-  let prismTick = 0;
   function drawStars() {
     if (!starContext) return;
     starContext.clearRect(0, 0, starWidth, starHeight);
@@ -52,27 +50,32 @@
         starContext.stroke(); starContext.restore();
       }
     }
-    // Classic diagonal shooting stars, with the spawn rate reduced by 40%.
-    if (!reduceMotion && shootingStars.length < 14 && Math.random() < .0192) {
+    // Classic gold shooting stars: steady spacing, one diagonal direction, no bursts.
+    // One spawn every 52 animation frames is about 40% fewer than the prior ~32-frame cadence.
+    drawStars.spawnTick = (drawStars.spawnTick || 0) + 1;
+    if (!reduceMotion && drawStars.spawnTick >= 52 && shootingStars.length < 5) {
+      drawStars.spawnTick = 0;
       shootingStars.push({
-        x: Math.random() * starWidth * .8, y: Math.random() * starHeight * .45,
-        vx: 4 + Math.random() * 9, vy: 2 + Math.random() * 5,
-        length: 65 + Math.random() * 145, life: 1,
-        hue: [0, 28, 45, 125, 155, 180, 195, 215, 235, 265, 285, 315, 335, 350][Math.floor(Math.random() * 14)]
+        x: starWidth * (0.08 + Math.random() * 0.72),
+        y: -12,
+        vx: 7.2,
+        vy: 4.2,
+        length: 118,
+        life: 1
       });
     }
     for (let i = shootingStars.length - 1; i >= 0; i--) {
       const meteor = shootingStars[i];
-      meteor.x += meteor.vx; meteor.y += meteor.vy; meteor.life -= .012;
+      meteor.x += meteor.vx; meteor.y += meteor.vy; meteor.life -= .014;
       const trail = starContext.createLinearGradient(meteor.x, meteor.y, meteor.x - meteor.length, meteor.y - meteor.length * .42);
-      trail.addColorStop(0, 'hsla(43,100%,88%,' + Math.max(0, meteor.life) + ')');
-      trail.addColorStop(.16, 'hsla(43,100%,78%,' + Math.max(0, meteor.life * .9) + ')');
+      trail.addColorStop(0, 'hsla(43,100%,90%,' + Math.max(0, meteor.life) + ')');
+      trail.addColorStop(.16, 'hsla(43,100%,80%,' + Math.max(0, meteor.life * .9) + ')');
       trail.addColorStop(.48, 'hsla(43,100%,68%,' + Math.max(0, meteor.life * .58) + ')');
       trail.addColorStop(1, 'hsla(43,100%,65%,0)');
       starContext.beginPath(); starContext.moveTo(meteor.x, meteor.y);
       starContext.lineTo(meteor.x - meteor.length, meteor.y - meteor.length * .42);
-      starContext.strokeStyle = trail; starContext.lineWidth = 1.5 + (1 - meteor.life) * 1.7;
-      starContext.shadowBlur = 18; starContext.shadowColor = 'hsla(' + meteor.hue + ',100%,75%,.95)';
+      starContext.strokeStyle = trail; starContext.lineWidth = 2;
+      starContext.shadowBlur = 14; starContext.shadowColor = 'rgba(255,196,66,.9)';
       starContext.stroke(); starContext.shadowBlur = 0;
       if (meteor.life <= 0 || meteor.x > starWidth + 150 || meteor.y > starHeight + 150) shootingStars.splice(i, 1);
     }
