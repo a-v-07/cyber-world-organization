@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2027-01-01T23:53:50.301545Z",
+  "generatedAt": "2027-01-01T23:55:27.713630Z",
   "nextScheduledUpdate": "2027-01-02T00:00:00Z",
   "updateFrequency": "every 30 minutes; browser checks every 60 seconds",
   "sourcesChecked": [
     {
-      "name": "BleepingComputer",
-      "status": "ok",
-      "items": 14
-    },
-    {
       "name": "NCSC UK",
       "status": "ok",
       "items": 0
+    },
+    {
+      "name": "BleepingComputer",
+      "status": "ok",
+      "items": 14
     },
     {
       "name": "Krebs on Security",
@@ -19,19 +19,9 @@
       "items": 2
     },
     {
-      "name": "SANS Internet Storm Center",
-      "status": "ok",
-      "items": 3
-    },
-    {
       "name": "The Hacker News",
       "status": "ok",
       "items": 48
-    },
-    {
-      "name": "Australian Cyber Security Centre",
-      "status": "unavailable",
-      "items": 0
     },
     {
       "name": "SecurityWeek",
@@ -39,9 +29,14 @@
       "items": 9
     },
     {
-      "name": "CERT/CC Vulnerability Notes",
+      "name": "SANS Internet Storm Center",
       "status": "ok",
-      "items": 4
+      "items": 3
+    },
+    {
+      "name": "Canadian Centre for Cyber Security",
+      "status": "ok",
+      "items": 50
     },
     {
       "name": "JPCERT/CC English",
@@ -49,9 +44,24 @@
       "items": 1
     },
     {
+      "name": "CERT/CC Vulnerability Notes",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "name": "Ars Technica Security",
+      "status": "ok",
+      "items": 3
+    },
+    {
       "name": "PortSwigger Research",
       "status": "ok",
       "items": 1
+    },
+    {
+      "name": "HKCERT Security Bulletins",
+      "status": "ok",
+      "items": 20
     },
     {
       "name": "CERT-EU Advisories",
@@ -64,9 +74,9 @@
       "items": 19
     },
     {
-      "name": "Ars Technica Security",
+      "name": "NCSC Netherlands",
       "status": "ok",
-      "items": 3
+      "items": 2
     },
     {
       "name": "Google News · CERT-In advisories",
@@ -74,9 +84,9 @@
       "items": 14
     },
     {
-      "name": "HKCERT Security Bulletins",
+      "name": "Google News · CISA advisories",
       "status": "ok",
-      "items": 20
+      "items": 4
     },
     {
       "name": "Google News · phishing & financial fraud",
@@ -84,14 +94,9 @@
       "items": 2
     },
     {
-      "name": "NCSC Netherlands",
+      "name": "Google News · cloud & supply chain",
       "status": "ok",
-      "items": 2
-    },
-    {
-      "name": "Google News · CISA advisories",
-      "status": "ok",
-      "items": 5
+      "items": 4
     },
     {
       "name": "Google News · OT / ICS security",
@@ -99,9 +104,9 @@
       "items": 0
     },
     {
-      "name": "Google News · cloud & supply chain",
+      "name": "Google News · botnets & malware",
       "status": "ok",
-      "items": 4
+      "items": 0
     },
     {
       "name": "Google News · data exposure & identity",
@@ -114,9 +119,9 @@
       "items": 9
     },
     {
-      "name": "Google News · botnets & malware",
+      "name": "Google News · vulnerabilities",
       "status": "ok",
-      "items": 0
+      "items": 2
     },
     {
       "name": "Google News · incidents",
@@ -129,29 +134,19 @@
       "items": 4
     },
     {
-      "name": "Google News · US incidents",
-      "status": "ok",
-      "items": 5
-    },
-    {
       "name": "Google News · Asia Pacific",
       "status": "ok",
       "items": 4
     },
     {
-      "name": "Google News · vulnerabilities",
+      "name": "Google News · US incidents",
       "status": "ok",
-      "items": 2
+      "items": 5
     },
     {
       "name": "Google News · Europe",
       "status": "ok",
       "items": 12
-    },
-    {
-      "name": "Google News · global incidents",
-      "status": "ok",
-      "items": 14
     },
     {
       "name": "Google News · Africa",
@@ -164,14 +159,19 @@
       "items": 0
     },
     {
+      "name": "Google News · global incidents",
+      "status": "ok",
+      "items": 14
+    },
+    {
+      "name": "Google News · CERT-In source search",
+      "status": "ok",
+      "items": 4
+    },
+    {
       "name": "Google News · Canada / Oceania",
       "status": "ok",
       "items": 1
-    },
-    {
-      "name": "Zero Day Initiative Advisories",
-      "status": "ok",
-      "items": 0
     },
     {
       "name": "Google News · EU source search",
@@ -184,24 +184,9 @@
       "items": 0
     },
     {
-      "name": "Google News · CERT-In source search",
-      "status": "ok",
-      "items": 4
-    },
-    {
       "name": "Google News · Australia source search",
       "status": "ok",
       "items": 3
-    },
-    {
-      "name": "Google News · UK source search",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "name": "Google News · OT / ICS incidents",
-      "status": "ok",
-      "items": 0
     },
     {
       "name": "Google News · cloud / identity incidents",
@@ -209,24 +194,39 @@
       "items": 2
     },
     {
+      "name": "Google News · OT / ICS incidents",
+      "status": "ok",
+      "items": 0
+    },
+    {
       "name": "Google News · dark web public reporting",
       "status": "ok",
-      "items": 3
+      "items": 2
+    },
+    {
+      "name": "Google News · UK source search",
+      "status": "ok",
+      "items": 0
     },
     {
       "name": "Google News · underground credential markets",
       "status": "ok",
-      "items": 4
-    },
-    {
-      "name": "Google News · RCE / CVE vulnerabilities",
-      "status": "ok",
-      "items": 11
+      "items": 3
     },
     {
       "name": "Google News · APT / threat actors",
       "status": "ok",
       "items": 0
+    },
+    {
+      "name": "Zero Day Initiative Advisories",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google News · RCE / CVE vulnerabilities",
+      "status": "ok",
+      "items": 11
     }
   ],
   "mapSignals": [
@@ -457,6 +457,23 @@
       "countryName": "Australia",
       "lon": 133.78,
       "lat": -25.27,
+      "title": "ServiceNow security advisory (AV26-1285) – Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
+      "source": "Canadian Centre for Cyber Security",
+      "published": null,
+      "feedDate": "2026-12-22T19:30:48Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "ServiceNow"
+    },
+    {
+      "country": "AU",
+      "countryName": "Australia",
+      "lon": 133.78,
+      "lat": -25.27,
       "title": "Australia Cyber Reports Jump 70% as Queensland Health Reveals Hack - ClashReport",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU282amJYaXR4MjMtaHZWZG1IZGNJcWZpaGFLeUJmcmdkcGpfeVNiR19NdHc2LWNPNG95N0pVYThoRkxzOUpxTG1QVE9ZWWctRWhVSGs0Mm8zWkx5TmVBZGtPR09xT2ZFd1dEMGhyTXZGY1diUnBDUExTWG5ic1hLN3I0NU9LbVhfUWREUm5aX2QzR05aWW8weEl0S2FZN3gxdU5vdTlOZlVINWRjWGFGeElXUkxRRWo2YU5zUjUxZzVpYWJ1?oc=5",
       "source": "Google News · global incidents",
@@ -600,41 +617,6 @@
       "source": "Google News · Canada / Oceania",
       "published": null,
       "feedDate": "2026-12-18T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "country": "IT",
-      "countryName": "Italy",
-      "lon": 12.57,
-      "lat": 41.87,
-      "title": "Italian luxury fashion houses investigating suspected ransomware attacks - The Record from Recorded Future News",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xdC1qZ2NVMnpGb2JGOFowNUQxaWNpcFZOM0Nab2FTeGFTWm13aEZJMWxrTlJ3UVhTQUpYQXB2S0xYbEd3Tl9VSDF5aWExZTIyQm42Um1HcTkycDllNERqYmVIR1NteGJPWjN6N09R?oc=5",
-      "source": "Google News · incidents",
-      "published": null,
-      "feedDate": "2026-12-17T14:15:38Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Ransomware",
-        "Investigations"
-      ],
-      "attackType": "Ransomware / extortion",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "country": "KR",
-      "countryName": "South Korea",
-      "lon": 127.98,
-      "lat": 36.64,
-      "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny - Dark Reading",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRF9sWENlWmdwLUtZYzNLajhYUDNocXhDWEdqa244aDRTN3ZaQUlGbHY3MG9PemM0by1nODJXd1AzMVhCV2JfU0lwTHRVaHVLcGF3S3FpLVJfa2pPby1fOXNLZVJTOUQ5czdMV2Q4ZzNKbXBuRFI0YjFPcllZSmRrQWNtbFloVEdhY3RQTGY1d2Nub3RFdWc2YTN3bDZIYmJJdnBB?oc=5",
-      "source": "Google News · Asia Pacific",
-      "published": null,
-      "feedDate": "2026-12-16T01:03:52Z",
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
@@ -829,6 +811,21 @@
       "affectedOrganization": "Organization not named in source"
     },
     {
+      "title": "Halo security advisory (AV26-1308) - Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial number: AV26-1308 Date: December 30, 2026 Updated: December 31, 2026 As of December 28, 2026, Halo is affected by vulnerabilities in the following product: HaloPSA Prior to 2.250.115 Prior to 2.264.9 Halo indicates that CVE-2026-160777 is exploited in the wild. Update 1 On December 31, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-160777 to their Known Exploited Vulnerabilities (",
+      "published": null,
+      "feedDate": "2026-12-31T18:08:10Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "HaloPSA"
+    },
+    {
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
       "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
       "source": "BleepingComputer",
@@ -934,21 +931,6 @@
       "countries": [],
       "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix - CyberSecurityNews",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbHk0Qm5Md25hMXNwUURLempSNVVOVDN1VmNzbDN4X2F1bnRnTUQ1Y19pVTZIUXBvUXB2UHF3RHJxTEJtdkxqTnpJTHJnVHo5UmhWUW5fRmhRNUhUX2NoeVJ6bzZmTXVSY0hxN2pNWVdjMWt4SGN2ckdB0gF_QVVfeXFMUGhJRmcySGFlbkdnQXNnZkZRX3luMHZ3VklmcTNrZENYTWtJSVhWSjFpanQzRS11N3BHQXFfVHJsWlZRMHJNSkZsM0w2ZGxZM3VLV1M1OXZOUjFOZHpqNFZ2M204ajdBLURaTHJXSUJiNFF2XzJjSm94VGJkVktnVQ?oc=5",
-      "source": "Google News · CISA advisories",
-      "summary": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix CyberSecurityNews",
-      "published": null,
-      "feedDate": "2026-12-31T11:12:33Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "CISA"
     },
     {
       "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
@@ -1182,6 +1164,51 @@
       "affectedOrganization": "CISA"
     },
     {
+      "title": "VMware security advisory (AV26-1279) – Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial number: AV26-1279 Date: December 17, 2026 Updated: December 30, 2026 As of December 17, 2026, VMware is affected by vulnerabilities in the following products: VMware Cloud Foundation Prior to ESXi-9.1.2.0-25946735 VMware vSphere Foundation Prior to ESXi-9.1.2.0-25946735 VMware Cloud Foundation Prior to ESXi-9.0.2.0200-25953133 VMware vSphere Foundation Prior to ESXi-9.0.2.0200-25953133 VMware ESX Prior to ESXi",
+      "published": null,
+      "feedDate": "2026-12-30T16:57:36Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Trellix security advisory (AV26-1293) - Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1293 Date: December 22, 2026 Updated: December 30, 2026 As of December 14, 2026, Trellix is affected by vulnerabilities in the following products: Trellix HX Primary Prior to 10.0.5 Prior to 5.3.3 Trellix HX-DMZ Prior to 10.0.5 Trellix indicates that a vulnerability impacting Trellix HX is exploited in the wild. Update 1 On December 30, 2026, Cybersecurity and Infrastructure Security Agency (CISA)",
+      "published": null,
+      "feedDate": "2026-12-30T16:53:42Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
+    },
+    {
+      "title": "PaperCut security advisory (AV26-1305) - Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1305 Date: December 29, 2026 Update: December 30, 2026 As of December 28, 2026, PaperCut is affected by vulnerabilities in the following products: PaperCut NG Prior to 26.0.8 (26.x) Prior to 25.0.15 (25.x) PaperCut MF Prior to 26.0.8 (26.x) Prior to 25.0.15 (25.x) Update 1 On December 30, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-160619, CVE-2026-160618, CVE-2026",
+      "published": null,
+      "feedDate": "2026-12-30T16:49:41Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
+    },
+    {
       "title": "Princess Cruises phishing emails use real customer booking data",
       "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
       "source": "BleepingComputer",
@@ -1194,6 +1221,21 @@
       ],
       "countries": [],
       "attackType": "Phishing / social engineering",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Ubiquiti security advisory (AV26-1309)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/ubiquiti-security-advisory-av26-1309",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1309 Date: December 30, 2026 As of December 30, 2026, Ubiquiti is affected by vulnerabilities in the following products: Cloud Gateways Prior to 6.1.13 Cloud Keys Prior to 6.1.13 Dream Machines Prior to 6.1.13 Dream Routers Prior to 6.1.13 Dream Wall Prior to 6.1.13 Enterprise Firewalls Prior to 6.1.13 Enterprise Network Attached Storage Prior to 6.1.13 Enterprise Network Video Recorders Prior to ",
+      "published": null,
+      "feedDate": "2026-12-30T15:57:08Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
       "affectedOrganization": "Organization not named in source"
     },
     {
@@ -1576,6 +1618,21 @@
       "affectedOrganization": "Organization not named in source"
     },
     {
+      "title": "[Control systems] Hitachi security advisory (AV26-1307)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1307",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1307 Date: December 29, 2026 As of December 25, 2026, Hitachi is affected by a vulnerability in the following product: HA Monitor Option Prior to 4.2.6 Prior to 3.2.6 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Security information for Hitachi Server Products (CVE-2026-84726) Hitachi Vulnerability I",
+      "published": null,
+      "feedDate": "2026-12-29T18:52:46Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
       "title": "Shawnee, Oklahoma, confirms ransomware attack on city systems - Hacked.com",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1US0d5LThYRmtoNnh5MnFQYXdwcDV0NXFtYzJoeFM1alNzdFdoWGhzMHFyZHFEckxycjJ2eHdmZGpEbG5EenB6dDR1R01iYVZKZmdWU09WeVhpdDJFZkZPRElDQnlaOFI5N2ZhV0lXeXJmV09y?oc=5",
       "source": "Google News · US incidents",
@@ -1606,6 +1663,21 @@
       "countries": [],
       "attackType": "Cybersecurity incident",
       "affectedOrganization": "Google"
+    },
+    {
+      "title": "Dell security advisory (AV26-1306)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1306",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1306 Date: December 29, 2026 As of December 24, 2026, Dell is affected by vulnerabilities in the following product: Dell System Update Prior to 2.3.0.2 or later The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. DSA-2026-553: Security update for Dell System Update (DSU) Vulnerabilities Security Advisories,",
+      "published": null,
+      "feedDate": "2026-12-29T16:14:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
     },
     {
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
@@ -1654,6 +1726,36 @@
       ],
       "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "IBM security advisory (AV26-1304)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1304",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1304 Date: December 29, 2026 As of December 23, 2026, IBM is affected by vulnerabilities in the following product: IBM Cloud Pak for Data System (CPDS) Prior to or equal to 2.0.2.1-IF4 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Vulnerabilities exists in IBM Cloud Pak for Data System (Yosemite 2.0) ",
+      "published": null,
+      "feedDate": "2026-12-29T15:53:08Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "SonicWall security advisory (AV26-1289) – Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1289 Date: December 18, 2026 Updated: December 29, 2026 As of December 17, 2026, SonicWall is affected by vulnerabilities in the following product: SMA1000 Models (6210, 7210, 8200v) Prior to 12.4.3-04052 (platform-hotfix) Update 1 On December 28, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-152654 to their Known Exploited Vulnerabilities (KEV) Catalog. The Cyber Ce",
+      "published": null,
+      "feedDate": "2026-12-29T15:05:46Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
     },
     {
       "title": "From UPI Fraud To Phishing: 10 Cybersecurity Tips You Should Never Ignore - The CSR Journal",
@@ -2174,21 +2276,6 @@
       "affectedOrganization": "Telegram"
     },
     {
-      "title": "Top 10 Deep & Dark Web Forums in 2026 - SOCRadar",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04T0xYaGxKQldOSXBNRE4zYjVBZG5PQXRwT01nUEFYZ1hEV1ZmbERHM1h4S2gwSlRxb0xkOWlJV0FxNFBZNk9rSk5tWm5aR1hKdEdZeFUzYVZSVjRuQUxxWDF0VWRoXzV6bHJLOUV3?oc=5",
-      "source": "Google News · dark web public reporting",
-      "summary": "Top 10 Deep & Dark Web Forums in 2026 SOCRadar",
-      "published": null,
-      "feedDate": "2026-12-28T14:03:20Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
       "title": "Vulnerabilities in Invoice Ninja software",
       "url": "https://cert.pl/en/posts/2026/12/CVE-2026-153756/",
       "source": "CERT Polska",
@@ -2535,6 +2622,36 @@
       "affectedOrganization": "CERT-In"
     },
     {
+      "title": "Grafana security advisory (AV26-1303)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1303",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1303 Date: December 24, 2026 As of December 22, 2026, Grafana is affected by vulnerabilities in the following products: Grafana Enterprise Prior to 12.4.18 Prior to 13.0.16 Prior to 13.1.13 Prior to 13.2.9 Prior to 13.3.4 Prior to 13.4.1 Grafana OSS Prior to 12.4.18 Prior to 13.0.16 Prior to 13.1.13 Prior to 13.2.9 Prior to 13.3.4 Prior to 13.4.1 The Cyber Centre encourages users and administrator",
+      "published": null,
+      "feedDate": "2026-12-24T15:39:41Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Tanium security advisory (AV26-1302)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/tanium-security-advisory-av26-1302",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1302 Date: December 24, 2026 As of December 21, 2026, Tanium is affected by vulnerabilities in the following products: Cloud Workloads Prior to 1.0.791 Endpoint Configuration Toolset Solution Prior to 1.59.57 Prior to 1.71.25 Prior to 1.71.35 Prior to 1.83.17 Enforce Prior to 2.10.812 Prior to 3.0.414 Prior to 3.1.404 Patch Prior to 3.34.638 Reveal Prior to 2.5.179 Prior to 2.6.152 Tanium Server P",
+      "published": null,
+      "feedDate": "2026-12-24T15:29:26Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
       "title": "NCSC-2026-0600 [1.00] [M/H] Kwetsbaarheden verholpen in IBM Langflow OSS",
       "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0600",
       "source": "NCSC Netherlands",
@@ -2593,6 +2710,81 @@
       "countries": [],
       "attackType": "Cybersecurity incident",
       "affectedOrganization": "Yodeck"
+    },
+    {
+      "title": "MongoDB security advisory (AV26-1301)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1301 Date: December 23, 2026 As of December 22, 2026, MongoDB is affected by a vulnerability in the following product: Ops Manager Prior to or equal to 8.0.29 Prior to or equal to 9.0.3 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Security Related: Common Vulnerabilities and Exposures (CVEs) CVE Reco",
+      "published": null,
+      "feedDate": "2026-12-23T19:33:12Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Adobe security advisory (AV26-1300)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1300 Date: December 23, 2026 As of December 22, 2026, Adobe is affected by a vulnerability in the following products: Adobe Experience Manager 6.5 Prior to or equal to Service Pack 26 Hotfix for GRANITE -77606 Adobe Experience Manager 6.5 LTS Prior to or equal to Service Pack 3 Hotfix for GRANITE -77606 Prior to or equal to Service Pack 2 Hotfix for GRANITE -77606 Prior to or equal to Service Pack",
+      "published": null,
+      "feedDate": "2026-12-23T15:53:14Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Adobe"
+    },
+    {
+      "title": "PHP Group security advisory (AV26-1299)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/php-group-security-advisory-av26-1299",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1299 Date: December 23, 2026 As of December 17, 2026, PHP Group is affected by a vulnerability in the following product: PHP Prior to 8.2.37 Prior to 8.3.38 Prior to 8.4.29 Prior to 8.5.14 Prior to 8.6.1 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. PHP Security Advisories PHP Security Releases",
+      "published": null,
+      "feedDate": "2026-12-23T15:40:47Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "HPE security advisory (AV26-1298)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1298",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1298 Date: December 23, 2026 As of December 18, 2026, Hewlett Packard Enterprise (HPE) is affected by a vulnerability in the following product: HPE Integrated Lights-Out Prior to or equal to 1.25.02 Prior to or equal to 1.79 Prior to or equal to 3.22 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. HPESB",
+      "published": null,
+      "feedDate": "2026-12-23T15:30:27Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "TeamViewer security advisory (AV26-1297)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1297",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1297 Date: December 23, 2026 As of December 22, 2026, TeamViewer is affected by vulnerabilities in the following products: TeamViewer Full Client (Linux) Prior to 15.85.6 Prior to 14.7.48901 Prior to 13.2.154041 TeamViewer Host (Linux) Prior to 15.85.6 Prior to 14.7.48901 Prior to 13.2.154041 TeamViewer Full Client (Windows) Prior to 15.64.14 TeamViewer Host (Windows) Prior to 15.64.14 The Cyber C",
+      "published": null,
+      "feedDate": "2026-12-23T12:58:44Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Linux"
     },
     {
       "title": "Vulnerabilities in DRIMO CMS software",
@@ -2707,6 +2899,68 @@
       "summary": "Multiple vulnerabilities were identified in IBM WebSphere Products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, security restriction bypass, sensitive information disclosure and data manipulation on the targeted system. Impact Denial of Service Security Restriction Bypass Information Disclosure Data Manipulation System / Technologies affected IBM WebSphere Hyb",
       "published": null,
       "feedDate": "2026-12-23T01:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Webmin security advisory (AV26-1296)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1296 Date: December 22, 2026 As of December 21, 2026, webmin is affected by a vulnerability in the following products: webmin Prior to or equal to 2.680 Usermin Prior to or equal to 2.580 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Webmin 2.680 and Usermin 2.580 released Webmin versions released",
+      "published": null,
+      "feedDate": "2026-12-22T19:38:44Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "ServiceNow security advisory (AV26-1285) – Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1285 Date: December 18, 2026 Updated: December 22, 2026 As of December 17, 2026, ServiceNow is affected by vulnerabilities in the following product: ServiceNow AI Platform Prior to Australia Patch 5a W46 Prior to Australia Patch 5b W46 Prior to Australia Patch 5c Prior to Australia Patch 6 W46 Prior to Australia Patch 6m W46 Prior to Australia Patch 7 W46 Prior to Australia Patch 8 W46 Prior to Au",
+      "published": null,
+      "feedDate": "2026-12-22T19:30:48Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "ServiceNow"
+    },
+    {
+      "title": "Apple security advisory (AV26-1294) - Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1294",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1294 Date: December 22, 2026 As of December 21, 2026, Apple is affected by vulnerabilities in the following products: IOS and iPadOS Prior to 27.3.1 iPadOS 2 Prior to 6.7.5 IOS and iPadOS Prior to 18.7.13 iPadOS Prior to 17.7.12 macOS Golden Gate Prior to 27.3.1 macOS Tahoe Prior to 26.7.5 macOS Sequoia Prior to 15.8.5 macOS Sonoma 1 Prior to 4.8.10 tvOS Prior to 27.3.1 watchOS Prior to 27.3.1 wat",
+      "published": null,
+      "feedDate": "2026-12-22T18:40:46Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Apple"
+    },
+    {
+      "title": "Samba security advisory (AV26-1295)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/samba-security-advisory-av26-1295",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1295 Date: December 22, 2026 As of December 22, 2026, Samba is affected by a vulnerability in the following product: Samba Prior to 4.25.4 Prior to 4.24.11 Prior to 4.23.15 Prior to 4.22 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. CVE-2026-125632 - Red Hat Customer Portal Samba CVE-2026-125632.html ",
+      "published": null,
+      "feedDate": "2026-12-22T16:30:17Z",
       "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
@@ -2926,6 +3180,51 @@
       "summary": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local users, including realm administrators. CERT-EU recommends updating affected deployments as soon as possible.",
       "published": null,
       "feedDate": "2026-12-21T16:48:57Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "ConnectWise security advisory (AV26-1292)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/connectwise-security-advisory-av26-1292",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1292 Date: December 21, 2026 As of December 19, 2026, ConnectWise is affected by a vulnerability in the following products: R1Soft Server Backup Manager Prior to 6.18.8.275 R1Soft Linux Server Backup Agent Prior to 6.18.8.275 R1Soft Windows Server Backup Agent Prior to 6.18.8.274 Continuity Backup Linux Server Backup Agent Prior to 6.18.8.275 Continuity Backup Windows Server Backup Agent Prior to ",
+      "published": null,
+      "feedDate": "2026-12-21T16:07:23Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Linux"
+    },
+    {
+      "title": "Red Hat security advisory (AV26-1291)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1291",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1291 Date: December 21, 2026 As of December 18, 2026, Red Hat is affected by vulnerabilities in the following products: AWS Load Balancer Operator All versions Migration Toolkit for Virtualization 2.12 Version 1797503523 Migration Toolkit for Virtualization 5.0 Version 1797360215 Red Hat Certificate System 10 / 11 / 9 / 10 / 6 / 7 / 8 All versions bpfman Operator All versions The Cyber Centre enco",
+      "published": null,
+      "feedDate": "2026-12-21T14:37:35Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Amazon Web Services"
+    },
+    {
+      "title": "IBM security advisory (AV26-1290)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1290",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1290 Date: December 21, 2026 As of December 17, 2026, IBM is affected by vulnerabilities in the following products: SDK, Java Technology Edition Prior to or equal to 7.1.5.33 Prior to or equal to 8.0.8.75 WebSphere Extreme Scale Prior to or equal to 8.6.2.2 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available",
+      "published": null,
+      "feedDate": "2026-12-21T14:13:25Z",
       "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
@@ -3156,6 +3455,66 @@
       "affectedOrganization": "Windows"
     },
     {
+      "title": "Mitel security advisory (AV26-1227) – Update 2",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1227 Date: December 3, 2026 Updated: December 18, 2026 As of December 2, 2026, Mitel is affected by a vulnerability in the following products: MiCollab Prior to or equal to 10.3 (10.3.0.18) MiVoice Business Solution Virtual Instance (MiVB SVI) Prior to or equal to R2.1.0.9-2 Mitel indicates that vulnerabilities affecting Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) are ",
+      "published": null,
+      "feedDate": "2026-12-18T20:34:47Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Acronis security advisory (AV26-1281) - Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial number: AV26-1281 Date: December 17, 2026 Updated: December 18, 2026 As of December 17, 2026, Acronis is affected by vulnerabilities in the following product: Acronis Backup plugin for cPanel & WHM Prior to 1.9.3.1039 Acronis indicates that CVE-2026-152070 and CVE-2026-152079 are exploited in the wild. Update 1 On December 18, 2026, Cybersecurity and Infrastructure Security Agency (CISA) CVE-2026-152070 and CV",
+      "published": null,
+      "feedDate": "2026-12-18T20:29:38Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
+    },
+    {
+      "title": "Spring security advisory (AV26-1288)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/spring-security-advisory-av26-1288",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1288 Date: December 18, 2026 As of November 23, 2026, Spring is affected by a vulnerability in the following products: Spring AI Prior to 2.1.1 Prior to 2.0.4 Spring Data Elasticsearch Prior to 6.0.9 Prior to 6.1.3 Spring Data Integration Prior to 7.2.1 Prior to 7.1.3 Prior to 7.0.8 Prior to 6.5.12 Prior to 6.4.14 Spring Data Framework Prior to 7.0.11 Prior to 6.2.22 Prior to 6.1.31 Prior to 6.0.3",
+      "published": null,
+      "feedDate": "2026-12-18T18:53:07Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Google security advisory (AV26-1287)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1287",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1287 Date: December 18, 2026 As of December 17, 2026, Google is affected by vulnerabilities in the following product: Stable Channel Chrome for Desktop Prior to 159.0.8154.112/.113 (Windows/Mac), and 159.0.8154.112 (Linux) The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary updates as they become available. Google Chrome Security Advisory",
+      "published": null,
+      "feedDate": "2026-12-18T18:43:28Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Google"
+    },
+    {
       "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
       "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
       "source": "Ars Technica Security",
@@ -3171,12 +3530,42 @@
       "affectedOrganization": "Organization not named in source"
     },
     {
+      "title": "Nodejs security advisory (AV26-1286)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/nodejs-security-advisory-av26-1286",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1286 Date: December 18, 2026 As of December 17, 2026, Nodejs is affected by a vulnerability in the following product: node.js Prior to v26.15.1 Prior to 27.0.0-alpha.0.4.0 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Node.js 26.15.1 fixes a critical vulnerability in JSON.parse Node.js Blog",
+      "published": null,
+      "feedDate": "2026-12-18T13:56:34Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
       "title": "Vulnerability in Perfex CRM software",
       "url": "https://cert.pl/en/posts/2026/12/CVE-2026-132058/",
       "source": "CERT Polska",
       "summary": "Remote Code Execution via Insecure Deserialization vulnerability (CVE-2026-132058) has been found in Perfex CRM software.",
       "published": null,
       "feedDate": "2026-12-18T13:55:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Progress security advisory (AV26-1284)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1284",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1284 Date: December 18, 2026 As of December 18, 2026, Progress Software is affected by vulnerabilities in the following product: Flowmon Prior to 12.5.12 Prior to 13.0.17 Prior to 13.1.6 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Product Alert Bulletin – December 2026 – CVE-2026-142106 Progress Tru",
+      "published": null,
+      "feedDate": "2026-12-18T13:17:59Z",
       "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
@@ -3299,420 +3688,6 @@
       "summary": "Multiple vulnerabilities were identified in PHP. A remote attacker could exploit some of these vulnerabilities to trigger cross-site scripting, denial of service condition, security restriction bypass, sensitive information disclosure, remote code execution and data manipulation on the targeted system. Note: Given... Impact Remote Code Execution Denial of Service Data Manipulation Information Disclosure Security Rest",
       "published": null,
       "feedDate": "2026-12-18T01:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "VMWare Products Multiple Vulnerabilities",
-      "url": "https://www.hkcert.org/security-bulletin/vmware-products-multiple-vulnerabilities_20261218",
-      "source": "HKCERT Security Bulletins",
-      "summary": "Multiple vulnerabilities were identified in VMware products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure, remote code execution and data manipulation on the targeted system. Note: CVE... Impact Remote Code Execution Denial of Service Information Disclosure Elevation of Privil",
-      "published": null,
-      "feedDate": "2026-12-18T01:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "CVE-2026-142119: Critical ONLYOFFICE Workspace Vulnerability Exploited in Zero-Day Attacks - SOC Prime",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2JNTUlsZHYxV29mWmt4Umx3S0tvM3lVYnlzMldqVlhEWUU0QV9oNVItRU96ZnVMQ0gxNTUtWXhudnpxaVhyREFqamllNjh2djdiVXdKeVpJRE5iN1gtcFpkZnZpLWFRZktpdHJCUEJmNUNlZ3MtdmVMbTY2dWpadDRCd1R1MzVmQVFDWGUtQVJSMmp3QXQwQTVMMjVMbmFRUEtleENweXhCRzhCSngwUk9EZFZmOGs?oc=5",
-      "source": "Google News · RCE / CVE vulnerabilities",
-      "summary": "CVE-2026-142119: Critical ONLYOFFICE Workspace Vulnerability Exploited in Zero-Day Attacks SOC Prime",
-      "published": null,
-      "feedDate": "2026-12-17T18:08:42Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Italian luxury fashion houses investigating suspected ransomware attacks - The Record from Recorded Future News",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xdC1qZ2NVMnpGb2JGOFowNUQxaWNpcFZOM0Nab2FTeGFTWm13aEZJMWxrTlJ3UVhTQUpYQXB2S0xYbEd3Tl9VSDF5aWExZTIyQm42Um1HcTkycDllNERqYmVIR1NteGJPWjN6N09R?oc=5",
-      "source": "Google News · incidents",
-      "summary": "Italian luxury fashion houses investigating suspected ransomware attacks The Record from Recorded Future News",
-      "published": null,
-      "feedDate": "2026-12-17T14:15:38Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Ransomware",
-        "Investigations"
-      ],
-      "countries": [
-        "IT"
-      ],
-      "attackType": "Ransomware / extortion",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
-      "url": "https://cert.europa.eu/publications/security-advisories/2026-028/",
-      "source": "CERT-EU Advisories",
-      "summary": "On 16 December 2026, Cisco published a security advisory addressing a critical vulnerability affecting Cisco Secure Firewall Adaptive Security Appliance (ASA) and Firewall Threat Defense (FTD) software. The vulnerability could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. According to Cisco, the vulnerability was fixed in the first fixed releases that are listed in the sec",
-      "published": null,
-      "feedDate": "2026-12-17T11:31:02Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Cisco"
-    },
-    {
-      "title": "Get cyber ready before Christmas | cyber.gov.au - Cyber.gov.au",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ONVlJM3V0TURIeExrdjMtV3lvVEFZNHNiUkdWWnVVYzIwWEEtX1JIekR1RXgzUUVYNnE4ejdjWDYxUnJXaDdYZDJKUGl6OTg0THVvd09vX3Z1SUxJeHpoZDF0VDB2V0kwbVUyd2NoNA?oc=5",
-      "source": "Google News · Australia source search",
-      "summary": "Get cyber ready before Christmas | cyber.gov.au Cyber.gov.au",
-      "published": null,
-      "feedDate": "2026-12-17T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "CVE-2026-127507: Critical 24-Year-Old Oracle24Shell Vulnerability Enables Unauthenticated Remote Code Execution - SOC Prime",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdlpxMElqUmtFaXRxaEJCYjFZMHIwYmRJNXR2eXBpZE1RS05SbkhuMzhBb2M2QldiS3RIWXRIb3JOOXQ3TE16NkxSVnV5eGRUb3F3RGhmUUxKTW5VU3dhWDM4UFJpWGl1R0gzMDFJQ3lPUFhPNGlSNFFDMkhXd1JVbFVMajE0QktNb0FZ?oc=5",
-      "source": "Google News · RCE / CVE vulnerabilities",
-      "summary": "CVE-2026-127507: Critical 24-Year-Old Oracle24Shell Vulnerability Enables Unauthenticated Remote Code Execution SOC Prime",
-      "published": null,
-      "feedDate": "2026-12-17T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module - The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbmtTSXlSUHMxMmRHb0JCblJNc2RxUUVWVVJUaHM5a1dBWkNmZ2RLYmg0RTZZYjEyMTg2Z3JFOUVpam9kRHZ5OU10OGxXVkJvTDU5dzhhbEgzYWo0WlhrZTVBMTBJdzkyTXBteHdtR2ZxT2k2RnBWLWZOSGFmN1dUSQ?oc=5",
-      "source": "Google News · RCE / CVE vulnerabilities",
-      "summary": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module The Hacker News",
-      "published": null,
-      "feedDate": "2026-12-17T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "PHP"
-    },
-    {
-      "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks - SecurityWeek",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX1ZJdi1UTWczWWg3QmZkX0FXTW5Pak1TTUxkQW9kSlA3cGhmV28zQjU2N0hRNVdVRVNfSXo4RGg3RlJaNHhOS3BWd3RNMV9lSGtaWVE1a0N2UXVhQnJyY09NeE85LTFVYURsSVdVXzBLa0dITEUwZDZkQkowMnNaSXFWWEVvV2xidnVld3FxSTBaNFXSAZgBQVVfeXFMT3A4UUVWMThZczBGSGpfU3RZTUlELWFPMXE2czlhQUNuNUdITE55S3JlOEdYN3FNanRsTTFmNzFsdi1wdjliNjRYWXFhMmJCM2xoNnpra3lPVTBvT211bWJzaWdkWTdxWFBJVDdla1pSZDFmeHVNZERXMlRzMkh6Q2EzOUpiTmhhOU1FeWpwM0d2Rm44M3VqNXM?oc=5",
-      "source": "Google News · RCE / CVE vulnerabilities",
-      "summary": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks SecurityWeek",
-      "published": null,
-      "feedDate": "2026-12-17T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Cisco"
-    },
-    {
-      "title": "Cisco Products Multiple Vulnerabilities",
-      "url": "https://www.hkcert.org/security-bulletin/cisco-products-multiple-vulnerabilities_20261217",
-      "source": "HKCERT Security Bulletins",
-      "summary": "Multiple vulnerabilities were identified in Cisco Products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, security restriction bypass and remote code execution on the targeted system. Note: CVE-2026-142119 is being exploited in the wild. ... Impact Denial of Service Remote Code Execution Security Restriction Bypass System / Technologies affected Cisco Secure Fir",
-      "published": null,
-      "feedDate": "2026-12-17T03:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Cisco"
-    },
-    {
-      "title": "F5 BIG-IP Remote Code Execution Vulnerability",
-      "url": "https://www.hkcert.org/security-bulletin/f5-big-ip-remote-code-execution-vulnerability_20261217",
-      "source": "HKCERT Security Bulletins",
-      "summary": "A vulnerability was identified in F5 BIG-IP. A remote attacker could exploit this vulnerability to trigger denial of service condition, remote code execution and data manipulation on the targeted system. Note: CVE-2026-142119 is being exploited in the wild. ... Impact Remote Code Execution System / Technologies affected BIG-IP For affected versions, please refer to the link issued by the vendor: https://my.f5.com/man",
-      "published": null,
-      "feedDate": "2026-12-17T03:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "GitLab Remote Code Execution Vulnerability",
-      "url": "https://www.hkcert.org/security-bulletin/gitlab-remote-code-execution-vulnerability_20261217",
-      "source": "HKCERT Security Bulletins",
-      "summary": "A vulnerability was identified in GitLab. A remote attacker could exploit this vulnerability to trigger remote code execution on the targeted system. Impact Remote Code Execution System / Technologies affected GitLab Community Edition (CE) versions prior to 19.6.4, 19.5.11, 19.4.13 GitLab Enterprise Edition (EE) versions prior to 119.6.4, 19.5.11, 19.4.13 Solutions Before installation of the software, please visit th",
-      "published": null,
-      "feedDate": "2026-12-17T03:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "ONLYOFFICE Workspace Remote Code Execution Vulnerability",
-      "url": "https://www.hkcert.org/security-bulletin/onlyoffice-workspace-remote-code-execution-vulnerability_20261217",
-      "source": "HKCERT Security Bulletins",
-      "summary": "A vulnerability was identified in ONLYOFFICE Workspace. A remote attacker could exploit this vulnerability to trigger remote code execution and security restriction bypass on the targeted system. Note: CVE-2026-142119 is being exploited in the wild. ONLYOFFICE Workspace versions 12.... Impact Remote Code Execution System / Technologies affected ONLYOFFICE Workspace versions earlier than 12.9.0 Solutions ONLYOFFICE Wo",
-      "published": null,
-      "feedDate": "2026-12-17T03:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "VU#234332: Rowhammer-based fault-injection attacks can expose keys in CRYSTALS-Kyber and CRYSTALS-Dilithium",
-      "url": "https://kb.cert.org/vuls/id/234332",
-      "source": "CERT/CC Vulnerability Notes",
-      "summary": "Overview A Rowhammer-based fault-injection vulnerability exists in the key generation process of CRYSTALS-Kyber (FIPS 203) and CRYSTALS-Dilithium (FIPS 204). An attacker running code (even unprivileged) on the target system can exploit this vulnerability during the secret vector sampling phase of key generation, which could allow them to recover the secret key. Exploitation could compromise the confidentiality and in",
-      "published": null,
-      "feedDate": "2026-12-16T17:32:48.534828Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Drupal Information Disclosure Vulnerability",
-      "url": "https://www.hkcert.org/security-bulletin/drupal-information-disclosure-vulnerability_20261217",
-      "source": "HKCERT Security Bulletins",
-      "summary": "A vulnerability has been identified in Drupal Core. A remote user can exploit this vulnerability to trigger sensitive information disclosure on the targeted system. Note: CVE-2026-154269 is being exploited in the wild. If JSON:API module are installed, the Drupal... Impact Information Disclosure System / Technologies affected Drupal core For affected versions, please refer to the link issued by the vendor: https://ww",
-      "published": null,
-      "feedDate": "2026-12-16T16:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Mozilla Firefox Denial of Service Vulnerability",
-      "url": "https://www.hkcert.org/security-bulletin/mozilla-firefox-denial-of-service-vulnerability_20261217",
-      "source": "HKCERT Security Bulletins",
-      "summary": "A vulnerability was identified in Mozilla Firefox. A remote attacker could exploit this vulnerability to trigger denial of service condition and security restriction bypass on the targeted system. Impact Denial of Service Security Restriction Bypass System / Technologies affected Version prior to Firefox 162.0.1 Solutions Before installation of the software, please visit the software manufacturer web-site for more de",
-      "published": null,
-      "feedDate": "2026-12-16T16:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Denial-of-service (DDoS)",
-      "affectedOrganization": "Firefox"
-    },
-    {
-      "title": "Finding vulnerabilities in CSIRT tools with kosa",
-      "url": "https://cert.pl/en/posts/2026/12/csirt-bughunting/",
-      "source": "CERT Polska",
-      "summary": "Incident response tools must keep reports confidential and preserve the integrity of shared threat intelligence. Our security review of five projects uncovered vulnerabilities that were assigned 44 distinct CVE IDs. Some of these flaws allowed users to read private messages or modify shared threat intelligence without the necessary permissions. We …",
-      "published": null,
-      "feedDate": "2026-12-16T11:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "CISA Warns of Critical VMware vCenter Vulnerability Exploited in Attacks - CyberSecurityNews",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY1R6YXMwT0dONTk2LThzVlA4eFdrTW15MXlIWU1zN2M5dU1fYlhVNFRrRjdvTGFJcTBHOUZmbHZPdjYtaVlEb3hIc0pONHp3T1M0Vm85Wlg4Y0N5aU1rTlBMeDlGeW5XOVdlRWRZbGNaYW55LTI0QTFjMkxuOXZkedIBhgFBVV95cUxPbWt0WGI0X3VYcVpzS2xHemJLWVZPQTRGOWt6SHdlR295dXBGbl9qSnV0VW5TMnFHUWtDeDA1YzRXUTN0Ti10NGhHUFZhWHl4T1Q0QVZmYmFVSzdXSDFjUGJlc3N6N3VjMnBLOTBSNWJuZWZwLXhXTERqMF9RU0J3QlZ6RXQ2Zw?oc=5",
-      "source": "Google News · CISA advisories",
-      "summary": "CISA Warns of Critical VMware vCenter Vulnerability Exploited in Attacks CyberSecurityNews",
-      "published": null,
-      "feedDate": "2026-12-16T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "CISA"
-    },
-    {
-      "title": "Police launch crackdown on Akira, the ransomware gang behind more than 12,000 attacks since 2023 - Escudo Digital",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQX2RzSUVaaUJROTI3RmtYZmNSSFZLd2JHSmNWZnMwdXh3R2hJcGJGV0lJU3hWQk5KdFN3aTBySXAtbjhqb2g0b1Axbk9mT29ZbTlUNnlOTDQtZUFfVjgxY2dTQllXaUFzMHNYdmE3cHMxX3VqLWtYdk5xTGZzekQwWU1kMTA3Szg2S1NQT0FoX3p5R2dSSVJwQ0lNUFN0XzduZFREQ01aenhPOTRfVjExcTlvOERLOElQMXhyakZIRk5icTBYaXlFMURXX2hyRGxHY0RfRzVXSVl3cXdGdE1B?oc=5",
-      "source": "Google News · Europe",
-      "summary": "Police launch crackdown on Akira, the ransomware gang behind more than 12,000 attacks since 2023 Escudo Digital",
-      "published": null,
-      "feedDate": "2026-12-16T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Ransomware",
-        "Investigations"
-      ],
-      "countries": [],
-      "attackType": "Ransomware / extortion",
-      "affectedOrganization": "Escudo Digital Police"
-    },
-    {
-      "title": "AI-driven attacks are here. Close the doors before the break - CERT-EU",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41VFRWSjJKTGp6cVNJbXJ6UW41bWlKYnJZY192TjN5QnlrbUNmWUU0YXYyZzczOFZQbkh3QURMZmdhQ1ZnaFpRb2p0WHY2MmdzRzZ3b1hoSVZGOXp3enBpQzB2Y1AxUy1uX1ZKZQ?oc=5",
-      "source": "Google News · EU source search",
-      "summary": "AI-driven attacks are here. Close the doors before the break CERT-EU",
-      "published": null,
-      "feedDate": "2026-12-16T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "source": "Krebs on Security",
-      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpoint",
-      "published": null,
-      "feedDate": "2026-12-16T03:00:29Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Data breach / exposure",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny - Dark Reading",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRF9sWENlWmdwLUtZYzNLajhYUDNocXhDWEdqa244aDRTN3ZaQUlGbHY3MG9PemM0by1nODJXd1AzMVhCV2JfU0lwTHRVaHVLcGF3S3FpLVJfa2pPby1fOXNLZVJTOUQ5czdMV2Q4ZzNKbXBuRFI0YjFPcllZSmRrQWNtbFloVEdhY3RQTGY1d2Nub3RFdWc2YTN3bDZIYmJJdnBB?oc=5",
-      "source": "Google News · Asia Pacific",
-      "summary": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny Dark Reading",
-      "published": null,
-      "feedDate": "2026-12-16T01:03:52Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [
-        "KR"
-      ],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "VU#171529: MediaTek WiFi AP driver heap buffer overflow in 802.11 fragment reassembly",
-      "url": "https://kb.cert.org/vuls/id/171529",
-      "source": "CERT/CC Vulnerability Notes",
-      "summary": "Overview Multiple generations of MediaTek's WiFi Access Point (AP) drivers contain a heap-based buffer overflow in the 802.11 fragment reassembly code. The flaw can be triggered pre‑authentication by an attacker within wireless range and may allow remote code execution with kernel privileges on affected devices. Description MediaTek WiFi AP drivers implement 802.11 fragment reassembly using a statically sized heap bu",
-      "published": null,
-      "feedDate": "2026-12-15T15:26:08.377456Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "VU#690630: Multiple vulnerabilities identified in SmartOS versions that impact ADTRAN and SmartRG routers",
-      "url": "https://kb.cert.org/vuls/id/690630",
-      "source": "CERT/CC Vulnerability Notes",
-      "summary": "Overview Multiple vulnerabilities have been identified in various versions of SmartOS that impact ADTRAN and SmartRG routers. An attacker with access to the SmartOS management interface can perform malicious activity to compromise the SmartOS based device. Successful exploitation can result in unauthenticated (or in some cases authenticated) code execution, arbitrary file read/write, memory exhaustion or wireless den",
-      "published": null,
-      "feedDate": "2026-12-15T15:13:07.325400Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "VU#368168: Multiple versions of SmartOS contain an OS command injection vulnerability",
-      "url": "https://kb.cert.org/vuls/id/368168",
-      "source": "CERT/CC Vulnerability Notes",
-      "summary": "Overview A command injection vulnerability exists in the web-based management interface ( /juci/diagnostics ) of SmartOS (from version 10.8.4.1 to 26.6.10.1). Multiple JSON-RPC methods used by the administrative panel accept user-supplied input that is insufficiently sanitized before being incorporated into operating system command execution. An authenticated attacker can exploit this flaw to execute arbitrary comman",
-      "published": null,
-      "feedDate": "2026-12-15T15:05:58.567871Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Vulnerabilities in Mailgoose software",
-      "url": "https://cert.pl/en/posts/2026/12/CVE-2026-151669/",
-      "source": "CERT Polska",
-      "summary": "CERT Polska has received a report about 2 vulnerabilities (from CVE-2026-151669 to CVE-2026-151670) found in Mailgoose software.",
-      "published": null,
-      "feedDate": "2026-12-15T14:55:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Vulnerabilities in LMS software",
-      "url": "https://cert.pl/en/posts/2026/12/CVE-2026-147450/",
-      "source": "CERT Polska",
-      "summary": "CERT Polska has received a report about 2 vulnerabilities (CVE-2026-147450 and CVE-2026-147451) found in LMS software.",
-      "published": null,
-      "feedDate": "2026-12-15T11:55:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Vulnerability in djangorestframework-datatables software",
-      "url": "https://cert.pl/en/posts/2026/12/CVE-2026-127144/",
-      "source": "CERT Polska",
-      "summary": "Improper Neutralization of Special Elements in Data Query Logic vulnerability (CVE-2026-127144) has been found in djangorestframework-datatables software.",
-      "published": null,
-      "feedDate": "2026-12-15T10:55:00Z",
       "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
