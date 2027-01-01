@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:25:47.397583Z",
+  "generatedAt": "2027-01-01T23:30:51.358155Z",
   "nextScheduledUpdate": "2027-01-02T00:00:00Z",
   "updateFrequency": "hourly feed refresh; browser checks every 60 seconds",
   "sourcesChecked": [
@@ -32,9 +32,94 @@
       "name": "Google News · vulnerabilities",
       "status": "ok",
       "items": 2
+    },
+    {
+      "name": "Google News · US incidents",
+      "status": "ok",
+      "items": 14
+    },
+    {
+      "name": "Google News · global incidents",
+      "status": "ok",
+      "items": 11
     }
   ],
   "mapSignals": [
+    {
+      "country": "FR",
+      "countryName": "France",
+      "lon": 2.21,
+      "lat": 46.23,
+      "title": "AXA: Turkish branch of the French insurance giant targeted by hacking claim - FrenchBreaches",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80NWhHbi1QWjQzMHNuLURTVmlBd3Y2YW1XSUk5WWQ4SktSODltUkR1bnhvYjVtTVVVNEFfUlgyMjR6YTJ6aGhSekt6Zldoc1BXM1h2NktKRzZlNDFQZDlTTjVxTE1LdlppWHdPMzJMb3U0S0tPOEFCcQ?oc=5",
+      "source": "Google News · US incidents",
+      "published": null,
+      "feedDate": "2027-01-01T21:57:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "country": "TR",
+      "countryName": "Türkiye",
+      "lon": 35.24,
+      "lat": 38.96,
+      "title": "AXA: Turkish branch of the French insurance giant targeted by hacking claim - FrenchBreaches",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80NWhHbi1QWjQzMHNuLURTVmlBd3Y2YW1XSUk5WWQ4SktSODltUkR1bnhvYjVtTVVVNEFfUlgyMjR6YTJ6aGhSekt6Zldoc1BXM1h2NktKRzZlNDFQZDlTTjVxTE1LdlppWHdPMzJMb3U0S0tPOEFCcQ?oc=5",
+      "source": "Google News · US incidents",
+      "published": null,
+      "feedDate": "2027-01-01T21:57:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "country": "AU",
+      "countryName": "Australia",
+      "lon": 133.78,
+      "lat": -25.27,
+      "title": "Chemist Warehouse security outage: cyberattack affects customers in Australia and New Zealand - Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZLWQxNmYyUE44UFRTWE9ReE1MZWNEaERXZTdsbkljTUpibUkzQTFmclJBbHlJdVNQOU4wRml3TnFCUTdjMkdyTjJ1b2JXenAxU0pqVXpCZlRGR2lTMWZDOHdjMWEtaWFVT2FtMA?oc=5",
+      "source": "Google News · global incidents",
+      "published": null,
+      "feedDate": "2027-01-01T20:27:30Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "country": "NZ",
+      "countryName": "New Zealand",
+      "lon": 174.89,
+      "lat": -40.9,
+      "title": "Chemist Warehouse security outage: cyberattack affects customers in Australia and New Zealand - Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZLWQxNmYyUE44UFRTWE9ReE1MZWNEaERXZTdsbkljTUpibUkzQTFmclJBbHlJdVNQOU4wRml3TnFCUTdjMkdyTjJ1b2JXenAxU0pqVXpCZlRGR2lTMWZDOHdjMWEtaWFVT2FtMA?oc=5",
+      "source": "Google News · global incidents",
+      "published": null,
+      "feedDate": "2027-01-01T20:27:30Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "Rajasthan cyberattack: Property registration offices face glitch, daily loss up to Rs 55 crore - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZlFMOFFzOVk1LVBDak9DNUFqOWVwOElubDlJWl9YajFEQmcxemtUbWVtVmdxTV95c1dJN0NJWTBkN19CNjlaWHQzbkFvUXJVbVB6NE4xSm96bF82TVRKa2NucWVUMlFDcEMxR3g5Y19fcXFDN3p2ejhLMzNvek9MX1NpazZHU09kLVE0Q0lLMzdDWTdXM184NHZwTGRxNkxzX2FONFB1bldtTmN5RFBTNmJuX0NkUnhiTklEb29Jcy1NQk92bFc0RG1fQWROZFlwc3BlRWJKZHlMaGhJa1hMQTJXeW5ibTNoZkHSAfcBQVVfeXFMTWthcnVhS3pFa3k3WS1HZUVQQ0YxSHQ2RlFNV1paN19oTktDN1JjX3RpcTBNb3psRW9tWUNVV3pyb0tITUZfR0stSUJfQkZFdXZZU0JIR3BiYjE2U1hUTkFJcXR3aXNlTWg4R2F6VmJJNmU3RFZtVGowbXJpbkFOejhTWGVvYS1QOWs4V01KVGVJUzRILWJlbEpHT3ZkUXlQX2JzWkpmMS0tdmEzeEVPMEdEcnVFa0NOZGpyaTR6d0tZMzZubGp6WDJiWHZFLTN2MXNSaHdoWEtod1FMajZiX09LX2xHbGRiQ3RDSGVaTHkzckZhVGlfRQ?oc=5",
+      "source": "Google News · US incidents",
+      "published": null,
+      "feedDate": "2027-01-01T17:32:53Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking"
+      ]
+    },
     {
       "country": "IN",
       "countryName": "India",
@@ -321,6 +406,36 @@
       ]
     },
     {
+      "country": "US",
+      "countryName": "United States",
+      "lon": -98.58,
+      "lat": 39.83,
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "source": "BleepingComputer",
+      "published": null,
+      "feedDate": "2026-12-31T20:56:54Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "country": "FR",
+      "countryName": "France",
+      "lon": 2.21,
+      "lat": 46.23,
+      "title": "France prosecutors say suspect same hacker behind holiday cyberattacks - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUDZ2Unp1bHFhRGp6RnlQR2Zkd1AxTVU5aHpLV1JveFZkZ25tem9CbWxNa1BCWGd5OUJITTEyU1YtT0tNS3NNMk5rbDZkNTRaTkxhUGJDaDMxNlRXTzU3Mlc3X1BaTXlsS1QzQXlEY21pTlByU1l0THdBR01YMkhMZC1pdURvLUJuQU5NRDBNU3o0czZrRHZNNWtfcEE4SU96MUFwdXhQaFljZEhL?oc=5",
+      "source": "Google News · global incidents",
+      "published": null,
+      "feedDate": "2026-12-31T20:32:31Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Investigations"
+      ]
+    },
+    {
       "country": "IN",
       "countryName": "India",
       "lon": 78.96,
@@ -509,72 +624,56 @@
       "categories": [
         "India & banking"
       ]
-    },
-    {
-      "country": "IN",
-      "countryName": "India",
-      "lon": 78.96,
-      "lat": 20.59,
-      "title": "Bank Cyber Fraud: RBI, Govt Step Up Monitoring; Banks Asked To Strengthen Security - News18",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMFJHM3o5STI0MmNxeHg5Y0tyY3RsdGV5YW9yMkdrLVVmUlFJQzBmZGxJTGN4UnhPeUtzdkZSZjBtZ254S3FJV2FmeWltS19IZlVhLXZlSGR1V2d6NU9WMU1hOWdvWDc1Y3VjVjhJNVJtMlFYMzY3SFo2X0hZZW00NTNaYmQwSG9vZ3puRDUtWHIwX3djdkowMmlvOWRkMHlBU3QyUl9GV09WT0ZqQ18tSEkxYWFDQ3BKNlJpU3BJZWhadGdhaXZERnFrTFdpRkVXY3NnbGtpTHLSAd4BQVVfeXFMT3dnSlBYUmdrcnJBSkplTHhSdHBJZ3JMQW9yaC1fVEhwaU9yNzkyXzhkeFRndC1NeHZMcml4VFRLWDE1bWhzSHRMQ2paRVRNWk43UXpzTUlRTDF2cEF3Uldaajl1UUFTRXhia3VPaWxydGw4YWh1TVNVM0I0Nk5OTDhDZ2VCUVFkVXZtRUxYLXZyU1gwNmNQMHRFcGhCQTl0bG9ZNjQwY0dDRW0xRGVsNXlPWFZoSldDUWdEblRReUxCbXlKUnR0UHpCc0QxYW9CVFA1RDZzU3g0azFWZThn?oc=5",
-      "source": "Google News · India & banking",
-      "published": null,
-      "feedDate": "2026-12-31T07:00:26Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "country": "IN",
-      "countryName": "India",
-      "lon": 78.96,
-      "lat": 20.59,
-      "title": "As RBI issues 'urgent call' to banks after Bank of India, Axis Bank, Bandhan Bank, Saraswat Bank, Bank of - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPUFZvVkdOTEN1NFJldnIzc1lPbE1xOFlJYUZKOTBxcldOWEVybmF1bndqNjhpaWNKckluOXY4WW10SExaOTlEN1M2UlF4Qi1UcjBjblpqUW1zSGljdFNZZHYzWGZMR29NaGplSzU0UFhxaGd1WDl2aTNvdTBWeUdKOHhqT2tqSlN1SmZ6YVZ3VURacThhMVliMVE0TXcxd2VJRklvRVJHZWdVbjVaRWoxdkFST1dQaXFLbUhiNms1THgtdkpBYTU0Y3FpRFBIdE1tRGlwMmJmdHVRaWRuaHA0VlRpMUc3blRVVGwyTy1UNGpxVWFmSGY4VTdvc0tWY2s3MXM0d0x5Yy1scko1TEduLVZrZGdqazk5M19JcFVvVVlIYjF4Q0s1WEFJVXZrakFKRjRGZDdjRTEzOUZkOF9kdlNxcjJlT2QwQTRBalBQeDZpSnlLTkRrMGJzRnlmRGRfMHpyeEdLV0ZvUk9qMTlERGJwQ1FGb213UUVad21zb1RmTEJZakx5WGJEX3JMbDl5a2hmU2xkLWJqOTlMRTVMZ01QbnZwNk5XN3c4Mmswb2k3WG_SAbgDQVVfeXFMTVBld21mUUhaMVdOZTJ4YncwT1lEc0xGUEFRME1NTG9fSldvdjRxazlsamFQaDYxOG5DUGZUNnFqWXhNcWN6elZpdHA4SktYcW1wbmlYS1lKMlI5cTl6LXFjaWVMRDVacENIOFdQMjctNUNyRUE0bThaQWxuZ2R1MFQ0Z083Ry1rWVNZUnJ5MUJZY3ZOZGphb0EtckxBczdMYjNrTVV1a0lxc1kxVVFYMDdwajF0QUtGUDJXbC1JVmNJV1Z4M1RmVmZTeTQ4MHAzaUg5QTd0eTBkSlJFNnhTWXNmZGNOMGs5UW9fOWZ6MXNvV0I5Qm1WWE5NNmV4Sy1uUVMyVGpNM3JBVGhDSWNZek45ZlZ1ekpjUm83Y3dKNjlxYTFLb0dGMDN0bV9OTGFUWHJqa3h0MUFueU9scWFVbTY3cWlxcXhuQkVGb1cxazBaTWJUbll3cEc1N3Z4ZVJOWVBSRHF0d09CM1ZRc0NVQWJhWDFteUo0dmlZMmsxeFc1cVFvOHRMYzBueWhIbTVWOXBaOGZvMTRVdTZwTFZ2VEZfVUJhaG5hZldlTzNuZTlWd183LWpmX2Y?oc=5",
-      "source": "Google News · India & banking",
-      "published": null,
-      "feedDate": "2026-12-31T06:34:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "country": "IN",
-      "countryName": "India",
-      "lon": 78.96,
-      "lat": 20.59,
-      "title": "₹5.22 crore siphoned from 67 Bank of India customers | Business News - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQektOU2lMdDhOMDROOHlELTA3dWIyMERnUTRsZ1hnXzN4TzI4bmswNTV6Y1NZd3FON2Zod1hPNnZNOHpTNnl0MXJNM2lQenlqLTlnTDlrRUg4REFKTEtpN0VlQzluNU1rNTMxM2NZWTRIcGdUQmplajlab0tIeXBHbGU4dm5fQzc0M1EyaFF4Z1VzR1RONWd3cmtiN0NFVlNZMk9ENzctVENiSG1RXzVMNdIBtgFBVV95cUxOTGhXVFgtNlJ4Z0Z5bzk0QlREaVJyRmpJTy1QanVkS0ZBWkgxSEhiT3lIcHluNVUxUkpTeGtuMjdCUGpHaUx5d1g4RVJPdU84Tm9od1FyUTA4VTNrakxTUWhaa2xHcFh2eG56QmQ3RGprWXRtMk03OGpjekU4Y0s1dEx5eUZ2cUhqYkxpbWtpbWtsTG5JV1BTVnM5ak1faUZ0WElFTTFZT1g5Nk9rNDRVMTRoNjZCUQ?oc=5",
-      "source": "Google News · India & banking",
-      "published": null,
-      "feedDate": "2026-12-31T01:56:35Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "country": "RU",
-      "countryName": "Russia",
-      "lon": 105.32,
-      "lat": 61.52,
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "source": "The Hacker News",
-      "published": null,
-      "feedDate": "2026-12-31T01:14:13Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Investigations"
-      ]
     }
   ],
   "stories": [
+    {
+      "title": "AXA: Turkish branch of the French insurance giant targeted by hacking claim - FrenchBreaches",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80NWhHbi1QWjQzMHNuLURTVmlBd3Y2YW1XSUk5WWQ4SktSODltUkR1bnhvYjVtTVVVNEFfUlgyMjR6YTJ6aGhSekt6Zldoc1BXM1h2NktKRzZlNDFQZDlTTjVxTE1LdlppWHdPMzJMb3U0S0tPOEFCcQ?oc=5",
+      "source": "Google News · US incidents",
+      "summary": "AXA: Turkish branch of the French insurance giant targeted by hacking claim FrenchBreaches",
+      "published": null,
+      "feedDate": "2027-01-01T21:57:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "countries": [
+        "FR",
+        "TR"
+      ]
+    },
+    {
+      "title": "Chemist Warehouse security outage: cyberattack affects customers in Australia and New Zealand - Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZLWQxNmYyUE44UFRTWE9ReE1MZWNEaERXZTdsbkljTUpibUkzQTFmclJBbHlJdVNQOU4wRml3TnFCUTdjMkdyTjJ1b2JXenAxU0pqVXpCZlRGR2lTMWZDOHdjMWEtaWFVT2FtMA?oc=5",
+      "source": "Google News · global incidents",
+      "summary": "Chemist Warehouse security outage: cyberattack affects customers in Australia and New Zealand Beinsure",
+      "published": null,
+      "feedDate": "2027-01-01T20:27:30Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "countries": [
+        "AU",
+        "NZ"
+      ]
+    },
+    {
+      "title": "Rajasthan cyberattack: Property registration offices face glitch, daily loss up to Rs 55 crore - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZlFMOFFzOVk1LVBDak9DNUFqOWVwOElubDlJWl9YajFEQmcxemtUbWVtVmdxTV95c1dJN0NJWTBkN19CNjlaWHQzbkFvUXJVbVB6NE4xSm96bF82TVRKa2NucWVUMlFDcEMxR3g5Y19fcXFDN3p2ejhLMzNvek9MX1NpazZHU09kLVE0Q0lLMzdDWTdXM184NHZwTGRxNkxzX2FONFB1bldtTmN5RFBTNmJuX0NkUnhiTklEb29Jcy1NQk92bFc0RG1fQWROZFlwc3BlRWJKZHlMaGhJa1hMQTJXeW5ibTNoZkHSAfcBQVVfeXFMTWthcnVhS3pFa3k3WS1HZUVQQ0YxSHQ2RlFNV1paN19oTktDN1JjX3RpcTBNb3psRW9tWUNVV3pyb0tITUZfR0stSUJfQkZFdXZZU0JIR3BiYjE2U1hUTkFJcXR3aXNlTWg4R2F6VmJJNmU3RFZtVGowbXJpbkFOejhTWGVvYS1QOWs4V01KVGVJUzRILWJlbEpHT3ZkUXlQX2JzWkpmMS0tdmEzeEVPMEdEcnVFa0NOZGpyaTR6d0tZMzZubGp6WDJiWHZFLTN2MXNSaHdoWEtod1FMajZiX09LX2xHbGRiQ3RDSGVaTHkzckZhVGlfRQ?oc=5",
+      "source": "Google News · US incidents",
+      "summary": "Rajasthan cyberattack: Property registration offices face glitch, daily loss up to Rs 55 crore The New Indian Express",
+      "published": null,
+      "feedDate": "2027-01-01T17:32:53Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking"
+      ],
+      "countries": [
+        "IN"
+      ]
+    },
     {
       "title": "Cyber fraud refund guide: Who qualifies under RBI's 2027 banking rules - Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZWJ1S3NEM09OU1duUnJOcHlnSEw5T0wwS3ZFSVZZNUFxWlJQZjVLb3hhaG12bTVucGJ0SzFBd1J0S0lWTlc5dDBvak9QVU92dGxlc2FiQXd1aGRXTW1jakl6d1NmaS1FUW5xQXU0cVlfMEJZSmtOeDRsRHl5Q2N0QzdWOFdYay1sT0hieXdzYndYU2h3LTQ2VnhpQzBSR2xMNHhzTnFNaXZqRDlfaFFDY09WMWdrZlRrLTJZMEJPeGRCdUNHSzgtR01VUHBOUlZiMWs1WVRyN1hQLXRiXzdISGhR0gHnAUFVX3lxTE9NbUhkcjU2MmVFV2lpbDhGRFBFV05ra0Q4amplRHRPWG5XSmVOVzJFQUtGS0tySGpqdjZ6N1hWMm9jbE9oUTRJUEZWN1FOTVVhTjFfSDJjRU51bl91N0VVYkZld1Y1WkUtSGNGM0lkdzdObTc0akNSZHpOVktrcmNESVNfb1VldFhaUEtER25neVh1TFVCUVUzZkc3YkpWOG00c3hkeU9KbTBfanc4ZUJoWTYtWk5xQTJ2UHAzVnRxWG5QVEpwS1FpWU8wTkx3NVBwNFpUU3ZHMHZ2Z2RXQWwtVS1mLWs1WQ?oc=5",
@@ -931,6 +1030,19 @@
       "countries": []
     },
     {
+      "title": "Chemist Warehouse Confirms 4,300-Customer Data Breach, Shuts Website - ClashReport",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU2p5RzVVUV9sWW40SFl6cmlXcjB5UmhwdUVTSHVmQW01TElZb3lMWGtIUVkzd1l0ME81RmVyZThja3F1NkppT29yeFBxLUNxbW5fNUNaQzdkVXIzaTI2OHVIRFkwU3dubEdicFoySjBoZnU2VWIzSUFKVVJOX05MXzdKdGZpSTRlOEhpM0todkFlQTc2NnFlUWEyUVk3U2N0SjIzYS1uTnRVTGRVMVlodkVPUXhkejlhX1RVMA?oc=5",
+      "source": "Google News · global incidents",
+      "summary": "Chemist Warehouse Confirms 4,300-Customer Data Breach, Shuts Website ClashReport",
+      "published": null,
+      "feedDate": "2027-01-01T04:33:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "countries": []
+    },
+    {
       "title": "No OTP, 24 Transactions: How Rs 8.13 Crore Were Stolen From Bandhan Bank - NDTV",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWh2Qlo4bWp3VVhyaUIzdkRnSGFFdXRTR1NfbEgwaHFZV3V2TjRtWUdxQjFPLTBDWFdiQjY5SUtnc01TaXJEcXBwY0NKSmFkOER0OUUwR1NZMGc2SnNNWGNoeENvRUpRT2hDTFR6SXBZeGZWdzBodl9BUnlzTTZWOV9oVmhEdDRvRG9lbUtCbW12UDRQLTZlVnlsU2c3bWJUdkdaZUQ0RGFKOXJDQ3NDQm9lVdIBuwFBVV95cUxOVUlOOVhMb3oxT19yT09jUE9iNmhQVUI0cTNxU0JTTlZEMjJqRmdCa3lQTk1BUDJzTk05Q1pOSkVYd2x6cURXVEVFNDRpc053NnA4RUxPUTBIQl96RFhZaklzbE1tQUlmdElMNnBvdmpOLTdzOU1JWXlCNGRLT0s2MXJsTW1YZ24zOE1yT1BpUGdVRy1KZ2paN3RMNGpwdWQ0ZkFmSGlLa3hkbk9RdjVQRnphYWtuajQyWjJR?oc=5",
       "source": "Google News · India & banking",
@@ -950,6 +1062,19 @@
       "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
       "published": null,
       "feedDate": "2027-01-01T02:03:26Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Ransomware"
+      ],
+      "countries": []
+    },
+    {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories - The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBMWZDNlBBa1dSTHBQYkNVM1FEZDRPQm9zVTRSQm9kRFY2XzR6aXAybG5LNU5RU3VBLWhuYUJfMy1sVkZKYWNsell6NUlCSmtsemtLOW40aGhEeHZMUHRCRGpDRS1tcFE2WW5lQVVzRlNKT1VSaHFGbFVsVGo?oc=5",
+      "source": "Google News · US incidents",
+      "summary": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories The Hacker News",
+      "published": null,
+      "feedDate": "2027-01-01T02:03:00Z",
       "dateConfidence": "feed",
       "categories": [
         "Ransomware"
@@ -980,7 +1105,24 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "title": "France prosecutors say suspect same hacker behind holiday cyberattacks - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUDZ2Unp1bHFhRGp6RnlQR2Zkd1AxTVU5aHpLV1JveFZkZ25tem9CbWxNa1BCWGd5OUJITTEyU1YtT0tNS3NNMk5rbDZkNTRaTkxhUGJDaDMxNlRXTzU3Mlc3X1BaTXlsS1QzQXlEY21pTlByU1l0THdBR01YMkhMZC1pdURvLUJuQU5NRDBNU3o0czZrRHZNNWtfcEE4SU96MUFwdXhQaFljZEhL?oc=5",
+      "source": "Google News · global incidents",
+      "summary": "France prosecutors say suspect same hacker behind holiday cyberattacks CTV News",
+      "published": null,
+      "feedDate": "2026-12-31T20:32:31Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Investigations"
+      ],
+      "countries": [
+        "FR"
+      ]
     },
     {
       "title": "No OTP, 24 Transactions: Rs 8.13 Crore Stolen From Bandhan Bank Account In Cyberfraud - NDTV",
@@ -1105,6 +1247,19 @@
       "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
+      ],
+      "countries": []
+    },
+    {
+      "title": "Why cybersecurity stocks are rallying again on Thursday? - Invezz",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzFUX2wwLWhtYlM5aHE2QUx4NURjM2NpX0pyTzlidm9JWmNpcXZTbUdxNkxtMmxjNmo0V09tSW45d2JlSEFDMm0wcXFRdTU5WG80TUpzcERWREhXMU5VcGFMMnNLcXF2V1pVNWx0bGp0NlpMSGdmVzk2T0g4ZWRoZXJBaTFVYVNVYkxZcVFiWmtzTVRqSERCajhR?oc=5",
+      "source": "Google News · global incidents",
+      "summary": "Why cybersecurity stocks are rallying again on Thursday? Invezz",
+      "published": null,
+      "feedDate": "2026-12-31T13:41:12Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
       ],
       "countries": []
     },
@@ -1345,108 +1500,6 @@
         "Vulnerabilities"
       ],
       "countries": []
-    },
-    {
-      "title": "Bank Cyber Fraud: RBI, Govt Step Up Monitoring; Banks Asked To Strengthen Security - News18",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMFJHM3o5STI0MmNxeHg5Y0tyY3RsdGV5YW9yMkdrLVVmUlFJQzBmZGxJTGN4UnhPeUtzdkZSZjBtZ254S3FJV2FmeWltS19IZlVhLXZlSGR1V2d6NU9WMU1hOWdvWDc1Y3VjVjhJNVJtMlFYMzY3SFo2X0hZZW00NTNaYmQwSG9vZ3puRDUtWHIwX3djdkowMmlvOWRkMHlBU3QyUl9GV09WT0ZqQ18tSEkxYWFDQ3BKNlJpU3BJZWhadGdhaXZERnFrTFdpRkVXY3NnbGtpTHLSAd4BQVVfeXFMT3dnSlBYUmdrcnJBSkplTHhSdHBJZ3JMQW9yaC1fVEhwaU9yNzkyXzhkeFRndC1NeHZMcml4VFRLWDE1bWhzSHRMQ2paRVRNWk43UXpzTUlRTDF2cEF3Uldaajl1UUFTRXhia3VPaWxydGw4YWh1TVNVM0I0Nk5OTDhDZ2VCUVFkVXZtRUxYLXZyU1gwNmNQMHRFcGhCQTl0bG9ZNjQwY0dDRW0xRGVsNXlPWFZoSldDUWdEblRReUxCbXlKUnR0UHpCc0QxYW9CVFA1RDZzU3g0azFWZThn?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Bank Cyber Fraud: RBI, Govt Step Up Monitoring; Banks Asked To Strengthen Security News18",
-      "published": null,
-      "feedDate": "2026-12-31T07:00:26Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ],
-      "countries": [
-        "IN"
-      ]
-    },
-    {
-      "title": "As RBI issues 'urgent call' to banks after Bank of India, Axis Bank, Bandhan Bank, Saraswat Bank, Bank of - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPUFZvVkdOTEN1NFJldnIzc1lPbE1xOFlJYUZKOTBxcldOWEVybmF1bndqNjhpaWNKckluOXY4WW10SExaOTlEN1M2UlF4Qi1UcjBjblpqUW1zSGljdFNZZHYzWGZMR29NaGplSzU0UFhxaGd1WDl2aTNvdTBWeUdKOHhqT2tqSlN1SmZ6YVZ3VURacThhMVliMVE0TXcxd2VJRklvRVJHZWdVbjVaRWoxdkFST1dQaXFLbUhiNms1THgtdkpBYTU0Y3FpRFBIdE1tRGlwMmJmdHVRaWRuaHA0VlRpMUc3blRVVGwyTy1UNGpxVWFmSGY4VTdvc0tWY2s3MXM0d0x5Yy1scko1TEduLVZrZGdqazk5M19JcFVvVVlIYjF4Q0s1WEFJVXZrakFKRjRGZDdjRTEzOUZkOF9kdlNxcjJlT2QwQTRBalBQeDZpSnlLTkRrMGJzRnlmRGRfMHpyeEdLV0ZvUk9qMTlERGJwQ1FGb213UUVad21zb1RmTEJZakx5WGJEX3JMbDl5a2hmU2xkLWJqOTlMRTVMZ01QbnZwNk5XN3c4Mmswb2k3WG_SAbgDQVVfeXFMTVBld21mUUhaMVdOZTJ4YncwT1lEc0xGUEFRME1NTG9fSldvdjRxazlsamFQaDYxOG5DUGZUNnFqWXhNcWN6elZpdHA4SktYcW1wbmlYS1lKMlI5cTl6LXFjaWVMRDVacENIOFdQMjctNUNyRUE0bThaQWxuZ2R1MFQ0Z083Ry1rWVNZUnJ5MUJZY3ZOZGphb0EtckxBczdMYjNrTVV1a0lxc1kxVVFYMDdwajF0QUtGUDJXbC1JVmNJV1Z4M1RmVmZTeTQ4MHAzaUg5QTd0eTBkSlJFNnhTWXNmZGNOMGs5UW9fOWZ6MXNvV0I5Qm1WWE5NNmV4Sy1uUVMyVGpNM3JBVGhDSWNZek45ZlZ1ekpjUm83Y3dKNjlxYTFLb0dGMDN0bV9OTGFUWHJqa3h0MUFueU9scWFVbTY3cWlxcXhuQkVGb1cxazBaTWJUbll3cEc1N3Z4ZVJOWVBSRHF0d09CM1ZRc0NVQWJhWDFteUo0dmlZMmsxeFc1cVFvOHRMYzBueWhIbTVWOXBaOGZvMTRVdTZwTFZ2VEZfVUJhaG5hZldlTzNuZTlWd183LWpmX2Y?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "As RBI issues 'urgent call' to banks after Bank of India, Axis Bank, Bandhan Bank, Saraswat Bank, Bank of The Times of India",
-      "published": null,
-      "feedDate": "2026-12-31T06:34:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ],
-      "countries": [
-        "IN"
-      ]
-    },
-    {
-      "title": "Asian financial firms tighten online controls amid cyber threats over holidays - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHk0ZzJ0WGlNNlFqRDlUN2FJLU9VUVhKdHRYNVJRMHR5TFF0X0QyeHNJUUxMcUpjVXdIc0NMeEkyLVlnbnJkc01ucE8yUS0yYjJCMlVIM296NDZPNFoyQk00cnBBQmhIWk9DOWhkRFlQWEdGTTNaRXN3NEhiUlVyV0Q3ZUwzUWp2ZHdfUjdNQ2lfZjZFc2pIYzZWT1ZsWllqQUdZVG1TdzBKaEFQWXZBanJfRXFtdGFvRmU0SVpTcnUzX2V0VEhONmZGcw?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Asian financial firms tighten online controls amid cyber threats over holidays Reuters",
-      "published": null,
-      "feedDate": "2026-12-31T06:16:38Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": []
-    },
-    {
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-      "source": "The Hacker News",
-      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two",
-      "published": null,
-      "feedDate": "2026-12-31T02:17:50Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": []
-    },
-    {
-      "title": "₹5.22 crore siphoned from 67 Bank of India customers | Business News - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQektOU2lMdDhOMDROOHlELTA3dWIyMERnUTRsZ1hnXzN4TzI4bmswNTV6Y1NZd3FON2Zod1hPNnZNOHpTNnl0MXJNM2lQenlqLTlnTDlrRUg4REFKTEtpN0VlQzluNU1rNTMxM2NZWTRIcGdUQmplajlab0tIeXBHbGU4dm5fQzc0M1EyaFF4Z1VzR1RONWd3cmtiN0NFVlNZMk9ENzctVENiSG1RXzVMNdIBtgFBVV95cUxOTGhXVFgtNlJ4Z0Z5bzk0QlREaVJyRmpJTy1QanVkS0ZBWkgxSEhiT3lIcHluNVUxUkpTeGtuMjdCUGpHaUx5d1g4RVJPdU84Tm9od1FyUTA4VTNrakxTUWhaa2xHcFh2eG56QmQ3RGprWXRtMk03OGpjekU4Y0s1dEx5eUZ2cUhqYkxpbWtpbWtsTG5JV1BTVnM5ak1faUZ0WElFTTFZT1g5Nk9rNDRVMTRoNjZCUQ?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "₹5.22 crore siphoned from 67 Bank of India customers | Business News Hindustan Times",
-      "published": null,
-      "feedDate": "2026-12-31T01:56:35Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ],
-      "countries": [
-        "IN"
-      ]
-    },
-    {
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "source": "The Hacker News",
-      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
-      "published": null,
-      "feedDate": "2026-12-31T01:18:44Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cyber fraud"
-      ],
-      "countries": []
-    },
-    {
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "source": "The Hacker News",
-      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
-      "published": null,
-      "feedDate": "2026-12-31T01:14:13Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Investigations"
-      ],
-      "countries": [
-        "RU"
-      ]
     }
   ]
 }
