@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T16:25:41.174555Z",
-  "nextScheduledUpdate": "2027-01-01T17:00:00Z",
+  "generatedAt": "2027-01-01T22:34:12.109755Z",
+  "nextScheduledUpdate": "2027-01-01T23:00:00Z",
   "updateFrequency": "hourly feed refresh; browser checks every 60 seconds",
   "sourcesChecked": [
     {
@@ -21,12 +21,12 @@
     {
       "name": "Google News · India & banking",
       "status": "ok",
-      "items": 99
+      "items": 100
     },
     {
       "name": "Google News · incidents",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "name": "Google News · vulnerabilities",
@@ -62,6 +62,20 @@
       ]
     },
     {
+      "title": "Bank of Maharashtra Rs 92.54 crore fraud: Police find possible Chinese link, woman accused of converting - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOYkE1MHNLNjh0by0tZXRWeGNUY29DNy1tN0M5SmlxZjhYaDFBeVUydzI4VmVNaVFLNHJhRUNTWDZJWjhhbmU0aDR6eUlQNjRuZ294bExFakRjeDRlWE0wam01b2xLZWJfWlJSamdQOXFkbkJCWmZscm9DN2dHMTZ5Ylg0RWdpUUo4Z0xtOUdMcXhXdURjalMzN3NzWGJkQngyenZTbnRmeGpQWjZiTFo4d2VHQzF0eVVtUUduRXZkQ1ZtUkpCYlNaWnlVaEgyQVAyRjNvNmJtYnFFcDE3a2tzb1JWM3FGMDVWS0VwQUhhVVYwRkVmZm9VRGNQdW5oQUc3cENzM2ZjYUYwTW9Nb1BsWVZ2MEF2RkxRQlJGOTJwVzY0S3M1UEtaMk9YMWZyUXA0ak1YX9IBugJBVV95cUxOUFRJUzFtZlkzLUtwdmkyNHlsZGxFNl9aQkpPbE10bEVxemt4YW1Da0dDdmFDMV8wd2RTazY2ZUpVQS01LUNsRVVaMURHc1ZUNm9uYVZXQWRGVG5KZGdWMDFzSks4Vk13eDJjUWJwUnhLR0JheG9qREV1UF90aDQzMVBJV1hMV09fWkxxcnR4QWxOVU5fWmhJbWdWYmlSdV9IWlhTS0NmYi03WlZXVnFIZ0laNEpMcC1TcWlMS2hHNnBFa19Obi1XQmt2YnpNRHBxUmFjVHJEcnJMcHB0TUk2dG04dlM2YjA2bnRob2QwLWdCei1VeHdMMjZKOHlrLXBUMXdWN1F4ZXZNa2hpbG16ODQzUlNfTHNtdnhlUms1eF84WVJqTjl6X3A4b2tiaGpXdnE0NFR4VEZQQQ?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Bank of Maharashtra Rs 92.54 crore fraud: Police find possible Chinese link, woman accused of converting The Times of India",
+      "published": null,
+      "feedDate": "2027-01-01T13:32:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud",
+        "Investigations"
+      ]
+    },
+    {
       "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
       "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
       "source": "BleepingComputer",
@@ -71,6 +85,18 @@
       "dateConfidence": "article",
       "categories": [
         "Vulnerabilities"
+      ]
+    },
+    {
+      "title": "Capital Trust reports ₹93.25 lakh cyber fraud involving unauthorised bank transactions - ETLegalWorld",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPLXpvUDRybmRTNkVXRm50MlowLWNfVlhGYkd5WGVPdXRXUHlnUW1FQmdrYWFmZEJhQXF6d0l2Yi12RDdjQ0YxanY4UWxOVFVBaEtOeWlLbm1jVENEZlU1eFhIaGZXVnZFU3h3a2VaalVRZ0Y3bmhvcHBCX2J5dVRBZlc0WDZCNlBockZTTkEzQi1SR3Z0NXdtY3hLRHl4enROMmdOcmYzakVsZlg2SkMxcy0tYXpLTG9Ra0NScEFLdTdzV0J2c2p5NHoydjVDN0VTOWFHRkhKaWVnUnhfX1A3SkV6dlZsYlN3ejFYejFnaDFJZWNN0gH6AUFVX3lxTFBIN0l3SkdJTnI3WGl4Y1RBOFFnV3ZJSHQwVXR1dGtLRVRRQUxuUU1qb0Y0QzhhcFZldzRrdU9FWVlDRmVxZkxBRGZ0anJUM1UyWlE0MkVMZll0aEFETlBwdUN4bUVReDM0eF8wby12YlZaWVNrX2RBOWEzQUV6RTVHQWhoenlIUEZhTWgwaHN5ZWZhM3A1WUhGYXNCd3BlZ2tVQ1J4cnN5ckZTanFoY1pyR251WXJuaEp5WjdKc0Z4NkxlU0RFT0xCRUhyQVI4ZkhzX0xXaDk0SlpNZzluYno2a002WGF4WTVDUElZNjA0TnZJS1pjUXFkSlE?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Capital Trust reports ₹93.25 lakh cyber fraud involving unauthorised bank transactions ETLegalWorld",
+      "published": null,
+      "feedDate": "2027-01-01T13:25:01Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cyber fraud"
       ]
     },
     {
@@ -163,6 +189,18 @@
       ]
     },
     {
+      "title": "Bank of Maharashtra fraud: Cops find Chinese link; woman accused ‘converted’ crypto into cash - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcVdBTXRZbTBvNnlTNUNXRm8zaTVJMjZpUkxQRXRJTzFyMHFtM19RUEtkWE1uc0ROUUJQV2RYY0dac1FhQ0ZLWm15c1NPdVM0V1llZ29hWU9qSElBV2tFQnJLZnZaNnoyb29TOUd5d3pWcjNDTzlLRDlKUnNsa1JpVkpIb3VVcnRzWkNiMU5EVXZNUFZqQUItTExyNWt0VEc4VVZmUzhDQnA4eHZodGtoX0k5Y0V4QVhUQVBwN0RGdWljVFg0bXN2ZXNlRzFlSTF0WjNLTlljNWZ1S3JuV3lPLWFQMlN5MEdsVnM5a3lHbzhpQdIB-AFBVV95cUxOM3EzUmJROUowd2czNWdXbDBaT2RlY3NCLVZ2dW03cl9ack5UbmVhdURTdXB4NEQ1eXdPUUdWSGFnTlp2RjNZdzRiUk1QMDhMREt2cEozS3l2WEhQbXhwS0tnWkdqY1RzcE9UdGNoSV85ZzdOZ1NoWXR6RlYxVFhPT19iRWlOeV8tRGtIdWQ5THFpV0FvM3F4ZGcwRHFWTHhYVW5HbFhPNHNWQjVjTE5WUXlKdUdnZ0x5QTNienRYbVVUTzVoTm1vTTc4RHVFMENBNkhFNFlMeHJXbjlodVZLQkhsaVhiMlRBZVplTjBSZ194X05JU19xag?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "Bank of Maharashtra fraud: Cops find Chinese link; woman accused ‘converted’ crypto into cash The Hindu",
+      "published": null,
+      "feedDate": "2027-01-01T10:38:54Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
       "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
       "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
       "source": "The Hacker News",
@@ -199,23 +237,10 @@
       ]
     },
     {
-      "title": "Bandhan Bank Cyber Fraud: Rs 8.13 Crore Stolen in 24 Transactions Without OTP - The Hans India",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWVBiZWJFTTFZSHBka1NabkZpN0RodnZqVm5BaE92NjVDWm1jZUVjdElmdkJQZ0dXcWR5LWp6Yk9GRFI3LXB3VUswNEd2VE1sTFZVQl9ab3d4enVOMGZhQ293a2xCWW5iTXFsSDQ4bEdfUEVTa1IwaHhTNDRuV1NRZHF4UmY3UGlieF9fc1RNYl96amp1RS1KTG5keUdfY0hrTkc4THNGRlhqQUwwMGJKamRmVUNQdm5t0gG-AUFVX3lxTE9sRHYzTzVWQzZ5T082cjlFMFlDLWVqSmR2NDhoenJuak1CcmFNNHJRUmpMNzhCblFfdnQ0S0JEai1KandCOVRoSkhkaVVrQWZZbFk1M25zaUFUdFdBQTM0UkdhcU94aHQ2N0RIcF9VZm8wTEFrTzJsRUZGSVAxMzNSNnZLUTlqS0NNeE1ncjVVNHNuU05OVWE1SldmWl9rcEdXd21ZUFpVNXBIWEVfdkg2Z2JsMlBHUHctbEgwMHc?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "Bandhan Bank Cyber Fraud: Rs 8.13 Crore Stolen in 24 Transactions Without OTP The Hans India",
-      "published": null,
-      "feedDate": "2027-01-01T08:12:37Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Cyber fraud"
-      ]
-    },
-    {
-      "title": "ICICI Bank restores iMobile, internet banking after outage - Tech Observer Magazine",
+      "title": "ICICI Bank restores digital services after New Year’s Eve outage - Tech Observer Magazine",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORnlYLU96UzMtMEhGZS0tdW1EWTB1d2NlbGs5WjhJc3lEcDBESXFTVGFpWHZDaWNxSnBPd0c4WUc1cjU0TmNNR3hFUmF2b3p5QkpMcnM5SFhUaWhaQXM1ZEE0aFRJNTJFNUVQV2RVMGNlZW9fUlY4MXdNbVBna0hfYnFjNEg2NzY1eTd5WXN5bHRlSnhpTXM4UXFIYUV2Zkd6?oc=5",
       "source": "Google News · India & banking",
-      "summary": "ICICI Bank restores iMobile, internet banking after outage Tech Observer Magazine",
+      "summary": "ICICI Bank restores digital services after New Year’s Eve outage Tech Observer Magazine",
       "published": null,
       "feedDate": "2027-01-01T07:58:20Z",
       "dateConfidence": "feed",
@@ -239,7 +264,7 @@
     },
     {
       "title": "Should You Keep Over Rs 5 Lakh In Bank Amid Spate Of Cyberattacks? - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ0JUdndsRTVtOUd4UUs1TVpsZmVaX1FRS1NiZ2RQcHFGUTVGX0t0cTd4SktmUkMwYk45NlBTTXUxSGVaNXJ2Q0pQcFhwRjQzeE9zZHpfZnNhS0phUTdzd0FuR2djWVJkd3hSeWlRSFB4MEhvU3lyTGNNQ2lKOG9hZW9MOXVBNlJSeUgwSXJiZE9NUW1nYnZjbGFBVFJNTC0tb0dncHhoWld2TXR6YXE3U25Ya3ZmZ212WW9sczdPV1Z0alV2NU9UQ3BmbUtIbnBMdktPVW1aRlMtb0htemFWUjFKUU1ELWZS?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ0JUdndsRTVtOUd4UUs1TVpsZmVaX1FRS1NiZ2RQcHFGUTVGX0t0cTd4SktmUkMwYk45NlBTTXUxSGVaNXJ2Q0pQcFhwRjQzeE9zZHpfZnNhS0phUTdzd0FuR2djWVJkd3hSeWlRSFB4MEhvU3lyTGNNQ2lKOG9hZW9MOXVBNlJSeUgwSXJiZE9NUW1nYnZjbGFBVFJNTC0tb0dncHhoWld2TXR6YXE3U25Ya3ZmZ212WW9sczdPV1Z0alV2NU9UQ3BmbUtIbnBMdktPVW1aRlMtb0htemFWUjFKUU1ELWZS0gHwAUFVX3lxTE9MTXdxbVJBdU50aFdxQTZoTW1LYTJNd0R4YTByRXN6UDdUVkUxVU5aUlNHTlBWU1Njc29KdFFOeGU0c21mNktMZFNRc2czRlJSM0U0RmN6WEVMU1RhQ1N6Q0c2QWp0OUFyanNfRjNRRF9ZaWJubVAydVZVU1RnZUNJTzJEaUtNM3BrY2MzTXE4RWdHVlR3enAzX0Y1QjRmZVVhazNhVmlxNXNXSGpqbl9mcHFPaTB1YXpuVm5kdE4yVTlDV2NQSVV1bDlLcTBQZjJSUE1Pck9HWnVtcWxGWXYzWE1zWktoOVhzY3I1cEhjUA?oc=5",
       "source": "Google News · India & banking",
       "summary": "Should You Keep Over Rs 5 Lakh In Bank Amid Spate Of Cyberattacks? NDTV",
       "published": null,
@@ -649,18 +674,6 @@
       ]
     },
     {
-      "title": "RBI Warns Cyber Attacks Pose Major Threat To Financial System, Calls For Stronger Resilience - Outlook Money",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYlpMTFhja19TWUx3NXFwM3V3UTZWVWppUUFkMWU5NXRqOFA3aVlmZU9nUW1jSGRHYk44MWwxVUswUi1JQUJENjlpSzI5SjByV0xZcWwyWU83aC1XZnhIaXp5a2NBdEFYNTFvLWszUkNISTRLMG5FV3ctTVVBTjhDeE1yakwtd28xZXV0WXBEQXFvYzFXVlZiS2tMWE83UUhyeEJVRVhnR01lbzIwMG5UTWRleU00UlVBSWk3d2hQU0paTHY1WnFyaVlFYlJ4dVppb29r0gHgAUFVX3lxTE5RQnpTZXZXRHJHdjc0dTdQcGZYNkpZUW1LeDVidjNVYnpxQzZsa1dJWXZqczBMbGNYQzB3YTUxYkdkM0VSTWxlemFOMFU1ZlR6aFVqNHdIUXkzeW0yWW41ZjlHZzhucmVuSEVXY29CRGJqQzdISzJ1eWFWNnpNNTlVOWpoVktEbDJTYzVyeUJLbTJWTWlUajZ2a1JNTVlnSGZsNlZnMUxteWh1eG1QOFpyVVRWeHdZeHpuSGlWLXJ0V2FUNk1vMktzc1FRY1RRWEh0M1dwd2EzaHdPTXQ4S1Rx?oc=5",
-      "source": "Google News · India & banking",
-      "summary": "RBI Warns Cyber Attacks Pose Major Threat To Financial System, Calls For Stronger Resilience Outlook Money",
-      "published": null,
-      "feedDate": "2026-12-31T08:16:56Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking"
-      ]
-    },
-    {
       "title": "New Vim flaw allows Linux, macOS command execution when opening files",
       "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
       "source": "BleepingComputer",
@@ -705,7 +718,7 @@
       "source": "Google News · India & banking",
       "summary": "Asian financial firms tighten online controls amid cyber threats over holidays Reuters",
       "published": null,
-      "feedDate": "2026-12-31T06:16:38Z",
+      "feedDate": "2026-12-31T06:12:00Z",
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
@@ -770,18 +783,6 @@
       "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
-      ]
-    },
-    {
-      "title": "Princess Cruises phishing emails use real customer booking data",
-      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-      "source": "BleepingComputer",
-      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
-      "published": null,
-      "feedDate": "2026-12-30T16:31:42Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cyber fraud"
       ]
     }
   ]
