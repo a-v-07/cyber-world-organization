@@ -115,8 +115,8 @@
     countries.forEach(c=>{
       const [x,y]=project(c.lon,c.lat);
       const color=c.severity.rank>=3?'#ff304f':c.severity.rank===2?'#ff8a32':'#ffd34d';
-      const halo=el('circle',{cx:x,cy:y,r:7,class:'news-attack-halo severity-'+c.severity.label.toLowerCase(),'data-country':c.code,stroke:color});
-      const dot=el('circle',{cx:x,cy:y,r:3.8,class:'news-attack-dot severity-'+c.severity.label.toLowerCase(),fill:color,'data-country':c.code,'aria-label':c.name+' mentioned in '+c.count+' reports; severity '+c.severity.label});
+      const halo=el('circle',{cx:x,cy:y,r:7,class:'news-attack-halo severity-'+c.severity.color,'data-country':c.code,stroke:color});
+      const dot=el('circle',{cx:x,cy:y,r:3.8,class:'news-attack-dot severity-'+c.severity.color,fill:color,'data-country':c.code,'aria-label':c.name+' mentioned in '+c.count+' reports; severity '+c.severity.label});
       layer.append(halo,dot);
       pulseDot(dot,halo,x,y,Math.random()*900);
     });updateStatus();
@@ -133,9 +133,9 @@
   }
   function severityOf(item){
     const t=[item.title,item.summary,(item.categories||[]).join(' ')].join(' ').toLowerCase();
-    if(/actively exploited|exploitation in the wild|critical|confirmed ransomware|massive breach|data exfiltrat|confirmed data theft|zero.day exploited|wiper malware|destructive attack/.test(t))return {label:'RED',rank:3};
-    if(/breach|stolen|compromis|cyberattack|fraud|ransom|extortion|unauthori[sz]ed access|credential theft|phishing campaign|malware campaign|ddos|data leak/.test(t))return {label:'ORANGE',rank:2};
-    return {label:'YELLOW',rank:1};
+    if(/actively exploited|exploitation in the wild|critical|confirmed ransomware|massive breach|data exfiltrat|confirmed data theft|zero.day exploited|wiper malware|destructive attack/.test(t))return {label:'CRITICAL',rank:3,color:'red'};
+    if(/breach|stolen|compromis|cyberattack|fraud|ransom|extortion|unauthori[sz]ed access|credential theft|phishing campaign|malware campaign|ddos|data leak/.test(t))return {label:'HIGH',rank:2,color:'orange'};
+    return {label:'MODERATE',rank:1,color:'yellow'};
   }
   function attackTypeOf(item){
     const t=[item.title,item.summary,(item.categories||[]).join(' ')].join(' ').toLowerCase();
@@ -150,35 +150,43 @@
     if(/investigat|arrest|police|law enforcement/.test(t))return 'CYBERCRIME INVESTIGATION';
     return 'CYBERSECURITY INCIDENT';
   }
-  function fraudIp(item){
-    const m=([item.title,item.summary].join(' ').match(/\b(?:(?:25[0-5]|2[0-4]\d|1?\d?\d)\.){3}(?:25[0-5]|2[0-4]\d|1?\d?\d)\b/g)||[]);
-    const valid=m.filter(ip=>{const a=ip.split('.').map(Number);return !(a[0]===0||a[0]===10||a[0]===127||a[0]>=224||(a[0]===192&&a[1]===168)||(a[0]===172&&a[1]>=16&&a[1]<=31)||(a[0]===192&&a[1]===0&&a[2]===2)||(a[0]===198&&a[1]===51&&a[2]===100)||(a[0]===203&&a[1]===0&&a[2]===113));});
-    return valid.length?Array.from(new Set(valid)).slice(0,2).join(', '):'Not reported';
+  function affectedEntity(item){
+    if(item.affectedOrganization && item.affectedOrganization !== 'Not identified in report') return item.affectedOrganization;
+    const text=[item.title,item.summary].join(' ');
+    const patterns=[
+      /\b(?:HDFC Bank|ICICI Bank|State Bank of India|SBI|Axis Bank|Bank of Baroda|Punjab National Bank|Canara Bank|Kotak Mahindra Bank|Paytm|PhonePe|Google Pay|NPCI|RBI|CERT-In|CISA|Microsoft|Apple|Google|Amazon Web Services|AWS|Cloudflare|Cisco|Fortinet|Palo Alto Networks|Ivanti|ServiceNow|Oracle|SAP|Adobe|Meta|Facebook|WhatsApp|Telegram|Salesforce|Okta|Snowflake|CrowdStrike|MGM Resorts|Change Healthcare|UnitedHealth Group|Marriott|Toyota|Qantas|British Airways|NHS|European Commission|Shawnee|Wyoming|Virginia)\b/i,
+      /\b([A-Z][A-Za-z0-9&.'-]*(?:\s+[A-Z][A-Za-z0-9&.'-]*){0,4}\s+(?:Bank|Hospital|University|Agency|Ministry|Department|Council|Authority|Airport|Airlines|Telecom|Health|Insurance|Police|City|County|District))\b/
+    ];
+    for(const pattern of patterns){const m=text.match(pattern);if(m)return m[0].replace(/\bSBI\b/,'State Bank of India').replace(/\bAWS\b/,'Amazon Web Services');}
+    return 'Not identified in report';
   }
-  function compactDetail(item){
-    const txt=String(item.summary||'').replace(/\s+/g,' ').trim(),cat=(item.categories||[]).slice(0,2).join(' / ');
-    const short=txt?txt.slice(0,92)+(txt.length>92?'…':''):'Incident reported';
-    const type=attackTypeOf(item);
-    return type+' · '+(cat&&short.toLowerCase().indexOf(cat.toLowerCase())<0?cat+' · '+short:short);
+  function countryNames(item){
+    const codes=Array.isArray(item.countries)?item.countries:(item.country?[item.country]:[]);
+    const names=Array.from(new Set(codes.map(code=>countryMeta[String(code).toUpperCase()]?.name||String(code)).filter(Boolean)));
+    if(names.length)return names.join(', ');
+    const text=[item.title,item.summary].join(' ').toLowerCase();
+    if(/global|worldwide|multi.region|international|across (?:the )?globe|security advisory|vulnerability|cve-\d{4}-\d+/i.test(text))return 'Global / multi-region';
+    return 'Country not stated in report';
   }
+  function severityText(item){return severityOf(item).label;}
   function recentStories(){return stories.slice().sort((a,b)=>(dateOf(b)?.getTime()||0)-(dateOf(a)?.getTime()||0)).slice(0,60);}
   function renderFeed(){
     if(!feed)return;const rows=recentStories();feed.replaceChildren();
     if(!rows.length){const empty=document.createElement('div');empty.className='attack-feed-empty';empty.textContent='Waiting for recent public cyber reports…';feed.appendChild(empty);return;}
     const head=document.createElement('div');head.className='attack-feed-table-head';
-    ['COUNTRY','IP / IOC','ATTACK TYPE · REPORT','SEVERITY'].forEach(t=>{const c=document.createElement('span');c.textContent=t;head.appendChild(c);});feed.appendChild(head);
-    const track=document.createElement('div');track.className='attack-feed-track';
+    ['AFFECTED COUNTRY / REGION','ATTACK CLASSIFICATION','AFFECTED ORGANIZATION','ASSESSED SEVERITY'].forEach(t=>{const c=document.createElement('span');c.textContent=t;head.appendChild(c);});feed.appendChild(head);
+    const track=document.createElement('div');track.className='attack-feed-track';track.setAttribute('aria-label','Continuously scrolling recent cyber reports');
     const addRow=item=>{
       const row=document.createElement('div');row.className='attack-feed-row';
       const rowIndex=track.children.length;
       if(rowIndex<3){row.classList.add('urgent-cycle','urgent-cycle-'+(rowIndex+1));row.style.setProperty('--urgent-index',rowIndex);}
-      const countries=Array.from(new Set((item.countries||[]).map(code=>countryMeta[String(code).toUpperCase()]?.name).filter(Boolean)));
-      const values=[countries.length?countries.join(', '):'Unspecified',fraudIp(item),compactDetail(item),severityOf(item).label];
-      values.forEach((value,i)=>{const cell=document.createElement(i===0?'strong':'span');cell.className=['attack-feed-country','attack-feed-ip','attack-feed-detail','attack-feed-severity severity-'+severityOf(item).label.toLowerCase()][i];cell.textContent=value;row.appendChild(cell);});
+      const sev=severityOf(item);
+      const values=[countryNames(item),attackTypeOf(item),affectedEntity(item),severityText(item)];
+      values.forEach((value,i)=>{const cell=document.createElement(i===0?'strong':'span');cell.className=['attack-feed-country','attack-feed-type','attack-feed-entity','attack-feed-severity severity-'+sev.color][i];cell.textContent=value;cell.title=value;row.appendChild(cell);});
       row.title=[item.source||'Public source',age(item),item.title||''].join(' · ');track.appendChild(row);
     };
     rows.forEach(addRow);rows.forEach(item=>{const before=track.children.length;addRow(item);track.children[before].setAttribute('aria-hidden','true');});
-    track.style.setProperty('--feed-scroll-duration',Math.max(48,rows.length*2.4)+'s');feed.appendChild(track);
+    track.style.setProperty('--feed-scroll-duration',Math.max(36,rows.length*1.15)+'s');feed.appendChild(track);
   }
   function updateStatus(){
     const countries=currentCountries(),cutoff=Date.now()-86400000;
@@ -204,7 +212,7 @@
       if(!response.ok)throw new Error('News JSON unavailable');
       const payload=await response.json();
       stories=Array.isArray(payload.stories)?payload.stories.filter(s=>s&&typeof s.title==='string'&&safeUrl(s.url)): [];
-      const newestThirty=new Set(stories.slice().sort((a,b)=>(dateOf(b)?.getTime()||0)-(dateOf(a)?.getTime()||0)).slice(0,60).map(s=>s.url));
+      const newestThirty=new Set(stories.slice().sort((a,b)=>(dateOf(b)?.getTime()||0)-(dateOf(a)?.getTime()||0)).slice(0,120).map(s=>s.url));
       signals=Array.isArray(payload.mapSignals)?payload.mapSignals.filter(s=>countryMeta[String(s.country||'').toUpperCase()]&&safeUrl(s.url)&&newestThirty.has(s.url)): [];
       // Derive markers from countries explicitly mentioned in the same 30 recent reports.
       if(!signals.length){
