@@ -57,9 +57,8 @@ body:before{z-index:-5;background:
  radial-gradient(ellipse at 78% 72%,rgba(0,102,255,.085),transparent 32%),
  radial-gradient(ellipse at 8% 82%,rgba(255,65,112,.075),transparent 28%),
  linear-gradient(135deg,#02060c 0%,#071326 40%,#08101b 70%,#030911 100%)}
-body:after{content:"";position:fixed;inset:-24%;z-index:-4;pointer-events:none;opacity:.66;
- background:radial-gradient(ellipse at 26% 36%,rgba(31,121,255,.25),transparent 31%),radial-gradient(ellipse at 72% 58%,rgba(67,142,255,.23),transparent 35%),radial-gradient(ellipse at 56% 20%,rgba(255,65,127,.13),transparent 27%),radial-gradient(ellipse at 18% 78%,rgba(28,119,255,.11),transparent 30%),conic-gradient(from 0deg at 50% 50%,transparent 0 12%,rgba(57,136,255,.16) 19%,transparent 28% 42%,rgba(96,160,255,.19) 50%,transparent 59% 72%,rgba(61,139,255,.12) 80%,transparent 89%);
- filter:blur(78px) saturate(145%);animation:cwo-nebula-drift 46s linear infinite;transform-origin:center}
+/* Nebula effect removed on request. */
+body:after{content:none!important;display:none!important;animation:none!important;background:none!important;filter:none!important;}
 
 #starfield{z-index:-3;opacity:.9}
 #cyberverse-canvas{z-index:-2;opacity:1;filter:saturate(1.25) contrast(1.04)}
@@ -752,8 +751,8 @@ body:before{background:radial-gradient(ellipse at 15% 20%,rgba(26,95,199,.2),tra
   33%{filter:hue-rotate(24deg) saturate(160%) brightness(1.08);opacity:.62}
   66%{filter:hue-rotate(-28deg) saturate(145%) brightness(.96);opacity:.5}
 }
-body:after{animation:cwo-nebula-drift 58s linear infinite,cwo-galaxy-colour-shift 24s ease-in-out infinite}
-@media(prefers-reduced-motion:reduce){body:after{animation:none!important}#starfield{mix-blend-mode:normal}}
+/* Nebula animation disabled. */
+@media(prefers-reduced-motion:reduce){#starfield{mix-blend-mode:normal}}
 
 
 /* CYBERVERSE UPGRADE: INTERACTIVE THREAT INVESTIGATION BRIEFINGS */
