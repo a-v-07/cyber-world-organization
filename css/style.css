@@ -2896,3 +2896,14 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
 @keyframes accurate-scan-sweep{0%{left:-35%;opacity:.4}8%{opacity:1}92%{opacity:1}100%{left:105%;opacity:.35}}
 @keyframes accurate-attack-flow{to{stroke-dashoffset:-38}}
 @media(prefers-reduced-motion:reduce){#domains .world-scan-beam{animation:accurate-scan-sweep 7s linear infinite!important}#domains .world-attack-paths{animation:accurate-attack-flow 7s linear infinite}}
+
+
+/* Live, random country-to-country signal trails; the map stays visible during data retries. */
+#domains .world-country-shapes path.world-map-fallback-land{fill:rgba(49,157,177,.5);stroke:#8efff5;stroke-width:1.1;stroke-opacity:.7;stroke-linejoin:round}
+#domains .world-country-borders{fill:none;stroke:#b4fff9;stroke-opacity:.7;stroke-width:.7;vector-effect:non-scaling-stroke}
+#domains .live-attack-route{fill:none;stroke:#ff4a64;stroke-width:1.7;stroke-linecap:round;stroke-dasharray:5 6;filter:drop-shadow(0 0 4px rgba(255,50,79,.85));animation:live-route-dash 1.1s linear infinite}
+#domains .live-attack-dot{fill:#ff334f;stroke:#fff0f2;stroke-width:1.2;filter:drop-shadow(0 0 7px rgba(255,35,65,1))}
+#domains .live-attack-halo{fill:none;stroke:#ff5068;stroke-width:1.4;opacity:.65;animation:live-dot-ripple .9s ease-out infinite}
+#domains .world-map-panel.map-data-fallback .world-map-status:after{content:" · BOUNDARY RETRY";color:#ff667b}
+@keyframes live-route-dash{to{stroke-dashoffset:-22}}
+@keyframes live-dot-ripple{0%{r:4;opacity:.8}100%{r:13;opacity:0}}
