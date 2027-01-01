@@ -2869,3 +2869,13 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
 @media(prefers-reduced-motion:reduce){
  #domains .attack-feed-row.is-entering,#domains .attack-feed-row.is-glitching,#domains .world-map-panel.is-glitching:after{animation:none!important}
 }
+
+/* Final detail pass: keep the signal stream moving upward and fill the network panel rhythmically. */
+#network .network-links{grid-template-rows:auto auto;align-content:center}
+#network .network-link-list{grid-row:1/4!important}
+#network .directory-open{grid-row:2;align-self:start}
+#network .network-status-note{grid-column:1;grid-row:3;display:flex;align-items:center;gap:7px;margin-top:3px;color:#7f9ab8;font:7px/1.4 var(--mono);letter-spacing:.35px}
+#network .network-status-note i{width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:#ff6579;box-shadow:0 0 9px rgba(255,87,111,.65)}
+#domains .attack-feed-row.is-entering{animation:attack-feed-rise .42s cubic-bezier(.2,.75,.25,1) both}
+@keyframes attack-feed-rise{from{opacity:0;transform:translateY(18px);filter:blur(2px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@media(max-width:650px){#network .network-status-note{grid-column:1;grid-row:auto;margin-top:0;font-size:6px}#network .network-links{grid-template-rows:auto}}
