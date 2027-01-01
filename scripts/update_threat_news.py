@@ -143,6 +143,36 @@ def categorize(title, summary):
     if INVEST.search(blob): cats.append("Investigations")
     if not cats: cats.append("Cybersecurity")
     return cats[:3]
+
+def attack_classification(title, summary):
+    blob = title + " " + summary
+    rules = [
+        ("Ransomware / extortion", RANSOM),
+        ("Phishing / social engineering", re.compile(r"phish|smish|vish|spoof|social engineering", re.I)),
+        ("Financial fraud / scam", FRAUD),
+        ("Denial-of-service (DDoS)", re.compile(r"ddos|denial.of.service", re.I)),
+        ("Malware / credential theft", re.compile(r"malware|trojan|spyware|botnet|infostealer|credential theft", re.I)),
+        ("Data breach / exposure", re.compile(r"data breach|data leak|exfiltrat|exposed database", re.I)),
+        ("Vulnerability / security advisory", VULN),
+        ("Cybercrime investigation", INVEST),
+    ]
+    for label, pattern in rules:
+        if pattern.search(blob):
+            return label
+    return "Cybersecurity incident"
+
+def affected_organization(title, summary):
+    blob = title + " " + summary
+    patterns = [
+        r"\b(?:HDFC Bank|ICICI Bank|State Bank of India|SBI|Axis Bank|Bank of Baroda|Punjab National Bank|Canara Bank|Kotak Mahindra Bank|Paytm|PhonePe|Google Pay|NPCI|RBI|CERT-In|CISA|Microsoft|Apple|Google|Amazon Web Services|AWS|Cloudflare|Cisco|Fortinet|Palo Alto Networks|Ivanti|ServiceNow|Oracle|SAP|Adobe|Meta|Facebook|WhatsApp|Telegram|Salesforce|Okta|Snowflake|CrowdStrike|MGM Resorts|Change Healthcare|UnitedHealth Group|Marriott|Toyota|Qantas|British Airways|NHS|European Commission|Shawnee|Wyoming|Virginia)\b",
+        r"\b([A-Z][A-Za-z0-9&.'-]*(?:\s+[A-Z][A-Za-z0-9&.'-]*){0,4}\s+(?:Bank|Hospital|University|Agency|Ministry|Department|Council|Authority|Airport|Airlines|Telecom|Health|Insurance|Police|City|County|District))\b",
+    ]
+    for pattern in patterns:
+        match = re.search(pattern, blob, re.I if "HDFC Bank" in pattern else 0)
+        if match:
+            name = match.group(0).strip()
+            return "State Bank of India" if name.upper() == "SBI" else ("Amazon Web Services" if name.upper() == "AWS" else name)
+    return "Not identified in report"
 def fetch(url):
     request = urllib.request.Request(url, headers=HEADERS)
     with urllib.request.urlopen(request, timeout=18) as response:
@@ -195,6 +225,8 @@ def extract_items(xml_bytes, fallback_source):
             "dateConfidence": "feed",
             "categories": categorize(title, summary),
             "countries": countries_mentioned(title + " " + summary),
+            "attackType": attack_classification(title, summary),
+            "affectedOrganization": affected_organization(title, summary),
         })
     return found
 def article_publication_date(url):
@@ -255,8 +287,8 @@ def main():
     stories.sort(key=lambda item: (item.get("published") or item.get("feedDate") or ""), reverse=True)
     payload = {
         "generatedAt": NOW.isoformat().replace("+00:00", "Z"),
-        "nextScheduledUpdate": (NOW.replace(minute=0, second=0, microsecond=0) + timedelta(hours=1)).isoformat().replace("+00:00", "Z"),
-        "updateFrequency": "hourly feed refresh; browser checks every 60 seconds",
+        "nextScheduledUpdate": (NOW.replace(second=0, microsecond=0) + timedelta(minutes=(30 - NOW.minute % 30))).isoformat().replace("+00:00", "Z"),
+        "updateFrequency": "every 30 minutes; browser checks every 60 seconds",
         "sourcesChecked": source_health,
         "mapSignals": [
             {
@@ -271,6 +303,8 @@ def main():
                 "feedDate": story.get("feedDate"),
                 "dateConfidence": story.get("dateConfidence", "feed"),
                 "categories": story.get("categories", []),
+                "attackType": story.get("attackType") or attack_classification(story["title"], story.get("summary", "")),
+                "affectedOrganization": story.get("affectedOrganization") or affected_organization(story["title"], story.get("summary", "")),
             }
             for story in stories for code in story.get("countries", [])
         ],
