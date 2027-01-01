@@ -29,13 +29,37 @@ GOOGLE_QUERIES = [
     "OT ICS industrial control system cybersecurity advisory",
     "data breach exposed database account takeover credential theft",
     "botnet DDoS malware infostealer cybercrime investigation",
+    "cyber attack data breach ransomware Asia Pacific Japan South Korea Singapore",
+    "cyber attack data breach ransomware Europe Germany France Netherlands Poland",
+    "cyber attack data breach ransomware Africa Nigeria Kenya South Africa",
+    "cyber attack data breach ransomware Latin America Brazil Mexico Argentina",
+    "cyber attack data breach ransomware Middle East Israel Saudi Arabia UAE",
+    "cyber attack data breach ransomware Canada Australia New Zealand",
+    "site:cert-in.org.in cybersecurity advisory vulnerability",
+    "site:cyber.gov.au cyber security alert incident",
+    "site:ncsc.gov.uk cyber attack data breach ransomware",
+    "site:cert.europa.eu cyber security incident advisory",
+    "industrial control system OT ICS cyber attack vulnerability",
+    "cloud identity supply chain compromise breach exposed credentials",
 ]
 FEEDS = [
     ("BleepingComputer", "https://www.bleepingcomputer.com/feed/"),
     ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews"),
     ("SecurityWeek", "https://feeds.feedburner.com/securityweek"),
     ("Krebs on Security", "https://krebsonsecurity.com/feed/"),
-    ("SANS Internet Storm Center", "https://isc.sans.edu/rssfeed.xml"),
+    ("SANS Internet Storm Center", "https://isc.sans.edu/rssfeed_full.xml"),
+    ("NCSC UK", "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"),
+    ("CERT-EU Advisories", "https://cert.europa.eu/publications/security-advisories-rss"),
+    ("CERT/CC Vulnerability Notes", "https://www.kb.cert.org/vuls/atomfeed/"),
+    ("Australian Cyber Security Centre", "https://www.cyber.gov.au/rss/alerts"),
+    ("JPCERT/CC English", "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf"),
+    ("BSI Germany Advisories", "https://wid.cert-bund.de/content/public/securityAdvisory/rss"),
+    ("NCSC Netherlands", "https://advisories.ncsc.nl/rss/advisories"),
+    ("CERT Polska", "https://cert.pl/en/rss.xml"),
+    ("HKCERT Security Bulletins", "https://www.hkcert.org/getrss/security-bulletin"),
+    ("PortSwigger Research", "https://portswigger.net/research/rss"),
+    ("Ars Technica Security", "https://arstechnica.com/security/feed/"),
+    ("Zero Day Initiative Advisories", "https://www.zerodayinitiative.com/rss/published"),
     ("Google News · CERT-In advisories", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[5]) + "&hl=en-IN&gl=IN&ceid=IN:en"),
     ("Google News · CISA advisories", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[6]) + "&hl=en&gl=US&ceid=US:en"),
     ("Google News · phishing & financial fraud", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[7]) + "&hl=en&gl=US&ceid=US:en"),
@@ -48,6 +72,18 @@ FEEDS = [
     ("Google News · vulnerabilities", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[2]) + "&hl=en&gl=US&ceid=US:en"),
     ("Google News · US incidents", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[3]) + "&hl=en-US&gl=US&ceid=US:en"),
     ("Google News · global incidents", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[4]) + "&hl=en&gl=US&ceid=US:en"),
+    ("Google News · Asia Pacific", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[12]) + "&hl=en-SG&gl=SG&ceid=SG:en"),
+    ("Google News · Europe", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[13]) + "&hl=en-GB&gl=GB&ceid=GB:en"),
+    ("Google News · Africa", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[14]) + "&hl=en-ZA&gl=ZA&ceid=ZA:en"),
+    ("Google News · Latin America", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[15]) + "&hl=es-419&gl=MX&ceid=MX:es"),
+    ("Google News · Middle East", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[16]) + "&hl=en-AE&gl=AE&ceid=AE:en"),
+    ("Google News · Canada / Oceania", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[17]) + "&hl=en-CA&gl=CA&ceid=CA:en"),
+    ("Google News · CERT-In source search", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[18]) + "&hl=en-IN&gl=IN&ceid=IN:en"),
+    ("Google News · Australia source search", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[19]) + "&hl=en-AU&gl=AU&ceid=AU:en"),
+    ("Google News · UK source search", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[20]) + "&hl=en-GB&gl=GB&ceid=GB:en"),
+    ("Google News · EU source search", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[21]) + "&hl=en-GB&gl=GB&ceid=GB:en"),
+    ("Google News · OT / ICS incidents", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[22]) + "&hl=en&gl=US&ceid=US:en"),
+    ("Google News · cloud / identity incidents", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[23]) + "&hl=en&gl=US&ceid=US:en"),
 ]
 TERMS = re.compile(r"cyber|hack|breach|ransom|phish|fraud|malware|spyware|vulnerab|exploit|attack|bank|banking|scam|data leak|data theft|security flaw|incident|investigat|digital forensics|CERT-In|CERT IN|CISA|credential|botnet|ddos|extortion|identity theft|upi|payment|financial crime|zero.day|patch", re.I)
 INDIA = re.compile(r"india|indian|upi|rbi|reserve bank|bank of india|hdfc|icici|sbi|axis bank|paytm|phonepe|aadhaar|CERT-In|NPCI|financial fraud", re.I)
@@ -59,8 +95,8 @@ INVEST = re.compile(r"investigat|police|arrest|forensic|law enforcement|prosecut
 # Country mentions are extracted from published story text, not inferred as attack origins.
 # Coordinates are approximate country-centre markers for the visual map only.
 COUNTRY_RULES = [
-    ("IN", "India", 78.96, 20.59, r"\bIndia\b|\bIndian\b|\bCERT-In\b|\bUPI\b|\bRBI\b|\bNPCI\b|\bAadhaar\b|\bBank of Maharashtra\b|\bHDFC\b|\bICICI\b|\bSBI\b"),
-    ("US", "United States", -98.58, 39.83, r"\bUnited States\b|\bU\.S\.A?\.?\b|\bAmerican\b|\bAmerica\b|\bU\.S\.-based\b|\bVirginia\b|\bMaryland\b|\bKansas\b|\bWyoming\b|\bMissouri\b|\bCalifornia\b|\bNew York\b|\bTexas\b|\bWashington\b|\bFlorida\b|\bIllinois\b|\bMassachusetts\b|\bPennsylvania\b|\bOhio\b|\bColorado\b|\bOregon\b|\bArizona\b|\bNevada\b|\bMichigan\b|\bNorth Carolina\b|\bSouth Carolina\b|\bTennessee\b|\bKentucky\b|\bIndiana\b|\bAlabama\b|\bMinnesota\b|\bWisconsin\b|\bIowa\b|\bUtah\b|\bOklahoma\b|\bConnecticut\b|\bNew Jersey\b|\bRhode Island\b|\bNew Mexico\b|\bMontana\b|\bIdaho\b|\bMaine\b|\bAlaska\b|\bHawaii\b|\bDelaware\b|\bArkansas\b|\bLouisiana\b|\bVermont\b|\bNew Hampshire\b|\bWest Virginia\b|\bNorth Dakota\b|\bSouth Dakota\b"),
+    ("IN", "India", 78.96, 20.59, r"\bIndia\b|\bIndian\b|\bNew Delhi\b|\bMumbai\b|\bBengaluru\b|\bBangalore\b|\bHyderabad\b|\bChennai\b|\bKolkata\b|\bPune\b|\bGurugram\b|\bNoida\b"),
+    ("US", "United States", -98.58, 39.83, r"\bUnited States\b|\bU\.S\.A?\.?\b|\bAmerican\b|\bU\.S\.-based\b|\bVirginia\b|\bMaryland\b|\bKansas\b|\bWyoming\b|\bMissouri\b|\bCalifornia\b|\bNew York\b|\bTexas\b|\bWashington\b|\bFlorida\b|\bIllinois\b|\bMassachusetts\b|\bPennsylvania\b|\bOhio\b|\bColorado\b|\bOregon\b|\bArizona\b|\bNevada\b|\bMichigan\b|\bNorth Carolina\b|\bSouth Carolina\b|\bTennessee\b|\bKentucky\b|\bIndiana\b|\bAlabama\b|\bMinnesota\b|\bWisconsin\b|\bIowa\b|\bUtah\b|\bOklahoma\b|\bConnecticut\b|\bNew Jersey\b|\bRhode Island\b|\bNew Mexico\b|\bMontana\b|\bIdaho\b|\bMaine\b|\bAlaska\b|\bHawaii\b|\bDelaware\b|\bArkansas\b|\bLouisiana\b|\bVermont\b|\bNew Hampshire\b|\bWest Virginia\b|\bNorth Dakota\b|\bSouth Dakota\b"),
     ("GB", "United Kingdom", -3.44, 55.38, r"\bUnited Kingdom\b|\bBritain\b|\bBritish\b|\bUK\b|\bNCSC-UK\b"),
     ("CN", "China", 103.82, 35.86, r"\bChina\b|\bChinese\b"),
     ("RU", "Russia", 105.32, 61.52, r"\bRussia\b|\bRussian\b"),
@@ -233,7 +269,7 @@ def extract_items(xml_bytes, fallback_source):
         if published and published > NOW + timedelta(hours=12):
             continue
         # Keep recent reporting; if a publisher omits its date, keep it but do not invent one.
-        if published and published < NOW - timedelta(days=14):
+        if published and published < NOW - timedelta(days=21):
             continue
         source = fallback_source
         if "news.google.com" in link:
@@ -301,9 +337,9 @@ def main():
                 deduped[key] = item
     stories = list(deduped.values())
     stories.sort(key=lambda item: item.get("feedDate") or "", reverse=True)
-    stories = stories[:120]
-    # Verify first-publication metadata for the newest 40 stories.
-    for item in stories[:35]:
+    stories = stories[:200]
+    # Verify first-publication metadata for the newest stories, with a modest request budget.
+    for item in stories[:50]:
         published = article_publication_date(item["url"])
         if published:
             item["published"] = published.isoformat().replace("+00:00", "Z")
@@ -336,7 +372,7 @@ def main():
     }
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Saved {len(stories)} unique stories to {OUTPUT}")
+    print(f"Sources attempted: {len(FEEDS)}; successful: {sum(1 for row in source_health if row['status'] == 'ok')}; unique stories saved: {len(stories)} to {OUTPUT}")
     if not stories:
         raise SystemExit("No stories fetched from any source; refusing to publish an empty feed.")
 if __name__ == "__main__":
