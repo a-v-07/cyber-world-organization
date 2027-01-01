@@ -42,6 +42,10 @@ GOOGLE_QUERIES = [
     "site:cert.europa.eu cyber security incident advisory",
     "industrial control system OT ICS cyber attack vulnerability",
     "cloud identity supply chain compromise breach exposed credentials",
+    "dark web leak site ransomware victim cybercrime public reporting",
+    "APT threat actor espionage campaign cyber attack investigation",
+    "remote code execution RCE CVE vulnerability exploit security patch",
+    "credential leak initial access broker underground cybercrime forum",
 ]
 FEEDS = [
     ("BleepingComputer", "https://www.bleepingcomputer.com/feed/"),
@@ -85,8 +89,12 @@ FEEDS = [
     ("Google News · EU source search", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[21]) + "&hl=en-GB&gl=GB&ceid=GB:en"),
     ("Google News · OT / ICS incidents", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[22]) + "&hl=en&gl=US&ceid=US:en"),
     ("Google News · cloud / identity incidents", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[23]) + "&hl=en&gl=US&ceid=US:en"),
+    ("Google News · dark web public reporting", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[24]) + "&hl=en&gl=US&ceid=US:en"),
+    ("Google News · APT / threat actors", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[25]) + "&hl=en&gl=US&ceid=US:en"),
+    ("Google News · RCE / CVE vulnerabilities", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[26]) + "&hl=en&gl=US&ceid=US:en"),
+    ("Google News · underground credential markets", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[27]) + "&hl=en&gl=US&ceid=US:en"),
 ]
-TERMS = re.compile(r"cyber|hack|breach|ransom|phish|fraud|malware|spyware|vulnerab|exploit|attack|bank|banking|scam|data leak|data theft|security flaw|incident|investigat|digital forensics|CERT-In|CERT IN|CISA|credential|botnet|ddos|extortion|identity theft|upi|payment|financial crime|zero.day|patch", re.I)
+TERMS = re.compile(r"cyber|hack|breach|ransom|phish|fraud|malware|spyware|vulnerab|exploit|attack|bank|banking|scam|data leak|data theft|security flaw|incident|investigat|digital forensics|CERT-In|CERT IN|CISA|credential|botnet|ddos|extortion|identity theft|upi|payment|financial crime|zero.day|patch|CVE-\\d{4}-\\d+|remote code execution|\\bRCE\\b|threat actor|\\bAPT\\d+|dark web|underground|initial access broker|leak site|supply.chain", re.I)
 INDIA = re.compile(r"india|indian|upi|rbi|reserve bank|bank of india|hdfc|icici|sbi|axis bank|paytm|phonepe|aadhaar|CERT-In|NPCI|financial fraud", re.I)
 FRAUD = re.compile(r"fraud|scam|phish|upi|payment|bank|banking|identity theft|credential|financial crime|social engineering|smishing|vishing", re.I)
 RANSOM = re.compile(r"ransomware|ransom|extortion|locker|double extortion", re.I)
