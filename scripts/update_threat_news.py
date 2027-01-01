@@ -193,7 +193,7 @@ def attack_classification(title, summary):
         ("Denial-of-service (DDoS)", re.compile(r"ddos|denial.of.service", re.I)),
         ("Malware / credential theft", re.compile(r"malware|trojan|spyware|botnet|infostealer|credential.stealing|exploit kit|malicious code", re.I)),
         ("Data breach / exposure", re.compile(r"data breach|breach exposes|breach exposed|data leak|records exposed|customer records|unauthorized access|unauthorised access|admin console breach", re.I)),
-        ("Data privacy / disclosure", re.compile(r"sharing .* data|exposes .* chat|discloses .* data|privacy incident|data disclosure|shared .* titles", re.I)),
+        ("Data privacy / disclosure", re.compile(r"sharing .* data|sharing .* titles|exposes .* chat|discloses .* data|privacy incident|data disclosure|shared .* titles", re.I)),
         ("Vulnerability / security advisory", re.compile(r"vulnerab|CVE-\d{4}-\d+|security flaw|security advisory|zero.day|patch(?:es)?\b|advisory|exploit(?:s|ed)?\b", re.I)),
         ("Financial fraud / scam", re.compile(r"\b(?:financial fraud|bank fraud|payment fraud|investment scam|cyber fraud|fraud scheme|scam campaign|fraudsters|scammers|cyber scams?)\b", re.I)),
         ("Cybercrime investigation", INVEST),
