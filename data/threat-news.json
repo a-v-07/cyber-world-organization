@@ -1,12 +1,27 @@
 {
-  "generatedAt": "2027-01-01T23:52:08.041222Z",
+  "generatedAt": "2027-01-01T23:53:06.345888Z",
   "nextScheduledUpdate": "2027-01-02T00:00:00Z",
   "updateFrequency": "every 30 minutes; browser checks every 60 seconds",
   "sourcesChecked": [
     {
+      "name": "NCSC UK",
+      "status": "ok",
+      "items": 0
+    },
+    {
       "name": "BleepingComputer",
       "status": "ok",
       "items": 14
+    },
+    {
+      "name": "SANS Internet Storm Center",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "name": "Krebs on Security",
+      "status": "ok",
+      "items": 2
     },
     {
       "name": "The Hacker News",
@@ -19,19 +34,9 @@
       "items": 9
     },
     {
-      "name": "Krebs on Security",
+      "name": "CERT/CC Vulnerability Notes",
       "status": "ok",
-      "items": 2
-    },
-    {
-      "name": "SANS Internet Storm Center",
-      "status": "ok",
-      "items": 3
-    },
-    {
-      "name": "NCSC UK",
-      "status": "ok",
-      "items": 0
+      "items": 4
     },
     {
       "name": "CERT-EU Advisories",
@@ -39,14 +44,14 @@
       "items": 2
     },
     {
-      "name": "CERT/CC Vulnerability Notes",
+      "name": "Ars Technica Security",
       "status": "ok",
-      "items": 4
+      "items": 3
     },
     {
-      "name": "Australian Cyber Security Centre",
-      "status": "unavailable",
-      "items": 0
+      "name": "PortSwigger Research",
+      "status": "ok",
+      "items": 1
     },
     {
       "name": "JPCERT/CC English",
@@ -54,14 +59,14 @@
       "items": 1
     },
     {
-      "name": "BSI Germany Advisories",
-      "status": "ok",
-      "items": 9
-    },
-    {
       "name": "NCSC Netherlands",
       "status": "ok",
       "items": 1
+    },
+    {
+      "name": "Google News · CERT-In advisories",
+      "status": "ok",
+      "items": 14
     },
     {
       "name": "CERT Polska",
@@ -74,29 +79,14 @@
       "items": 20
     },
     {
-      "name": "PortSwigger Research",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "name": "Ars Technica Security",
-      "status": "ok",
-      "items": 3
-    },
-    {
-      "name": "Zero Day Initiative Advisories",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "name": "Google News · CERT-In advisories",
-      "status": "ok",
-      "items": 14
-    },
-    {
       "name": "Google News · CISA advisories",
       "status": "ok",
       "items": 4
+    },
+    {
+      "name": "BSI Germany Advisories",
+      "status": "ok",
+      "items": 9
     },
     {
       "name": "Google News · phishing & financial fraud",
@@ -114,12 +104,12 @@
       "items": 0
     },
     {
-      "name": "Google News · data exposure & identity",
+      "name": "Google News · botnets & malware",
       "status": "ok",
       "items": 0
     },
     {
-      "name": "Google News · botnets & malware",
+      "name": "Google News · data exposure & identity",
       "status": "ok",
       "items": 0
     },
@@ -129,29 +119,19 @@
       "items": 4
     },
     {
-      "name": "Google News · incidents",
-      "status": "ok",
-      "items": 2
-    },
-    {
       "name": "Google News · vulnerabilities",
       "status": "ok",
       "items": 2
     },
     {
-      "name": "Google News · US incidents",
-      "status": "ok",
-      "items": 5
-    },
-    {
-      "name": "Google News · global incidents",
-      "status": "ok",
-      "items": 14
-    },
-    {
       "name": "Google News · Asia Pacific",
       "status": "ok",
       "items": 4
+    },
+    {
+      "name": "Google News · incidents",
+      "status": "ok",
+      "items": 2
     },
     {
       "name": "Google News · Europe",
@@ -164,12 +144,27 @@
       "items": 0
     },
     {
-      "name": "Google News · Latin America",
+      "name": "Zero Day Initiative Advisories",
       "status": "ok",
       "items": 0
     },
     {
-      "name": "Google News · Middle East",
+      "name": "Google News · US incidents",
+      "status": "ok",
+      "items": 5
+    },
+    {
+      "name": "Google News · global incidents",
+      "status": "ok",
+      "items": 14
+    },
+    {
+      "name": "Google News · CERT-In source search",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "name": "Google News · Latin America",
       "status": "ok",
       "items": 0
     },
@@ -179,9 +174,9 @@
       "items": 1
     },
     {
-      "name": "Google News · CERT-In source search",
+      "name": "Google News · EU source search",
       "status": "ok",
-      "items": 4
+      "items": 1
     },
     {
       "name": "Google News · Australia source search",
@@ -189,14 +184,14 @@
       "items": 3
     },
     {
-      "name": "Google News · UK source search",
+      "name": "Google News · Middle East",
       "status": "ok",
       "items": 0
     },
     {
-      "name": "Google News · EU source search",
+      "name": "Google News · UK source search",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "name": "Google News · OT / ICS incidents",
@@ -207,6 +202,11 @@
       "name": "Google News · cloud / identity incidents",
       "status": "ok",
       "items": 2
+    },
+    {
+      "name": "Australian Cyber Security Centre",
+      "status": "unavailable",
+      "items": 0
     }
   ],
   "mapSignals": [
@@ -269,9 +269,9 @@
       "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
       "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
       "source": "SecurityWeek",
-      "published": "2026-12-30T09:03:21Z",
+      "published": null,
       "feedDate": "2026-12-30T09:03:21Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
       ],
@@ -437,17 +437,17 @@
       "countryName": "Australia",
       "lon": 133.78,
       "lat": -25.27,
-      "title": "Australia PM warns of cyberattack surge: What you need to know - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRkJUV3Z2MnNHblpha1RSS0VKT3ZLWF9fZ1BJZlFiRXNkT1NGbnU2bnhCUkJXLURWeGNXSVc0RE1EVHJ3WUx5NzYtbE1MYjhWeE1BT1RXTEo5VF9UcW5HSjBIMm84a0pieXVmOXlSa2hfQXAzVzlUbnRHbVhVWFNWWkRaNHJ5Z1dOZzA5Tm9TMnBwejJTR0JpRjl6Y2cyWlhGeXJwZTVJZlVEWEha0gG_AUFVX3lxTE5JN014YmpQYmhrS1kwM0NHeFZOY2xtQkZkWHYtYnMyNEgzNXFvejJVVVN5bXFKTnBoekcxaVRlT1ZzS2g5Y0h3Ui1NVHp1eThxeXl0bm8xT1dqdm5WZ0M2b3ZkRXZDMGxZdFNIYTlDSjRSS1ZUSWFDenZ0dURoQ1lhUjJhbFg3OXNTb252NVAxczJ6YlBsZ2xOWi1SY0ZZckI0OE41NWtMZzhIeGxULVZlTWVWMk9MU2xycmNVc1BB?oc=5",
+      "title": "Australia Cyber Reports Jump 70% as Queensland Health Reveals Hack - ClashReport",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU282amJYaXR4MjMtaHZWZG1IZGNJcWZpaGFLeUJmcmdkcGpfeVNiR19NdHc2LWNPNG95N0pVYThoRkxzOUpxTG1QVE9ZWWctRWhVSGs0Mm8zWkx5TmVBZGtPR09xT2ZFd1dEMGhyTXZGY1diUnBDUExTWG5ic1hLN3I0NU9LbVhfUWREUm5aX2QzR05aWW8weEl0S2FZN3gxdU5vdTlOZlVINWRjWGFGeElXUkxRRWo2YU5zUjUxZzVpYWJ1?oc=5",
       "source": "Google News · global incidents",
       "published": null,
-      "feedDate": "2026-12-22T01:51:06Z",
+      "feedDate": "2026-12-22T08:00:00Z",
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
       ],
       "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
+      "affectedOrganization": "Australia Cyber"
     },
     {
       "country": "FR",
@@ -697,7 +697,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Cybersecurity incident",
+      "attackType": "Data privacy / disclosure",
       "affectedOrganization": "Anthropic"
     },
     {
@@ -1026,9 +1026,9 @@
       "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
       "source": "BleepingComputer",
       "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
-      "published": "2026-12-31T08:15:23Z",
+      "published": null,
       "feedDate": "2026-12-31T08:15:23Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "India & banking",
         "Vulnerabilities"
@@ -1121,9 +1121,9 @@
       "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
       "source": "SecurityWeek",
       "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek .",
-      "published": "2026-12-30T17:34:33Z",
+      "published": null,
       "feedDate": "2026-12-30T17:34:33Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
       ],
@@ -1136,9 +1136,9 @@
       "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
       "source": "BleepingComputer",
       "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
-      "published": "2026-12-30T16:31:42Z",
+      "published": null,
       "feedDate": "2026-12-30T16:31:42Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
       ],
@@ -1166,9 +1166,9 @@
       "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
       "source": "BleepingComputer",
       "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
-      "published": "2026-12-30T15:26:18Z",
+      "published": null,
       "feedDate": "2026-12-30T15:26:18Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
       ],
@@ -1211,9 +1211,9 @@
       "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
       "source": "BleepingComputer",
       "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
-      "published": "2026-12-30T13:58:29Z",
+      "published": null,
       "feedDate": "2026-12-30T13:58:29Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
       ],
@@ -1226,9 +1226,9 @@
       "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
       "source": "BleepingComputer",
       "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
-      "published": "2026-12-30T13:10:18Z",
+      "published": null,
       "feedDate": "2026-12-30T13:10:18Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
       ],
@@ -1241,9 +1241,9 @@
       "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
       "source": "BleepingComputer",
       "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
-      "published": "2026-12-30T12:51:52Z",
+      "published": null,
       "feedDate": "2026-12-30T12:51:52Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
       ],
@@ -1331,9 +1331,9 @@
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
       "source": "BleepingComputer",
       "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
-      "published": "2026-12-30T09:16:32Z",
+      "published": null,
       "feedDate": "2026-12-30T09:16:32Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
       ],
@@ -1346,9 +1346,9 @@
       "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
       "source": "SecurityWeek",
       "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
-      "published": "2026-12-30T09:06:43Z",
+      "published": null,
       "feedDate": "2026-12-30T09:06:43Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
       ],
@@ -1361,9 +1361,9 @@
       "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
       "source": "SecurityWeek",
       "summary": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .",
-      "published": "2026-12-30T09:03:21Z",
+      "published": null,
       "feedDate": "2026-12-30T09:03:21Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
       ],
@@ -1378,9 +1378,9 @@
       "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
       "source": "SecurityWeek",
       "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-      "published": "2026-12-30T08:22:42Z",
+      "published": null,
       "feedDate": "2026-12-30T08:22:42Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
       ],
@@ -2623,6 +2623,23 @@
       "affectedOrganization": "Organization not named in source"
     },
     {
+      "title": "Australia Cyber Reports Jump 70% as Queensland Health Reveals Hack - ClashReport",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU282amJYaXR4MjMtaHZWZG1IZGNJcWZpaGFLeUJmcmdkcGpfeVNiR19NdHc2LWNPNG95N0pVYThoRkxzOUpxTG1QVE9ZWWctRWhVSGs0Mm8zWkx5TmVBZGtPR09xT2ZFd1dEMGhyTXZGY1diUnBDUExTWG5ic1hLN3I0NU9LbVhfUWREUm5aX2QzR05aWW8weEl0S2FZN3gxdU5vdTlOZlVINWRjWGFGeElXUkxRRWo2YU5zUjUxZzVpYWJ1?oc=5",
+      "source": "Google News · global incidents",
+      "summary": "Australia Cyber Reports Jump 70% as Queensland Health Reveals Hack ClashReport",
+      "published": null,
+      "feedDate": "2026-12-22T08:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Australia Cyber"
+    },
+    {
       "title": "Practical cyber security advice - Cyber.gov.au",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZMGtwa0x1MlREOG9wVmdaSTlYYVlUWUh0RlNWR3lBaEs3OEJ2YlFhMC1xdXdPNFppNmE0WHFsd1ctUHJoeVd6X01Rd2hmZ2pZSXlEWWtGaXA4Q2l2SzBuWkZxdkVSYm1xM1Z0cGFlbzZkOEE?oc=5",
       "source": "Google News · Australia source search",
@@ -2697,23 +2714,6 @@
       "countries": [],
       "attackType": "Vulnerability / security advisory",
       "affectedOrganization": "Apple"
-    },
-    {
-      "title": "Australia PM warns of cyberattack surge: What you need to know - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRkJUV3Z2MnNHblpha1RSS0VKT3ZLWF9fZ1BJZlFiRXNkT1NGbnU2bnhCUkJXLURWeGNXSVc0RE1EVHJ3WUx5NzYtbE1MYjhWeE1BT1RXTEo5VF9UcW5HSjBIMm84a0pieXVmOXlSa2hfQXAzVzlUbnRHbVhVWFNWWkRaNHJ5Z1dOZzA5Tm9TMnBwejJTR0JpRjl6Y2cyWlhGeXJwZTVJZlVEWEha0gG_AUFVX3lxTE5JN014YmpQYmhrS1kwM0NHeFZOY2xtQkZkWHYtYnMyNEgzNXFvejJVVVN5bXFKTnBoekcxaVRlT1ZzS2g5Y0h3Ui1NVHp1eThxeXl0bm8xT1dqdm5WZ0M2b3ZkRXZDMGxZdFNIYTlDSjRSS1ZUSWFDenZ0dURoQ1lhUjJhbFg3OXNTb252NVAxczJ6YlBsZ2xOWi1SY0ZZckI0OE41NWtMZzhIeGxULVZlTWVWMk9MU2xycmNVc1BB?oc=5",
-      "source": "Google News · global incidents",
-      "summary": "Australia PM warns of cyberattack surge: What you need to know Gulf News",
-      "published": null,
-      "feedDate": "2026-12-22T01:51:06Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
     },
     {
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -3524,36 +3524,6 @@
       "affectedOrganization": "CERT-In"
     },
     {
-      "title": "Cyberattacks, data breaches and tech outages: What shook the world in 2026 - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWXlBS1MtLWIzX0NmNGlvejdldDJSRUR5ekhFZXk0NWdNNTRUQzZpeTdkWGxELXkzdVRMNEJwZmJvZ0xkZkZjbGxxLXFMaUJ2UjFRelJDMmR5bFZYcVNrZG80MjQ1enlQVkVOMGRwMFhxQnJiUi1EYVI5Z0RFbFY2eUZrVmk3aGNNb3lLOEVvZkRUTjladE9Zb3FfaWhIcWVweHdHTUNySDR0cVVaWWNKTmt4SlQ5WDjSAccBQVVfeXFMTWItcnlPOFhyNGNLLVdhejN2TWVLZnRwNGktM2stYXBwWng3M3RYSVlYSWdUeWM3NzlEM09kR2t1a2pocUFlVDRoV1ZIYjFYbElMQ0VHLWdsNUFLcl9waHJjOVlkdGVyWk05V25tb01GRXV5T0htWTNSMlV6dmw5czc5VTRwSFJNal9fckYzU2ZJWXNIeDEySUZFWV84ZDFCaWdXdXBkQkNybVhZLXlCZU95QVRrbXNUSGtySlVWSHBWZ3FmWFJfMA?oc=5",
-      "source": "Google News · global incidents",
-      "summary": "Cyberattacks, data breaches and tech outages: What shook the world in 2026 Gulf News",
-      "published": null,
-      "feedDate": "2026-12-14T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Data breach / exposure",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Digital Forensics Market Size, Share, Growth Report, 2034 - Fortune Business Insights",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2bXFSMms1bjA5Y2N6WUVaSWVybDE2c05pVkVSRmlnRU85WUY0QnRuYmhzTEtxMnJfWnF1X0NTM1JXdzNIeHpmanVKTElhb2xKcGZQU3ZJRHNpVDc4bXU5QmJZeW9FSk1tZlEwakFzdV90a1p5NVplMXo1aw?oc=5",
-      "source": "Google News · global incidents",
-      "summary": "Digital Forensics Market Size, Share, Growth Report, 2034 Fortune Business Insights",
-      "published": null,
-      "feedDate": "2026-12-14T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Investigations"
-      ],
-      "countries": [],
-      "attackType": "Cybercrime investigation",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
       "title": "Cybersecurity Market Size, Share & Forecast Report, 2034 - Fortune Business Insights",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMFIxZDUwdGM1SkItQTllQTFQenlBYnVnZnhpdXJkQlRSQWFFdFY4MDg0VVNSY2RaUDhjbE0xcElnNnVSNmhfQnFzQXJuLXAzbEFoaE16WXFEQWVKeURtaHZXckRFOVNHSURwN0p0OE5tLXZvT3FJVnpoWEJTLWJ2d0hOWUVxdS1rd1ktYkZB?oc=5",
       "source": "Google News · Asia Pacific",
@@ -3675,6 +3645,36 @@
       ],
       "countries": [],
       "attackType": "Ransomware / extortion",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Cyberattacks, data breaches and tech outages: What shook the world in 2026 - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWXlBS1MtLWIzX0NmNGlvejdldDJSRUR5ekhFZXk0NWdNNTRUQzZpeTdkWGxELXkzdVRMNEJwZmJvZ0xkZkZjbGxxLXFMaUJ2UjFRelJDMmR5bFZYcVNrZG80MjQ1enlQVkVOMGRwMFhxQnJiUi1EYVI5Z0RFbFY2eUZrVmk3aGNNb3lLOEVvZkRUTjladE9Zb3FfaWhIcWVweHdHTUNySDR0cVVaWWNKTmt4SlQ5WDjSAccBQVVfeXFMTWItcnlPOFhyNGNLLVdhejN2TWVLZnRwNGktM2stYXBwWng3M3RYSVlYSWdUeWM3NzlEM09kR2t1a2pocUFlVDRoV1ZIYjFYbElMQ0VHLWdsNUFLcl9waHJjOVlkdGVyWk05V25tb01GRXV5T0htWTNSMlV6dmw5czc5VTRwSFJNal9fckYzU2ZJWXNIeDEySUZFWV84ZDFCaWdXdXBkQkNybVhZLXlCZU95QVRrbXNUSGtySlVWSHBWZ3FmWFJfMA?oc=5",
+      "source": "Google News · global incidents",
+      "summary": "Cyberattacks, data breaches and tech outages: What shook the world in 2026 Gulf News",
+      "published": null,
+      "feedDate": "2026-12-14T08:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "countries": [],
+      "attackType": "Data breach / exposure",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Digital Forensics Market Size, Share, Growth Report, 2034 - Fortune Business Insights",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2bXFSMms1bjA5Y2N6WUVaSWVybDE2c05pVkVSRmlnRU85WUY0QnRuYmhzTEtxMnJfWnF1X0NTM1JXdzNIeHpmanVKTElhb2xKcGZQU3ZJRHNpVDc4bXU5QmJZeW9FSk1tZlEwakFzdV90a1p5NVplMXo1aw?oc=5",
+      "source": "Google News · global incidents",
+      "summary": "Digital Forensics Market Size, Share, Growth Report, 2034 Fortune Business Insights",
+      "published": null,
+      "feedDate": "2026-12-14T08:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Investigations"
+      ],
+      "countries": [],
+      "attackType": "Cybercrime investigation",
       "affectedOrganization": "Organization not named in source"
     },
     {
