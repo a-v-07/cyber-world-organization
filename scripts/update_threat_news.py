@@ -35,6 +35,60 @@ FRAUD = re.compile(r"fraud|scam|phish|upi|payment|bank|banking|identity theft|cr
 RANSOM = re.compile(r"ransomware|ransom|extortion|locker|double extortion", re.I)
 VULN = re.compile(r"vulnerab|CVE-\d{4}-\d+|exploit|zero.day|patch|security flaw|privilege escalation", re.I)
 INVEST = re.compile(r"investigat|police|arrest|forensic|law enforcement|prosecut|charges|cybercrime unit|operation", re.I)
+
+# Country mentions are extracted from published story text, not inferred as attack origins.
+# Coordinates are approximate country-centre markers for the visual map only.
+COUNTRY_RULES = [
+    ("IN", "India", 78.96, 20.59, r"\bIndia\b|\bIndian\b|\bCERT-In\b|\bUPI\b|\bRBI\b|\bNPCI\b|\bAadhaar\b|\bBank of Maharashtra\b|\bHDFC\b|\bICICI\b|\bSBI\b"),
+    ("US", "United States", -98.58, 39.83, r"\bUnited States\b|\bU\.S\.A?\.?\b|\bAmerican\b|\bU\.S\.-based\b"),
+    ("GB", "United Kingdom", -3.44, 55.38, r"\bUnited Kingdom\b|\bBritain\b|\bBritish\b|\bUK\b|\bNCSC-UK\b"),
+    ("CN", "China", 103.82, 35.86, r"\bChina\b|\bChinese\b"),
+    ("RU", "Russia", 105.32, 61.52, r"\bRussia\b|\bRussian\b"),
+    ("UA", "Ukraine", 31.17, 48.38, r"\bUkraine\b|\bUkrainian\b"),
+    ("IL", "Israel", 34.85, 31.05, r"\bIsrael\b|\bIsraeli\b"),
+    ("IR", "Iran", 53.69, 32.43, r"\bIran\b|\bIranian\b"),
+    ("PK", "Pakistan", 69.35, 30.38, r"\bPakistan\b|\bPakistani\b"),
+    ("JP", "Japan", 138.25, 36.20, r"\bJapan\b|\bJapanese\b"),
+    ("KR", "South Korea", 127.98, 36.64, r"\bSouth Korea\b|\bSouth Korean\b"),
+    ("DE", "Germany", 10.45, 51.17, r"\bGermany\b|\bGerman\b"),
+    ("FR", "France", 2.21, 46.23, r"\bFrance\b|\bFrench\b"),
+    ("CA", "Canada", -106.35, 56.13, r"\bCanada\b|\bCanadian\b"),
+    ("AU", "Australia", 133.78, -25.27, r"\bAustralia\b|\bAustralian\b"),
+    ("SG", "Singapore", 103.82, 1.35, r"\bSingapore\b|\bSingaporean\b"),
+    ("BR", "Brazil", -51.93, -14.24, r"\bBrazil\b|\bBrazilian\b"),
+    ("ZA", "South Africa", 22.94, -30.56, r"\bSouth Africa\b|\bSouth African\b"),
+    ("NG", "Nigeria", 8.68, 9.08, r"\bNigeria\b|\bNigerian\b"),
+    ("KE", "Kenya", 37.91, -0.02, r"\bKenya\b|\bKenyan\b"),
+    ("MX", "Mexico", -102.55, 23.63, r"\bMexico\b|\bMexican\b"),
+    ("AR", "Argentina", -63.62, -38.42, r"\bArgentina\b|\bArgentinian\b|\bArgentine\b"),
+    ("ID", "Indonesia", 113.92, -0.79, r"\bIndonesia\b|\bIndonesian\b"),
+    ("TR", "Türkiye", 35.24, 38.96, r"\bTürkiye\b|\bTurkey\b|\bTurkish\b"),
+    ("NL", "Netherlands", 5.29, 52.13, r"\bNetherlands\b|\bDutch\b"),
+    ("ES", "Spain", -3.75, 40.46, r"\bSpain\b|\bSpanish\b"),
+    ("IT", "Italy", 12.57, 41.87, r"\bItaly\b|\bItalian\b"),
+    ("PL", "Poland", 19.15, 51.92, r"\bPoland\b|\bPolish\b"),
+    ("TW", "Taiwan", 120.96, 23.70, r"\bTaiwan\b|\bTaiwanese\b"),
+    ("NZ", "New Zealand", 174.89, -40.90, r"\bNew Zealand\b|\bNew Zealander\b"),
+    ("AE", "United Arab Emirates", 53.85, 23.42, r"\bUnited Arab Emirates\b|\bUAE\b|\bEmirati\b"),
+    ("SA", "Saudi Arabia", 45.08, 23.89, r"\bSaudi Arabia\b|\bSaudi\b"),
+    ("PH", "Philippines", 121.77, 12.88, r"\bPhilippines\b|\bFilipino\b"),
+    ("VN", "Vietnam", 108.28, 14.06, r"\bVietnam\b|\bVietnamese\b"),
+    ("TH", "Thailand", 100.99, 15.87, r"\bThailand\b|\bThai\b"),
+    ("EG", "Egypt", 30.80, 26.82, r"\bEgypt\b|\bEgyptian\b"),
+    ("SE", "Sweden", 18.64, 60.13, r"\bSweden\b|\bSwedish\b"),
+    ("CH", "Switzerland", 8.23, 46.82, r"\bSwitzerland\b|\bSwiss\b"),
+    ("BE", "Belgium", 4.47, 50.50, r"\bBelgium\b|\bBelgian\b"),
+    ("AT", "Austria", 14.55, 47.52, r"\bAustria\b|\bAustrian\b"),
+    ("PL", "Poland", 19.15, 51.92, r"\bPoland\b|\bPolish\b"),
+]
+
+def countries_mentioned(value):
+    text = value or ""
+    found = []
+    for code, name, lon, lat, pattern in COUNTRY_RULES:
+        if re.search(pattern, text, re.I):
+            found.append(code)
+    return found
 def local_name(tag):
     return tag.rsplit("}", 1)[-1].lower()
 def text_of(node, names):
@@ -120,6 +174,7 @@ def extract_items(xml_bytes, fallback_source):
             "feedDate": feed_date,
             "dateConfidence": "feed",
             "categories": categorize(title, summary),
+            "countries": countries_mentioned(title + " " + summary),
         })
     return found
 def article_publication_date(url):
@@ -183,6 +238,22 @@ def main():
         "nextScheduledUpdate": (NOW.replace(minute=0, second=0, microsecond=0) + timedelta(hours=1)).isoformat().replace("+00:00", "Z"),
         "updateFrequency": "hourly feed refresh; browser checks every 60 seconds",
         "sourcesChecked": source_health,
+        "mapSignals": [
+            {
+                "country": code,
+                "countryName": next((row[1] for row in COUNTRY_RULES if row[0] == code), code),
+                "lon": next((row[2] for row in COUNTRY_RULES if row[0] == code), 0),
+                "lat": next((row[3] for row in COUNTRY_RULES if row[0] == code), 0),
+                "title": story["title"],
+                "url": story["url"],
+                "source": story["source"],
+                "published": story.get("published"),
+                "feedDate": story.get("feedDate"),
+                "dateConfidence": story.get("dateConfidence", "feed"),
+                "categories": story.get("categories", []),
+            }
+            for story in stories for code in story.get("countries", [])
+        ],
         "stories": stories,
     }
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
