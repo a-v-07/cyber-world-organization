@@ -7,7 +7,9 @@
   const generatedNode = document.getElementById('intel-generated');
   const searchNode = document.getElementById('intel-search');
   if (!scene || !refreshButton || !storiesNode || !searchNode) return;
-  let stories = [], activeFilter = 'all', generatedAt = null, isLoading = false, lastSuccess = 0;
+  let stories = [], activeFilter = 'all', generatedAt = null, isLoading = false, lastSuccess = 0, sourceHealth = [];
+  const coverageSourcesNode = document.getElementById('intel-coverage-sources');
+  const coverageStoriesNode = document.getElementById('intel-coverage-stories');
   const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const safeStoryUrl = value => {
     if (typeof value !== 'string') return '';
@@ -18,6 +20,17 @@
   const fullDate = value => {
     const date = dateValue(value);
     return date ? new Intl.DateTimeFormat(undefined,{dateStyle:'medium',timeStyle:'short'}).format(date) : 'Date not verified by article page';
+  };
+  const countryLabel = codes => {
+    const names={US:'United States',IN:'India',GB:'United Kingdom',AU:'Australia',CA:'Canada',DE:'Germany',FR:'France',NL:'Netherlands',PL:'Poland',JP:'Japan',KR:'South Korea',SG:'Singapore',CN:'China',RU:'Russia',UA:'Ukraine',IL:'Israel',IR:'Iran',PK:'Pakistan',NZ:'New Zealand',BR:'Brazil',MX:'Mexico',AR:'Argentina',ZA:'South Africa',NG:'Nigeria',KE:'Kenya',AE:'United Arab Emirates',SA:'Saudi Arabia',PH:'Philippines',ID:'Indonesia',TW:'Taiwan',HK:'Hong Kong',ES:'Spain',IT:'Italy',SE:'Sweden',CH:'Switzerland',BE:'Belgium',AT:'Austria',TR:'Türkiye',VN:'Vietnam',TH:'Thailand',EG:'Egypt'};
+    const found=(Array.isArray(codes)?codes:[]).map(code=>names[code]||code).filter(Boolean);
+    return found.length?[...new Set(found)].join(', '):'No victim country identified by source';
+  };
+  const severityOf = item => {
+    const text=[item.title,item.summary,item.attackType,(item.categories||[]).join(' ')].join(' ').toLowerCase();
+    if(/actively exploited|zero.day|zero-day|critical severity|critical vulnerability|confirmed ransomware|widespread compromise|mass exploitation/.test(text))return 'CRITICAL';
+    if(/ransomware|data breach|data leak|credential theft|malware|phishing|fraud|account takeover|ddos|compromis|exposed database|exploitation/.test(text))return 'HIGH';
+    return 'MODERATE';
   };
   const ageLabel = value => {
     const date = dateValue(value);
@@ -47,7 +60,9 @@
       const cats=(item.categories||[]).slice(0,3).map(cat=>'<span class="intel-tag">'+escapeHTML(cat)+'</span>').join('');
       const date=item.published||item.feedDate||'';
       const dateLabel=item.dateConfidence==='article'?'PUBLISHED':'FEED DATE · NOT ARTICLE-VERIFIED';
-      return '<article class="intel-story"><div class="intel-story-meta"><span class="intel-source">'+escapeHTML(item.source||'News source')+'</span><time datetime="'+escapeHTML(date)+'"><strong>'+dateLabel+'</strong> · '+escapeHTML(fullDate(date))+' · '+escapeHTML(ageLabel(date))+'</time></div><h3><a href="'+escapeHTML(item.url)+'" target="_blank" rel="noopener noreferrer">'+escapeHTML(item.title)+'</a></h3><p>'+escapeHTML(item.summary||'Open the original report for details and context.')+'</p><div class="intel-story-bottom"><div class="intel-tags">'+cats+'</div><a class="intel-read" href="'+escapeHTML(item.url)+'" target="_blank" rel="noopener noreferrer">Read original ↗</a></div></article>';
+      const severity=severityOf(item);
+      const contextTags='<span class="intel-context-tag">'+escapeHTML(item.attackType||'Cybersecurity report')+'</span><span class="intel-context-tag">'+escapeHTML(countryLabel(item.countries))+'</span><span class="intel-context-tag">'+escapeHTML(item.affectedOrganization||'Organization not named in source')+'</span><span class="intel-severity intel-severity-'+severity.toLowerCase()+'">'+severity+'</span>';
+      return '<article class="intel-story"><div class="intel-story-meta"><span class="intel-source">'+escapeHTML(item.source||'News source')+'</span><time datetime="'+escapeHTML(date)+'"><strong>'+dateLabel+'</strong> · '+escapeHTML(fullDate(date))+' · '+escapeHTML(ageLabel(date))+'</time></div><h3><a href="'+escapeHTML(item.url)+'" target="_blank" rel="noopener noreferrer">'+escapeHTML(item.title)+'</a></h3><p>'+escapeHTML(item.summary||'Open the original report for details and context.')+'</p><div class="intel-context-tags">'+contextTags+'</div><div class="intel-story-bottom"><div class="intel-tags">'+cats+'</div><a class="intel-read" href="'+escapeHTML(item.url)+'" target="_blank" rel="noopener noreferrer">Read original ↗</a></div></article>';
     }).join('');
   }
   async function loadFeed(manual=false) {
@@ -66,9 +81,15 @@
         published:typeof item.published==='string'?item.published:'',
         feedDate:typeof item.feedDate==='string'?item.feedDate:(typeof item.published==='string'?item.published:''),
         dateConfidence:item.dateConfidence==='article'?'article':'feed',
+        countries:Array.isArray(item.countries)?item.countries.filter(code=>typeof code==='string').slice(0,8):[],
+        attackType:typeof item.attackType==='string'?item.attackType:'Cybersecurity report',
+        affectedOrganization:typeof item.affectedOrganization==='string'?item.affectedOrganization:'Organization not named in source',
         categories:Array.isArray(item.categories)?item.categories.filter(cat=>typeof cat==='string').slice(0,3):[]
       }));
-      generatedAt=payload.generatedAt||null;lastSuccess=Date.now();render();
+      generatedAt=payload.generatedAt||null;sourceHealth=Array.isArray(payload.sourcesChecked)?payload.sourcesChecked:[];lastSuccess=Date.now();
+      if(coverageSourcesNode)coverageSourcesNode.textContent=sourceHealth.filter(source=>source.status==='ok').length+' / '+sourceHealth.length;
+      if(coverageStoriesNode)coverageStoriesNode.textContent=String(stories.length);
+      render();
     }catch(error){
       if(!stories.length)storiesNode.innerHTML='<div class="intel-empty">The feed is temporarily unavailable. Try “Check feed” again shortly.</div>';
       if(updatedNode)updatedNode.textContent='Feed check failed · showing last successful data if available';
