@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T23:43:24.091804Z",
+  "generatedAt": "2027-01-01T23:47:31.058025Z",
   "nextScheduledUpdate": "2027-01-02T00:00:00Z",
-  "updateFrequency": "hourly feed refresh; browser checks every 60 seconds",
+  "updateFrequency": "every 30 minutes; browser checks every 60 seconds",
   "sourcesChecked": [
     {
       "name": "BleepingComputer",
@@ -36,7 +36,7 @@
     {
       "name": "Google News · CISA advisories",
       "status": "ok",
-      "items": 3
+      "items": 5
     },
     {
       "name": "Google News · phishing & financial fraud",
@@ -103,7 +103,9 @@
       "dateConfidence": "article",
       "categories": [
         "Cybersecurity"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Virginia"
     },
     {
       "country": "IN",
@@ -120,7 +122,9 @@
         "India & banking",
         "Cyber fraud",
         "Investigations"
-      ]
+      ],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "country": "RU",
@@ -135,7 +139,26 @@
       "dateConfidence": "feed",
       "categories": [
         "Investigations"
-      ]
+      ],
+      "attackType": "Cybercrime investigation",
+      "affectedOrganization": "Not identified in report"
+    },
+    {
+      "country": "NG",
+      "countryName": "Nigeria",
+      "lon": 8.68,
+      "lat": 9.08,
+      "title": "AI Cyber War: : Hackers Besiege Nigeria, 15 Countries, Expose 248.8m Records In 2026 - Platform Times",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTkZFLTFlN01oa1NCaFdUVWFTdzBkdkx6NTZNY0VkRU82akdCMnc3ZGVqMXBVekJiT3pRTVFESXpCa1gwSTNSVHdMaTBja2hUdHphMFhVczdhMExwWjc3cEd3TUdEXzVqWmpkem82VzI1TWZHM3pFT1poRXFheFZiR0V4LWVMcldFODlNOFg5RHlLUkdLM0xqRmN3VF9WcmF3U0gwclpLME5vcW1BZFE?oc=5",
+      "source": "Google News · global incidents",
+      "published": null,
+      "feedDate": "2026-12-30T20:56:24Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "country": "US",
@@ -150,7 +173,9 @@
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Wyoming"
     },
     {
       "country": "IN",
@@ -165,7 +190,9 @@
       "dateConfidence": "feed",
       "categories": [
         "India & banking"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "CERT-In"
     },
     {
       "country": "US",
@@ -180,7 +207,9 @@
       "dateConfidence": "feed",
       "categories": [
         "Ransomware"
-      ]
+      ],
+      "attackType": "Ransomware / extortion",
+      "affectedOrganization": "Shawnee"
     },
     {
       "country": "DE",
@@ -195,7 +224,9 @@
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "country": "IN",
@@ -211,7 +242,9 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
-      ]
+      ],
+      "attackType": "Phishing / social engineering",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "country": "IN",
@@ -227,7 +260,9 @@
       "categories": [
         "India & banking",
         "Vulnerabilities"
-      ]
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CERT-In"
     },
     {
       "country": "IN",
@@ -243,7 +278,9 @@
       "categories": [
         "India & banking",
         "Vulnerabilities"
-      ]
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CERT-In"
     },
     {
       "country": "IN",
@@ -259,7 +296,9 @@
       "categories": [
         "India & banking",
         "Vulnerabilities"
-      ]
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CERT-In"
     },
     {
       "country": "IN",
@@ -274,7 +313,9 @@
       "dateConfidence": "feed",
       "categories": [
         "India & banking"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "CERT-In"
     },
     {
       "country": "IN",
@@ -289,7 +330,9 @@
       "dateConfidence": "feed",
       "categories": [
         "India & banking"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Apple"
     },
     {
       "country": "IN",
@@ -305,7 +348,9 @@
       "categories": [
         "India & banking",
         "Vulnerabilities"
-      ]
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CERT-In"
     },
     {
       "country": "IN",
@@ -321,7 +366,9 @@
       "categories": [
         "India & banking",
         "Vulnerabilities"
-      ]
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Apple"
     },
     {
       "country": "IN",
@@ -337,7 +384,9 @@
       "categories": [
         "India & banking",
         "Vulnerabilities"
-      ]
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Apple"
     },
     {
       "country": "FR",
@@ -352,7 +401,9 @@
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "country": "IT",
@@ -367,7 +418,9 @@
       "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
-      ]
+      ],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "country": "AU",
@@ -382,7 +435,9 @@
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "country": "ID",
@@ -397,7 +452,9 @@
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Attacker Abuses University"
     },
     {
       "country": "IN",
@@ -413,7 +470,9 @@
       "categories": [
         "India & banking",
         "Vulnerabilities"
-      ]
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CERT-In"
     },
     {
       "country": "IN",
@@ -429,7 +488,9 @@
       "categories": [
         "India & banking",
         "Vulnerabilities"
-      ]
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CERT-In"
     },
     {
       "country": "IN",
@@ -445,7 +506,9 @@
       "categories": [
         "India & banking",
         "Vulnerabilities"
-      ]
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CERT-In"
     },
     {
       "country": "AU",
@@ -460,7 +523,9 @@
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Queensland Health"
     },
     {
       "country": "IN",
@@ -476,7 +541,9 @@
       "categories": [
         "India & banking",
         "Vulnerabilities"
-      ]
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CERT-In"
     },
     {
       "country": "FR",
@@ -492,7 +559,9 @@
       "categories": [
         "Ransomware",
         "Investigations"
-      ]
+      ],
+      "attackType": "Ransomware / extortion",
+      "affectedOrganization": "Google"
     },
     {
       "country": "NL",
@@ -508,7 +577,9 @@
       "categories": [
         "Ransomware",
         "Investigations"
-      ]
+      ],
+      "attackType": "Ransomware / extortion",
+      "affectedOrganization": "Google"
     },
     {
       "country": "ES",
@@ -523,7 +594,9 @@
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "country": "AU",
@@ -538,7 +611,9 @@
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "country": "CA",
@@ -553,7 +628,9 @@
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "country": "ES",
@@ -568,7 +645,9 @@
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     }
   ],
   "stories": [
@@ -583,7 +662,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
@@ -596,7 +677,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Malware / credential theft",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
@@ -609,7 +692,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
@@ -623,7 +708,9 @@
         "Cyber fraud",
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
@@ -636,7 +723,9 @@
       "categories": [
         "Cyber fraud"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
@@ -650,7 +739,9 @@
         "Cyber fraud",
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Microsoft"
     },
     {
       "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
@@ -663,7 +754,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "New Year 2027: 4 Cyber Scams You Need To Watch Out For - News Mobile",
@@ -676,7 +769,9 @@
       "categories": [
         "Cyber fraud"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
@@ -689,7 +784,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
     },
     {
       "title": "Chemist Warehouse Confirms 4,300-Customer Data Breach, Shuts Website - ClashReport",
@@ -702,7 +799,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Data breach / exposure",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
@@ -715,7 +814,9 @@
       "categories": [
         "Ransomware"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Ransomware / extortion",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -730,7 +831,9 @@
       ],
       "countries": [
         "US"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Virginia"
     },
     {
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -743,7 +846,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Google"
     },
     {
       "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
@@ -756,7 +861,9 @@
       "categories": [
         "Ransomware"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Ransomware / extortion",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "New Year 2027 scam alert: Digital arrest calls, malcious APK files, fake investment offers and UPI frauds - The Economic Times",
@@ -773,7 +880,9 @@
       ],
       "countries": [
         "IN"
-      ]
+      ],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
@@ -786,7 +895,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Zoho confirms data breach after hackers compromise employee accounts",
@@ -799,7 +910,24 @@
       "categories": [
         "Cyber fraud"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Phishing / social engineering",
+      "affectedOrganization": "Not identified in report"
+    },
+    {
+      "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix - CyberSecurityNews",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbHk0Qm5Md25hMXNwUURLempSNVVOVDN1VmNzbDN4X2F1bnRnTUQ1Y19pVTZIUXBvUXB2UHF3RHJxTEJtdkxqTnpJTHJnVHo5UmhWUW5fRmhRNUhUX2NoeVJ6bzZmTXVSY0hxN2pNWVdjMWt4SGN2ckdB0gF_QVVfeXFMUGhJRmcySGFlbkdnQXNnZkZRX3luMHZ3VklmcTNrZENYTWtJSVhWSjFpanQzRS11N3BHQXFfVHJsWlZRMHJNSkZsM0w2ZGxZM3VLV1M1OXZOUjFOZHpqNFZ2M204ajdBLURaTHJXSUJiNFF2XzJjSm94VGJkVktnVQ?oc=5",
+      "source": "Google News · CISA advisories",
+      "summary": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix CyberSecurityNews",
+      "published": null,
+      "feedDate": "2026-12-31T11:12:33Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
     },
     {
       "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
@@ -812,7 +940,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Google"
     },
     {
       "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
@@ -826,7 +956,9 @@
         "India & banking",
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
@@ -839,7 +971,9 @@
       "categories": [
         "Cyber fraud"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Phishing / social engineering",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
@@ -852,7 +986,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Google"
     },
     {
       "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
@@ -865,7 +1001,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
     },
     {
       "title": "New Vim flaw allows Linux, macOS command execution when opening files",
@@ -879,7 +1017,9 @@
         "India & banking",
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -892,7 +1032,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "CISA"
     },
     {
       "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
@@ -905,7 +1047,9 @@
       "categories": [
         "Cyber fraud"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Phishing / social engineering",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
@@ -920,7 +1064,26 @@
       ],
       "countries": [
         "RU"
-      ]
+      ],
+      "attackType": "Cybercrime investigation",
+      "affectedOrganization": "Not identified in report"
+    },
+    {
+      "title": "AI Cyber War: : Hackers Besiege Nigeria, 15 Countries, Expose 248.8m Records In 2026 - Platform Times",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTkZFLTFlN01oa1NCaFdUVWFTdzBkdkx6NTZNY0VkRU82akdCMnc3ZGVqMXBVekJiT3pRTVFESXpCa1gwSTNSVHdMaTBja2hUdHphMFhVczdhMExwWjc3cEd3TUdEXzVqWmpkem82VzI1TWZHM3pFT1poRXFheFZiR0V4LWVMcldFODlNOFg5RHlLUkdLM0xqRmN3VF9WcmF3U0gwclpLME5vcW1BZFE?oc=5",
+      "source": "Google News · global incidents",
+      "summary": "AI Cyber War: : Hackers Besiege Nigeria, 15 Countries, Expose 248.8m Records In 2026 Platform Times",
+      "published": null,
+      "feedDate": "2026-12-30T20:56:24Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "countries": [
+        "NG"
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
@@ -933,7 +1096,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
     },
     {
       "title": "Princess Cruises phishing emails use real customer booking data",
@@ -946,7 +1111,9 @@
       "categories": [
         "Cyber fraud"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Phishing / social engineering",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Citrix Endpoint Management Cloud Breach: The MDM Control Plane as Credential Vault - Cloud Security Alliance (CSA)",
@@ -959,7 +1126,9 @@
       "categories": [
         "Cyber fraud"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
@@ -972,7 +1141,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Malware / credential theft",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
@@ -985,7 +1156,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
@@ -998,7 +1171,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Apache Software Foundation discloses breach, resets credentials",
@@ -1011,20 +1186,24 @@
       "categories": [
         "Cyber fraud"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Webinar: Why protecting passwords is no longer enough",
       "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
       "source": "BleepingComputer",
       "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
-      "published": "2026-12-30T13:10:18Z",
+      "published": null,
       "feedDate": "2026-12-30T13:10:18Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
@@ -1037,7 +1216,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
@@ -1050,7 +1231,9 @@
       "categories": [
         "Cyber fraud"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Google"
     },
     {
       "title": "Coinbase says Christmas Day hack didn't affect customer funds",
@@ -1063,7 +1246,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Oscar Health Data Breaches Impact 8.1 Million People",
@@ -1076,7 +1261,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Data breach / exposure",
+      "affectedOrganization": "Oscar Health"
     },
     {
       "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
@@ -1091,7 +1278,9 @@
       ],
       "countries": [
         "US"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Wyoming"
     },
     {
       "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
@@ -1104,7 +1293,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
@@ -1117,7 +1308,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
@@ -1130,7 +1323,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Malware / credential theft",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
@@ -1143,7 +1338,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Data breach / exposure",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "India's CERT-In Issues High-Risk Security Alert for Apple Devices - India News Network",
@@ -1158,7 +1355,9 @@
       ],
       "countries": [
         "IN"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "CERT-In"
     },
     {
       "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
@@ -1171,7 +1370,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
     },
     {
       "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
@@ -1184,7 +1385,9 @@
       "categories": [
         "Cyber fraud"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
@@ -1197,7 +1400,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Shawnee, Oklahoma, confirms ransomware attack on city systems - Hacked.com",
@@ -1212,7 +1417,9 @@
       ],
       "countries": [
         "US"
-      ]
+      ],
+      "attackType": "Ransomware / extortion",
+      "affectedOrganization": "Shawnee"
     },
     {
       "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
@@ -1225,7 +1432,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Google"
     },
     {
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
@@ -1239,7 +1448,9 @@
         "Cyber fraud",
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Google"
     },
     {
       "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
@@ -1252,7 +1463,9 @@
       "categories": [
         "Cyber fraud"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
@@ -1267,7 +1480,9 @@
       ],
       "countries": [
         "DE"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "From UPI Fraud To Phishing: 10 Cybersecurity Tips You Should Never Ignore - The CSR Journal",
@@ -1283,7 +1498,9 @@
       ],
       "countries": [
         "IN"
-      ]
+      ],
+      "attackType": "Phishing / social engineering",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
@@ -1296,7 +1513,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
@@ -1309,7 +1528,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "A Defensive Framework to Mitigate Agentic Attacks",
@@ -1322,7 +1543,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
@@ -1335,7 +1558,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
     },
     {
       "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws - The Hacker News",
@@ -1348,7 +1573,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
     },
     {
       "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
@@ -1361,7 +1588,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Cybersecurity advisory: CERT-In flags critical security flaws in ServiceNow, Apple Devices and Apache Tomcat - ET Now",
@@ -1377,7 +1606,9 @@
       ],
       "countries": [
         "IN"
-      ]
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CERT-In"
     },
     {
       "title": "CERT-In issues second high-severity warning for Apple devices in a week; flags actively exploited vulnerability - Storyboard18",
@@ -1393,7 +1624,9 @@
       ],
       "countries": [
         "IN"
-      ]
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CERT-In"
     },
     {
       "title": "7 Cybersecurity Threats Every Internet User Should Watch Out for in 2027 - IT Voice Media",
@@ -1406,7 +1639,24 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
+    },
+    {
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks - BleepingComputer",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjJHS0hNR2NNamhEQ0NHcllXd3RVaXhpaFVvUHlLQldMM1ZMQzNQOFhSZzBMTEdmbUpRZHVFTUJTN3lmS25NLWtjc1ZGRlVxWUdVNkxPRkk0aHBuYnUyR0FBZ1d3OTllaWlIMzBSWnNkWTBkS2F4eXVwclNtU1hmWjZIemFSblYydWE2dlFsVUstRmI2WUl0OHpFQzhWczBhSmJJcTJPX2xHVjRz?oc=5",
+      "source": "Google News · CISA advisories",
+      "summary": "CISA confirms SonicWall auth bypass now exploited in attacks BleepingComputer",
+      "published": null,
+      "feedDate": "2026-12-29T09:16:32Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
     },
     {
       "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack - SecurityWeek",
@@ -1419,7 +1669,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
@@ -1433,7 +1685,9 @@
         "India & banking",
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "CERT-In issues second high-severity alert over active Apple exploit - TechGig",
@@ -1449,7 +1703,9 @@
       ],
       "countries": [
         "IN"
-      ]
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CERT-In"
     },
     {
       "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
@@ -1462,7 +1718,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "CERT-In Issues Second High-Severity Apple Security Warning in a Week - The 420.in",
@@ -1477,7 +1735,9 @@
       ],
       "countries": [
         "IN"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "CERT-In"
     },
     {
       "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
@@ -1490,7 +1750,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
@@ -1503,7 +1765,9 @@
       "categories": [
         "Cyber fraud"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
@@ -1516,7 +1780,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
@@ -1529,7 +1795,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
@@ -1542,7 +1810,9 @@
       "categories": [
         "Cyber fraud"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
@@ -1555,7 +1825,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "After a cyberattack affecting nearly 390,000 people, Deloitte once again in hackers' crosshairs - FrenchBreaches",
@@ -1568,7 +1840,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
@@ -1582,7 +1856,9 @@
         "Cyber fraud",
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
@@ -1595,7 +1871,9 @@
       "categories": [
         "Cyber fraud"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
@@ -1608,7 +1886,9 @@
       "categories": [
         "Cyber fraud"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
@@ -1621,7 +1901,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Malware / credential theft",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "India’s Cybersecurity Agency Issues High-Severity Warning for Apple Devices - INDIA New England News",
@@ -1636,20 +1918,9 @@
       ],
       "countries": [
         "IN"
-      ]
-    },
-    {
-      "title": "Standard Chartered denies cyberattack behind latest outage in Asia, Africa - Business Day",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdTdfd0JZb2lOajlMWmNHS19DMTY2U21qdHljOGtVMExLNWVsTWlUUktkbzRKaVI5a2RjZ1JHVGpSWWNVQkxJUngyWnFtU3hiLXhmX1hEeklHdmFWTUh6X1JwZW5ld3hYZmdHREdjbE1kbU1CRTBORnZvbi04UVh3bUdmdVdHN1lBcnFEUDJSNWZ3aTdXa21LLWVFekZCbmJTYVdwbHU4SEVTVEE3N0s2bFM1NGVzRVQtOU1saVBhblk4aEpybHFsVFA5NWJDdkR1dVR0MDlqeE1FZU02eXc?oc=5",
-      "source": "Google News · global incidents",
-      "summary": "Standard Chartered denies cyberattack behind latest outage in Asia, Africa Business Day",
-      "published": null,
-      "feedDate": "2026-12-28T15:34:37Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
       ],
-      "countries": []
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Apple"
     },
     {
       "title": "Wasp lists 24 targets as three report incidents without naming the group - Hacked.com",
@@ -1662,7 +1933,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "CERT-In issues second high-severity Apple warning in a week over actively exploited flaw - The Economic Times",
@@ -1678,7 +1951,9 @@
       ],
       "countries": [
         "IN"
-      ]
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CERT-In"
     },
     {
       "title": "Apple Flaw Actively Exploited: CERT-In Urges Immediate Update - Rediff MoneyWiz",
@@ -1694,7 +1969,9 @@
       ],
       "countries": [
         "IN"
-      ]
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Apple"
     },
     {
       "title": "Apple users on alert as CERT-In flags actively exploited security vulnerability - The Federal",
@@ -1710,7 +1987,9 @@
       ],
       "countries": [
         "IN"
-      ]
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Apple"
     },
     {
       "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
@@ -1723,7 +2002,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
@@ -1738,7 +2019,9 @@
       ],
       "countries": [
         "FR"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
@@ -1751,7 +2034,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
@@ -1764,7 +2049,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
@@ -1777,7 +2064,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "One in Four Malicious Breaches Now Involve AI. Here Is What They Cost - SQ Magazine",
@@ -1790,7 +2079,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
@@ -1803,7 +2094,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -1818,7 +2111,9 @@
       ],
       "countries": [
         "IT"
-      ]
+      ],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
@@ -1833,7 +2128,9 @@
       ],
       "countries": [
         "AU"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
@@ -1848,7 +2145,9 @@
         "Cyber fraud",
         "Investigations"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Phishing / social engineering",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
@@ -1863,7 +2162,9 @@
       ],
       "countries": [
         "ID"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Attacker Abuses University"
     },
     {
       "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw - The Hacker News",
@@ -1876,7 +2177,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Yodeck Breach: When a Signage SaaS Pushes Code to Every Screen - Cloud Security Alliance (CSA)",
@@ -1889,7 +2192,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "CERT-In flags high-severity vulnerability in Apple devices - ET CISO",
@@ -1905,7 +2210,9 @@
       ],
       "countries": [
         "IN"
-      ]
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CERT-In"
     },
     {
       "title": "ServiceNow AI Platform: critical flaw and active attacks - KarloBag.eu",
@@ -1918,7 +2225,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "ServiceNow"
     },
     {
       "title": "Deleted Isn’t Revoked: December’s Provider Breaches and Customer Credentials - Cloud Security Alliance (CSA)",
@@ -1931,7 +2240,9 @@
       "categories": [
         "Cyber fraud"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Recent Cyber Attacks: Confirmed Incidents (Till Dec 2026) - cyfirma",
@@ -1944,7 +2255,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Cybersecurity agency CERT-In warns of multiple high-risk vulnerabilities in Apple products - The Tribune",
@@ -1960,7 +2273,9 @@
       ],
       "countries": [
         "IN"
-      ]
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CERT-In"
     },
     {
       "title": "CERT-In issues high-severity warning over vulnerabilities in Apple devices - Business Standard",
@@ -1976,7 +2291,9 @@
       ],
       "countries": [
         "IN"
-      ]
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CERT-In"
     },
     {
       "title": "Financial scams and how to spot, stop and report them - Bitdefender",
@@ -1989,7 +2306,9 @@
       "categories": [
         "Cyber fraud"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Financial fraud / scam",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Australia Cyber Reports Jump 70% as Queensland Health Reveals Hack - ClashReport",
@@ -2004,7 +2323,9 @@
       ],
       "countries": [
         "AU"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Queensland Health"
     },
     {
       "title": "CERT-In flags high-risk vulnerabilities across Apple devices and software - ET Edge Insights",
@@ -2020,7 +2341,9 @@
       ],
       "countries": [
         "IN"
-      ]
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CERT-In"
     },
     {
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -2037,7 +2360,9 @@
       "countries": [
         "FR",
         "NL"
-      ]
+      ],
+      "attackType": "Ransomware / extortion",
+      "affectedOrganization": "Google"
     },
     {
       "title": "Spain’s traffic authority hit by cyberattack, services disrupted - Al Jazeera",
@@ -2052,7 +2377,9 @@
       ],
       "countries": [
         "ES"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Eurostar hit by cyber-attack that may have stolen customer travel details - The Guardian",
@@ -2065,7 +2392,9 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Australia Home Affairs Takes Online Portals Offline in Cyberattack - ClashReport",
@@ -2080,7 +2409,9 @@
       ],
       "countries": [
         "AU"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Canada's Alberta province says cyberattack may affect 350,000 people - Gulf News",
@@ -2095,7 +2426,9 @@
       ],
       "countries": [
         "CA"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "Spain's rail operator hit by cyberattack - Gulf News",
@@ -2110,7 +2443,9 @@
       ],
       "countries": [
         "ES"
-      ]
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Not identified in report"
     },
     {
       "title": "CISA gives agencies three days to patch eight exploited Mitel flaws - MLQ.ai",
@@ -2123,7 +2458,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": []
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
     }
   ]
 }
