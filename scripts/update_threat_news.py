@@ -277,7 +277,7 @@ def extract_items(xml_bytes, fallback_source):
         if not TERMS.search(combined_text):
             continue
         # Keep the feed incident-focused; generic dark-web directory/listicle articles
-        if re.search(r"\b(?:top \d+|best \d+|list of|guide to|what is|how to|forums? in \d{4}|channels? in \d{4})\b", title, re.I) and re.search(r"dark web|deep web|telegram groups?|forums?", title, re.I) and not re.search(r"breach|leak|stolen|ransomware|attack|hacked|compromis|victim|malware|fraud|scam|extortion|credentials? for sale", combined_text, re.I):
+        if re.search(r"\b(?:top(?: \d+)?|best \d+|list of|guide to|what is|how to|forums? in \d{4}|channels? in \d{4})\b", title, re.I) and re.search(r"dark web|deep web|telegram groups?|forums?", title, re.I) and not re.search(r"breach|leak|stolen|ransomware|attack|hacked|compromis|victim|malware|fraud|scam|extortion|credentials? for sale", combined_text, re.I):
             continue
         if published and published > NOW + timedelta(hours=12):
             continue
