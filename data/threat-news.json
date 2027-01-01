@@ -1,22 +1,17 @@
 {
-  "generatedAt": "2027-01-01T23:53:06.345888Z",
+  "generatedAt": "2027-01-01T23:53:50.301545Z",
   "nextScheduledUpdate": "2027-01-02T00:00:00Z",
   "updateFrequency": "every 30 minutes; browser checks every 60 seconds",
   "sourcesChecked": [
-    {
-      "name": "NCSC UK",
-      "status": "ok",
-      "items": 0
-    },
     {
       "name": "BleepingComputer",
       "status": "ok",
       "items": 14
     },
     {
-      "name": "SANS Internet Storm Center",
+      "name": "NCSC UK",
       "status": "ok",
-      "items": 3
+      "items": 0
     },
     {
       "name": "Krebs on Security",
@@ -24,9 +19,19 @@
       "items": 2
     },
     {
+      "name": "SANS Internet Storm Center",
+      "status": "ok",
+      "items": 3
+    },
+    {
       "name": "The Hacker News",
       "status": "ok",
-      "items": 47
+      "items": 48
+    },
+    {
+      "name": "Australian Cyber Security Centre",
+      "status": "unavailable",
+      "items": 0
     },
     {
       "name": "SecurityWeek",
@@ -39,14 +44,9 @@
       "items": 4
     },
     {
-      "name": "CERT-EU Advisories",
+      "name": "JPCERT/CC English",
       "status": "ok",
-      "items": 2
-    },
-    {
-      "name": "Ars Technica Security",
-      "status": "ok",
-      "items": 3
+      "items": 1
     },
     {
       "name": "PortSwigger Research",
@@ -54,19 +54,9 @@
       "items": 1
     },
     {
-      "name": "JPCERT/CC English",
+      "name": "CERT-EU Advisories",
       "status": "ok",
-      "items": 1
-    },
-    {
-      "name": "NCSC Netherlands",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "name": "Google News · CERT-In advisories",
-      "status": "ok",
-      "items": 14
+      "items": 2
     },
     {
       "name": "CERT Polska",
@@ -74,19 +64,19 @@
       "items": 19
     },
     {
+      "name": "Ars Technica Security",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "name": "Google News · CERT-In advisories",
+      "status": "ok",
+      "items": 14
+    },
+    {
       "name": "HKCERT Security Bulletins",
       "status": "ok",
       "items": 20
-    },
-    {
-      "name": "Google News · CISA advisories",
-      "status": "ok",
-      "items": 4
-    },
-    {
-      "name": "BSI Germany Advisories",
-      "status": "ok",
-      "items": 9
     },
     {
       "name": "Google News · phishing & financial fraud",
@@ -94,9 +84,14 @@
       "items": 2
     },
     {
-      "name": "Google News · cloud & supply chain",
+      "name": "NCSC Netherlands",
       "status": "ok",
-      "items": 4
+      "items": 2
+    },
+    {
+      "name": "Google News · CISA advisories",
+      "status": "ok",
+      "items": 5
     },
     {
       "name": "Google News · OT / ICS security",
@@ -104,9 +99,9 @@
       "items": 0
     },
     {
-      "name": "Google News · botnets & malware",
+      "name": "Google News · cloud & supply chain",
       "status": "ok",
-      "items": 0
+      "items": 4
     },
     {
       "name": "Google News · data exposure & identity",
@@ -114,7 +109,32 @@
       "items": 0
     },
     {
+      "name": "BSI Germany Advisories",
+      "status": "ok",
+      "items": 9
+    },
+    {
+      "name": "Google News · botnets & malware",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google News · incidents",
+      "status": "ok",
+      "items": 2
+    },
+    {
       "name": "Google News · India & banking",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "name": "Google News · US incidents",
+      "status": "ok",
+      "items": 5
+    },
+    {
+      "name": "Google News · Asia Pacific",
       "status": "ok",
       "items": 4
     },
@@ -124,34 +144,9 @@
       "items": 2
     },
     {
-      "name": "Google News · Asia Pacific",
-      "status": "ok",
-      "items": 4
-    },
-    {
-      "name": "Google News · incidents",
-      "status": "ok",
-      "items": 2
-    },
-    {
       "name": "Google News · Europe",
       "status": "ok",
       "items": 12
-    },
-    {
-      "name": "Google News · Africa",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "name": "Zero Day Initiative Advisories",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "name": "Google News · US incidents",
-      "status": "ok",
-      "items": 5
     },
     {
       "name": "Google News · global incidents",
@@ -159,9 +154,9 @@
       "items": 14
     },
     {
-      "name": "Google News · CERT-In source search",
+      "name": "Google News · Africa",
       "status": "ok",
-      "items": 4
+      "items": 0
     },
     {
       "name": "Google News · Latin America",
@@ -174,19 +169,29 @@
       "items": 1
     },
     {
+      "name": "Zero Day Initiative Advisories",
+      "status": "ok",
+      "items": 0
+    },
+    {
       "name": "Google News · EU source search",
       "status": "ok",
       "items": 1
     },
     {
-      "name": "Google News · Australia source search",
-      "status": "ok",
-      "items": 3
-    },
-    {
       "name": "Google News · Middle East",
       "status": "ok",
       "items": 0
+    },
+    {
+      "name": "Google News · CERT-In source search",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "name": "Google News · Australia source search",
+      "status": "ok",
+      "items": 3
     },
     {
       "name": "Google News · UK source search",
@@ -204,8 +209,23 @@
       "items": 2
     },
     {
-      "name": "Australian Cyber Security Centre",
-      "status": "unavailable",
+      "name": "Google News · dark web public reporting",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "name": "Google News · underground credential markets",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "name": "Google News · RCE / CVE vulnerabilities",
+      "status": "ok",
+      "items": 11
+    },
+    {
+      "name": "Google News · APT / threat actors",
+      "status": "ok",
       "items": 0
     }
   ],
@@ -901,6 +921,36 @@
       "affectedOrganization": "Organization not named in source"
     },
     {
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "source": "The Hacker News",
+      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took",
+      "published": null,
+      "feedDate": "2026-12-31T11:54:01Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix - CyberSecurityNews",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbHk0Qm5Md25hMXNwUURLempSNVVOVDN1VmNzbDN4X2F1bnRnTUQ1Y19pVTZIUXBvUXB2UHF3RHJxTEJtdkxqTnpJTHJnVHo5UmhWUW5fRmhRNUhUX2NoeVJ6bzZmTXVSY0hxN2pNWVdjMWt4SGN2ckdB0gF_QVVfeXFMUGhJRmcySGFlbkdnQXNnZkZRX3luMHZ3VklmcTNrZENYTWtJSVhWSjFpanQzRS11N3BHQXFfVHJsWlZRMHJNSkZsM0w2ZGxZM3VLV1M1OXZOUjFOZHpqNFZ2M204ajdBLURaTHJXSUJiNFF2XzJjSm94VGJkVktnVQ?oc=5",
+      "source": "Google News · CISA advisories",
+      "summary": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix CyberSecurityNews",
+      "published": null,
+      "feedDate": "2026-12-31T11:12:33Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
+    },
+    {
       "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
       "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
       "source": "SecurityWeek",
@@ -1404,6 +1454,21 @@
       "affectedOrganization": "Linux"
     },
     {
+      "title": "N0N Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxU3p6Tmw4bkRxX3FTY0I0VzN3RjRVelJtXy1RMFppTVFIaWpzUUJuOTZ4M3BQeVlBRVc2OEtWY19KWndoVFI5Z29iV2l3SkJNZmRNRG5pV2tPTzhIRzk2dnZhUG40RGQ5LWwteWNVaFN6QTQ?oc=5",
+      "source": "Google News · dark web public reporting",
+      "summary": "N0N Ransomware Group: Victims, Leak Site, TTPs & IOCs SOCRadar",
+      "published": null,
+      "feedDate": "2026-12-30T08:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Ransomware"
+      ],
+      "countries": [],
+      "attackType": "Ransomware / extortion",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
       "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
       "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
       "source": "The Hacker News",
@@ -1493,6 +1558,21 @@
       ],
       "countries": [],
       "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Agentic Offensive Frameworks (AOFs) explained - KELA Cyber",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92Zmc2QlplRkt6T2p0aTBiMnZFM3hHLVUwUHJvTFAxc29Bd1dMQnNZdUhFMTdDZ3lpeFlwOTZIa0NPUHE5d01lNUx5WUxnd2pmNjhHeEJ4ckFYWmhhVzZTeDhGNVU1NG1yTE10VnRiMzdiY295VVFCUlBB?oc=5",
+      "source": "Google News · underground credential markets",
+      "summary": "Agentic Offensive Frameworks (AOFs) explained KELA Cyber",
+      "published": null,
+      "feedDate": "2026-12-29T19:34:15Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "countries": [],
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
     },
     {
@@ -1628,6 +1708,21 @@
       "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
       "published": null,
       "feedDate": "2026-12-29T12:31:15Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Laravel Livewire"
+    },
+    {
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code - The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeWpkOUJ0QWVKU0tLNFZqQktfWkxsR0p5TENmUWE3T3NQN05CQnF6SWN4c2xpN0JjVGdBR2ZxNWtyLUZrMEpfeXBUX096Q1VYSjUwYlkwa2Z0LVc5Unk0SkNxMWFKRl9SREpIOTFfLUJBbnFzYm9wVjhkM0Z6TE5TdTQwNA?oc=5",
+      "source": "Google News · RCE / CVE vulnerabilities",
+      "summary": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code The Hacker News",
+      "published": null,
+      "feedDate": "2026-12-29T12:31:00Z",
       "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
@@ -2064,6 +2159,36 @@
       "affectedOrganization": "Apple"
     },
     {
+      "title": "Top Dark Web Telegram Groups & Channels 2026 - SOCRadar",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeDRBQUJsdklRa1IxSEZBOFNUYjh5ZW8xOHN6Y0E5SFBqb1FuOXQyZUZVMF9ja1p5RGU0ajVfX2dwUEtOZGt0MjVNSXZXRDNrcWxxTFZySXJ1TVRQQXFFRGJCeVRKVnhoX0lzbWRaazZObzdPaUtoWDdTS29fel9Zd0NHekQzQQ?oc=5",
+      "source": "Google News · dark web public reporting",
+      "summary": "Top Dark Web Telegram Groups & Channels 2026 SOCRadar",
+      "published": null,
+      "feedDate": "2026-12-28T14:03:58Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Telegram"
+    },
+    {
+      "title": "Top 10 Deep & Dark Web Forums in 2026 - SOCRadar",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04T0xYaGxKQldOSXBNRE4zYjVBZG5PQXRwT01nUEFYZ1hEV1ZmbERHM1h4S2gwSlRxb0xkOWlJV0FxNFBZNk9rSk5tWm5aR1hKdEdZeFUzYVZSVjRuQUxxWDF0VWRoXzV6bHJLOUV3?oc=5",
+      "source": "Google News · dark web public reporting",
+      "summary": "Top 10 Deep & Dark Web Forums in 2026 SOCRadar",
+      "published": null,
+      "feedDate": "2026-12-28T14:03:20Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
       "title": "Vulnerabilities in Invoice Ninja software",
       "url": "https://cert.pl/en/posts/2026/12/CVE-2026-153756/",
       "source": "CERT Polska",
@@ -2077,6 +2202,21 @@
       "countries": [],
       "attackType": "Vulnerability / security advisory",
       "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Linux TCP RCE Exploit Allows Remote Root Access Without Authentication on Older Servers - CyberSecurityNews",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkSGZiaF9OTGlkeUtwLUwtek5vYlhkb0hLMWs3ZE4tenM4Y1hvWkRaTlhhODFwUXJES0h5LVQ0STlLdW5mbXhfX0RfekVodzlOYm1LN1lNdVFHdGx6V0ZKME9R0gFnQVVfeXFMTlZZaDhoSWdMXzVLZ3lqVmltRVVTcHFGb0hfTTlQTlZuNENhT2dCNmE4cVFsNkRMeFlMQWNGejk5WjZ5Z1luRk5oYndySXJvVjc0bXBGZ1JjQ0E3alktdWo5VjJXNHMwWQ?oc=5",
+      "source": "Google News · RCE / CVE vulnerabilities",
+      "summary": "Linux TCP RCE Exploit Allows Remote Root Access Without Authentication on Older Servers CyberSecurityNews",
+      "published": null,
+      "feedDate": "2026-12-28T12:34:07Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Linux"
     },
     {
       "title": "[NEU] [UNGEPATCHT] [kritisch] Cacti: Schwachstelle ermöglicht Privilegieneskalation und Umgehen von Sicherheitsvorkehrungen",
@@ -2395,6 +2535,21 @@
       "affectedOrganization": "CERT-In"
     },
     {
+      "title": "NCSC-2026-0600 [1.00] [M/H] Kwetsbaarheden verholpen in IBM Langflow OSS",
+      "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0600",
+      "source": "NCSC Netherlands",
+      "summary": "IBM heeft meerdere kwetsbaarheden verholpen in IBM Langflow OSS versies 1.0.0 tot en met 1.13.1. De kwetsbaarheden in IBM Langflow OSS betreffen onder andere: - Command injection door onvoldoende neutralisatie van speciale tekens in commando's, waardoor aanvallers willekeurige OS-commando's kunnen uitvoeren. - Remote code execution (RCE) door onvoldoende controle over het genereren en uitvoeren van code. - Onvoldoend",
+      "published": null,
+      "feedDate": "2026-12-24T13:05:16Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
       "title": "NCSC-2026-0598 [1.00] [M/H] Kwetsbaarheden verholpen in Tanium producten",
       "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0598",
       "source": "NCSC Netherlands",
@@ -2507,6 +2662,21 @@
       "summary": "Recent Cyber Attacks: Confirmed Incidents (Till Dec 2026) cyfirma",
       "published": null,
       "feedDate": "2026-12-23T08:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Guide To Cyber Threat Intelligence 2027: Types & Trends - Cyble",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92eXNJZGxyOV9BN1NlVkFqSml5SVFUaDdfWWRhbzRhbmVLYjZ6NWdGanJIS1VSajVOd1FYek9nWmQ3QTZ1QjlsclJlTWt3WFJ4Qm1CckUzQ3RfSmhCZTc5Z2lZc2NWUEtVVll0WUdGNjBJdUwwRGc?oc=5",
+      "source": "Google News · underground credential markets",
+      "summary": "Guide To Cyber Threat Intelligence 2027: Types & Trends Cyble",
+      "published": null,
+      "feedDate": "2026-12-23T05:55:30Z",
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
@@ -2653,6 +2823,21 @@
       "countries": [],
       "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR1k3Yk9ibGxLSlFUWTJzeU5HLUlQbjNIN1RNTjFObDFwcUlyTURZTlJoYlNFOGZpYUZISkZMQ3I3Z3Rkbi1sdl9FbnFWUjZDa0N6SFNCeEhlWUN4NkFGVVZQT3Z4R2VyeWJ0VWV5Zk9lWVZ5VUg3YWNSUlk0ZHgtb2lzcXl2Tjd6dnRMOVI4eWxSamh6SG9HOC1HMUpFckFJOHlpOG1oQzczbTYyVDM4eUk1QVpqWVpx?oc=5",
+      "source": "Google News · RCE / CVE vulnerabilities",
+      "summary": "Defending against a critical JSON.parse vulnerability in Node.js Microsoft",
+      "published": null,
+      "feedDate": "2026-12-22T08:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Microsoft"
     },
     {
       "title": "Cybersecurity incident response planning: Practitioner guidance - Cyber.gov.au",
@@ -2827,6 +3012,21 @@
       ],
       "attackType": "Cybersecurity incident",
       "affectedOrganization": "CERT-In"
+    },
+    {
+      "title": "Critical PHP remote code execution flaws once again put millions of websites at risk - Cybernews",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNThfMjRZR0hPNzFrWDlPRFFSUnNaR0ljT3Y0Z2k1bEVTLXgyWGRVTFd1VU80RDEtYzYxcTBiV2Q2NWxIbzhiamVtR29nZm12bkdDRUdYbm1tNGZEWUtIMUpWOFB5eXV5SWZlbWxYcjRrQmNFMVptdjFpWng3d2ZNYkR0elp0VnY5?oc=5",
+      "source": "Google News · RCE / CVE vulnerabilities",
+      "summary": "Critical PHP remote code execution flaws once again put millions of websites at risk Cybernews",
+      "published": null,
+      "feedDate": "2026-12-21T08:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Organization not named in source"
     },
     {
       "title": "ChromeOS Multiple Vulnerabilities",
@@ -3033,6 +3233,36 @@
       "affectedOrganization": "Organization not named in source"
     },
     {
+      "title": "CVE-2026-143945: Critical Node.js 26 Vulnerability Enables Unauthenticated Remote Code Execution - SOC Prime",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hSkgyeGZjVG5KZzg3cU45emRQeVNmTHA0SXlDcGtIV3ZITXdTWlphZWJLYUJ4ZmdMcGpiUWx3S3N1Y3ZYcjg0QkdLREZIOFF3c1ZIdFVQT2lJaHB4Rkt5Nw?oc=5",
+      "source": "Google News · RCE / CVE vulnerabilities",
+      "summary": "CVE-2026-143945: Critical Node.js 26 Vulnerability Enables Unauthenticated Remote Code Execution SOC Prime",
+      "published": null,
+      "feedDate": "2026-12-18T08:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs - The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXpjLVNyTXlYOGlVNzNxazhYZ1VrNjhzbGI4Wk1pYlFuS3BRR2I1WXBIMkQ1Nks3WUJray02LUJOa2t6Mk90c0JiazBLUkVZWXNEd05yRmhXR0VHNEpQanZxMnZRU0hYb0RfTS1raEV1MUViRGlCckQ2N3VyZlBIXw?oc=5",
+      "source": "Google News · RCE / CVE vulnerabilities",
+      "summary": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs The Hacker News",
+      "published": null,
+      "feedDate": "2026-12-18T08:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
       "title": "Google Chrome Multiple Vulnerabilities",
       "url": "https://www.hkcert.org/security-bulletin/google-chrome-multiple-vulnerabilities_20261218",
       "source": "HKCERT Security Bulletins",
@@ -3093,6 +3323,21 @@
       "affectedOrganization": "Organization not named in source"
     },
     {
+      "title": "CVE-2026-142119: Critical ONLYOFFICE Workspace Vulnerability Exploited in Zero-Day Attacks - SOC Prime",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2JNTUlsZHYxV29mWmt4Umx3S0tvM3lVYnlzMldqVlhEWUU0QV9oNVItRU96ZnVMQ0gxNTUtWXhudnpxaVhyREFqamllNjh2djdiVXdKeVpJRE5iN1gtcFpkZnZpLWFRZktpdHJCUEJmNUNlZ3MtdmVMbTY2dWpadDRCd1R1MzVmQVFDWGUtQVJSMmp3QXQwQTVMMjVMbmFRUEtleENweXhCRzhCSngwUk9EZFZmOGs?oc=5",
+      "source": "Google News · RCE / CVE vulnerabilities",
+      "summary": "CVE-2026-142119: Critical ONLYOFFICE Workspace Vulnerability Exploited in Zero-Day Attacks SOC Prime",
+      "published": null,
+      "feedDate": "2026-12-17T18:08:42Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
       "title": "Italian luxury fashion houses investigating suspected ransomware attacks - The Record from Recorded Future News",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xdC1qZ2NVMnpGb2JGOFowNUQxaWNpcFZOM0Nab2FTeGFTWm13aEZJMWxrTlJ3UVhTQUpYQXB2S0xYbEd3Tl9VSDF5aWExZTIyQm42Um1HcTkycDllNERqYmVIR1NteGJPWjN6N09R?oc=5",
       "source": "Google News · incidents",
@@ -3140,6 +3385,51 @@
       "countries": [],
       "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "CVE-2026-127507: Critical 24-Year-Old Oracle24Shell Vulnerability Enables Unauthenticated Remote Code Execution - SOC Prime",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdlpxMElqUmtFaXRxaEJCYjFZMHIwYmRJNXR2eXBpZE1RS05SbkhuMzhBb2M2QldiS3RIWXRIb3JOOXQ3TE16NkxSVnV5eGRUb3F3RGhmUUxKTW5VU3dhWDM4UFJpWGl1R0gzMDFJQ3lPUFhPNGlSNFFDMkhXd1JVbFVMajE0QktNb0FZ?oc=5",
+      "source": "Google News · RCE / CVE vulnerabilities",
+      "summary": "CVE-2026-127507: Critical 24-Year-Old Oracle24Shell Vulnerability Enables Unauthenticated Remote Code Execution SOC Prime",
+      "published": null,
+      "feedDate": "2026-12-17T08:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module - The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbmtTSXlSUHMxMmRHb0JCblJNc2RxUUVWVVJUaHM5a1dBWkNmZ2RLYmg0RTZZYjEyMTg2Z3JFOUVpam9kRHZ5OU10OGxXVkJvTDU5dzhhbEgzYWo0WlhrZTVBMTBJdzkyTXBteHdtR2ZxT2k2RnBWLWZOSGFmN1dUSQ?oc=5",
+      "source": "Google News · RCE / CVE vulnerabilities",
+      "summary": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module The Hacker News",
+      "published": null,
+      "feedDate": "2026-12-17T08:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "PHP"
+    },
+    {
+      "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks - SecurityWeek",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX1ZJdi1UTWczWWg3QmZkX0FXTW5Pak1TTUxkQW9kSlA3cGhmV28zQjU2N0hRNVdVRVNfSXo4RGg3RlJaNHhOS3BWd3RNMV9lSGtaWVE1a0N2UXVhQnJyY09NeE85LTFVYURsSVdVXzBLa0dITEUwZDZkQkowMnNaSXFWWEVvV2xidnVld3FxSTBaNFXSAZgBQVVfeXFMT3A4UUVWMThZczBGSGpfU3RZTUlELWFPMXE2czlhQUNuNUdITE55S3JlOEdYN3FNanRsTTFmNzFsdi1wdjliNjRYWXFhMmJCM2xoNnpra3lPVTBvT211bWJzaWdkWTdxWFBJVDdla1pSZDFmeHVNZERXMlRzMkh6Q2EzOUpiTmhhOU1FeWpwM0d2Rm44M3VqNXM?oc=5",
+      "source": "Google News · RCE / CVE vulnerabilities",
+      "summary": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks SecurityWeek",
+      "published": null,
+      "feedDate": "2026-12-17T08:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Cisco"
     },
     {
       "title": "Cisco Products Multiple Vulnerabilities",
@@ -3423,282 +3713,6 @@
       "summary": "Improper Neutralization of Special Elements in Data Query Logic vulnerability (CVE-2026-127144) has been found in djangorestframework-datatables software.",
       "published": null,
       "feedDate": "2026-12-15T10:55:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested - SecurityWeek",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTXZNNFBXLTlyVFlIYkZqU0V1azVERjdlQ3hRR2NIMlpHRlZ6V2FaSHBCNWZEeVRyQmFZY2R0U3VpSlA3VlNkSXNLVTRSTHJiUUNkNkJRaGJOdVBxWmd4QjFzWUNzaTdJeGlULUVvN3V5LTNqNklPdDlyaWpaRTd6Q0NBNG5GZy1DQUJJUktlVm5KRk1xU2wtNGJ30gGfAUFVX3lxTE5Vd0VsLUpoLXhIcjNseTRsNjBSTExHZVlDMWVETVo5em9nZWk4RzRsNGNNbUtUMEFtRnA5R0RSQVZTWDVsNWdET19jQ0lNMTVWVTFVX2czeVBnTDdlSFd6VXM4ODhDYXFNbGtWVTJTV2FFcXFHQWM4Y3ZpOFR0M1V2a0J0TmFXYVNqQkVLYy1MS1MycVFJb1dJUklIR0k3cw?oc=5",
-      "source": "Google News · Europe",
-      "summary": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested SecurityWeek",
-      "published": null,
-      "feedDate": "2026-12-15T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Ransomware",
-        "Investigations"
-      ],
-      "countries": [],
-      "attackType": "Ransomware / extortion",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Authorities seized or disrupted 300+ Akira-linked servers, but the ransomware gang's leak site remained online - Latin Times",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkxRRzV3M2tvRF9qbWxRcTNPakZrMHJVWHIxTzBYZWtKWExZYkdTbVBRbl9uSnoyQTBLU1QtM3p5TzRja1A0U1RVdUlIY1d5eTdGeEsyQUFDMl9xSTVCT0s1UmwxMWJMMWtEelZvS3dWXzNWMFBDMDBvTy1PbTdSS3c3eFZ3MENxQnFHcTN3?oc=5",
-      "source": "Google News · Europe",
-      "summary": "Authorities seized or disrupted 300+ Akira-linked servers, but the ransomware gang's leak site remained online Latin Times",
-      "published": null,
-      "feedDate": "2026-12-15T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Ransomware"
-      ],
-      "countries": [],
-      "attackType": "Ransomware / extortion",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "S’pore police join international agencies in op targeting ransomware group; one arrested overseas - The Straits Times",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb1V6NjlDc2FKOEJSZUYycUd2RzNTdFpjUDRxX3BMNUNxLWNvbVRCWjY4OVdQdkdOMlk0c25yQVhjWmVpSDFCTUpvMW5iNDBQaEp5Y3RpamJFcVI3ZjFSMUhnSHFZU1YtQThMZnVYYjJjRlVsQzhHM2loQjdNWnlVdGIzQ1UyNGFYejJFWnJTWkZMRklIenRxZWlIWHJZREUwUm9EaDk5UTNtdUV2NnozTk5HbjVuS1lCVGpaZ0NBTDloRlkyUmpmYVJHY2NWWmM?oc=5",
-      "source": "Google News · Europe",
-      "summary": "S’pore police join international agencies in op targeting ransomware group; one arrested overseas The Straits Times",
-      "published": null,
-      "feedDate": "2026-12-15T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Ransomware",
-        "Investigations"
-      ],
-      "countries": [],
-      "attackType": "Ransomware / extortion",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-      "source": "Ars Technica Security",
-      "summary": "The NemesIIS fallout is still very much in play.",
-      "published": null,
-      "feedDate": "2026-12-14T21:38:06Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Windows"
-    },
-    {
-      "title": "Evening digest: Microsoft, Meta report outages, AJ Bell struck with cyberattack - Invezz",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRnFvUFhhLVhFYWZNdXJJWEQ4WHJBekJIU2NCV2s1MlgydTE2d3l1QW9hSFUwT3dVTzBLcEh2Y1I2VG1IdHZ3MnhnYko2QU1MeVdfZnRkdkF6eWpleEdnWTJHRlBiREVNeWlwaU1PQVdidFI1b1NhQnNwZXFodFVESmdkSE9hb2U2OUsyZXMxYnJveElXTThxOTYwX3lhVW92RXZORDZnNUpXcmxiWUtNdW1XTVAzdw?oc=5",
-      "source": "Google News · global incidents",
-      "summary": "Evening digest: Microsoft, Meta report outages, AJ Bell struck with cyberattack Invezz",
-      "published": null,
-      "feedDate": "2026-12-14T21:33:59Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Microsoft"
-    },
-    {
-      "title": "CERT-In issues critical Google Chrome warning and Microsoft product advisory - TechGig",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONjZURUlvaXlsWDNmbnQteTV4c0I2ZHNkdUpsTnF5TUVjZU15RTFZV25JUFlCV0ZBZUtQYlktZnJSM0N0SG1fdzQ4eFpLN1lyTGI2TFBwbzUxZFdubkpIaXFTOF9JZkdQVVZLWkJaNWNrX3NaNUdRWlctR2pPUkhJdGEtd0hJWUlNTXdjMVRkLUNTbDMycS1xd3lmUUVsTWQyd1lMT1dGa2c3dVpnWmY3eE5fV2VucDYwbG5UNWN3cDVudk3SAcgBQVVfeXFMT0gxT0E2TGh0MUkwTTBQRC1kM2tYMWtNSXpRS0JXREs1YUNrT2NTTVJEbV8yOTBzRktjcm5pZ2tyT1JXUk5COG1VUXVZTFY1bGtTbzlidVpteDFZZUFiQmtQalJfc013SGx1Y3VYLTIxZ3ZudU5fdE1ZMWV1VTRscDV2anpwbmtCT3Bna1h2YV9PeUgxSDhlUmhDRmpZdktGc29nX0ZVQzRYbUN2WHg2SFc2ZndFQUc3MWhrYlZHTmV4T1lpTWFkTGo?oc=5",
-      "source": "Google News · CERT-In advisories",
-      "summary": "CERT-In issues critical Google Chrome warning and Microsoft product advisory TechGig",
-      "published": null,
-      "feedDate": "2026-12-14T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "CERT-In"
-    },
-    {
-      "title": "Cybersecurity Market Size, Share & Forecast Report, 2034 - Fortune Business Insights",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMFIxZDUwdGM1SkItQTllQTFQenlBYnVnZnhpdXJkQlRSQWFFdFY4MDg0VVNSY2RaUDhjbE0xcElnNnVSNmhfQnFzQXJuLXAzbEFoaE16WXFEQWVKeURtaHZXckRFOVNHSURwN0p0OE5tLXZvT3FJVnpoWEJTLWJ2d0hOWUVxdS1rd1ktYkZB?oc=5",
-      "source": "Google News · Asia Pacific",
-      "summary": "Cybersecurity Market Size, Share & Forecast Report, 2034 Fortune Business Insights",
-      "published": null,
-      "feedDate": "2026-12-14T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Ransomware group ‘Akira’ targeted in global operation - Europol",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHViMGQwS3F0cHdTaTR4QVJYbWNSc2x0S0d5YjVFN0VSY1BJQUk5VG5JMUtpNjdZYXV6Qi1QZGduOE1ndVNLRW5DdHhUeHF4aC1tcThFRHQ5WlBic19lTzJxZ2NXRlF4TlpjTllidkU2eG9oV3hhelEtZnNkTU8yVG9SbWdvWEF0cHdDTGcySzJFbTc1MDh6M2FqcW9aeXVULTN3M1BNbWZRMjA?oc=5",
-      "source": "Google News · Europe",
-      "summary": "Ransomware group ‘Akira’ targeted in global operation Europol",
-      "published": null,
-      "feedDate": "2026-12-14T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Ransomware",
-        "Investigations"
-      ],
-      "countries": [],
-      "attackType": "Ransomware / extortion",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Akira Ransomware Gang Disrupted: One Arrest and EUR 3 Million Seized - Security Affairs",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNEJsZDlMclBkSHotem5HSE5yeWUyX0o1eDM5empLWjJVSDZabEQ5MFZ3MXQ2WDhoVUdSWFYtU3VhbnNaZnJPLW5KWjVqblFvWk8zVVRQVm15NlhTZTBwNFNuaHYwYWFNLW43azhtSEdVWGdhMjhjNWhsVVlhajZvdndFbmNyT04tWlFjZ1lINU9TMFVmVWhtWlNVYUw2S1ItT3FXNmNwNDZHTkY4ODRtZkczR2dmRkNFME9R0gHAAUFVX3lxTFB4VG1xbW1ESGRzTGl2RmtDNVZKRGNsdm0xbC1RMVRtbWhjVHRla2w0V1FCWkxsWkdIMTdQNWlnelVNUFBHOU5RVFhEc0RVYVNwcU84dklPVzJxWlNlelNWdnVUcW0zYXhNVllXdW15dVhpUW5qd2J0SnhIVzlsSUhnbmNWRDBWWjB1dTNaOFp5ZzI1UTVCUWNPV0djcGE0RlIyRlFpVS1uaWczbVRPakFIUnVGeS1MNFRDUTlyWnVEdA?oc=5",
-      "source": "Google News · Europe",
-      "summary": "Akira Ransomware Gang Disrupted: One Arrest and EUR 3 Million Seized Security Affairs",
-      "published": null,
-      "feedDate": "2026-12-14T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Ransomware",
-        "Investigations"
-      ],
-      "countries": [],
-      "attackType": "Ransomware / extortion",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Akira ransomware gang’s infrastructure seized in 12-country crackdown - CyberScoop",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRVNtblJmZ3NacERqRWtmbTZ1amtqdE9rS1h4R0NOQ3BXczUtczNVNHF1NC01WC0tQjVnemgxNGtqWFpQQ1FrSjIyVE9zNnctdEswLUs4NGZ0c3h4MHZBUU93UVQzdWEzM0NhUDRyelU0dVF6QUgxeWJLbk1JQks1eWd5TS1lZmtINnVNNnFOREptVjUzdVBJ?oc=5",
-      "source": "Google News · Europe",
-      "summary": "Akira ransomware gang’s infrastructure seized in 12-country crackdown CyberScoop",
-      "published": null,
-      "feedDate": "2026-12-14T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Ransomware"
-      ],
-      "countries": [],
-      "attackType": "Ransomware / extortion",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia' - The Register",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSkhFZk5RVmE0Mnl1d1FibzB0ZEFCV1pPRkNoanR4U2hqTkhmX1UwNDJpS2RBblVUdUZjTFZ3SDZoSG9RNGZ2ald2UEFxVUl1bmdBR1dPVzhEVVJyUDZzSzVQdFI5RFZ1ejc0YnZRZFpqX0Qyd0p5dnlhX0JnNXNnVjhKMWV6algwa2tuaENTbHg3MmEzMGJEbEtxN3QwY1J0Q2pmaXN3cXBSRHJZUWRZYWo0M1Z2bmxWY2FIdDZUdVZzaHo4X1lEZHA2VXpfN1JsWUdPb2FySlU3VGE3LVlfdjZpTVc4V29uTzZOOXlKSmJkZw?oc=5",
-      "source": "Google News · Europe",
-      "summary": "Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia' The Register",
-      "published": null,
-      "feedDate": "2026-12-14T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Ransomware",
-        "Investigations"
-      ],
-      "countries": [],
-      "attackType": "Ransomware / extortion",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Akira Ransomware Hit: 12 Countries, 300+ Servers Seized - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcEtmM25TNzZLZzBjY1FadXdFZVZaNkh3N2pRM2pqODYxaDR1b2hCQ3dFOHZIQmxKbVk3Z0hqaFRxM0h3aEVKWHAtdVE2T01qMmFmNEFoM3RwVWZJeUlwLVlqZG9FWFhrTkZWQlVmcVdzMGM2b2kwWjR4ajlLY3I5Z1g4Z3dXTTlqb25Sa1VrUGdOcHM5RTJCNGRn?oc=5",
-      "source": "Google News · Europe",
-      "summary": "Akira Ransomware Hit: 12 Countries, 300+ Servers Seized shattered.io",
-      "published": null,
-      "feedDate": "2026-12-14T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Ransomware"
-      ],
-      "countries": [],
-      "attackType": "Ransomware / extortion",
-      "affectedOrganization": "Akira Ransomware"
-    },
-    {
-      "title": "Akira ransomware gang’s infrastructure seized in 12-country crackdown - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPckNEcU4weEw4Tk13Y0xINkNzbWd3eU9ZNG5WR0lPSnNrcTkyZXRkcTlfQUlRdGlrNHRtSWFtOFNCZ3pwM0FSeV9KbzRyaFQtSkM1Wnpxakk2aGtHY0NDWmduTnh4eUpYYWdrQ0kwRm91dUpocWVCNFRWRmVYZVVIelVBMjRWZw?oc=5",
-      "source": "Google News · Europe",
-      "summary": "Akira ransomware gang’s infrastructure seized in 12-country crackdown Crypto Briefing",
-      "published": null,
-      "feedDate": "2026-12-14T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Ransomware"
-      ],
-      "countries": [],
-      "attackType": "Ransomware / extortion",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Operation Dystopia disrupts Akira ransomware infrastructure across 12 countries - Digital Watch Observatory",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96aTV3cExDQ2k2cFI1VUVBMVppTzRIM3VuUUozU0Q5UnB3TkYzeGlVZDNoQm9vblo0R1k4cnFnRmUtOVRGR081VWlOMk83aDFsYzZXT2JLV056dmVaYTJ5Qi1oNTZCR19RWFUxNEUzUDFlQmUyMFE?oc=5",
-      "source": "Google News · Europe",
-      "summary": "Operation Dystopia disrupts Akira ransomware infrastructure across 12 countries Digital Watch Observatory",
-      "published": null,
-      "feedDate": "2026-12-14T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Ransomware",
-        "Investigations"
-      ],
-      "countries": [],
-      "attackType": "Ransomware / extortion",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Cyberattacks, data breaches and tech outages: What shook the world in 2026 - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWXlBS1MtLWIzX0NmNGlvejdldDJSRUR5ekhFZXk0NWdNNTRUQzZpeTdkWGxELXkzdVRMNEJwZmJvZ0xkZkZjbGxxLXFMaUJ2UjFRelJDMmR5bFZYcVNrZG80MjQ1enlQVkVOMGRwMFhxQnJiUi1EYVI5Z0RFbFY2eUZrVmk3aGNNb3lLOEVvZkRUTjladE9Zb3FfaWhIcWVweHdHTUNySDR0cVVaWWNKTmt4SlQ5WDjSAccBQVVfeXFMTWItcnlPOFhyNGNLLVdhejN2TWVLZnRwNGktM2stYXBwWng3M3RYSVlYSWdUeWM3NzlEM09kR2t1a2pocUFlVDRoV1ZIYjFYbElMQ0VHLWdsNUFLcl9waHJjOVlkdGVyWk05V25tb01GRXV5T0htWTNSMlV6dmw5czc5VTRwSFJNal9fckYzU2ZJWXNIeDEySUZFWV84ZDFCaWdXdXBkQkNybVhZLXlCZU95QVRrbXNUSGtySlVWSHBWZ3FmWFJfMA?oc=5",
-      "source": "Google News · global incidents",
-      "summary": "Cyberattacks, data breaches and tech outages: What shook the world in 2026 Gulf News",
-      "published": null,
-      "feedDate": "2026-12-14T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Data breach / exposure",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Digital Forensics Market Size, Share, Growth Report, 2034 - Fortune Business Insights",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2bXFSMms1bjA5Y2N6WUVaSWVybDE2c05pVkVSRmlnRU85WUY0QnRuYmhzTEtxMnJfWnF1X0NTM1JXdzNIeHpmanVKTElhb2xKcGZQU3ZJRHNpVDc4bXU5QmJZeW9FSk1tZlEwakFzdV90a1p5NVplMXo1aw?oc=5",
-      "source": "Google News · global incidents",
-      "summary": "Digital Forensics Market Size, Share, Growth Report, 2034 Fortune Business Insights",
-      "published": null,
-      "feedDate": "2026-12-14T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Investigations"
-      ],
-      "countries": [],
-      "attackType": "Cybercrime investigation",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "From disrupted checkouts to canceled IPOs, why Asia-Pacific is bearing the brunt of AI-driven cyberattacks - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSHpQemNfT0xjeXZtRWg2d1BseWRqZGs1Z3FGdUlSTlViYnV3UmRHYksyT1FlcHIyUElrOEN3dGdnODdkRE1IYnU1eEpkYWE1VEhGNTA2T3pFUTBnMHBoa3BzVTVUdXFzNE53aGlsLVc1VzNsZGlIT0dMS0stbVJjT0NsWGhWRURETXc?oc=5",
-      "source": "Google News · Asia Pacific",
-      "summary": "From disrupted checkouts to canceled IPOs, why Asia-Pacific is bearing the brunt of AI-driven cyberattacks Fortune",
-      "published": null,
-      "feedDate": "2026-12-13T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Pwned as intended: weaponizing documentation at scale",
-      "url": "https://portswigger.net/research/pwned-as-intended",
-      "source": "PortSwigger Research",
-      "summary": "TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akamai Pragma variable disclosure, platform-",
-      "published": null,
-      "feedDate": "2026-12-12T17:00:00Z",
       "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
