@@ -2485,6 +2485,12 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
    This layer stays behind the existing starfield and Cyberverse/globe canvas.
    It changes only the background atmosphere; no globe geometry or positioning is touched. */
 body:after{
+  content:"";
+  position:fixed;
+  inset:-12%;
+  display:block;
+  pointer-events:none;
+  z-index:-2;
   background:
     radial-gradient(ellipse at 18% 24%,rgba(255,48,126,.24),transparent 31%),
     radial-gradient(ellipse at 77% 26%,rgba(120,65,255,.27),transparent 33%),
@@ -2499,7 +2505,9 @@ body:after{
   background-size:135% 135%,145% 145%,150% 150%,140% 140%,155% 155%,130% 130%,100% 100%;
   background-position:0% 20%,100% 10%,50% 100%,100% 100%,0% 90%,50% 0%,50% 50%;
   filter:blur(82px) saturate(155%) hue-rotate(0deg);
-  opacity:.62;
+  opacity:.78;
+  mix-blend-mode:screen;
+  transform:translate3d(0,0,0);
   animation:cwo-nebula-drift 76s linear infinite,
             cwo-nebula-spectrum 96s linear infinite,
             cwo-nebula-breathe 31s ease-in-out infinite alternate;
