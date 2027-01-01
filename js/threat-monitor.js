@@ -177,7 +177,7 @@
     if(!feed)return;const rows=recentStories();feed.replaceChildren();
     if(!rows.length){const empty=document.createElement('div');empty.className='attack-feed-empty';empty.textContent='Waiting for recent public cyber reports…';feed.appendChild(empty);return;}
     const head=document.createElement('div');head.className='attack-feed-table-head';
-    ['AFFECTED COUNTRY / REGION','ATTACK CLASSIFICATION','AFFECTED ORGANIZATION','ASSESSED SEVERITY'].forEach(t=>{const c=document.createElement('span');c.textContent=t;head.appendChild(c);});feed.appendChild(head);
+    ['COUNTRY / REGION REPORTED','ATTACK CLASSIFICATION','AFFECTED ORGANIZATION','ASSESSED SEVERITY'].forEach(t=>{const c=document.createElement('span');c.textContent=t;head.appendChild(c);});feed.appendChild(head);
     const track=document.createElement('div');track.className='attack-feed-track';track.setAttribute('aria-label','Continuously scrolling recent cyber reports');
     const addRow=item=>{
       const row=document.createElement('div');row.className='attack-feed-row';
