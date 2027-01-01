@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build the CWO open-source cyber threat news feed from public RSS/Atom sources."""
 import json
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import re
 import time
 import urllib.parse
@@ -235,7 +236,7 @@ def affected_organization(title, summary):
 
 def fetch(url):
     request = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(request, timeout=18) as response:
+    with urllib.request.urlopen(request, timeout=10) as response:
         return response.read()
 def extract_items(xml_bytes, fallback_source):
     root = ET.fromstring(xml_bytes)
@@ -289,11 +290,14 @@ def extract_items(xml_bytes, fallback_source):
             "affectedOrganization": affected_organization(title, summary),
         })
     return found
+def fetch_and_extract(source, url):
+    return extract_items(fetch(url), source)
+
 def article_publication_date(url):
     """Read publisher metadata; RSS update timestamps can differ from first publication."""
     try:
         request = urllib.request.Request(url, headers=HEADERS)
-        with urllib.request.urlopen(request, timeout=6) as response:
+        with urllib.request.urlopen(request, timeout=4) as response:
             page = response.read(450_000).decode("utf-8", errors="replace")
         patterns = [
             r'<meta[^>]+(?:property|name)=["\']article:published_time["\'][^>]+content=["\']([^"\']+)["\']',
@@ -315,15 +319,21 @@ def article_publication_date(url):
 
 def main():
     all_items, source_health = [], []
-    for source, url in FEEDS:
-        try:
-            items = extract_items(fetch(url), source)
-            all_items.extend(items)
-            source_health.append({"name": source, "status": "ok", "items": len(items)})
-            print(f"[ok] {source}: {len(items)} relevant stories")
-        except Exception as exc:
-            source_health.append({"name": source, "status": "unavailable", "items": 0})
-            print(f"[warn] {source}: {type(exc).__name__}: {exc}")
+    # Fetch public feeds concurrently so a slow publisher cannot block global coverage.
+    with ThreadPoolExecutor(max_workers=10) as pool:
+        pending = {pool.submit(extract_items, fetch(url), source): (source, url) for source, url in []}
+        # Submit fetch + parse as a single task; source names remain attached to each result.
+        pending = {pool.submit(fetch_and_extract, source, url): (source, url) for source, url in FEEDS}
+        for future in as_completed(pending):
+            source, _url = pending[future]
+            try:
+                items = future.result()
+                all_items.extend(items)
+                source_health.append({"name": source, "status": "ok", "items": len(items)})
+                print(f"[ok] {source}: {len(items)} relevant stories")
+            except Exception as exc:
+                source_health.append({"name": source, "status": "unavailable", "items": 0})
+                print(f"[warn] {source}: {type(exc).__name__}: {exc}")
     deduped = {}
     for item in all_items:
         key = re.sub(r"[^a-z0-9]+", "", item["title"].lower())[:150]
@@ -339,7 +349,7 @@ def main():
     stories.sort(key=lambda item: item.get("feedDate") or "", reverse=True)
     stories = stories[:200]
     # Verify first-publication metadata for the newest stories, with a modest request budget.
-    for item in stories[:50]:
+    for item in stories[:25]:
         published = article_publication_date(item["url"])
         if published:
             item["published"] = published.isoformat().replace("+00:00", "Z")
