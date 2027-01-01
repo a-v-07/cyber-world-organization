@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T22:34:12.109755Z",
-  "nextScheduledUpdate": "2027-01-01T23:00:00Z",
+  "generatedAt": "2027-01-01T23:25:47.397583Z",
+  "nextScheduledUpdate": "2027-01-02T00:00:00Z",
   "updateFrequency": "hourly feed refresh; browser checks every 60 seconds",
   "sourcesChecked": [
     {
@@ -21,7 +21,7 @@
     {
       "name": "Google News · India & banking",
       "status": "ok",
-      "items": 100
+      "items": 99
     },
     {
       "name": "Google News · incidents",
@@ -32,6 +32,546 @@
       "name": "Google News · vulnerabilities",
       "status": "ok",
       "items": 2
+    }
+  ],
+  "mapSignals": [
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "Cyber fraud refund guide: Who qualifies under RBI's 2027 banking rules - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZWJ1S3NEM09OU1duUnJOcHlnSEw5T0wwS3ZFSVZZNUFxWlJQZjVLb3hhaG12bTVucGJ0SzFBd1J0S0lWTlc5dDBvak9QVU92dGxlc2FiQXd1aGRXTW1jakl6d1NmaS1FUW5xQXU0cVlfMEJZSmtOeDRsRHl5Q2N0QzdWOFdYay1sT0hieXdzYndYU2h3LTQ2VnhpQzBSR2xMNHhzTnFNaXZqRDlfaFFDY09WMWdrZlRrLTJZMEJPeGRCdUNHSzgtR01VUHBOUlZiMWs1WVRyN1hQLXRiXzdISGhR0gHnAUFVX3lxTE9NbUhkcjU2MmVFV2lpbDhGRFBFV05ra0Q4amplRHRPWG5XSmVOVzJFQUtGS0tySGpqdjZ6N1hWMm9jbE9oUTRJUEZWN1FOTVVhTjFfSDJjRU51bl91N0VVYkZld1Y1WkUtSGNGM0lkdzdObTc0akNSZHpOVktrcmNESVNfb1VldFhaUEtER25neVh1TFVCUVUzZkc3YkpWOG00c3hkeU9KbTBfanc4ZUJoWTYtWk5xQTJ2UHAzVnRxWG5QVEpwS1FpWU8wTkx3NVBwNFpUU3ZHMHZ2Z2RXQWwtVS1mLWs1WQ?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2027-01-01T15:05:51Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "Probe into ₹92-crore cyber fraud involving Bank of Maharashtra exposes Chinese links: Here is what we know so far - OpIndia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORm9pamlWb2E0QzVWTWprV203YU9qSTZtclEzLTRlVkhoR1R0d1ZnanRRMGxSaHhWUnNVU2pMbDlqbVI2TWVTSlJCcjktZzM1S3g1bUhvX3dSa1czTVV3Y2N0VmJHRmNuelFWRnd4Rlllel9TV0FVVkxfck9zUGY5OC1iZjlpNmRIWUtxTEJaZ2hHNFpvNURXWk4xZ0RVaFh1eVg0SzhBSmdJaXpQamgzM05IZGdaZjZlbTV6eHIwOFFLdw?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2027-01-01T14:01:25Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "CN",
+      "countryName": "China",
+      "lon": 103.82,
+      "lat": 35.86,
+      "title": "Probe into ₹92-crore cyber fraud involving Bank of Maharashtra exposes Chinese links: Here is what we know so far - OpIndia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORm9pamlWb2E0QzVWTWprV203YU9qSTZtclEzLTRlVkhoR1R0d1ZnanRRMGxSaHhWUnNVU2pMbDlqbVI2TWVTSlJCcjktZzM1S3g1bUhvX3dSa1czTVV3Y2N0VmJHRmNuelFWRnd4Rlllel9TV0FVVkxfck9zUGY5OC1iZjlpNmRIWUtxTEJaZ2hHNFpvNURXWk4xZ0RVaFh1eVg0SzhBSmdJaXpQamgzM05IZGdaZjZlbTV6eHIwOFFLdw?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2027-01-01T14:01:25Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "Bank of Maharashtra Rs 92.54 crore fraud: Police find possible Chinese link, woman accused of converting - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOYkE1MHNLNjh0by0tZXRWeGNUY29DNy1tN0M5SmlxZjhYaDFBeVUydzI4VmVNaVFLNHJhRUNTWDZJWjhhbmU0aDR6eUlQNjRuZ294bExFakRjeDRlWE0wam01b2xLZWJfWlJSamdQOXFkbkJCWmZscm9DN2dHMTZ5Ylg0RWdpUUo4Z0xtOUdMcXhXdURjalMzN3NzWGJkQngyenZTbnRmeGpQWjZiTFo4d2VHQzF0eVVtUUduRXZkQ1ZtUkpCYlNaWnlVaEgyQVAyRjNvNmJtYnFFcDE3a2tzb1JWM3FGMDVWS0VwQUhhVVYwRkVmZm9VRGNQdW5oQUc3cENzM2ZjYUYwTW9Nb1BsWVZ2MEF2RkxRQlJGOTJwVzY0S3M1UEtaMk9YMWZyUXA0ak1YX9IBugJBVV95cUxOUFRJUzFtZlkzLUtwdmkyNHlsZGxFNl9aQkpPbE10bEVxemt4YW1Da0dDdmFDMV8wd2RTazY2ZUpVQS01LUNsRVVaMURHc1ZUNm9uYVZXQWRGVG5KZGdWMDFzSks4Vk13eDJjUWJwUnhLR0JheG9qREV1UF90aDQzMVBJV1hMV09fWkxxcnR4QWxOVU5fWmhJbWdWYmlSdV9IWlhTS0NmYi03WlZXVnFIZ0laNEpMcC1TcWlMS2hHNnBFa19Obi1XQmt2YnpNRHBxUmFjVHJEcnJMcHB0TUk2dG04dlM2YjA2bnRob2QwLWdCei1VeHdMMjZKOHlrLXBUMXdWN1F4ZXZNa2hpbG16ODQzUlNfTHNtdnhlUms1eF84WVJqTjl6X3A4b2tiaGpXdnE0NFR4VEZQQQ?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2027-01-01T13:32:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud",
+        "Investigations"
+      ]
+    },
+    {
+      "country": "CN",
+      "countryName": "China",
+      "lon": 103.82,
+      "lat": 35.86,
+      "title": "Bank of Maharashtra Rs 92.54 crore fraud: Police find possible Chinese link, woman accused of converting - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOYkE1MHNLNjh0by0tZXRWeGNUY29DNy1tN0M5SmlxZjhYaDFBeVUydzI4VmVNaVFLNHJhRUNTWDZJWjhhbmU0aDR6eUlQNjRuZ294bExFakRjeDRlWE0wam01b2xLZWJfWlJSamdQOXFkbkJCWmZscm9DN2dHMTZ5Ylg0RWdpUUo4Z0xtOUdMcXhXdURjalMzN3NzWGJkQngyenZTbnRmeGpQWjZiTFo4d2VHQzF0eVVtUUduRXZkQ1ZtUkpCYlNaWnlVaEgyQVAyRjNvNmJtYnFFcDE3a2tzb1JWM3FGMDVWS0VwQUhhVVYwRkVmZm9VRGNQdW5oQUc3cENzM2ZjYUYwTW9Nb1BsWVZ2MEF2RkxRQlJGOTJwVzY0S3M1UEtaMk9YMWZyUXA0ak1YX9IBugJBVV95cUxOUFRJUzFtZlkzLUtwdmkyNHlsZGxFNl9aQkpPbE10bEVxemt4YW1Da0dDdmFDMV8wd2RTazY2ZUpVQS01LUNsRVVaMURHc1ZUNm9uYVZXQWRGVG5KZGdWMDFzSks4Vk13eDJjUWJwUnhLR0JheG9qREV1UF90aDQzMVBJV1hMV09fWkxxcnR4QWxOVU5fWmhJbWdWYmlSdV9IWlhTS0NmYi03WlZXVnFIZ0laNEpMcC1TcWlMS2hHNnBFa19Obi1XQmt2YnpNRHBxUmFjVHJEcnJMcHB0TUk2dG04dlM2YjA2bnRob2QwLWdCei1VeHdMMjZKOHlrLXBUMXdWN1F4ZXZNa2hpbG16ODQzUlNfTHNtdnhlUms1eF84WVJqTjl6X3A4b2tiaGpXdnE0NFR4VEZQQQ?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2027-01-01T13:32:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud",
+        "Investigations"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "How does India plan to tackle cyber threats and digital fraud? RBI Governor says, 'We have put in...' - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSEFPVVotWVp5NzZRU0xuNXFHYzR4a3lrS0dUUTZtSTE3a21URHY5S1pyQVVHaUhOUUx5Y1V5dVRYX29IZTI5N2ZGUzZuNDN5N2FOZHBkVU9SaUxsNFAxb2U1bDgwSDgtcUxlU21PWHhteldldUlwaVNsVVhWLWIyVlpMNHFjRXVGYU9uMDBKNHkxT25nRk9ENzN2ZnJiWVJMNGIzUmM0SVIyRl9KV2VONFJZOUNYRE9jcGdqT1BKRS1XUGlDYWh2eFZOT1dkbUFpU1JyYzFBdHdkYm1lV1hlWVBxUzPSAeoBQVVfeXFMTUN6dHhFR3UxdnNRN3pKRjBWbkltVDItODI5M2lOeWlDZEpob1lYVW8xVEZLX3piZHNFdWVfMDBMeW15MmVnVUVUX3hzZGVaNkU2SmFMZFd6MWliSjZReXlpYWxxSGJHQlNjUGY5LXJLbTRxandWZF94V0dtMlQ3MktWbW5zTnFWTmVpVmdWckhpM3BnZVB6Uk4tTUNlOXJjUWNFWU1iN3JHYVpVaVVjeDJnZ29NNWMtZmVWeGZ4Qi1NX2M2UlFDYno4TXRUc2JZak5SSjh3WWhRTl9TSWU2RnRJaGhEb1RjR1h3?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2027-01-01T13:11:40Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "Bank of Maharashtra 92.54cr cyber fraud: Indian woman shared account details with Chinese nationals in exchange for crypto - WION",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ1JKRlpaZDdXTHRSWkE1YnZTWFFyQktWMVZmVTlmV19BcHZRVDN5SC1fenNUTDBFLVFPLVBVTDRKdHp2LVVCdGFQTlJaM2ZSbl9xSmFDb0pEUkRoby1keFVYNzNZUGZBa3BvNVUwcnB6MFlhMUhqN2s1cUExcm5kZ2k0MXZqYW5JQTFPYnFvTTZ0Ml95Wkc4NnpEMndDZ2x3U2g5Q3RIdnEyZldfcFQ1RmJzQUpDcW8zYjM4RWI3LVUtUm9WRTlyNFJCanpGaTBkWEYwaGdfaVJKSGswaDBhc3NjT2ZQYWNFZUJZS1ZoSXZXdWpobGY0SkNRQzVEYm_SAYQCQVVfeXFMTURPbEJOd1pjQ2E5Tjl1VC1jMTlnTGZ4NFN2NjRkNEdDX0NELXdQaUFLNmNhN01QOGNNczVrZnFuenJYZkFPaWR4VjJuOThmMmlIN08xNExPelJMNjNYY1VYdGRDZEJheEx4azdXTjYxYnlhb19UekFuMFBLWGdLRktWMVhXQkNlMjBxUXowRUxyS3FkY1F0Zl82X0hxRk9fdjV5LXBnWVRza0FxTzZva3dVZmRoZzBTZTJLUUt1QUNHOXpfYzBKWmJrYU9KdFJFT1cteTRXSHlLZ0xuNG1jVk9DLTc1eXNnRzhDM3BVcGNVb2tEbTg4S2V4WnNZTmNiQW1wOFc?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2027-01-01T12:03:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "CN",
+      "countryName": "China",
+      "lon": 103.82,
+      "lat": 35.86,
+      "title": "Bank of Maharashtra 92.54cr cyber fraud: Indian woman shared account details with Chinese nationals in exchange for crypto - WION",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ1JKRlpaZDdXTHRSWkE1YnZTWFFyQktWMVZmVTlmV19BcHZRVDN5SC1fenNUTDBFLVFPLVBVTDRKdHp2LVVCdGFQTlJaM2ZSbl9xSmFDb0pEUkRoby1keFVYNzNZUGZBa3BvNVUwcnB6MFlhMUhqN2s1cUExcm5kZ2k0MXZqYW5JQTFPYnFvTTZ0Ml95Wkc4NnpEMndDZ2x3U2g5Q3RIdnEyZldfcFQ1RmJzQUpDcW8zYjM4RWI3LVUtUm9WRTlyNFJCanpGaTBkWEYwaGdfaVJKSGswaDBhc3NjT2ZQYWNFZUJZS1ZoSXZXdWpobGY0SkNRQzVEYm_SAYQCQVVfeXFMTURPbEJOd1pjQ2E5Tjl1VC1jMTlnTGZ4NFN2NjRkNEdDX0NELXdQaUFLNmNhN01QOGNNczVrZnFuenJYZkFPaWR4VjJuOThmMmlIN08xNExPelJMNjNYY1VYdGRDZEJheEx4azdXTjYxYnlhb19UekFuMFBLWGdLRktWMVhXQkNlMjBxUXowRUxyS3FkY1F0Zl82X0hxRk9fdjV5LXBnWVRza0FxTzZva3dVZmRoZzBTZTJLUUt1QUNHOXpfYzBKWmJrYU9KdFJFT1cteTRXSHlLZ0xuNG1jVk9DLTc1eXNnRzhDM3BVcGNVb2tEbTg4S2V4WnNZTmNiQW1wOFc?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2027-01-01T12:03:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "New RBI rules from January 1, 2027: What changes for bank customers on cyber fraud, SMS alerts and insurance sales - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWmNFeG4yVzBrcGs2eGxxaWpoOTRZNWhwbVd3X0xycDhDYUxSMVNqVWJjOWIwWHo0RVZRa0pIYWs2T3hWcTJTUEZYR0x1c3ZCa2dMQTFzcE1DRmRGaW5WdjlWRUVuREtYUTU2NGo1cHl5dE0xYXZaRHhqQ0Z0NjZrTXJjY1paSEE3XzNzZmtqY3NaV290UEdDamYzQWt0WW50ZE53QU5Ga0V4eFI4X1hRcEVwVkxSQm0zeXdKTnJOZXhEdW14YmVGSFhfZVZ5RTg1YjBVcUcyQW5RUHdnRTBkaDM5eXpta0ZyYjgzTWMyeElWWjBI0gH6AUFVX3lxTE9mRTl3em9vUXBWY05wSThJbEtJZy1Da3BYdG5kVHljd050Rm5xR0lXSzUzOWlRS2dMTWxuM1pqakNEZVZXczhBcVpjYWoyZy1wQ2stV2FwZnpKQk55SVQ0U3VYa0dFcWg3Z2M5Y2hyQ2UwVFdCNEZqTnptYktJSTlZNWtzVzVDLXpRTmRPSmZzX1BvZFRxdmFCX09NSlJ2SFFwQ2dWRUN4SHA1NUpmQ20wRXhOdDRDaWlhNlNfWGJYMXpreDlMWlA0QkJUU3FwMFNIalB5aU8tQ2stNDEtUXJ1eWRzWmM3eTNvS3J4S3NfMUk2OGU5SzNhU3c?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2027-01-01T11:44:15Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "Foreign links emerge in Rs 92-crore Bank of Maharashtra cyber fraud case; cops intensify probe - The Pioneer",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWDVCY0JMcFByRGduZUxfV2pUUGNqU1JZQUIxQlpyOHpoVktOOTBpbGR2T1I3M21UUl9ITWdxX29aZkZ3TUVKWUNxc0JMUk11bjlRUURmeFBEQ1lVaWpmZURKS18zdlhUbnNiSi1jODBPelFmaTdLd2YzRkpocFR1bkxHbmQ5cm1nejE0U0xlczY4U09UN2UxZjV5ZVhVdE8zSHItZ255XzBvcngySm5VNWNraWFRaDY0YjluTTBRdGJ5d9IBzwFBVV95cUxOWGowb05rZXhycFpUQmpWWWF3bWpPQUJLWGxoaEo1VWotZ003QkZlVWh6Y3laT092cjlPU1JfcldNNnI3SF9aeklKZjBfNFBHMjlvOTdMNEp6bjAtVEowTWxRS20xOFphdktNTlc3NFZCVjZHMWprblVjczFxNTZ2NENuTFNPNnpmY0pEV1JTdnBXRkQ4NVFsaktmVkJDQXhvZmNPY0lNTkxxdnpSWldSWEVTNDR3YzBDZ2h4bll6TlhXbnd2LTdFdlM2MGtVTmM?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2027-01-01T11:32:01Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "Bank of Maharashtra cyber fraud accused linked to Chinese national, crypto trail emerges - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNXdOcTlGVmxUS3g0Wkw0UWVHV0xmbUR5WkhYZDFXaFhjMEtVejVVTjVxbjYzX0EzTU5KYXh4bHlENzRBbTA2ekVRdGlUcEVLY2tzR20yUDRnVm9VTVpZTXRmS2dUbXVReWJ0dllDbUhpakFfM00zWTRwVTNURWc3b00zNlFjaHMzYkJCVjFoaGdyUm1PSklVb09DYnpzYWhWWWdWVmc3bmZEbUJNTm90WGNyRS1yTXZpeVp2V1Y1WEIxZUZKNmVVWEhCRDFBTDlGU0FnN1RFbXc1LVFmZkJDRnAybzNtbGZYUmR2NlJtakRLSS1zSVIzR3FB0gH_AUFVX3lxTE11bGtmVGU0cUw0MV8zX2ZCU3QzR256QlE2aWQtZFdsVk1LN25Ta1FLdGJhRzR5WHAxSVdRMXhaU1Y5eGRTRjlURGlVelduYTg2bkNVb2dhVTU5VF81cGlYNmdTT2h3TEJ5bWxBY25QZ0o4RlJ0SEp4c3N6T0FYX3l0N1U1OVZVS2RpNXljaXZLck9IZlpoRlhPZWRuSzh5eGgtdVVLSUZ1RnhaSTdBRUNOYVExVm9uekYtV3BSWmxQVnY1ckEwMVUxUC1Pb2JySllPNmR0V2xjNXVvU0V4TTVycHJERzJFd0F4d1pMd2pqcnhVRmtZUW84aEw1ZEhwcw?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2027-01-01T10:51:56Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "CN",
+      "countryName": "China",
+      "lon": 103.82,
+      "lat": 35.86,
+      "title": "Bank of Maharashtra cyber fraud accused linked to Chinese national, crypto trail emerges - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNXdOcTlGVmxUS3g0Wkw0UWVHV0xmbUR5WkhYZDFXaFhjMEtVejVVTjVxbjYzX0EzTU5KYXh4bHlENzRBbTA2ekVRdGlUcEVLY2tzR20yUDRnVm9VTVpZTXRmS2dUbXVReWJ0dllDbUhpakFfM00zWTRwVTNURWc3b00zNlFjaHMzYkJCVjFoaGdyUm1PSklVb09DYnpzYWhWWWdWVmc3bmZEbUJNTm90WGNyRS1yTXZpeVp2V1Y1WEIxZUZKNmVVWEhCRDFBTDlGU0FnN1RFbXc1LVFmZkJDRnAybzNtbGZYUmR2NlJtakRLSS1zSVIzR3FB0gH_AUFVX3lxTE11bGtmVGU0cUw0MV8zX2ZCU3QzR256QlE2aWQtZFdsVk1LN25Ta1FLdGJhRzR5WHAxSVdRMXhaU1Y5eGRTRjlURGlVelduYTg2bkNVb2dhVTU5VF81cGlYNmdTT2h3TEJ5bWxBY25QZ0o4RlJ0SEp4c3N6T0FYX3l0N1U1OVZVS2RpNXljaXZLck9IZlpoRlhPZWRuSzh5eGgtdVVLSUZ1RnhaSTdBRUNOYVExVm9uekYtV3BSWmxQVnY1ckEwMVUxUC1Pb2JySllPNmR0V2xjNXVvU0V4TTVycHJERzJFd0F4d1pMd2pqcnhVRmtZUW84aEw1ZEhwcw?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2027-01-01T10:51:56Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "Bank of Maharashtra fraud: Cops find Chinese link; woman accused ‘converted’ crypto into cash - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcVdBTXRZbTBvNnlTNUNXRm8zaTVJMjZpUkxQRXRJTzFyMHFtM19RUEtkWE1uc0ROUUJQV2RYY0dac1FhQ0ZLWm15c1NPdVM0V1llZ29hWU9qSElBV2tFQnJLZnZaNnoyb29TOUd5d3pWcjNDTzlLRDlKUnNsa1JpVkpIb3VVcnRzWkNiMU5EVXZNUFZqQUItTExyNWt0VEc4VVZmUzhDQnA4eHZodGtoX0k5Y0V4QVhUQVBwN0RGdWljVFg0bXN2ZXNlRzFlSTF0WjNLTlljNWZ1S3JuV3lPLWFQMlN5MEdsVnM5a3lHbzhpQdIB-AFBVV95cUxOM3EzUmJROUowd2czNWdXbDBaT2RlY3NCLVZ2dW03cl9ack5UbmVhdURTdXB4NEQ1eXdPUUdWSGFnTlp2RjNZdzRiUk1QMDhMREt2cEozS3l2WEhQbXhwS0tnWkdqY1RzcE9UdGNoSV85ZzdOZ1NoWXR6RlYxVFhPT19iRWlOeV8tRGtIdWQ5THFpV0FvM3F4ZGcwRHFWTHhYVW5HbFhPNHNWQjVjTE5WUXlKdUdnZ0x5QTNienRYbVVUTzVoTm1vTTc4RHVFMENBNkhFNFlMeHJXbjlodVZLQkhsaVhiMlRBZVplTjBSZ194X05JU19xag?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2027-01-01T10:38:54Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "CN",
+      "countryName": "China",
+      "lon": 103.82,
+      "lat": 35.86,
+      "title": "Bank of Maharashtra fraud: Cops find Chinese link; woman accused ‘converted’ crypto into cash - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcVdBTXRZbTBvNnlTNUNXRm8zaTVJMjZpUkxQRXRJTzFyMHFtM19RUEtkWE1uc0ROUUJQV2RYY0dac1FhQ0ZLWm15c1NPdVM0V1llZ29hWU9qSElBV2tFQnJLZnZaNnoyb29TOUd5d3pWcjNDTzlLRDlKUnNsa1JpVkpIb3VVcnRzWkNiMU5EVXZNUFZqQUItTExyNWt0VEc4VVZmUzhDQnA4eHZodGtoX0k5Y0V4QVhUQVBwN0RGdWljVFg0bXN2ZXNlRzFlSTF0WjNLTlljNWZ1S3JuV3lPLWFQMlN5MEdsVnM5a3lHbzhpQdIB-AFBVV95cUxOM3EzUmJROUowd2czNWdXbDBaT2RlY3NCLVZ2dW03cl9ack5UbmVhdURTdXB4NEQ1eXdPUUdWSGFnTlp2RjNZdzRiUk1QMDhMREt2cEozS3l2WEhQbXhwS0tnWkdqY1RzcE9UdGNoSV85ZzdOZ1NoWXR6RlYxVFhPT19iRWlOeV8tRGtIdWQ5THFpV0FvM3F4ZGcwRHFWTHhYVW5HbFhPNHNWQjVjTE5WUXlKdUdnZ0x5QTNienRYbVVUTzVoTm1vTTc4RHVFMENBNkhFNFlMeHJXbjlodVZLQkhsaVhiMlRBZVplTjBSZ194X05JU19xag?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2027-01-01T10:38:54Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "Bank of Maharashtra accounts show zero balance despite salary credits - Mathrubhumi English",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTFN6MTlnbi13cUQ1b0FKZmwycWx6RTRfRkE0a1RtWWxKV1ZpWk1WZlEyV3BWTzVJak1xZXBhVDVVblotYVRxNU1JQm9VQTJGVmV3RU52SzRiNGRMVUtBYVpJWGdIRmNOZ0hmWmtTMEdPcHBXWUd5YkNNZXp3X3lwOVRtMTJWWjlReXctYVpNM0hKNWNXLTdzUzRwalBmWjAzUGZYOGFwbDNtNjdZZnVWUkdrYkJUUdIBuwFBVV95cUxPYnhXLWFpc3RkSG83WWVmeVh6ZTRDX1JDLTBiZUZnZ0NYMlh4cVFkMDgxOHl4Smx3YmlmV21mWjZHcHlja2xvM2pibWszSHJZYXlYMDB1S3VobzdsSGRrTlVLVFZCY3VlS25wY0lkd05TdEhQelZ6cGFaaXlGb2w0Y0U2Wm9taVQxbDBXZENzWmlJRENLQmVIaEtIUkxXbFRFOG5lVkJ6YTdNRUJkSkVnQzFPNFVtaFFlQkUw?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2027-01-01T09:47:51Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "Another cyber attack at Bank of Maharashtra? Govt employees say accounts showed 'zero' despite salary deposit - The Week",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONEpyTVB0cktqUUpmM0RKakdqZGdra2dzLUdNbWZPWVducmMyelN1LXhHbGN0UmQxQy1zdFJJYWJ0ZmhseEF6Y1NWZm1kMGc0dHlwRzI3dncyRGk0Ym1Kekg2ZmR0WTIxMzV2SGFKWVhDSkFjNDdiSHNQM3pQN1FzeTZ5bnBlY2VLc0tZSEVuRXZ3RjlENWFLa2MyUkZMM1pIbFVEb1ZrdUoteWFEVlBWdk8xLUlaU1ZGVV91SVlFdlRnRGc0bzgyYmYwTTlUUmRTdzF6RHNUc0ZDaVIzZVlMMVI3RHNsakRGaVFOMU54SUlZZmV5UjdRVtIB_gFBVV95cUxPLVlXcGtycm9NdkxCeW92OUFiaktyUnBuemxleW5sa1RXRmRneWhLSUZub3g5WXBmRXJsTFluV2lZT3l3eFNWWDBFd2ExYkJXNXEwWm9VeGxGc2hxc2o1eXBSU2lIdXRuRTRZdzREbkwwMGF0R25IOHMweWExdUpkRGRxMDQ5NTJCdXZvOHp3NjgzdzhlZ2hvWndmY1FwVG9Ed09sWm9CUzZpZE1uT2ZUNEduallFOERGUjhQWDhWdGZiYUJJTHVYT29CQVg2WGlSMDY1OGU1VFYtRmRYTG5TZDY0MVBILTdBRXdUQmd5NGpHOVNEZmZZeUswNG5Ldw?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2027-01-01T09:40:30Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "ICICI Bank restores digital services after New Year’s Eve outage - Tech Observer Magazine",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORnlYLU96UzMtMEhGZS0tdW1EWTB1d2NlbGs5WjhJc3lEcDBESXFTVGFpWHZDaWNxSnBPd0c4WUc1cjU0TmNNR3hFUmF2b3p5QkpMcnM5SFhUaWhaQXM1ZEE0aFRJNTJFNUVQV2RVMGNlZW9fUlY4MXdNbVBna0hfYnFjNEg2NzY1eTd5WXN5bHRlSnhpTXM4UXFIYUV2Zkd6?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2027-01-01T07:58:20Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "RBI Ramps Up Cybersecurity Measures to Shield Indian Banks - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUx5TUpob0tOaldnZ2dwZVlvNTlzWVpYQlB2Y0lrTW1BMUpxNVBoTE5HNlhoSXJ5Rm1IRHVCZVJQcEhhZ2lYbFd0SjBDMGVDNnltdGkwSngyODZoUkQ4eHo4WnBOcXNWTVJuU3JGX3hLS1dVREw0NXFMNFl1clo0SjAtd2VyRzY2cDFqbmxTR3R4dWVVd1E2R0pQRHJYWnlYNEc1a1FrZ1h6SkpYUlE?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2027-01-01T05:38:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "Tech issues put India’s banking system on edge as RBI flags emerging risks - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTW5NZU1zamJ2dUxISXN5MXdJTlFkV2cwTVB5blZzZzB6RkRIS2VGd3FyN296dEp0Zzh4TWhweW8zRWJFVWNuVURLdTZEbTJ6cmdWS2pBcjFfMk1oX3Rwc3VNaTRfRXdZdXFsdmREbm5NZDQ3OXltbVNxVm03ZURReXFMSGE5Mk5ydW1pZlJuZ0I5Vk83blRlUmpoUGh3Y3VzN3hjZmdjTzlCUTVaaHZLeGVWMV_SAbsBQVVfeXFMT0t0UDVUdTNwM0dHNVFhMm9qeFQyaGVpRmZFOEZXczN0c3Y0NFBkd3dEVU1ZbG00ak5uaFZLMTZFYnNJUGhNYXlteVNLak14TjQ1V1dqNzZhZU9hQW5oY3lsU1FvUm11R1AzOEg3VGxQNXlsRlNpemVoNnVFaTBDYlpFMFpGaldWMzFxU3c1cHA3N0cxc2VlLU85aTBKeFJpMkxPalJJYWN0bHNCT0ZyZjFSdDVZZTIwSGsxZw?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2026-12-31T16:22:22Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "New RBI rules from Jan 1: Cyber fraud compensation up to Rs 25,000, stricter loan recovery norms and more - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRVktUHpNMzBBdER6REd0QVh0OXgzdHdyX3Z4X2prdS13V193ZGxrS2tmNmdrWWpUX2NHeEJpSFl5LWwtSTZyMnBHeXVtXzNROEhfbzRXR3pJTDJESzVpcWVBSjU5S2UwTU4tYW5RSDdrT0N3bFBfal9fUXZRZ0IwdWxuSWVLVWhxZFVYX3JMXzZOYnBrZzZxaTZVOTJ6NVZ0TkZXc2xsX2VqcS0wanEyd2Uzb0pLa0ZBc1RqRnhlMjJMbWd0d3doZ3JXOTZzSTQzTUY0a2REY2dpSkpfZWdoNkh2ZGY1TG1IalpkTWRCTlhQNGUw0gH6AUFVX3lxTFB0eWZqSVZqQy1TczltUElXdmZMVVNvQWROVm9iakpiejVsNjBHNVNqNGZjWmlscVBiS3AwQ2tSSURPN3N4U19yUmJ6Zl9iQWxHU2ppT0haYk1yZFdISHJrRlVULUpqZTlsM3U0TmZkVF9XOWQ0YUY3NEZ1YUVTemNGdWZaVTVJMWNITVRWMWh6ek9mdmxvUDNIdC1qNTA5aFJsbW1kLTFONUNCYlVnN0swNDdyeDQtaXhvWGtVOXpiWTNvTFRZUXQ3R1otVG50MzBXQ3p1ZklQQzZyWGE5Ym1Sd2tGSXJRenphUHdIU2JZTVFhcnE2U2Z5YXc?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2026-12-31T16:15:33Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "Possible international links emerge in Rs 92.54-crore Bank of Maharashtra cyber fraud - Deccan Herald",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObjJnVWF2aXU5aWU2QTJVbTRwTjlBU0RNTnhUd19MMUtfQlFWb20xc2FjTEtXTVhVVFBmMFJFc3Nxbm4yVGpXOVdHeXpzbTQwZUVKTzlNaElVMFZtS3I0YzhkelZ1bEtqSWVJN2ZYNlhuWm9jS3J4M3VJc0I1dDVhWkNjNHdNb3NEZzBhQWhXbnM0b2hkeFNJZ21lZ1ZLa1M2Nml0Z1J1RlhNdl8taXFpMXBWeTFJUmdiY0NSTXhZa2xxalF3WHh5RFVzT0Y2MnAyTjc4WU9n?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2026-12-31T15:05:53Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "Bank of India Cyber Fraud: Why the Check Saw ₹1 - Gridinsoft",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jUFc4Q3BUOC1RRVhrZVFpMW9pNlRRblhxaElra253cnhueVA2d2I3M2xDek9SOFBhdnlCZlNxY2pDdzFKb1VJZUdSQVhPQjBBb1IxTGtka0lNLUtHMVQxY1VnTTVSYnFlNkUwOHhidVB5UQ?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2026-12-31T13:08:44Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "Cyber threat: After SBI and BoI, ICICI Bank faces an outage, internet banking, mobile app down - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORDhSMFZjVU9pd2Y4dmtUakVHX3MzTnlHTW12NnRWcnNWaENqUDlHREcxWWVoSmVMMUxNa09UeThFLVBONm9qQXJiSXdIN0wzVzRjMlNoX1NHdjdqa0ZiYnRBUm8tTkxBYUc1R2I2T1U2WVJTb2dJOW9vRDJWWGtYTm9YTGFNODdINklzbHNVN1hOdFFxLTlhSlhkS0ZqSEdRSXJrWF9LNzBmM1ExVm5oYktvMDZEOENuYVp2dUpjb2RTZ21mSGRXY2Jfa3dQRGszN3ZUNGRnRXgwRjdT0gHqAUFVX3lxTFBTblVweFR1UGlCUGFhQk5QbzVRYVczRlZjZkNLc1ZiSEQwUTFKQTJvVkQtRkJaQkMwY2FkU1lzallCZzVFUlFOd3ZfWEVWQlFjMlZtaGJHeURoMkJrdmtRbElESTBPMUhvS001TG5oQTBwV1hReDd4QUNZVjVXM09TelhKZ0ZGVlVKTmhkVUY5azJ3QU9KNEY1X1lzUC00aU1RSzdWRElkdjlJRmUwNUh4ZVJvYmxQYi1wM1dHaWh1bFRFT0tyNVV3TzFlejhSZmY0RzZHdzRqY3ZFamZJZTJrQzl0V0FUVnZxdw?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2026-12-31T12:54:05Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "ICICI Bank faces digital banking outage; customers report login and transaction issues - Fortune India",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTEZxc1ZvcExHMmtYRjRocTJZM0FtdVZWZGdPVDdkYWxQd2x2VDhkd29PNjBpeEN5TmU5UmRhdDRmdGs1NTBIN0syUFhpTTNDcWVOZEllbUdUNFVfV3VjQjVObS01bl9Oa2Zpc0Ewam9KY2sxeFRTQ0hycE5NV19wdnZoM1MtcUJYYkxOZ0t5OFljY011Rm5JWlpocXVFNnI2TTYzcVhvbVl6c1llOGhmN19FRExVTGNYbUVCczFMWU9wTU95OTV1dG1oMHrSAdoBQVVfeXFMTmhGSzM1MXFZUmdHeXlkTGdmd085ZkFneVo1ZWh1ZzhHVlk3TjZ3NTltLWFCcTNlMFBOUGR2Nkt2c1owUjBMeThmT1lpbVI1NVZRVXU3a0pTX0x0UjFEZmFPVXNzQkkzWExVR0daUVZwMGlWWnA0U29wUXNDbks5bU9zM21FckdjbHVHb19kMGYtaUxWSU9LWmV3dkdOSzQ3R3ExYkNZV3dXUE91N3M4TU9EY1dDb2VISEZNNWNrQ0FsTVZTNGdpekE4SkpTbER3Wnc3bXdka196WUE?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2026-12-31T11:52:02Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "EXPLAINED | ICICI Bank App Down Ahead of New Year 2027: When Must Banks Pay You ₹100 a Day for Failed Payments? - Open Magazine",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZnBjUGdjTWpyZzNIZmNHMklBZGczemVvSTAwTk1fOXlndEVaS1NNNVRmNlQtMnd4RGxUdlpoTGM2ellMN3VRVFdYZEJoWDZWWmMtRWxTOER0U3VTWDJnaXkyUVFONkdRYmJVdmp3aEVqWWtqQmNuX21CQVZvTXhzcHdjUFF1UjJqNDJQMXlwZXVqbWVxRmp4M1BSWnJMVWQtYmxzbDQ4UmZhc1h1dzBncElTbFlFdFpGTEdRYjdKSGQ1NVo1Y1pmbzhBYmlnWTdLb0tURmEzVkRFMGM?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2026-12-31T11:39:03Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "Major Indian Banks Grapple With Digital Outages - Rediff.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWEEzbVUwc3hvb0wtbEdTdGw3SXVmT3FOLU8zNHpxRkhvM3ZHY1ZlY3BSamk4dWdJcTU2X3M3WUlqTlJRc0pwd2Zxb2l4eXZteFpqTEQzeHg3NDFXaGllcUVzbXN6WW02QlNIZmZ5eUtIRHZNdm00akJaX216bXZ1ZHZUaVlHUC1tUVg1bC1yY0pWTlVEYThwSU1YUFY2M05ibldtOVNB0gGoAUFVX3lxTFB1Zy1SdUY1ZVNMTkc0SjN6V1lFVVBtZkpjdkY3eEI0MTh3YjRpcE55TE5wZVJUT1I5djd4VHZwT2lNY3phaXBjUnhJOHpqaktVcm14MWpJbm5PTTFFVWV5UVBWbEU2MDN0Q0szeTRld1pOQkVYYVVkci1QNjVrMXhfX0syYTNHZFo0VVg5cjgtSWxQS0owbWJLdnVvNEhfbXF4OGZnMVdkdg?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2026-12-31T11:19:07Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "₹5.22 Crore Cyber Fraud Hits Bank of India, 67 Customers Targeted as Hackers Bypass MFA Security - LawStreet Journal",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcmlNQ1R0dFJyMUZvaUZFeW5iaXpmNnB2T3pSb21fZVVmTkY4cDNVLWltZlVIUmdXTUx4NTFHZmVyWnI4dTJHSExWczdvQlpyZXpxbTdsTnpOVUQ5ek9VbjkwWWdGREZYYXYweGVxWkZOeEw5c0FHV3JUR3hlYndhM0x5blFjZUh4LXh4Z0RRV3prLWNBaGF1di1oVlY3M3RtMkM0WHRfWEJnbEd4VkJpR09UUUpJNnJ0Zk9aTFlFcDluQmh2NHc?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2026-12-31T10:56:20Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "Cyber Attacks On Indian Banks: Does DICGC Insurance Protects Your Deposits? - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNnJ6aTRYYnR3eHpzLXRzWTNqM2dLS2ZTaDMybnB1V0dNeWZrSy1kM2NvTUUxd2ZQSFc0UlBpclRnTTNwZ1EwU2N0SzJ0cmluSzBfTzIzLXhRZ2I5dHJyS01PbHlYaFRfWG5NVzZpMTdVdmxUZWZyRXZBY1YzN25mczRHMzJ6RzFJNWVBbndsUjhRakVUMnJvdWRlNjh5UmlvQmVOa2hEbEZHN3Q5VmJVeWtOSnFqOUJaUVJmd091TVUzSHY30gHMAUFVX3lxTE9KYXBSS0hUcG5BUlhqaDRmMm9DeEsxazl2b0JPNVhBVzhPV2RGaHdZUXBTUHVCQl9hVG5zajRZTU1OUjEtQnQ0SjFpTklJcHNvY1R3QmlubWNHbDU2RkNjSVh0alotWHNCX1JBRjJRWGE5aFFrRVlnT2o3dHZHRWtHS0Y3azVDNF8yUldVTHhhZ2RfeUNyc3k5b2NpcW15TmhRSEV3dEJtcktNb2pTWnNZenAxcFlTUlh0VmZhY3lmYTRGRDVLTC1WeDh6Rw?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2026-12-31T10:18:34Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "RBI asks banks to simulate over two dozen cyberattack scenarios amid rising AI-led threats: Report - cfo.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQcGlJWVBXWXNkTUcxcW1fM184ajJNbmtJS3JNWDB5ZndZZEFpVTZJWTRKeVNjVWdfbnNwMnBubU4xWk1GLVhUSFU2SDlqRDN5QkJQbHJrWnNYdlZLeGxGcW10d0h3R1FzMk1GQnlWVTlrSlpiRnRxSlZyWUtyb1dFaDl0VHA4Qkw0ZzF0WHBZSWdXWF9zSkZoeDJwbUF2Tm5iUngzOV9CZURBNmxTX1dnTEU1cVRZMXljWUJEckE0M0dGaVRKZUxTd0N0T3JWaXZmbjBHejRWUVQ5YjFyR0xyVlhnYlpocU9BTVpFQW1KYl9ESjd0VjJKOERsblkwbUYtdTY2VGZwU1NuNVBE0gGSAkFVX3lxTE9QZFhzTUhyMlVFYlhNQjl0eUdMZ2dRczhaNmp3RDRRWFRZS2FKdk00MlhkeTdVcGdsX2JSS1FKWDg4dlJCVktJbnlrYUcwQnZ3aHBpcWdNUTNmMlBoSmttSmlwMDEzVVFGQWRTNkN3djh1ME9fdFFOOU9lM2hCa2FZVnpFVERMa01BOVFVNEVWZHZsYzhCbld2OEg4b2Fvci1MM0FzTm03MzB2dGNsWXVvMWQ5NmQzSjBwM1Vidkd0OWZEek5oczlMMjZ0LVo0cG5jWWVZSlp0MzRNalg0ZG5ZR2xQVlZhNnFlaTZHUTNkNXA2UE8wOGhSTHMyYVBHNmJuR21lMDBLcWlDLThqc3E1SlE?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2026-12-31T08:24:09Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "RBI Warns Cyber Attacks Pose Major Threat To Financial System, Calls For Stronger Resilience - Outlook Money",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYlpMTFhja19TWUx3NXFwM3V3UTZWVWppUUFkMWU5NXRqOFA3aVlmZU9nUW1jSGRHYk44MWwxVUswUi1JQUJENjlpSzI5SjByV0xZcWwyWU83aC1XZnhIaXp5a2NBdEFYNTFvLWszUkNISTRLMG5FV3ctTVVBTjhDeE1yakwtd28xZXV0WXBEQXFvYzFXVlZiS2tMWE83UUhyeEJVRVhnR01lbzIwMG5UTWRleU00UlVBSWk3d2hQU0paTHY1WnFyaVlFYlJ4dVppb29r0gHgAUFVX3lxTE5RQnpTZXZXRHJHdjc0dTdQcGZYNkpZUW1LeDVidjNVYnpxQzZsa1dJWXZqczBMbGNYQzB3YTUxYkdkM0VSTWxlemFOMFU1ZlR6aFVqNHdIUXkzeW0yWW41ZjlHZzhucmVuSEVXY29CRGJqQzdISzJ1eWFWNnpNNTlVOWpoVktEbDJTYzVyeUJLbTJWTWlUajZ2a1JNTVlnSGZsNlZnMUxteWh1eG1QOFpyVVRWeHdZeHpuSGlWLXJ0V2FUNk1vMktzc1FRY1RRWEh0M1dwd2EzaHdPTXQ4S1Rx?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2026-12-31T08:16:56Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "Bank Cyber Fraud: RBI, Govt Step Up Monitoring; Banks Asked To Strengthen Security - News18",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMFJHM3o5STI0MmNxeHg5Y0tyY3RsdGV5YW9yMkdrLVVmUlFJQzBmZGxJTGN4UnhPeUtzdkZSZjBtZ254S3FJV2FmeWltS19IZlVhLXZlSGR1V2d6NU9WMU1hOWdvWDc1Y3VjVjhJNVJtMlFYMzY3SFo2X0hZZW00NTNaYmQwSG9vZ3puRDUtWHIwX3djdkowMmlvOWRkMHlBU3QyUl9GV09WT0ZqQ18tSEkxYWFDQ3BKNlJpU3BJZWhadGdhaXZERnFrTFdpRkVXY3NnbGtpTHLSAd4BQVVfeXFMT3dnSlBYUmdrcnJBSkplTHhSdHBJZ3JMQW9yaC1fVEhwaU9yNzkyXzhkeFRndC1NeHZMcml4VFRLWDE1bWhzSHRMQ2paRVRNWk43UXpzTUlRTDF2cEF3Uldaajl1UUFTRXhia3VPaWxydGw4YWh1TVNVM0I0Nk5OTDhDZ2VCUVFkVXZtRUxYLXZyU1gwNmNQMHRFcGhCQTl0bG9ZNjQwY0dDRW0xRGVsNXlPWFZoSldDUWdEblRReUxCbXlKUnR0UHpCc0QxYW9CVFA1RDZzU3g0azFWZThn?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2026-12-31T07:00:26Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "As RBI issues 'urgent call' to banks after Bank of India, Axis Bank, Bandhan Bank, Saraswat Bank, Bank of - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPUFZvVkdOTEN1NFJldnIzc1lPbE1xOFlJYUZKOTBxcldOWEVybmF1bndqNjhpaWNKckluOXY4WW10SExaOTlEN1M2UlF4Qi1UcjBjblpqUW1zSGljdFNZZHYzWGZMR29NaGplSzU0UFhxaGd1WDl2aTNvdTBWeUdKOHhqT2tqSlN1SmZ6YVZ3VURacThhMVliMVE0TXcxd2VJRklvRVJHZWdVbjVaRWoxdkFST1dQaXFLbUhiNms1THgtdkpBYTU0Y3FpRFBIdE1tRGlwMmJmdHVRaWRuaHA0VlRpMUc3blRVVGwyTy1UNGpxVWFmSGY4VTdvc0tWY2s3MXM0d0x5Yy1scko1TEduLVZrZGdqazk5M19JcFVvVVlIYjF4Q0s1WEFJVXZrakFKRjRGZDdjRTEzOUZkOF9kdlNxcjJlT2QwQTRBalBQeDZpSnlLTkRrMGJzRnlmRGRfMHpyeEdLV0ZvUk9qMTlERGJwQ1FGb213UUVad21zb1RmTEJZakx5WGJEX3JMbDl5a2hmU2xkLWJqOTlMRTVMZ01QbnZwNk5XN3c4Mmswb2k3WG_SAbgDQVVfeXFMTVBld21mUUhaMVdOZTJ4YncwT1lEc0xGUEFRME1NTG9fSldvdjRxazlsamFQaDYxOG5DUGZUNnFqWXhNcWN6elZpdHA4SktYcW1wbmlYS1lKMlI5cTl6LXFjaWVMRDVacENIOFdQMjctNUNyRUE0bThaQWxuZ2R1MFQ0Z083Ry1rWVNZUnJ5MUJZY3ZOZGphb0EtckxBczdMYjNrTVV1a0lxc1kxVVFYMDdwajF0QUtGUDJXbC1JVmNJV1Z4M1RmVmZTeTQ4MHAzaUg5QTd0eTBkSlJFNnhTWXNmZGNOMGs5UW9fOWZ6MXNvV0I5Qm1WWE5NNmV4Sy1uUVMyVGpNM3JBVGhDSWNZek45ZlZ1ekpjUm83Y3dKNjlxYTFLb0dGMDN0bV9OTGFUWHJqa3h0MUFueU9scWFVbTY3cWlxcXhuQkVGb1cxazBaTWJUbll3cEc1N3Z4ZVJOWVBSRHF0d09CM1ZRc0NVQWJhWDFteUo0dmlZMmsxeFc1cVFvOHRMYzBueWhIbTVWOXBaOGZvMTRVdTZwTFZ2VEZfVUJhaG5hZldlTzNuZTlWd183LWpmX2Y?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2026-12-31T06:34:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "₹5.22 crore siphoned from 67 Bank of India customers | Business News - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQektOU2lMdDhOMDROOHlELTA3dWIyMERnUTRsZ1hnXzN4TzI4bmswNTV6Y1NZd3FON2Zod1hPNnZNOHpTNnl0MXJNM2lQenlqLTlnTDlrRUg4REFKTEtpN0VlQzluNU1rNTMxM2NZWTRIcGdUQmplajlab0tIeXBHbGU4dm5fQzc0M1EyaFF4Z1VzR1RONWd3cmtiN0NFVlNZMk9ENzctVENiSG1RXzVMNdIBtgFBVV95cUxOTGhXVFgtNlJ4Z0Z5bzk0QlREaVJyRmpJTy1QanVkS0ZBWkgxSEhiT3lIcHluNVUxUkpTeGtuMjdCUGpHaUx5d1g4RVJPdU84Tm9od1FyUTA4VTNrakxTUWhaa2xHcFh2eG56QmQ3RGprWXRtMk03OGpjekU4Y0s1dEx5eUZ2cUhqYkxpbWtpbWtsTG5JV1BTVnM5ak1faUZ0WElFTTFZT1g5Nk9rNDRVMTRoNjZCUQ?oc=5",
+      "source": "Google News · India & banking",
+      "published": null,
+      "feedDate": "2026-12-31T01:56:35Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Cyber fraud"
+      ]
+    },
+    {
+      "country": "RU",
+      "countryName": "Russia",
+      "lon": 105.32,
+      "lat": 61.52,
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "source": "The Hacker News",
+      "published": null,
+      "feedDate": "2026-12-31T01:14:13Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Investigations"
+      ]
     }
   ],
   "stories": [
@@ -46,6 +586,9 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -59,6 +602,10 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN",
+        "CN"
       ]
     },
     {
@@ -73,6 +620,10 @@
         "India & banking",
         "Cyber fraud",
         "Investigations"
+      ],
+      "countries": [
+        "IN",
+        "CN"
       ]
     },
     {
@@ -85,7 +636,8 @@
       "dateConfidence": "article",
       "categories": [
         "Vulnerabilities"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "Capital Trust reports ₹93.25 lakh cyber fraud involving unauthorised bank transactions - ETLegalWorld",
@@ -97,7 +649,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "How does India plan to tackle cyber threats and digital fraud? RBI Governor says, 'We have put in...' - Livemint",
@@ -110,6 +663,9 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -123,6 +679,10 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN",
+        "CN"
       ]
     },
     {
@@ -136,6 +696,9 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -148,6 +711,9 @@
       "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -160,7 +726,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
@@ -173,7 +740,8 @@
       "categories": [
         "Cyber fraud",
         "Vulnerabilities"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "Bank of Maharashtra cyber fraud accused linked to Chinese national, crypto trail emerges - India Today",
@@ -186,6 +754,10 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN",
+        "CN"
       ]
     },
     {
@@ -198,6 +770,10 @@
       "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN",
+        "CN"
       ]
     },
     {
@@ -210,7 +786,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "Bank of Maharashtra accounts show zero balance despite salary credits - Mathrubhumi English",
@@ -222,6 +799,9 @@
       "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -234,6 +814,9 @@
       "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -247,6 +830,9 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -260,7 +846,8 @@
       "categories": [
         "Cyber fraud",
         "Vulnerabilities"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "Should You Keep Over Rs 5 Lakh In Bank Amid Spate Of Cyberattacks? - NDTV",
@@ -272,7 +859,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
@@ -284,7 +872,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "BT EXPLAINER | No OTP, no authorisation, ₹8.13 crore gone: What does the Bandhan Bank cyber fraud mean for your money - Business Today",
@@ -296,7 +885,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
@@ -308,19 +898,23 @@
       "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
-      ]
+      ],
+      "countries": []
     },
     {
-      "title": "RBI Ramps Up Cybersecurity Measures to Shield Indian Banks - Bloomberg.com",
+      "title": "RBI Ramps Up Cybersecurity Measures to Shield Indian Banks - Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUx5TUpob0tOaldnZ2dwZVlvNTlzWVpYQlB2Y0lrTW1BMUpxNVBoTE5HNlhoSXJ5Rm1IRHVCZVJQcEhhZ2lYbFd0SjBDMGVDNnltdGkwSngyODZoUkQ4eHo4WnBOcXNWTVJuU3JGX3hLS1dVREw0NXFMNFl1clo0SjAtd2VyRzY2cDFqbmxTR3R4dWVVd1E2R0pQRHJYWnlYNEc1a1FrZ1h6SkpYUlE?oc=5",
       "source": "Google News · India & banking",
-      "summary": "RBI Ramps Up Cybersecurity Measures to Shield Indian Banks Bloomberg.com",
+      "summary": "RBI Ramps Up Cybersecurity Measures to Shield Indian Banks Bloomberg",
       "published": null,
       "feedDate": "2027-01-01T05:38:00Z",
       "dateConfidence": "feed",
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -333,7 +927,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "No OTP, 24 Transactions: How Rs 8.13 Crore Were Stolen From Bandhan Bank - NDTV",
@@ -345,7 +940,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
@@ -357,7 +953,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Ransomware"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "New Year, New Rules: From Cyber Frauds To Loans, 12 Rules You Can't Ignore - NDTV",
@@ -369,7 +966,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -381,7 +979,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "No OTP, 24 Transactions: Rs 8.13 Crore Stolen From Bandhan Bank Account In Cyberfraud - NDTV",
@@ -393,7 +992,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "Tech issues put India’s banking system on edge as RBI flags emerging risks - The Indian Express",
@@ -406,6 +1006,9 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -419,7 +1022,8 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "New RBI rules from Jan 1: Cyber fraud compensation up to Rs 25,000, stricter loan recovery norms and more - Moneycontrol.com",
@@ -432,6 +1036,9 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -444,7 +1051,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
@@ -456,7 +1064,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Ransomware"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
@@ -468,7 +1077,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "Possible international links emerge in Rs 92.54-crore Bank of Maharashtra cyber fraud - Deccan Herald",
@@ -480,6 +1090,9 @@
       "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -492,7 +1105,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "Bank of India Cyber Fraud: Why the Check Saw ₹1 - Gridinsoft",
@@ -505,6 +1119,9 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -518,6 +1135,9 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -531,6 +1151,9 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -544,6 +1167,9 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -557,6 +1183,9 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -570,6 +1199,9 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -582,7 +1214,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
@@ -595,7 +1228,8 @@
       "categories": [
         "India & banking",
         "Vulnerabilities"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "Cyber Attacks On Indian Banks: Does DICGC Insurance Protects Your Deposits? - NDTV Profit",
@@ -608,6 +1242,9 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -620,7 +1257,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "Delhi: Cyber-fraud network busted, 23 arrested; Rs 8,000-Cr cryptocurrency trail exposed - cfo.economictimes.indiatimes.com",
@@ -634,7 +1272,8 @@
         "India & banking",
         "Cyber fraud",
         "Investigations"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
@@ -646,7 +1285,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
@@ -658,7 +1298,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "RBI asks banks to simulate over two dozen cyberattack scenarios amid rising AI-led threats: Report - cfo.economictimes.indiatimes.com",
@@ -671,6 +1312,24 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
+      ]
+    },
+    {
+      "title": "RBI Warns Cyber Attacks Pose Major Threat To Financial System, Calls For Stronger Resilience - Outlook Money",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYlpMTFhja19TWUx3NXFwM3V3UTZWVWppUUFkMWU5NXRqOFA3aVlmZU9nUW1jSGRHYk44MWwxVUswUi1JQUJENjlpSzI5SjByV0xZcWwyWU83aC1XZnhIaXp5a2NBdEFYNTFvLWszUkNISTRLMG5FV3ctTVVBTjhDeE1yakwtd28xZXV0WXBEQXFvYzFXVlZiS2tMWE83UUhyeEJVRVhnR01lbzIwMG5UTWRleU00UlVBSWk3d2hQU0paTHY1WnFyaVlFYlJ4dVppb29r0gHgAUFVX3lxTE5RQnpTZXZXRHJHdjc0dTdQcGZYNkpZUW1LeDVidjNVYnpxQzZsa1dJWXZqczBMbGNYQzB3YTUxYkdkM0VSTWxlemFOMFU1ZlR6aFVqNHdIUXkzeW0yWW41ZjlHZzhucmVuSEVXY29CRGJqQzdISzJ1eWFWNnpNNTlVOWpoVktEbDJTYzVyeUJLbTJWTWlUajZ2a1JNTVlnSGZsNlZnMUxteWh1eG1QOFpyVVRWeHdZeHpuSGlWLXJ0V2FUNk1vMktzc1FRY1RRWEh0M1dwd2EzaHdPTXQ4S1Rx?oc=5",
+      "source": "Google News · India & banking",
+      "summary": "RBI Warns Cyber Attacks Pose Major Threat To Financial System, Calls For Stronger Resilience Outlook Money",
+      "published": null,
+      "feedDate": "2026-12-31T08:16:56Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -684,7 +1343,8 @@
       "categories": [
         "India & banking",
         "Vulnerabilities"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "Bank Cyber Fraud: RBI, Govt Step Up Monitoring; Banks Asked To Strengthen Security - News18",
@@ -697,6 +1357,9 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -710,6 +1373,9 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -718,11 +1384,12 @@
       "source": "Google News · India & banking",
       "summary": "Asian financial firms tighten online controls amid cyber threats over holidays Reuters",
       "published": null,
-      "feedDate": "2026-12-31T06:12:00Z",
+      "feedDate": "2026-12-31T06:16:38Z",
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -734,7 +1401,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "₹5.22 crore siphoned from 67 Bank of India customers | Business News - Hindustan Times",
@@ -747,6 +1415,9 @@
       "categories": [
         "India & banking",
         "Cyber fraud"
+      ],
+      "countries": [
+        "IN"
       ]
     },
     {
@@ -759,7 +1430,8 @@
       "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
-      ]
+      ],
+      "countries": []
     },
     {
       "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
@@ -771,18 +1443,9 @@
       "dateConfidence": "feed",
       "categories": [
         "Investigations"
-      ]
-    },
-    {
-      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
-      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
-      "source": "SecurityWeek",
-      "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek .",
-      "published": null,
-      "feedDate": "2026-12-30T17:34:33Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
+      ],
+      "countries": [
+        "RU"
       ]
     }
   ]
