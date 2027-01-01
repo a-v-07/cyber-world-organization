@@ -2680,9 +2680,9 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
   #programs.experience-scene{gap:10px;padding:84px 14px 65px}
   #programs .scene-copy h2{font-size:clamp(34px,9vw,46px);margin:13px 0 12px}
   #programs .scene-copy p{font-size:12px;line-height:1.6}
-  #programs .domain-orbit-menu{width:min(100%,430px);height:410px}
-  #programs .domain-orbit-core{width:150px!important;height:150px!important}
-  #programs .domain-orbit-core img{width:140px!important;height:140px!important}
+  #programs .domain-orbit-menu{width:min(100%,430px);height:470px}
+  #programs .domain-orbit-core{width:210px!important;height:210px!important}
+  #programs .domain-orbit-core img{width:198px!important;height:198px!important}
   #programs .orbit-card{width:clamp(130px,39vw,160px);min-height:94px;padding:10px;border-radius:17px!important}
   #programs .orbit-card strong{font-size:11px;margin:5px 0}
   #programs .orbit-card>span:last-child{font-size:7px}
