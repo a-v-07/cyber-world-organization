@@ -26,7 +26,7 @@
     }));
   }
   // A few extra spectral glints create a layered, iridescent cosmic field.
-  let prismTick = 0, supernovaCooldown = 480, supernovaBursts = [];
+  let prismTick = 0;
   function drawStars() {
     if (!starContext) return;
     starContext.clearRect(0, 0, starWidth, starHeight);
@@ -52,61 +52,26 @@
         starContext.stroke(); starContext.restore();
       }
     }
-    // Occasional supernova-style glitter burst: a bright core throws short starfall rays across the background.
-    if (!reduceMotion) {
-      supernovaCooldown--;
-      if (supernovaCooldown <= 0) {
-        const x = starWidth * (.12 + Math.random() * .76);
-        const y = starHeight * (.08 + Math.random() * .48);
-        supernovaBursts.push({x, y, life: 1, hue: [0, 185, 285][Math.floor(Math.random() * 3)]});
-        supernovaCooldown = 330 + Math.floor(Math.random() * 430);
-        for (let n = 0; n < 14; n++) {
-          const a = Math.random() * Math.PI * 2;
-          const speed = 1.5 + Math.random() * 5;
-          shootingStars.push({x, y, vx: Math.cos(a) * speed, vy: Math.sin(a) * speed, length: 12 + Math.random() * 55, life: .65 + Math.random() * .35, hue: [0, 185, 285][Math.floor(Math.random() * 3)]});
-        }
-      }
-    }
-    for (let i = supernovaBursts.length - 1; i >= 0; i--) {
-      const burst = supernovaBursts[i];
-      burst.life -= .018;
-      const radius = (1 - burst.life) * 54 + 5;
-      const glow = starContext.createRadialGradient(burst.x, burst.y, 0, burst.x, burst.y, radius);
-      glow.addColorStop(0, 'hsla(' + burst.hue + ',100%,96%,' + Math.max(0, burst.life) + ')');
-      glow.addColorStop(.18, 'hsla(' + burst.hue + ',100%,72%,' + Math.max(0, burst.life * .62) + ')');
-      glow.addColorStop(1, 'hsla(' + burst.hue + ',100%,60%,0)');
-      starContext.fillStyle = glow; starContext.beginPath(); starContext.arc(burst.x, burst.y, radius, 0, Math.PI * 2); starContext.fill();
-      if (burst.life <= 0) supernovaBursts.splice(i, 1);
-    }
-    // Cyber-attack starfall: incoming red, cyan and violet data streaks converge toward the core,
-    // like simulated attack vectors striking a digital perimeter (visual effect only).
-    if (!reduceMotion && shootingStars.length < 18 && Math.random() < .055) {
-      const side = Math.floor(Math.random() * 3);
-      let x, y;
-      if (side === 0) { x = Math.random() * starWidth; y = -20; }
-      else if (side === 1) { x = -30; y = Math.random() * starHeight * .72; }
-      else { x = starWidth + 30; y = Math.random() * starHeight * .72; }
-      const tx = starWidth * (.43 + Math.random() * .14);
-      const ty = starHeight * (.35 + Math.random() * .22);
-      const dx = tx - x, dy = ty - y, distance = Math.max(1, Math.hypot(dx, dy));
-      const speed = 5 + Math.random() * 8;
+    // Classic diagonal shooting stars, with the spawn rate reduced by 40%.
+    if (!reduceMotion && shootingStars.length < 14 && Math.random() < .0192) {
       shootingStars.push({
-        x, y, vx: dx / distance * speed, vy: dy / distance * speed,
-        length: 85 + Math.random() * 180, life: 1,
-        hue: [0, 350, 185, 195, 285, 315][Math.floor(Math.random() * 6)]
+        x: Math.random() * starWidth * .8, y: Math.random() * starHeight * .45,
+        vx: 4 + Math.random() * 9, vy: 2 + Math.random() * 5,
+        length: 65 + Math.random() * 145, life: 1,
+        hue: [0, 28, 45, 125, 155, 180, 195, 215, 235, 265, 285, 315, 335, 350][Math.floor(Math.random() * 14)]
       });
     }
     for (let i = shootingStars.length - 1; i >= 0; i--) {
       const meteor = shootingStars[i];
       meteor.x += meteor.vx; meteor.y += meteor.vy; meteor.life -= .012;
       const trail = starContext.createLinearGradient(meteor.x, meteor.y, meteor.x - meteor.length, meteor.y - meteor.length * .42);
-      trail.addColorStop(0, 'hsla(' + meteor.hue + ',100%,98%,' + Math.max(0, meteor.life) + ')');
-      trail.addColorStop(.16, 'hsla(' + meteor.hue + ',100%,78%,' + Math.max(0, meteor.life * .9) + ')');
-      trail.addColorStop(.48, 'hsla(' + ((meteor.hue + 28) % 360) + ',100%,68%,' + Math.max(0, meteor.life * .58) + ')');
-      trail.addColorStop(1, 'hsla(' + meteor.hue + ',100%,65%,0)');
+      trail.addColorStop(0, 'hsla(43,100%,88%,' + Math.max(0, meteor.life) + ')');
+      trail.addColorStop(.16, 'hsla(43,100%,78%,' + Math.max(0, meteor.life * .9) + ')');
+      trail.addColorStop(.48, 'hsla(43,100%,68%,' + Math.max(0, meteor.life * .58) + ')');
+      trail.addColorStop(1, 'hsla(43,100%,65%,0)');
       starContext.beginPath(); starContext.moveTo(meteor.x, meteor.y);
       starContext.lineTo(meteor.x - meteor.length, meteor.y - meteor.length * .42);
-      starContext.strokeStyle = trail; starContext.lineWidth = 1.8 + (1 - meteor.life) * 2.1;
+      starContext.strokeStyle = trail; starContext.lineWidth = 1.5 + (1 - meteor.life) * 1.7;
       starContext.shadowBlur = 18; starContext.shadowColor = 'hsla(' + meteor.hue + ',100%,75%,.95)';
       starContext.stroke(); starContext.shadowBlur = 0;
       if (meteor.life <= 0 || meteor.x > starWidth + 150 || meteor.y > starHeight + 150) shootingStars.splice(i, 1);
