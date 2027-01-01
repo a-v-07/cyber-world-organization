@@ -20,6 +20,8 @@ GOOGLE_QUERIES = [
     "India cyber attack bank cyber fraud",
     "ransomware cyberattack data breach investigation",
     "cybersecurity vulnerability exploit incident",
+    "United States cyberattack data breach ransomware 2027",
+    "global cyber attack incident breach Europe Asia Australia 2027",
 ]
 FEEDS = [
     ("BleepingComputer", "https://www.bleepingcomputer.com/feed/"),
@@ -28,6 +30,8 @@ FEEDS = [
     ("Google News · India & banking", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[0]) + "&hl=en-IN&gl=IN&ceid=IN:en"),
     ("Google News · incidents", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[1]) + "&hl=en&gl=US&ceid=US:en"),
     ("Google News · vulnerabilities", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[2]) + "&hl=en&gl=US&ceid=US:en"),
+    ("Google News · US incidents", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[3]) + "&hl=en-US&gl=US&ceid=US:en"),
+    ("Google News · global incidents", "https://news.google.com/rss/search?q=" + urllib.parse.quote(GOOGLE_QUERIES[4]) + "&hl=en&gl=US&ceid=US:en"),
 ]
 TERMS = re.compile(r"cyber|hack|breach|ransom|phish|fraud|malware|spyware|vulnerab|exploit|attack|bank|banking|scam|data leak|data theft|security flaw|incident|investigat|digital forensics|CERT-In|CERT IN|CISA|credential|botnet|ddos|extortion|identity theft|upi|payment|financial crime|zero.day|patch", re.I)
 INDIA = re.compile(r"india|indian|upi|rbi|reserve bank|bank of india|hdfc|icici|sbi|axis bank|paytm|phonepe|aadhaar|CERT-In|NPCI|financial fraud", re.I)
@@ -40,7 +44,7 @@ INVEST = re.compile(r"investigat|police|arrest|forensic|law enforcement|prosecut
 # Coordinates are approximate country-centre markers for the visual map only.
 COUNTRY_RULES = [
     ("IN", "India", 78.96, 20.59, r"\bIndia\b|\bIndian\b|\bCERT-In\b|\bUPI\b|\bRBI\b|\bNPCI\b|\bAadhaar\b|\bBank of Maharashtra\b|\bHDFC\b|\bICICI\b|\bSBI\b"),
-    ("US", "United States", -98.58, 39.83, r"\bUnited States\b|\bU\.S\.A?\.?\b|\bAmerican\b|\bU\.S\.-based\b"),
+    ("US", "United States", -98.58, 39.83, r"\bUnited States\b|\bU\.S\.A?\.?\b|\bAmerican\b|\bAmerica\b|\bU\.S\.-based\b|\bVirginia\b|\bMaryland\b|\bKansas\b|\bWyoming\b|\bMissouri\b|\bCalifornia\b|\bNew York\b|\bTexas\b|\bWashington\b|\bFlorida\b|\bIllinois\b|\bMassachusetts\b|\bPennsylvania\b|\bOhio\b|\bColorado\b|\bOregon\b|\bArizona\b|\bNevada\b|\bMichigan\b|\bNorth Carolina\b|\bSouth Carolina\b|\bTennessee\b|\bKentucky\b|\bIndiana\b|\bAlabama\b|\bMinnesota\b|\bWisconsin\b|\bIowa\b|\bUtah\b|\bOklahoma\b|\bConnecticut\b|\bNew Jersey\b|\bRhode Island\b|\bNew Mexico\b|\bMontana\b|\bIdaho\b|\bMaine\b|\bAlaska\b|\bHawaii\b|\bDelaware\b|\bArkansas\b|\bLouisiana\b|\bVermont\b|\bNew Hampshire\b|\bWest Virginia\b|\bNorth Dakota\b|\bSouth Dakota\b"),
     ("GB", "United Kingdom", -3.44, 55.38, r"\bUnited Kingdom\b|\bBritain\b|\bBritish\b|\bUK\b|\bNCSC-UK\b"),
     ("CN", "China", 103.82, 35.86, r"\bChina\b|\bChinese\b"),
     ("RU", "Russia", 105.32, 61.52, r"\bRussia\b|\bRussian\b"),
