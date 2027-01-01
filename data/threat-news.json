@@ -697,7 +697,7 @@
         "Vulnerabilities"
       ],
       "countries": [],
-      "attackType": "Vulnerability / security advisory",
+      "attackType": "Malware / credential theft",
       "affectedOrganization": "ProjectDiscovery"
     },
     {
@@ -712,7 +712,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Anthropic"
     },
     {
@@ -728,7 +728,7 @@
         "Vulnerabilities"
       ],
       "countries": [],
-      "attackType": "Vulnerability / security advisory",
+      "attackType": "Data breach / exposure",
       "affectedOrganization": "Foxit"
     },
     {
@@ -852,7 +852,7 @@
         "Ransomware"
       ],
       "countries": [],
-      "attackType": "Ransomware / extortion",
+      "attackType": "Data breach / exposure",
       "affectedOrganization": "Organization not named in source"
     },
     {
@@ -871,7 +871,7 @@
       "countries": [
         "IN"
       ],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybercrime investigation",
       "affectedOrganization": "Organization not named in source"
     },
     {
@@ -901,7 +901,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Phishing / social engineering",
+      "attackType": "Data breach / exposure",
       "affectedOrganization": "Organization not named in source"
     },
     {
@@ -1044,7 +1044,7 @@
       "countries": [
         "RU"
       ],
-      "attackType": "Cybercrime investigation",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "HaloPSA"
     },
     {
@@ -1091,7 +1091,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Citrix Endpoint Management Cloud"
     },
     {
@@ -1151,7 +1151,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
     },
     {
@@ -1181,7 +1181,7 @@
         "Vulnerabilities"
       ],
       "countries": [],
-      "attackType": "Vulnerability / security advisory",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Linux"
     },
     {
@@ -1352,7 +1352,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
     },
     {
@@ -1430,7 +1430,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Anthropic"
     },
     {
@@ -1544,7 +1544,7 @@
       "countries": [
         "US"
       ],
-      "attackType": "Vulnerability / security advisory",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "CISA"
     },
     {
@@ -1706,7 +1706,7 @@
         "Cybersecurity"
       ],
       "countries": [],
-      "attackType": "Cybersecurity incident",
+      "attackType": "Data breach / exposure",
       "affectedOrganization": "Android"
     },
     {
@@ -1721,7 +1721,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Citrix"
     },
     {
@@ -1766,7 +1766,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
     },
     {
@@ -1781,7 +1781,7 @@
         "Vulnerabilities"
       ],
       "countries": [],
-      "attackType": "Vulnerability / security advisory",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
     },
     {
@@ -1827,7 +1827,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
     },
     {
@@ -1842,7 +1842,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
     },
     {
@@ -2116,7 +2116,7 @@
         "Investigations"
       ],
       "countries": [],
-      "attackType": "Phishing / social engineering",
+      "attackType": "Financial fraud / scam",
       "affectedOrganization": "Organization not named in source"
     },
     {
@@ -2196,7 +2196,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
     },
     {
@@ -2262,7 +2262,7 @@
         "Cyber fraud"
       ],
       "countries": [],
-      "attackType": "Financial fraud / scam",
+      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
     },
     {
