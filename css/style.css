@@ -2529,11 +2529,11 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
 }
 
 
-/* DESKTOP WORDMARK EMPHASIS — larger full name, logo reduced by 25%. */
+/* DESKTOP WORDMARK EMPHASIS — increase the desktop logo by 50%, keep wordmark sizing. */
 @media(min-width:1051px){
   .site-header.cinematic-header .brand.cwo-main-brand img{
-    width:clamp(75px,6.4vw,92px)!important;
-    height:40px!important;
+    width:clamp(112.5px,9.6vw,138px)!important;
+    height:60px!important;
   }
   .site-header.cinematic-header .cwo-header-wordmark{
     font-size:clamp(22px,2.1vw,31px)!important;
