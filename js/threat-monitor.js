@@ -16,7 +16,7 @@ function renderAccurateWorldMap(){
  const width=960,height=480;
  const projection=window.d3.geoNaturalEarth1().fitExtent([[12,12],[width-12,height-12]],{type:'Sphere'});
  const path=window.d3.geoPath(projection);
- fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json',{cache:'force-cache'})
+ fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json',{cache:'force-cache'})
   .then(response=>{if(!response.ok)throw new Error('Country boundary dataset unavailable');return response.json()})
   .then(topology=>{
    const countriesGeo=window.topojson.feature(topology,topology.objects.countries);
