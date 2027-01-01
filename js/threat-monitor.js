@@ -7,6 +7,36 @@ const clock=document.getElementById('attack-feed-live-clock');
 const regions=document.getElementById('threat-regions');
 const level=document.getElementById('threat-alert-level');
 const network=document.getElementById('threat-network-state');
+const mapSvg=panel.querySelector('.world-map-svg');
+const shapeLayer=panel.querySelector('.world-country-shapes');
+let mapReady=false;
+function renderAccurateWorldMap(){
+ if(mapReady||!mapSvg||!shapeLayer||!window.d3||!window.topojson)return;
+ mapReady=true;
+ const width=960,height=480;
+ const projection=window.d3.geoNaturalEarth1().fitExtent([[12,12],[width-12,height-12]],{type:'Sphere'});
+ const path=window.d3.geoPath(projection);
+ fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json',{cache:'force-cache'})
+  .then(response=>{if(!response.ok)throw new Error('Country boundary dataset unavailable');return response.json()})
+  .then(topology=>{
+   const countriesGeo=window.topojson.feature(topology,topology.objects.countries);
+   const borders=window.topojson.mesh(topology,topology.objects.countries,(a,b)=>a!==b);
+   shapeLayer.replaceChildren();
+   const countryPaths=document.createDocumentFragment();
+   countriesGeo.features.forEach(feature=>{const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',path(feature));p.setAttribute('data-country-id',feature.id||'');countryPaths.appendChild(p)});
+   shapeLayer.appendChild(countryPaths);
+   let borderLayer=mapSvg.querySelector('.world-country-borders');
+   if(!borderLayer){borderLayer=document.createElementNS('http://www.w3.org/2000/svg','path');borderLayer.setAttribute('class','world-country-borders');mapSvg.insertBefore(borderLayer,mapSvg.querySelector('.world-equator'));}
+   borderLayer.setAttribute('d',path(borders));
+   borderLayer.setAttribute('fill','none');
+   borderLayer.setAttribute('pointer-events','none');
+   borderLayer.setAttribute('stroke','#b4fff9');
+   borderLayer.setAttribute('stroke-opacity','.62');
+   borderLayer.setAttribute('stroke-width','.7');
+   borderLayer.setAttribute('vector-effect','non-scaling-stroke');
+  }).catch(()=>{mapReady=false;panel.classList.add('map-data-fallback');});
+}
+
 const sampleBlocks=['198.51.100.','203.0.113.','192.0.2.'];
 const countries=['US','DE','GB','IN','SG','JP','FR','NL','BR','AU','CA','SE','PL','KR','AE','ZA'];
 const events=['Credential probing','Port scan','Botnet signal','DNS anomaly','Phishing indicator','Suspicious request','Malware beacon','Login burst','API enumeration','Traffic spike'];
@@ -38,6 +68,7 @@ function refresh(){
  if(clock)clock.textContent=nowClock();
  panel.classList.remove('is-rescanning');void panel.offsetWidth;panel.classList.add('is-rescanning');
 }
+renderAccurateWorldMap();
 refresh();
 window.setInterval(tick,1800+Math.random()*650);
 window.addEventListener('cwo:scene-destination',event=>{if(event.detail&&event.detail.key==='domains'){panel.classList.add('is-rescanning');window.setTimeout(()=>panel.classList.remove('is-rescanning'),1300);}});
