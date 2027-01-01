@@ -1,141 +1,220 @@
-(function(){
-'use strict';
-const panel=document.querySelector('#domains .world-map-panel');
-const feed=document.querySelector('#domains .attack-feed');
-if(!panel||!feed)return;
-const clock=document.getElementById('attack-feed-live-clock');
-const regions=document.getElementById('threat-regions');
-const level=document.getElementById('threat-alert-level');
-const network=document.getElementById('threat-network-state');
-const mapSvg=panel.querySelector('.world-map-svg');
-const shapeLayer=panel.querySelector('.world-country-shapes');
-const ns='http://www.w3.org/2000/svg';
-let projection=null, geoPath=null, mapReady=false, mapAttempt=0;
-const locations=[
- ['US',-98,39],['CA',-106,56],['BR',-52,-10],['GB',-2,54],['DE',10,51],['FR',2,46],
- ['ZA',24,-29],['NG',8,9],['AE',54,24],['IN',78,22],['SG',104,1.3],['JP',138,37],
- ['KR',127,36],['AU',134,-25],['ID',118,-2],['TR',35,39],['SE',15,62],['PL',19,52],
- ['MX',-102,23],['AR',-64,-34],['EG',30,27],['KE',38,0],['TH',101,15],['NZ',172,-41]
-];
-const sampleBlocks=['198.51.100.','203.0.113.','192.0.2.'];
-const events=['Credential probing','Port scan','Botnet signal','DNS anomaly','Phishing indicator','Suspicious request','Malware beacon','Login burst','API enumeration','Traffic spike'];
-const pad=n=>String(n).padStart(2,'0');
-const nowClock=()=>{const d=new Date();return pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds())};
-function makeIP(){return sampleBlocks[Math.floor(Math.random()*sampleBlocks.length)]+(10+Math.floor(Math.random()*240));}
-function makeRow(){
- const row=document.createElement('div');row.className='attack-feed-row is-entering';
- const dot=document.createElement('span');dot.className='attack-feed-dot';
- const ip=document.createElement('code');ip.textContent=makeIP();
- const route=document.createElement('strong');let from=locations[Math.floor(Math.random()*locations.length)][0],to=from;while(to===from)to=locations[Math.floor(Math.random()*locations.length)][0];route.textContent=from+' → '+to;
- const event=document.createElement('em');event.textContent=events[Math.floor(Math.random()*events.length)];
- row.append(dot,ip,route,event);return row;
-}
-function point(lon,lat){
- if(projection){const p=projection([lon,lat]);if(p&&Number.isFinite(p[0])&&Number.isFinite(p[1]))return p;}
- return [(lon+180)/360*960,(90-lat)/180*480];
-}
-function svgEl(tag,attrs){
- const el=document.createElementNS(ns,tag);
- Object.entries(attrs||{}).forEach(([k,v])=>el.setAttribute(k,String(v)));
- return el;
-}
-function renderFallbackMap(){
- if(!shapeLayer||shapeLayer.children.length)return;
- // A visible safety-net silhouette while the detailed country dataset retries.
- const paths=[
- 'M65 115 L110 75 175 66 220 90 245 125 225 155 195 170 178 207 145 215 128 190 95 175 78 145Z',
- 'M185 225 L220 240 238 278 225 325 205 370 185 345 174 300 160 270Z',
- 'M400 112 L445 88 480 100 495 125 470 145 445 137 426 155 405 142Z',
- 'M430 165 L470 155 505 178 520 230 495 285 470 330 447 300 433 255 420 210Z',
- 'M500 110 L560 82 635 78 700 95 760 100 815 130 850 165 820 190 780 185 750 210 705 200 670 225 630 205 605 170 565 160 540 135Z',
- 'M730 265 L780 250 820 275 830 315 800 345 760 330 740 300Z',
- 'M850 355 L885 360 900 380 875 392 850 380Z'
- ];
- paths.forEach(d=>shapeLayer.appendChild(svgEl('path',{d,class:'world-map-fallback-land',fill:'rgba(49,157,177,.5)',stroke:'#8efff5','stroke-width':'1.1','stroke-opacity':'.8','stroke-linejoin':'round'})));
- panel.classList.add('map-data-fallback');
- startLiveRoutes();
-}
-function addLiveRoute(){
- if(!mapSvg)return;
- const routeLayer=mapSvg.querySelector('.live-attack-routes')||(()=>{const g=svgEl('g',{class:'live-attack-routes','pointer-events':'none'});mapSvg.appendChild(g);return g;})();
- const dotLayer=mapSvg.querySelector('.live-attack-dots')||(()=>{const g=svgEl('g',{class:'live-attack-dots','pointer-events':'none'});mapSvg.appendChild(g);return g;})();
- const source=locations[Math.floor(Math.random()*locations.length)];
- let target=source;while(target===source)target=locations[Math.floor(Math.random()*locations.length)];
- const a=point(source[1],source[2]),b=point(target[1],target[2]);
- const dx=b[0]-a[0],dy=b[1]-a[1];
- const lift=Math.min(95,Math.max(22,Math.hypot(dx,dy)*.18));
- const cx=(a[0]+b[0])/2,cy=(a[1]+b[1])/2-lift;
- const d='M'+a[0].toFixed(2)+','+a[1].toFixed(2)+' Q'+cx.toFixed(2)+','+cy.toFixed(2)+' '+b[0].toFixed(2)+','+b[1].toFixed(2);
- const path=svgEl('path',{d,class:'live-attack-route',fill:'none',stroke:'#ff4a64','stroke-width':'1.8','stroke-linecap':'round','stroke-dasharray':'5 6',filter:'drop-shadow(0 0 4px rgba(255,50,79,.95))'});
- routeLayer.appendChild(path);
- const dot=svgEl('circle',{cx:a[0],cy:a[1],r:4.2,class:'live-attack-dot',fill:'#ff334f',stroke:'#fff0f2','stroke-width':'1.2',filter:'drop-shadow(0 0 7px rgba(255,35,65,1))'});
- const halo=svgEl('circle',{cx:a[0],cy:a[1],r:8,class:'live-attack-halo',fill:'none',stroke:'#ff5068','stroke-width':'1.4',opacity:'.7'});
- dotLayer.append(halo,dot);
- const length=path.getTotalLength(),duration=2600+Math.random()*3600,start=performance.now();
- function animate(now){
-  if(!dot.isConnected)return;
-  const t=Math.min(1,(now-start)/duration),p=path.getPointAtLength(length*t);
-  dot.setAttribute('cx',p.x);dot.setAttribute('cy',p.y);halo.setAttribute('cx',p.x);halo.setAttribute('cy',p.y);
-  dot.setAttribute('opacity',String(.45+.55*Math.sin(t*Math.PI)));
-  if(t<1)requestAnimationFrame(animate);
-  else{path.remove();dot.remove();halo.remove();addLiveRoute();}
- }
- requestAnimationFrame(animate);
-}
-function startLiveRoutes(){if(mapSvg.dataset.liveRoutesStarted)return;mapSvg.dataset.liveRoutesStarted='1';for(let i=0;i<7;i++)setTimeout(addLiveRoute,i*320);}
-function renderAccurateWorldMap(){
- if(mapReady)return;
- if(!window.d3||!window.topojson){
-  mapAttempt++;if(mapAttempt<30){setTimeout(renderAccurateWorldMap,500);return;}
-  renderFallbackMap();return;
- }
- mapReady=true;
- const width=960,height=480;
- projection=window.d3.geoNaturalEarth1().fitExtent([[12,12],[width-12,height-12]],{type:'Sphere'});
- geoPath=window.d3.geoPath(projection);
- fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json',{cache:'force-cache'})
- .then(response=>{if(!response.ok)throw new Error('Country boundary dataset unavailable');return response.json();})
- .then(topology=>{
-  const countriesGeo=window.topojson.feature(topology,topology.objects.countries);
-  const borders=window.topojson.mesh(topology,topology.objects.countries,(a,b)=>a!==b);
-  shapeLayer.replaceChildren();
-  countriesGeo.features.forEach(feature=>{
-   const p=svgEl('path',{d:geoPath(feature),'data-country-id':feature.id||''});
-   shapeLayer.appendChild(p);
+(() => {
+  'use strict';
+  const panel = document.querySelector('#domains .world-map-panel');
+  const feed = document.querySelector('#domains .attack-feed');
+  const svg = panel && panel.querySelector('.world-map-svg');
+  if (!panel || !feed || !svg) return;
+
+  const shapeLayer = svg.querySelector('.world-country-shapes');
+  const clock = document.getElementById('attack-feed-live-clock');
+  const regionsNode = document.getElementById('threat-regions');
+  const levelNode = document.getElementById('threat-alert-level');
+  const networkNode = document.getElementById('threat-network-state');
+  const ns = 'http://www.w3.org/2000/svg';
+  const W = 960, H = 480;
+  const countryMeta = {
+    IN:{name:'India',lon:78.96,lat:20.59}, US:{name:'United States',lon:-98.58,lat:39.83},
+    GB:{name:'United Kingdom',lon:-3.44,lat:55.38}, CN:{name:'China',lon:103.82,lat:35.86},
+    RU:{name:'Russia',lon:105.32,lat:61.52}, UA:{name:'Ukraine',lon:31.17,lat:48.38},
+    IL:{name:'Israel',lon:34.85,lat:31.05}, IR:{name:'Iran',lon:53.69,lat:32.43},
+    PK:{name:'Pakistan',lon:69.35,lat:30.38}, JP:{name:'Japan',lon:138.25,lat:36.2},
+    KR:{name:'South Korea',lon:127.98,lat:36.64}, DE:{name:'Germany',lon:10.45,lat:51.17},
+    FR:{name:'France',lon:2.21,lat:46.23}, CA:{name:'Canada',lon:-106.35,lat:56.13},
+    AU:{name:'Australia',lon:133.78,lat:-25.27}, SG:{name:'Singapore',lon:103.82,lat:1.35},
+    BR:{name:'Brazil',lon:-51.93,lat:-14.24}, ZA:{name:'South Africa',lon:22.94,lat:-30.56},
+    NG:{name:'Nigeria',lon:8.68,lat:9.08}, KE:{name:'Kenya',lon:37.91,lat:-0.02},
+    MX:{name:'Mexico',lon:-102.55,lat:23.63}, AR:{name:'Argentina',lon:-63.62,lat:-38.42},
+    ID:{name:'Indonesia',lon:113.92,lat:-0.79}, TR:{name:'Türkiye',lon:35.24,lat:38.96},
+    NL:{name:'Netherlands',lon:5.29,lat:52.13}, ES:{name:'Spain',lon:-3.75,lat:40.46},
+    IT:{name:'Italy',lon:12.57,lat:41.87}, PL:{name:'Poland',lon:19.15,lat:51.92},
+    TW:{name:'Taiwan',lon:120.96,lat:23.7}, NZ:{name:'New Zealand',lon:174.89,lat:-40.9},
+    AE:{name:'United Arab Emirates',lon:53.85,lat:23.42}, SA:{name:'Saudi Arabia',lon:45.08,lat:23.89},
+    PH:{name:'Philippines',lon:121.77,lat:12.88}, VN:{name:'Vietnam',lon:108.28,lat:14.06},
+    TH:{name:'Thailand',lon:100.99,lat:15.87}, EG:{name:'Egypt',lon:30.8,lat:26.82},
+    SE:{name:'Sweden',lon:18.64,lat:60.13}, CH:{name:'Switzerland',lon:8.23,lat:46.82},
+    BE:{name:'Belgium',lon:4.47,lat:50.5}, AT:{name:'Austria',lon:14.55,lat:47.52}
+  };
+  let projection = null, pathGenerator = null, signals = [], stories = [], mapLoaded = false, refreshing = false;
+  const nowClock = () => new Intl.DateTimeFormat(undefined,{hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).format(new Date());
+  const el = (tag, attrs={}) => { const node=document.createElementNS(ns,tag); Object.entries(attrs).forEach(([k,v])=>node.setAttribute(k,String(v))); return node; };
+  const safeUrl = value => { try { const u=new URL(value,location.href); return u.protocol==='https:' && u.hostname ? u.href : ''; } catch (_) { return ''; } };
+  const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const dateOf = item => { const d=new Date(item.published || item.feedDate || ''); return Number.isNaN(d.getTime())?null:d; };
+  const age = item => { const d=dateOf(item); if(!d)return 'date unverified'; const mins=Math.max(0,Math.floor((Date.now()-d.getTime())/60000)); return mins<1?'just now':mins<60?mins+'m ago':mins<1440?Math.floor(mins/60)+'h ago':Math.floor(mins/1440)+'d ago'; };
+  function project(lon,lat) {
+    if(projection){ const p=projection([lon,lat]); if(p && Number.isFinite(p[0]) && Number.isFinite(p[1])) return p; }
+    return [(lon+180)/360*W, (90-lat)/180*H];
+  }
+  function vanillaRingPath(ring) {
+    let d='', prev=null;
+    for(const coord of ring){
+      const lon=coord[0],lat=coord[1],p=project(lon,lat);
+      if(!Number.isFinite(p[0])||!Number.isFinite(p[1]))continue;
+      if(!prev || Math.abs(lon-prev[0])>180) d+='M'+p[0].toFixed(2)+','+p[1].toFixed(2);
+      else d+='L'+p[0].toFixed(2)+','+p[1].toFixed(2);
+      prev=coord;
+    }
+    return d+'Z';
+  }
+  function vanillaGeometryPath(geometry) {
+    if(!geometry)return '';
+    if(geometry.type==='Polygon')return geometry.coordinates.map(vanillaRingPath).join('');
+    if(geometry.type==='MultiPolygon')return geometry.coordinates.map(poly=>poly.map(vanillaRingPath).join('')).join('');
+    return '';
+  }
+  function featurePath(feature) { return pathGenerator ? pathGenerator(feature) : vanillaGeometryPath(feature.geometry); }
+  function renderMap(geo) {
+    if(window.d3 && typeof window.d3.geoNaturalEarth1==='function'){
+      projection=window.d3.geoNaturalEarth1().fitExtent([[10,10],[W-10,H-10]],geo);
+      pathGenerator=window.d3.geoPath(projection);
+    }
+    shapeLayer.replaceChildren();
+    const frag=document.createDocumentFragment();
+    (geo.features||[]).forEach(feature=>{
+      const d=featurePath(feature);
+      if(!d)return;
+      const name=feature.properties && (feature.properties.name || feature.properties.ADMIN || feature.properties.name_en) || 'Country';
+      frag.appendChild(el('path',{d,'data-country-name':name,'aria-label':name}));
+    });
+    shapeLayer.appendChild(frag);
+    if(!shapeLayer.children.length)throw new Error('No country shapes were rendered');
+    mapLoaded=true;
+    panel.classList.add('map-loaded');
+    panel.classList.remove('map-data-fallback');
+    drawNewsDots();
+  }
+  function currentCountries() {
+    const seen=new Map();
+    signals.forEach(s=>{
+      const code=String(s.country||'').toUpperCase();
+      if(countryMeta[code]&&!seen.has(code))seen.set(code,{...countryMeta[code],code,signal:s});
+    });
+    return Array.from(seen.values());
+  }
+  function markerPoint(country) {
+    const base=project(country.lon,country.lat);
+    // Keep random movement close to the reported country; never draw a route line.
+    const spread=['RU','US','CA','CN','BR','AU'].includes(country.code)?12:5.5;
+    return [Math.max(8,Math.min(W-8,base[0]+(Math.random()-.5)*spread*2)),Math.max(8,Math.min(H-8,base[1]+(Math.random()-.5)*spread*2))];
+  }
+  function drawNewsDots() {
+    if(!mapLoaded)return;
+    svg.querySelector('.news-country-dots')?.remove();
+    const layer=el('g',{class:'news-country-dots','aria-label':'Country markers from public cyber news'});
+    svg.appendChild(layer);
+    const countries=currentCountries();
+    if(!countries.length){
+      panel.classList.add('no-news-country-signals');
+      updateStatus();
+      return;
+    }
+    panel.classList.remove('no-news-country-signals');
+    // A handful of independent dots; there are deliberately no connecting lines.
+    const count=Math.min(12,Math.max(5,countries.length+2));
+    for(let i=0;i<count;i++){
+      const country=countries[Math.floor(Math.random()*countries.length)];
+      const [x,y]=markerPoint(country);
+      const dot=el('circle',{cx:x,cy:y,r:3.4+Math.random()*1.8,class:'news-attack-dot',fill:'#ff304f','data-country':country.code,'aria-label':'News mention: '+country.name});
+      const halo=el('circle',{cx:x,cy:y,r:7,class:'news-attack-halo','data-country':country.code});
+      layer.append(halo,dot);
+      moveDot(dot,halo,countries,1800+Math.random()*3200);
+    }
+    updateStatus();
+  }
+  function moveDot(dot,halo,countries,delay) {
+    window.setTimeout(()=>{
+      if(!dot.isConnected)return;
+      const options=countries.filter(c=>c.code!==dot.dataset.country);
+      const target=options.length?options[Math.floor(Math.random()*options.length)]:countries[Math.floor(Math.random()*countries.length)];
+      if(!target)return;
+      const [x0,y0]=[Number(dot.getAttribute('cx')),Number(dot.getAttribute('cy'))];
+      const [x1,y1]=markerPoint(target);
+      const start=performance.now(),duration=1600+Math.random()*1800;
+      dot.dataset.country=target.code;halo.dataset.country=target.code;
+      function step(now){
+        if(!dot.isConnected)return;
+        const t=Math.min(1,(now-start)/duration),e=t*t*(3-2*t);
+        const x=x0+(x1-x0)*e,y=y0+(y1-y0)*e;
+        dot.setAttribute('cx',x);dot.setAttribute('cy',y);halo.setAttribute('cx',x);halo.setAttribute('cy',y);
+        dot.setAttribute('opacity',String(.4+.6*Math.sin(Math.PI*t)));
+        halo.setAttribute('opacity',String(.7*(1-t)));
+        if(t<1)requestAnimationFrame(step);
+        else{dot.setAttribute('opacity','1');halo.setAttribute('opacity','.75');moveDot(dot,halo,countries,700+Math.random()*1800);}
+      }
+      requestAnimationFrame(step);
+    },delay);
+  }
+  function renderFeed() {
+    if(!feed)return;
+    const source=stories.filter(s=>Array.isArray(s.countries)&&s.countries.length).slice(0,5);
+    const rows=(source.length?source:stories.slice(0,5));
+    feed.replaceChildren();
+    if(!rows.length){
+      const empty=document.createElement('div');empty.className='attack-feed-empty';empty.textContent='Waiting for the next published cyber-news update…';feed.appendChild(empty);return;
+    }
+    rows.forEach(item=>{
+      const row=document.createElement('article');row.className='attack-feed-row is-entering';
+      const dot=document.createElement('span');dot.className='attack-feed-dot';dot.setAttribute('aria-hidden','true');
+      const content=document.createElement('div');content.className='attack-feed-story';
+      const link=document.createElement('a');link.href=safeUrl(item.url)||'#';link.target='_blank';link.rel='noopener noreferrer';link.textContent=item.title||'Cybersecurity report';
+      const meta=document.createElement('small');
+      const countryNames=(item.countries||[]).map(code=>countryMeta[code]?.name).filter(Boolean);
+      meta.textContent=[item.source||'Public news source',countryNames.length?countryNames.join(', ')+' mentioned':'no country identified',age(item)].join(' · ');
+      content.append(link,meta);row.append(dot,content);feed.appendChild(row);
+    });
+  }
+  function updateStatus() {
+    const countries=currentCountries();
+    if(clock)clock.textContent=nowClock();
+    if(regionsNode)regionsNode.textContent=String(countries.length).padStart(2,'0')+' IN NEWS';
+    if(levelNode)levelNode.textContent=String(signals.length).padStart(2,'0')+' REPORTS';
+    if(networkNode)networkNode.textContent=signals.length?'RSS UPDATED':'WAITING';
+    const status=panel.querySelector('.world-map-status');
+    if(status)status.lastChild.textContent=signals.length?' NEWS-LINKED COUNTRIES':' WAITING FOR COUNTRY NEWS';
+  }
+  async function loadNews() {
+    if(refreshing)return;
+    refreshing=true;
+    try{
+      const response=await fetch('data/threat-news.json?ts='+Date.now(),{cache:'no-store'});
+      if(!response.ok)throw new Error('News JSON unavailable');
+      const payload=await response.json();
+      stories=Array.isArray(payload.stories)?payload.stories.filter(s=>s&&typeof s.title==='string'&&safeUrl(s.url)): [];
+      signals=Array.isArray(payload.mapSignals)?payload.mapSignals.filter(s=>countryMeta[String(s.country||'').toUpperCase()]&&safeUrl(s.url)): [];
+      // Backward compatibility while the hourly GitHub Action refreshes the existing feed.
+      if(!signals.length){
+        signals=stories.flatMap(s=>(Array.isArray(s.countries)?s.countries:[]).map(code=>({country:code,title:s.title,url:s.url,source:s.source,published:s.published,feedDate:s.feedDate,categories:s.categories})));
+      }
+      renderFeed();updateStatus();
+      if(mapLoaded)drawNewsDots();
+      const note=panel.querySelector('.threat-feed-note');
+      if(note)note.textContent='Country dots reflect countries explicitly mentioned in public cyber-news reports. They do not prove attack origin or represent a live sensor network.';
+    }catch(error){
+      if(networkNode)networkNode.textContent='FEED OFFLINE';
+      const note=panel.querySelector('.threat-feed-note');
+      if(note)note.textContent='News feed temporarily unavailable. The map remains local; country markers will resume when the news feed is reachable.';
+    }finally{refreshing=false;}
+  }
+  async function loadMap(){
+    try{
+      const response=await fetch('data/world.geojson?map=local-v2',{cache:'force-cache'});
+      if(!response.ok)throw new Error('Local country GeoJSON unavailable');
+      const geo=await response.json();
+      if(!geo||geo.type!=='FeatureCollection'||!Array.isArray(geo.features))throw new Error('Invalid country GeoJSON');
+      renderMap(geo);
+    }catch(error){
+      panel.classList.add('map-data-fallback');
+      const status=panel.querySelector('.world-map-status');
+      if(status)status.lastChild.textContent=' MAP DATA UNAVAILABLE';
+      console.error('[CWO Threat Monitor] Local world map failed:',error);
+    }
+  }
+  // The map data is same-origin, so the site's strict connect-src policy allows it.
+  loadMap();loadNews();
+  window.setInterval(()=>{if(clock)clock.textContent=nowClock();},1000);
+  window.setInterval(loadNews,60000);
+  window.addEventListener('cwo:scene-destination',event=>{
+    if(event.detail&&event.detail.key==='domains'){panel.classList.add('is-rescanning');setTimeout(()=>panel.classList.remove('is-rescanning'),1000);loadNews();}
   });
-  const borderLayer=svgEl('path',{d:geoPath(borders),class:'world-country-borders',fill:'none','pointer-events':'none',stroke:'#b4fff9','stroke-opacity':'.62','stroke-width':'.7','vector-effect':'non-scaling-stroke'});
-  const equator=mapSvg.querySelector('.world-equator');
-  mapSvg.insertBefore(borderLayer,equator||mapSvg.firstChild);
-  // Replace the old illustrative, fixed attack arcs/dots with live random routes.
-  mapSvg.querySelector('.world-attack-paths')?.remove();
-  mapSvg.querySelector('.world-attack-points')?.remove();
-  panel.classList.remove('map-data-fallback');
-  startLiveRoutes();
- }).catch(()=>{
-  mapReady=false;renderFallbackMap();
-  // Keep the map animated even if the detailed boundary CDN is temporarily unavailable.
-  startLiveRoutes();
-  if(mapAttempt<30){mapAttempt++;setTimeout(renderAccurateWorldMap,4000);}
- });
-}
-function tick(){
- if(clock)clock.textContent=nowClock();
- const row=makeRow();feed.append(row);
- while(feed.children.length>5)feed.firstElementChild.remove();
- if(Math.random()<.28){row.classList.add('is-glitching');setTimeout(()=>row.classList.remove('is-glitching'),260);}
- if(Math.random()<.23){panel.classList.add('is-glitching');setTimeout(()=>panel.classList.remove('is-glitching'),180+Math.random()*180);}
- if(Math.random()<.18){panel.classList.add('is-rescanning');setTimeout(()=>panel.classList.remove('is-rescanning'),1200);}
- if(regions)regions.textContent=pad(4+Math.floor(Math.random()*9))+' TRACKED';
- if(level)level.textContent=['ELEVATED','HIGH','GUARDED','ELEVATED'][Math.floor(Math.random()*4)];
- if(network)network.textContent=['SCANNING','ANALYSING','MONITORING'][Math.floor(Math.random()*3)];
-}
-function refresh(){
- feed.replaceChildren();for(let i=0;i<4;i++)feed.appendChild(makeRow());
- if(clock)clock.textContent=nowClock();
- panel.classList.remove('is-rescanning');void panel.offsetWidth;panel.classList.add('is-rescanning');
-}
-renderAccurateWorldMap();refresh();
-window.setInterval(tick,1800+Math.random()*650);
-window.addEventListener('cwo:scene-destination',event=>{if(event.detail&&event.detail.key==='domains'){panel.classList.add('is-rescanning');setTimeout(()=>panel.classList.remove('is-rescanning'),1300);}});
-window.addEventListener('cwo:scene-reset',refresh);
+  window.addEventListener('cwo:scene-reset',loadNews);
 })();
