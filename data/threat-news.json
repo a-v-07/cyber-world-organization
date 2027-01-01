@@ -1,13 +1,8 @@
 {
-  "generatedAt": "2027-01-01T23:55:27.713630Z",
+  "generatedAt": "2027-01-01T23:55:56.266468Z",
   "nextScheduledUpdate": "2027-01-02T00:00:00Z",
   "updateFrequency": "every 30 minutes; browser checks every 60 seconds",
   "sourcesChecked": [
-    {
-      "name": "NCSC UK",
-      "status": "ok",
-      "items": 0
-    },
     {
       "name": "BleepingComputer",
       "status": "ok",
@@ -19,19 +14,9 @@
       "items": 2
     },
     {
-      "name": "The Hacker News",
+      "name": "NCSC UK",
       "status": "ok",
-      "items": 48
-    },
-    {
-      "name": "SecurityWeek",
-      "status": "ok",
-      "items": 9
-    },
-    {
-      "name": "SANS Internet Storm Center",
-      "status": "ok",
-      "items": 3
+      "items": 0
     },
     {
       "name": "Canadian Centre for Cyber Security",
@@ -39,19 +24,24 @@
       "items": 50
     },
     {
-      "name": "JPCERT/CC English",
-      "status": "ok",
-      "items": 1
-    },
-    {
       "name": "CERT/CC Vulnerability Notes",
       "status": "ok",
       "items": 4
     },
     {
-      "name": "Ars Technica Security",
+      "name": "JPCERT/CC English",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "name": "SANS Internet Storm Center",
       "status": "ok",
       "items": 3
+    },
+    {
+      "name": "The Hacker News",
+      "status": "ok",
+      "items": 48
     },
     {
       "name": "PortSwigger Research",
@@ -59,22 +49,17 @@
       "items": 1
     },
     {
-      "name": "HKCERT Security Bulletins",
+      "name": "SecurityWeek",
       "status": "ok",
-      "items": 20
+      "items": 9
+    },
+    {
+      "name": "Ars Technica Security",
+      "status": "ok",
+      "items": 3
     },
     {
       "name": "CERT-EU Advisories",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "name": "CERT Polska",
-      "status": "ok",
-      "items": 19
-    },
-    {
-      "name": "NCSC Netherlands",
       "status": "ok",
       "items": 2
     },
@@ -84,9 +69,19 @@
       "items": 14
     },
     {
-      "name": "Google News · CISA advisories",
+      "name": "HKCERT Security Bulletins",
       "status": "ok",
-      "items": 4
+      "items": 20
+    },
+    {
+      "name": "NCSC Netherlands",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "CERT Polska",
+      "status": "ok",
+      "items": 19
     },
     {
       "name": "Google News · phishing & financial fraud",
@@ -99,17 +94,12 @@
       "items": 4
     },
     {
-      "name": "Google News · OT / ICS security",
+      "name": "Google News · CISA advisories",
       "status": "ok",
-      "items": 0
+      "items": 4
     },
     {
       "name": "Google News · botnets & malware",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "name": "Google News · data exposure & identity",
       "status": "ok",
       "items": 0
     },
@@ -119,9 +109,9 @@
       "items": 9
     },
     {
-      "name": "Google News · vulnerabilities",
+      "name": "Google News · data exposure & identity",
       "status": "ok",
-      "items": 2
+      "items": 0
     },
     {
       "name": "Google News · incidents",
@@ -134,19 +124,14 @@
       "items": 4
     },
     {
-      "name": "Google News · Asia Pacific",
+      "name": "Google News · OT / ICS security",
       "status": "ok",
-      "items": 4
+      "items": 0
     },
     {
-      "name": "Google News · US incidents",
-      "status": "ok",
-      "items": 5
-    },
-    {
-      "name": "Google News · Europe",
-      "status": "ok",
-      "items": 12
+      "name": "Google News · vulnerabilities",
+      "status": "unavailable",
+      "items": 0
     },
     {
       "name": "Google News · Africa",
@@ -154,9 +139,14 @@
       "items": 0
     },
     {
-      "name": "Google News · Latin America",
+      "name": "Google News · Europe",
       "status": "ok",
-      "items": 0
+      "items": 12
+    },
+    {
+      "name": "Google News · US incidents",
+      "status": "ok",
+      "items": 5
     },
     {
       "name": "Google News · global incidents",
@@ -164,19 +154,9 @@
       "items": 14
     },
     {
-      "name": "Google News · CERT-In source search",
+      "name": "Google News · Latin America",
       "status": "ok",
-      "items": 4
-    },
-    {
-      "name": "Google News · Canada / Oceania",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "name": "Google News · EU source search",
-      "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "name": "Google News · Middle East",
@@ -184,24 +164,19 @@
       "items": 0
     },
     {
+      "name": "Google News · EU source search",
+      "status": "ok",
+      "items": 1
+    },
+    {
       "name": "Google News · Australia source search",
       "status": "ok",
       "items": 3
     },
     {
-      "name": "Google News · cloud / identity incidents",
+      "name": "Google News · CERT-In source search",
       "status": "ok",
-      "items": 2
-    },
-    {
-      "name": "Google News · OT / ICS incidents",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "name": "Google News · dark web public reporting",
-      "status": "ok",
-      "items": 2
+      "items": 4
     },
     {
       "name": "Google News · UK source search",
@@ -209,14 +184,19 @@
       "items": 0
     },
     {
-      "name": "Google News · underground credential markets",
+      "name": "Google News · Canada / Oceania",
       "status": "ok",
-      "items": 3
+      "items": 1
     },
     {
-      "name": "Google News · APT / threat actors",
-      "status": "ok",
+      "name": "Google News · OT / ICS incidents",
+      "status": "unavailable",
       "items": 0
+    },
+    {
+      "name": "Google News · cloud / identity incidents",
+      "status": "ok",
+      "items": 2
     },
     {
       "name": "Zero Day Initiative Advisories",
@@ -224,9 +204,29 @@
       "items": 0
     },
     {
+      "name": "Google News · dark web public reporting",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "name": "Google News · APT / threat actors",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google News · underground credential markets",
+      "status": "ok",
+      "items": 2
+    },
+    {
       "name": "Google News · RCE / CVE vulnerabilities",
       "status": "ok",
       "items": 11
+    },
+    {
+      "name": "Google News · Asia Pacific",
+      "status": "ok",
+      "items": 4
     }
   ],
   "mapSignals": [
@@ -2261,21 +2261,6 @@
       "affectedOrganization": "Apple"
     },
     {
-      "title": "Top Dark Web Telegram Groups & Channels 2026 - SOCRadar",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeDRBQUJsdklRa1IxSEZBOFNUYjh5ZW8xOHN6Y0E5SFBqb1FuOXQyZUZVMF9ja1p5RGU0ajVfX2dwUEtOZGt0MjVNSXZXRDNrcWxxTFZySXJ1TVRQQXFFRGJCeVRKVnhoX0lzbWRaazZObzdPaUtoWDdTS29fel9Zd0NHekQzQQ?oc=5",
-      "source": "Google News · dark web public reporting",
-      "summary": "Top Dark Web Telegram Groups & Channels 2026 SOCRadar",
-      "published": null,
-      "feedDate": "2026-12-28T14:03:58Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Telegram"
-    },
-    {
       "title": "Vulnerabilities in Invoice Ninja software",
       "url": "https://cert.pl/en/posts/2026/12/CVE-2026-153756/",
       "source": "CERT Polska",
@@ -2682,21 +2667,6 @@
       "affectedOrganization": "Organization not named in source"
     },
     {
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw - The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHJZM0JZUTdEOG51LVkteVM1R0duTU1yTzJleVEwdWoxMndvNjBRVmpVb1lDTjJ2LWtXTjdDN2U0TDRhcjZiNjRPWThLVUhIUGZHaXp0N3ZkV0ZXT1VlTlQyZTg5X1h3OVBOTy00cWM2c0tvcVRIMVRZSE9ZLUkxQzdRUUQ?oc=5",
-      "source": "Google News · vulnerabilities",
-      "summary": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw The Hacker News",
-      "published": null,
-      "feedDate": "2026-12-24T09:24:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
       "title": "Yodeck Breach: When a Signage SaaS Pushes Code to Every Screen - Cloud Security Alliance (CSA)",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORGl6c2dPZEYyM21qaHpDcWR4T0xITWR3emgwNUdrUmNCTDFoX05BVFdBWTRFNHltZV9DaDVpVDYyWGUzeEVOUE5hUlp3N1RyQS0tcFpjS2x2b1JKVjNqSzJxbTltUHVULURNQUNKU25RYVBSX3ZVY25XdjM2SVNRMC1sRlRjWld1NHJQYnBqQ1RuT3dSRU5BV0xpeG11dGtqOWVCLVNDcTYweUFZRkE?oc=5",
       "source": "Google News · cloud & supply chain",
@@ -2818,21 +2788,6 @@
       "affectedOrganization": "CERT-In"
     },
     {
-      "title": "ServiceNow AI Platform: critical flaw and active attacks - KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUzBoRmpxMWdNRG9fWm1HdF9jT0VaYVNlb1JYcExSVVNjRmZTYVItMHQzVDFrWTZXZVRLejQ4QmlnVDdGLXBGdWRJMTc3ZXd2NEFBSVFaWXhGVmZEUjI0YWFweHhoallrTi1LZXdjdzc3S1BESGxXcTEtV3YwUHZvZ19BOG9BZl90SjhzUTFNT3NLQUlsM0dGNDdMamRSWHBONG1zVjJLbFE0WVlpXzQ2UUdJTWcyWHBkS2JVTA?oc=5",
-      "source": "Google News · CISA advisories",
-      "summary": "ServiceNow AI Platform: critical flaw and active attacks KarloBag.eu",
-      "published": null,
-      "feedDate": "2026-12-23T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "ServiceNow"
-    },
-    {
       "title": "Deleted Isn’t Revoked: December’s Provider Breaches and Customer Credentials - Cloud Security Alliance (CSA)",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX0NKNWlhOWV0bkEyYzBsSU9wYWk0YnRsdVJxN3FTUHRGSDZWQWxSSkpjaXFPYXdRczFDa2EybWc1clo2ckZEMVpfRGs0aWRTOU43NDd1YTVmOG1sTW1RRlR6ZFZhekFWcnZ1bkpfZEhxOVpISjBvRTE3UGw5Tl9uOFp5U2pHRi1XN2g1enZ0a0t1S3cwWVFaLWF4cXZJWXR6SnBKREw2MHF4WXZwUFE?oc=5",
       "source": "Google News · cloud & supply chain",
@@ -2846,6 +2801,21 @@
       "countries": [],
       "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "ServiceNow AI Platform: critical flaw and active attacks - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUzBoRmpxMWdNRG9fWm1HdF9jT0VaYVNlb1JYcExSVVNjRmZTYVItMHQzVDFrWTZXZVRLejQ4QmlnVDdGLXBGdWRJMTc3ZXd2NEFBSVFaWXhGVmZEUjI0YWFweHhoallrTi1LZXdjdzc3S1BESGxXcTEtV3YwUHZvZ19BOG9BZl90SjhzUTFNT3NLQUlsM0dGNDdMamRSWHBONG1zVjJLbFE0WVlpXzQ2UUdJTWcyWHBkS2JVTA?oc=5",
+      "source": "Google News · CISA advisories",
+      "summary": "ServiceNow AI Platform: critical flaw and active attacks KarloBag.eu",
+      "published": null,
+      "feedDate": "2026-12-23T08:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "ServiceNow"
     },
     {
       "title": "Recent Cyber Attacks: Confirmed Incidents (Till Dec 2026) - cyfirma",
@@ -3688,6 +3658,36 @@
       "summary": "Multiple vulnerabilities were identified in PHP. A remote attacker could exploit some of these vulnerabilities to trigger cross-site scripting, denial of service condition, security restriction bypass, sensitive information disclosure, remote code execution and data manipulation on the targeted system. Note: Given... Impact Remote Code Execution Denial of Service Data Manipulation Information Disclosure Security Rest",
       "published": null,
       "feedDate": "2026-12-18T01:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "VMWare Products Multiple Vulnerabilities",
+      "url": "https://www.hkcert.org/security-bulletin/vmware-products-multiple-vulnerabilities_20261218",
+      "source": "HKCERT Security Bulletins",
+      "summary": "Multiple vulnerabilities were identified in VMware products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure, remote code execution and data manipulation on the targeted system. Note: CVE... Impact Remote Code Execution Denial of Service Information Disclosure Elevation of Privil",
+      "published": null,
+      "feedDate": "2026-12-18T01:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Tenable security advisory (AV26-1283)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/tenable-security-advisory-av26-1283",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial number: AV26-1283 Date: December 17, 2026 As of December 17, 2026, Tenable is affected by vulnerabilities in the following product: Security Center Prior to 6.8.0 Prior to 6.9.1 Prior to 6.10.0 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. [R1] Stand-alone Security Patch Available for Tenable Security Center Versi",
+      "published": null,
+      "feedDate": "2026-12-17T20:24:07Z",
       "dateConfidence": "feed",
       "categories": [
         "Vulnerabilities"
