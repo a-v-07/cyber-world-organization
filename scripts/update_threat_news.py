@@ -149,11 +149,11 @@ def attack_classification(title, summary):
     rules = [
         ("Ransomware / extortion", RANSOM),
         ("Phishing / social engineering", re.compile(r"phish|smish|vish|spoof|social engineering", re.I)),
-        ("Financial fraud / scam", FRAUD),
         ("Denial-of-service (DDoS)", re.compile(r"ddos|denial.of.service", re.I)),
-        ("Malware / credential theft", re.compile(r"malware|trojan|spyware|botnet|infostealer|credential theft", re.I)),
-        ("Data breach / exposure", re.compile(r"data breach|data leak|exfiltrat|exposed database", re.I)),
-        ("Vulnerability / security advisory", VULN),
+        ("Malware / credential theft", re.compile(r"malware|trojan|spyware|botnet|infostealer|credential theft|exploit kit", re.I)),
+        ("Data breach / exposure", re.compile(r"data breach|data leak|exfiltrat|exposed database|breach exposes|records exposed", re.I)),
+        ("Vulnerability / security advisory", re.compile(r"vulnerab|CVE-\\d{4}-\\d+|security flaw|security advisory|actively exploited|exploit kit|zero.day|patch|advisory", re.I)),
+        ("Financial fraud / scam", re.compile(r"\\b(?:financial fraud|bank fraud|payment fraud|investment scam|cyber fraud|phishing scam|fraud scheme|scam campaign|fraudsters|scammers)\\b", re.I)),
         ("Cybercrime investigation", INVEST),
     ]
     for label, pattern in rules:
