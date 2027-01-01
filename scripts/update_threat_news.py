@@ -152,8 +152,8 @@ def attack_classification(title, summary):
         ("Denial-of-service (DDoS)", re.compile(r"ddos|denial.of.service", re.I)),
         ("Malware / credential theft", re.compile(r"malware|trojan|spyware|botnet|infostealer|credential theft|exploit kit", re.I)),
         ("Data breach / exposure", re.compile(r"data breach|data leak|exfiltrat|exposed database|breach exposes|records exposed", re.I)),
-        ("Vulnerability / security advisory", re.compile(r"vulnerab|CVE-\\d{4}-\\d+|security flaw|security advisory|actively exploited|exploit kit|zero.day|patch|advisory", re.I)),
-        ("Financial fraud / scam", re.compile(r"\\b(?:financial fraud|bank fraud|payment fraud|investment scam|cyber fraud|phishing scam|fraud scheme|scam campaign|fraudsters|scammers)\\b", re.I)),
+        ("Vulnerability / security advisory", re.compile(r"vulnerab|CVE-\d{4}-\d+|security flaw|security advisory|actively exploited|exploit kit|zero.day|patch|advisory", re.I)),
+        ("Financial fraud / scam", re.compile(r"\b(?:financial fraud|bank fraud|payment fraud|investment scam|cyber fraud|fraud scheme|scam campaign|fraudsters|scammers)\b", re.I)),
         ("Cybercrime investigation", INVEST),
     ]
     for label, pattern in rules:
@@ -163,16 +163,22 @@ def attack_classification(title, summary):
 
 def affected_organization(title, summary):
     blob = title + " " + summary
-    patterns = [
-        r"\b(?:HDFC Bank|ICICI Bank|State Bank of India|SBI|Axis Bank|Bank of Baroda|Punjab National Bank|Canara Bank|Kotak Mahindra Bank|Paytm|PhonePe|Google Pay|NPCI|RBI|CERT-In|CISA|Microsoft|Apple|Google|Amazon Web Services|AWS|Cloudflare|Cisco|Fortinet|Palo Alto Networks|Ivanti|ServiceNow|Oracle|SAP|Adobe|Meta|Facebook|WhatsApp|Telegram|Salesforce|Okta|Snowflake|CrowdStrike|MGM Resorts|Change Healthcare|UnitedHealth Group|Marriott|Toyota|Qantas|British Airways|NHS|European Commission|Shawnee|Wyoming|Virginia)\b",
-        r"\b([A-Z][A-Za-z0-9&.'-]*(?:\s+[A-Z][A-Za-z0-9&.'-]*){0,4}\s+(?:Bank|Hospital|University|Agency|Ministry|Department|Council|Authority|Airport|Airlines|Telecom|Health|Insurance|Police|City|County|District))\b",
-    ]
-    for pattern in patterns:
-        match = re.search(pattern, blob, re.I if "HDFC Bank" in pattern else 0)
-        if match:
-            name = match.group(0).strip()
-            return "State Bank of India" if name.upper() == "SBI" else ("Amazon Web Services" if name.upper() == "AWS" else name)
-    return "Not identified in report"
+    known = re.compile(r"\b(?:HDFC Bank|ICICI Bank|State Bank of India|SBI|Axis Bank|Bank of Baroda|Punjab National Bank|Canara Bank|Kotak Mahindra Bank|Paytm|PhonePe|Google Pay|NPCI|RBI|CERT-In|CISA|Microsoft|Apple|Google|Amazon Web Services|AWS|Cloudflare|Cisco|Fortinet|Palo Alto Networks|Ivanti|ServiceNow|Oracle|SAP|Adobe|Meta|Facebook|WhatsApp|Telegram|Salesforce|Okta|Snowflake|CrowdStrike|MGM Resorts|Change Healthcare|UnitedHealth Group|Marriott|Toyota|Qantas|British Airways|NHS|European Commission|ProjectDiscovery|Anthropic|Sift|Foxit|Zapier|Chemist Warehouse|HaloPSA|iOS|iPhone|Android|Windows|Linux|Chrome|Firefox)\b", re.I)
+    match = known.search(blob)
+    if match:
+        name = match.group(0).strip()
+        aliases = {"sbi": "State Bank of India", "aws": "Amazon Web Services", "ios": "iOS / iPhone users", "iphone": "iOS / iPhone users"}
+        return aliases.get(name.lower(), name)
+    lead = re.match(r"^([A-Z][A-Za-z0-9&.'’-]*(?:\s+[A-Z][A-Za-z0-9&.'’-]*){0,3})(?=\s+(?:Confirms|Admits|Reports|Discloses|Says|Suffers|Breach|Hack|Warns|Urges|Fixes|Patches|Exposes|Faces|Investigates|Targets|Launches|Finds|Reveals|Orders|Pushes|Own|Hit|Shuts|Affected|Customers|Users)\b)", title)
+    if lead and lead.group(1).lower() not in {"new year", "security researchers", "cybersecurity researchers", "new ios"}:
+        return lead.group(1).strip()
+    institution = re.search(r"\b([A-Z][A-Za-z0-9&.'’-]*(?:\s+[A-Z][A-Za-z0-9&.'’-]*){0,4}\s+(?:Bank|Hospital|University|Agency|Ministry|Department|Council|Authority|Airport|Airlines|Telecom|Health|Insurance|Police|City|County|District))\b", blob)
+    if institution:
+        return institution.group(1).strip()
+    if re.search(r"\b(?:iOS|iPhone|Android|Windows|Linux|Chrome|Firefox)\b", blob, re.I):
+        return "Affected platform / users"
+    return "Organization not named in source"
+
 def fetch(url):
     request = urllib.request.Request(url, headers=HEADERS)
     with urllib.request.urlopen(request, timeout=18) as response:
