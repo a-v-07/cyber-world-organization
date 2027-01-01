@@ -3034,3 +3034,56 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
   #domains .threat-readouts strong{font-size:8px!important}
   #domains .threat-feed-note{font-size:6.5px!important}
 }
+
+
+/* Threatscape alert hierarchy: compact feed, one-at-a-time urgency, severity-coloured map signals. */
+#domains .threat-console{
+  width:clamp(330px,34vw,440px)!important;
+  max-width:calc(100vw - 34px)!important;
+  padding:13px!important;
+  border-radius:17px!important;
+}
+#domains .world-map-panel{
+  height:clamp(128px,11vw,150px)!important;
+  min-height:128px!important;max-height:150px!important;
+  margin:7px 0!important;
+}
+#domains .attack-feed{
+  height:clamp(100px,12vh,124px)!important;
+  min-height:100px!important;max-height:124px!important;
+}
+#domains .attack-feed-table-head,#domains .attack-feed-row{
+  grid-template-columns:minmax(55px,.72fr) minmax(60px,.75fr) minmax(110px,1.8fr) minmax(45px,.55fr)!important;
+  gap:5px!important;
+}
+#domains .attack-feed-row{min-height:27px!important;padding:4px 6px!important}
+#domains .attack-feed-detail{font-size:6.5px!important;-webkit-line-clamp:2}
+#domains .attack-feed-country,#domains .attack-feed-ip,#domains .attack-feed-severity{font-size:6.5px!important}
+#domains .severity-red{color:#ff304f!important}
+#domains .severity-orange{color:#ff963b!important}
+#domains .severity-yellow{color:#ffd34d!important}
+#domains .news-attack-dot.severity-red{fill:#ff304f!important;stroke:#ffe5e9!important}
+#domains .news-attack-dot.severity-orange{fill:#ff963b!important;stroke:#fff0df!important}
+#domains .news-attack-dot.severity-yellow{fill:#ffd34d!important;stroke:#fff8d5!important}
+#domains .news-attack-halo.severity-red{stroke:#ff304f!important}
+#domains .news-attack-halo.severity-orange{stroke:#ff963b!important}
+#domains .news-attack-halo.severity-yellow{stroke:#ffd34d!important}
+#domains .attack-feed-row.urgent-cycle{animation:threat-urgent-cycle 6s linear infinite!important}
+#domains .attack-feed-row.urgent-cycle-1{animation-delay:0s!important}
+#domains .attack-feed-row.urgent-cycle-2{animation-delay:2s!important}
+#domains .attack-feed-row.urgent-cycle-3{animation-delay:4s!important}
+@keyframes threat-urgent-cycle{
+  0%,15%{border-color:rgba(255,70,95,.95)!important;box-shadow:0 0 15px rgba(255,58,83,.24),inset 0 0 10px rgba(255,58,83,.09);background:rgba(88,15,30,.48)!important;filter:brightness(1.25)}
+  16%,100%{border-color:rgba(92,156,203,.12)!important;box-shadow:none;filter:none}
+}
+@media(max-width:1050px){
+ #domains .threat-console{width:min(100%,560px)!important}
+ #domains .world-map-panel{height:clamp(124px,19vw,148px)!important;min-height:124px!important;max-height:148px!important}
+}
+@media(max-width:650px){
+ #domains .threat-console{width:100%!important;max-width:100%!important;padding:10px!important}
+ #domains .world-map-panel{height:clamp(118px,32vw,142px)!important;min-height:118px!important;max-height:142px!important}
+ #domains .attack-feed{height:100px!important;min-height:100px!important;max-height:100px!important}
+ #domains .attack-feed-table-head,#domains .attack-feed-row{grid-template-columns:minmax(48px,.65fr) minmax(50px,.65fr) minmax(85px,1.6fr) minmax(42px,.5fr)!important;gap:4px!important}
+}
+@media(prefers-reduced-motion:reduce){#domains .attack-feed-row.urgent-cycle{animation:none!important}}
