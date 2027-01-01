@@ -93,13 +93,13 @@
     <div class="world-scan-beam" aria-hidden="true"></div>
     <span class="world-map-status"><i></i> GLOBAL SIGNAL SCAN</span>
   </div>
-  <div class="attack-feed-heading"><span>INBOUND ATTACK SIGNALS</span><span class="attack-feed-live">MONITORING <i></i></span></div>
+  <div class="attack-feed-heading"><span>INBOUND ATTACK SIGNALS</span><span class="attack-feed-live"><i></i> LIVE VISUAL FEED <b id="attack-feed-live-clock">00:00:00</b></span></div>
   <div class="attack-feed" aria-live="polite">
     <div class="attack-feed-row"><span class="attack-feed-dot"></span><code>198.51.100.47</code><strong>US → DE</strong><em>Credential probing</em></div>
     <div class="attack-feed-row"><span class="attack-feed-dot"></span><code>203.0.113.233</code><strong>RU → GB</strong><em>Port scanning</em></div>
     <div class="attack-feed-row"><span class="attack-feed-dot"></span><code>192.0.2.91</code><strong>IN → SG</strong><em>Botnet signal</em></div>
   </div>
-  <div class="threat-readouts"><div><small>REGIONS</small><strong>06 TRACKED</strong></div><div><small>ALERTS</small><strong class="rose">ELEVATED</strong></div><div><small>NETWORK</small><strong class="mint">SCANNING</strong></div></div>
+  <div class="threat-readouts"><div><small>REGIONS</small><strong id="threat-regions">06 TRACKED</strong></div><div><small>ALERTS</small><strong class="rose" id="threat-alert-level">ELEVATED</strong></div><div><small>NETWORK</small><strong class="mint" id="threat-network-state">SCANNING</strong></div></div><p class="threat-feed-note">Illustrative signal stream · documentation-range IP addresses · not a verified live incident feed.</p>
 </div>
 <div class="scene-foot"><span>02 <i>/</i> 08</span><span class="foot-line"></span><span>OBSERVE · UNDERSTAND · DEFEND</span></div>
 </section>
@@ -387,4 +387,5 @@
   <p class="cwo-terminal-foot">Website controls only · no server shell access</p>
 </section>
 <script src="js/virtual-terminal.js?v=cwo-cli-20270102" defer></script>
+<script src="js/threat-monitor.js?v=live-visual-feed-20270102" defer></script>
 </body></html>
