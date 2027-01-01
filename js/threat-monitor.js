@@ -158,7 +158,7 @@
       /\b([A-Z][A-Za-z0-9&.'-]*(?:\s+[A-Z][A-Za-z0-9&.'-]*){0,4}\s+(?:Bank|Hospital|University|Agency|Ministry|Department|Council|Authority|Airport|Airlines|Telecom|Health|Insurance|Police|City|County|District))\b/
     ];
     for(const pattern of patterns){const m=text.match(pattern);if(m)return m[0].replace(/\bSBI\b/,'State Bank of India').replace(/\bAWS\b/,'Amazon Web Services');}
-    return 'Not identified in report';
+    return 'Organization not named in source';
   }
   function countryNames(item){
     const codes=Array.isArray(item.countries)?item.countries:(item.country?[item.country]:[]);
