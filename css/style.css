@@ -57,17 +57,9 @@ body:before{z-index:-5;background:
  radial-gradient(ellipse at 78% 72%,rgba(0,102,255,.085),transparent 32%),
  radial-gradient(ellipse at 8% 82%,rgba(255,65,112,.075),transparent 28%),
  linear-gradient(135deg,#02060c 0%,#071326 40%,#08101b 70%,#030911 100%)}
-/* NASA/JWST Helix Nebula texture, colour-graded to CWO's blue-violet cosmic palette.
-   Source image: NASA, ESA, CSA, STScI; processed from the official NASA Science asset. */
-body:after{content:"";position:fixed;inset:-12%;z-index:-4;pointer-events:none;opacity:.48;
- background:
-   linear-gradient(180deg,rgba(3,7,20,.42),rgba(4,8,23,.28) 52%,rgba(3,7,20,.58)),
-   radial-gradient(ellipse at 26% 36%,rgba(31,121,255,.28),transparent 31%),
-   radial-gradient(ellipse at 72% 58%,rgba(67,90,255,.24),transparent 35%),
-   radial-gradient(ellipse at 56% 20%,rgba(255,65,127,.17),transparent 27%),
-   url("https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/01/STScI-01KCMAMZ8ZSMRTR9KKD8Y6EMRJ.png?fit=clip&h=927&w=1280") center/cover no-repeat;
- filter:hue-rotate(185deg) saturate(1.42) contrast(1.08);
- animation:cwo-nebula-drift 58s ease-in-out infinite alternate;transform-origin:center}
+body:after{content:"";position:fixed;inset:-24%;z-index:-4;pointer-events:none;opacity:.66;
+ background:radial-gradient(ellipse at 26% 36%,rgba(31,121,255,.25),transparent 31%),radial-gradient(ellipse at 72% 58%,rgba(67,142,255,.23),transparent 35%),radial-gradient(ellipse at 56% 20%,rgba(255,65,127,.13),transparent 27%),radial-gradient(ellipse at 18% 78%,rgba(28,119,255,.11),transparent 30%),conic-gradient(from 0deg at 50% 50%,transparent 0 12%,rgba(57,136,255,.16) 19%,transparent 28% 42%,rgba(96,160,255,.19) 50%,transparent 59% 72%,rgba(61,139,255,.12) 80%,transparent 89%);
+ filter:blur(78px) saturate(145%);animation:cwo-nebula-drift 46s linear infinite;transform-origin:center}
 
 #starfield{z-index:-3;opacity:.9}
 #cyberverse-canvas{z-index:-2;opacity:1;filter:saturate(1.25) contrast(1.04)}
