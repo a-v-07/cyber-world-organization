@@ -172,7 +172,7 @@
     return 'Location not specified by source';
   }
   function severityText(item){return severityOf(item).label;}
-  function recentStories(){return stories.slice().sort((a,b)=>(dateOf(b)?.getTime()||0)-(dateOf(a)?.getTime()||0)).slice(0,60);}
+  function recentStories(){return stories.slice().sort((a,b)=>(dateOf(b)?.getTime()||0)-(dateOf(a)?.getTime()||0)).slice(0,120);}
   function renderFeed(){
     if(!feed)return;const rows=recentStories();feed.replaceChildren();
     if(!rows.length){const empty=document.createElement('div');empty.className='attack-feed-empty';empty.textContent='Waiting for recent public cyber reports…';feed.appendChild(empty);return;}
@@ -217,7 +217,7 @@
       stories=Array.isArray(payload.stories)?payload.stories.filter(s=>s&&typeof s.title==='string'&&safeUrl(s.url)): [];
       const newestThirty=new Set(stories.slice().sort((a,b)=>(dateOf(b)?.getTime()||0)-(dateOf(a)?.getTime()||0)).slice(0,120).map(s=>s.url));
       signals=Array.isArray(payload.mapSignals)?payload.mapSignals.filter(s=>countryMeta[String(s.country||'').toUpperCase()]&&safeUrl(s.url)&&newestThirty.has(s.url)): [];
-      // Derive markers from countries explicitly mentioned in the same 30 recent reports.
+      // Derive markers from countries explicitly mentioned in the 120 newest reports.
       if(!signals.length){
         signals=stories.filter(s=>newestThirty.has(s.url)).flatMap(s=>(Array.isArray(s.countries)?s.countries:[]).map(code=>({country:code,title:s.title,url:s.url,source:s.source,published:s.published,feedDate:s.feedDate,categories:s.categories})));
       }
