@@ -51,8 +51,9 @@ function renderFallbackMap(){
  'M730 265 L780 250 820 275 830 315 800 345 760 330 740 300Z',
  'M850 355 L885 360 900 380 875 392 850 380Z'
  ];
- paths.forEach(d=>shapeLayer.appendChild(svgEl('path',{d,class:'world-map-fallback-land'})));
+ paths.forEach(d=>shapeLayer.appendChild(svgEl('path',{d,class:'world-map-fallback-land',fill:'rgba(49,157,177,.5)',stroke:'#8efff5','stroke-width':'1.1','stroke-opacity':'.8','stroke-linejoin':'round'})));
  panel.classList.add('map-data-fallback');
+ startLiveRoutes();
 }
 function addLiveRoute(){
  if(!mapSvg)return;
@@ -65,10 +66,10 @@ function addLiveRoute(){
  const lift=Math.min(95,Math.max(22,Math.hypot(dx,dy)*.18));
  const cx=(a[0]+b[0])/2,cy=(a[1]+b[1])/2-lift;
  const d='M'+a[0].toFixed(2)+','+a[1].toFixed(2)+' Q'+cx.toFixed(2)+','+cy.toFixed(2)+' '+b[0].toFixed(2)+','+b[1].toFixed(2);
- const path=svgEl('path',{d,class:'live-attack-route'});
+ const path=svgEl('path',{d,class:'live-attack-route',fill:'none',stroke:'#ff4a64','stroke-width':'1.8','stroke-linecap':'round','stroke-dasharray':'5 6',filter:'drop-shadow(0 0 4px rgba(255,50,79,.95))'});
  routeLayer.appendChild(path);
- const dot=svgEl('circle',{cx:a[0],cy:a[1],r:4.2,class:'live-attack-dot'});
- const halo=svgEl('circle',{cx:a[0],cy:a[1],r:8,class:'live-attack-halo'});
+ const dot=svgEl('circle',{cx:a[0],cy:a[1],r:4.2,class:'live-attack-dot',fill:'#ff334f',stroke:'#fff0f2','stroke-width':'1.2',filter:'drop-shadow(0 0 7px rgba(255,35,65,1))'});
+ const halo=svgEl('circle',{cx:a[0],cy:a[1],r:8,class:'live-attack-halo',fill:'none',stroke:'#ff5068','stroke-width':'1.4',opacity:'.7'});
  dotLayer.append(halo,dot);
  const length=path.getTotalLength(),duration=2600+Math.random()*3600,start=performance.now();
  function animate(now){
