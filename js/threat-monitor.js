@@ -109,7 +109,7 @@
       if(!old)counts.set(code,{count:1,severity,signal:s});
       else {old.count++;if(severity.rank>old.severity.rank){old.severity=severity;old.signal=s;}}
     });
-    const countries=Array.from(counts,([code,data])=>({...countryMeta[code],code,...data}));
+    const countries=Array.from(counts,([code,data])=>({...countryMeta[code],code,...data})).sort((a,b)=>b.count-a.count||b.severity.rank-a.severity.rank||a.name.localeCompare(b.name));
     if(!countries.length){panel.classList.add('no-news-country-signals');updateStatus();return;}
     panel.classList.remove('no-news-country-signals');
     countries.forEach(c=>{
