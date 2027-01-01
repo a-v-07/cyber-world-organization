@@ -2910,6 +2910,12 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
 
 
 /* CWO threat monitor v2: local GeoJSON, news-linked dots only, no route lines. */
+/* Fix the map's actual containing-block height: an absolutely positioned SVG
+   cannot size itself from a parent's min-height alone on all browsers. */
+#domains .world-map-panel{height:clamp(205px,30vw,360px)!important;min-height:205px!important;aspect-ratio:2/1!important;flex:none!important}
+#domains .world-map-svg{height:100%!important;min-height:0!important;inset:0!important}
+@media(max-width:650px){#domains .world-map-panel{height:clamp(205px,54vw,260px)!important;min-height:205px!important;aspect-ratio:auto!important}}
+
 #domains .world-map-panel{position:relative!important;display:block!important;min-height:205px!important;overflow:hidden!important;isolation:isolate!important;background:#03131f!important}
 #domains .world-map-grid{position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none}
 #domains .world-map-svg{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;display:block!important;visibility:visible!important;opacity:1!important;z-index:2!important;overflow:hidden!important}
