@@ -3151,3 +3151,40 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
   }
   #threat-intelligence .intel-stories{padding:0 12px 14px!important}
 }
+
+
+/* FIX 2027-01-02: the report container is an ID (#intel-stories), not a class. */
+#threat-intelligence .threat-intel-shell{
+  display:flex!important;
+  flex-direction:column!important;
+  height:min(82svh,900px)!important;
+  max-height:calc(100svh - 150px)!important;
+  min-height:0!important;
+  overflow:hidden!important;
+}
+#threat-intelligence #intel-stories{
+  display:block!important;
+  flex:1 1 0!important;
+  height:0!important;
+  min-height:180px!important;
+  max-height:none!important;
+  overflow-y:auto!important;
+  overflow-x:hidden!important;
+  overscroll-behavior-y:contain;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:thin;
+  scrollbar-color:rgba(91,157,255,.7) rgba(255,255,255,.04);
+  padding:0 22px 18px!important;
+}
+#threat-intelligence #intel-stories .intel-story{flex:none!important}
+@media(max-width:1050px){
+  #threat-intelligence.experience-scene{height:100svh!important;min-height:100svh!important;overflow-y:auto!important}
+  #threat-intelligence .threat-intel-shell{height:min(82svh,900px)!important;max-height:calc(100svh - 145px)!important}
+}
+@media(max-width:650px){
+  #threat-intelligence .threat-intel-shell{height:min(80svh,900px)!important;max-height:calc(100svh - 135px)!important}
+  #threat-intelligence #intel-stories{padding:0 12px 14px!important;min-height:120px!important}
+}
+/* Make country/organization fields easy to scan on both layouts. */
+#threat-intelligence .intel-context-tags{align-items:stretch}
+#threat-intelligence .intel-context-tag{line-height:1.45;white-space:normal;overflow-wrap:anywhere}
