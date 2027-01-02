@@ -105,8 +105,8 @@ INVEST = re.compile(r"investigat|police|arrest|forensic|law enforcement|prosecut
 # Coordinates are approximate country-centre markers for the visual map only.
 COUNTRY_RULES = [
     ("IN", "India", 78.96, 20.59, r"\bIndia\b|\bIndian\b|\bNew Delhi\b|\bMumbai\b|\bBengaluru\b|\bBangalore\b|\bHyderabad\b|\bChennai\b|\bKolkata\b|\bPune\b|\bGurugram\b|\bNoida\b"),
-    ("US", "United States", -98.58, 39.83, r"\bUnited States\b|\bU\.S\.A?\.?\b|\bAmerican\b|\bU\.S\.-based\b|\bVirginia\b|\bMaryland\b|\bKansas\b|\bWyoming\b|\bMissouri\b|\bCalifornia\b|\bNew York\b|\bTexas\b|\bWashington\b|\bFlorida\b|\bIllinois\b|\bMassachusetts\b|\bPennsylvania\b|\bOhio\b|\bColorado\b|\bOregon\b|\bArizona\b|\bNevada\b|\bMichigan\b|\bNorth Carolina\b|\bSouth Carolina\b|\bTennessee\b|\bKentucky\b|\bIndiana\b|\bAlabama\b|\bMinnesota\b|\bWisconsin\b|\bIowa\b|\bUtah\b|\bOklahoma\b|\bConnecticut\b|\bNew Jersey\b|\bRhode Island\b|\bNew Mexico\b|\bMontana\b|\bIdaho\b|\bMaine\b|\bAlaska\b|\bHawaii\b|\bDelaware\b|\bArkansas\b|\bLouisiana\b|\bVermont\b|\bNew Hampshire\b|\bWest Virginia\b|\bNorth Dakota\b|\bSouth Dakota\b"),
-    ("GB", "United Kingdom", -3.44, 55.38, r"\bUnited Kingdom\b|\bBritain\b|\bBritish\b|\bUK\b|\bNCSC-UK\b"),
+    ("US", "United States", -98.58, 39.83, r"\bUnited States\b|\bU\.S\.A?\b|\bU\.S\.(?=\s|$)|\bUS\b|\bAmerican\b|\bU\.S\.-based\b|\bVirginia\b|\bMaryland\b|\bKansas\b|\bWyoming\b|\bMissouri\b|\bCalifornia\b|\bNew York\b|\bTexas\b|\bWashington\b|\bFlorida\b|\bIllinois\b|\bMassachusetts\b|\bPennsylvania\b|\bOhio\b|\bColorado\b|\bOregon\b|\bArizona\b|\bNevada\b|\bMichigan\b|\bNorth Carolina\b|\bSouth Carolina\b|\bTennessee\b|\bKentucky\b|\bIndiana\b|\bAlabama\b|\bMinnesota\b|\bWisconsin\b|\bIowa\b|\bUtah\b|\bOklahoma\b|\bConnecticut\b|\bNew Jersey\b|\bRhode Island\b|\bNew Mexico\b|\bMontana\b|\bIdaho\b|\bMaine\b|\bAlaska\b|\bHawaii\b|\bDelaware\b|\bArkansas\b|\bLouisiana\b|\bVermont\b|\bNew Hampshire\b|\bWest Virginia\b|\bNorth Dakota\b|\bSouth Dakota\b"),
+    ("GB", "United Kingdom", -3.44, 55.38, r"\bUnited Kingdom\b|\bBritain\b|\bBritish\b|\bUK\b|\bU\.K\.(?=\s|$)|\bEngland\b|\bScotland\b|\bWales\b|\bNCSC-UK\b"),
     ("CN", "China", 103.82, 35.86, r"\bChina\b|\bChinese\b"),
     ("RU", "Russia", 105.32, 61.52, r"\bRussia\b|\bRussian\b"),
     ("UA", "Ukraine", 31.17, 48.38, r"\bUkraine\b|\bUkrainian\b"),
@@ -226,7 +226,7 @@ def attack_classification(title, summary):
 
 def affected_organization(title, summary):
     blob = title + " " + summary
-    known = re.compile(r"\b(?:HDFC Bank|ICICI Bank|State Bank of India|SBI|Axis Bank|Bank of Baroda|Punjab National Bank|Canara Bank|Kotak Mahindra Bank|Paytm|PhonePe|Google Pay|NPCI|RBI|CERT-In|CISA|Microsoft|Apple|Google|Amazon Web Services|AWS|Cloudflare|Cisco|Fortinet|Palo Alto Networks|Ivanti|ServiceNow|Oracle|SAP|Adobe|Meta|Facebook|WhatsApp|Telegram|Salesforce|Okta|Snowflake|CrowdStrike|MGM Resorts|Change Healthcare|UnitedHealth Group|Marriott|Toyota|Qantas|British Airways|NHS|European Commission|ProjectDiscovery|Anthropic|Sift|Foxit|Zapier|Chemist Warehouse|HaloPSA|iOS|iPhone|Android|Windows|Linux|Chrome|Firefox)\b", re.I)
+    known = re.compile(r"\b(?:HDFC Bank|ICICI Bank|State Bank of India|SBI|Axis Bank|Bank of Baroda|Punjab National Bank|Canara Bank|Kotak Mahindra Bank|Paytm|PhonePe|Google Pay|NPCI|RBI|CERT-In|CISA|Microsoft|Apple|Google|Amazon Web Services|AWS|Cloudflare|Cisco|Fortinet|Palo Alto Networks|Ivanti|ServiceNow|Oracle|SAP|Adobe|Meta|Facebook|WhatsApp|Telegram|Salesforce|Okta|Snowflake|CrowdStrike|MGM Resorts|Change Healthcare|UnitedHealth Group|Marriott|Toyota|Qantas|British Airways|NHS|European Commission|ProjectDiscovery|Anthropic|Sift|Foxit|Zapier|Chemist Warehouse|HaloPSA|FBI|NSA|NASA|Europol|Interpol|GitHub|GitLab|OpenAI|Mozilla|NCSC|JPCERT|CERT-EU|iOS|iPhone|Android|Windows|Linux|Chrome|Firefox)\b", re.I)
     match = known.search(blob)
     if match:
         name = match.group(0).strip()
