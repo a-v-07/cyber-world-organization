@@ -231,12 +231,13 @@
     return 'Location unverified — not stated in report';
   }
   function severityText(item){return severityOf(item).label;}
-  function recentStories(){return stories.slice().sort((a,b)=>(dateOf(b)?.getTime()||0)-(dateOf(a)?.getTime()||0)).slice(0,120);}
+  function recentStories(){return stories.slice().sort((a,b)=>(dateOf(b)?.getTime()||0)-(dateOf(a)?.getTime()||0));}
   function renderFeed(){
     if(!feed)return;const rows=recentStories();feed.replaceChildren();
     if(!rows.length){const empty=document.createElement('div');empty.className='attack-feed-empty';empty.textContent='Waiting for recent public cyber reports…';feed.appendChild(empty);return;}
     const head=document.createElement('div');head.className='attack-feed-table-head';
     ['COUNTRY / REGION REPORTED','ATTACK CLASSIFICATION','AFFECTED ORGANIZATION','ASSESSED SEVERITY'].forEach(t=>{const c=document.createElement('span');c.textContent=t;head.appendChild(c);});feed.appendChild(head);
+    const count=document.createElement('div');count.className='attack-feed-count';count.textContent=rows.length+' ARTICLES · SAME FULL FEED AS THREAT INTELLIGENCE';count.setAttribute('aria-live','polite');feed.appendChild(count);
     const track=document.createElement('div');track.className='attack-feed-track';track.setAttribute('aria-label','Continuously scrolling recent cyber reports');
     const addRow=item=>{
       const row=document.createElement('div');row.className='attack-feed-row';
@@ -276,8 +277,10 @@
       if(!response.ok)throw new Error('News JSON unavailable');
       const payload=await response.json();
       stories=Array.isArray(payload.stories)?payload.stories.filter(s=>s&&typeof s.title==='string'&&safeUrl(s.url)): [];
-      const newestThirty=new Set(stories.slice().sort((a,b)=>(dateOf(b)?.getTime()||0)-(dateOf(a)?.getTime()||0)).slice(0,120).map(s=>s.url));
-      const rawSignals=Array.isArray(payload.mapSignals)?payload.mapSignals.filter(s=>safeUrl(s.url)&&newestThirty.has(s.url)):[];
+      // The attack feed and Threat Intelligence page must use the same full story set.
+      // Map signals are a separate, smaller geolocation dataset and are not article counts.
+      const storyUrls=new Set(stories.map(s=>s.url));
+      const rawSignals=Array.isArray(payload.mapSignals)?payload.mapSignals.filter(s=>safeUrl(s.url)&&storyUrls.has(s.url)):[];
       const byUrl=new Map(stories.map(s=>[s.url,s]));
       // Prefer a country explicitly named in the article/feed. If absent, use a known organization's HQ
       // only as a clearly labelled company-context marker; this is not evidence of attack origin.
@@ -292,7 +295,7 @@
         return org.hqCountry?{...story,...s,country:org.country,countryBasis:'company-hq',companyCountry:org.countryName,companyName:org.name,officialDomain:org.officialDomain}: {...story,...s,country:'',countryBasis:'unknown'};
       }).filter(s=>countryMeta[String(s.country||'').toUpperCase()]);
       if(!signals.length){
-        signals=stories.filter(s=>newestThirty.has(s.url)).flatMap(s=>{
+        signals=stories.flatMap(s=>{
           const explicit=(Array.isArray(s.countries)?s.countries:[]).map(v=>String(v).toUpperCase()).find(code=>countryMeta[code]);
           if(explicit)return [{...s,country:explicit,countryBasis:'reported'}];
           const org=organizationDetails(s);
