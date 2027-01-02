@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T00:04:09.646292Z",
-  "nextScheduledUpdate": "2027-01-02T00:30:00Z",
+  "generatedAt": "2027-01-02T04:30:55.349500Z",
+  "nextScheduledUpdate": "2027-01-02T05:00:00Z",
   "updateFrequency": "every 30 minutes; browser checks every 60 seconds",
   "sourcesChecked": [
     {
@@ -14,34 +14,9 @@
       "items": 0
     },
     {
-      "name": "Krebs on Security",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "name": "The Hacker News",
-      "status": "ok",
-      "items": 48
-    },
-    {
-      "name": "Canadian Centre for Cyber Security",
-      "status": "ok",
-      "items": 50
-    },
-    {
       "name": "JPCERT/CC English",
       "status": "ok",
       "items": 1
-    },
-    {
-      "name": "SecurityWeek",
-      "status": "ok",
-      "items": 9
-    },
-    {
-      "name": "SANS Internet Storm Center",
-      "status": "unavailable",
-      "items": 0
     },
     {
       "name": "CERT/CC Vulnerability Notes",
@@ -49,74 +24,14 @@
       "items": 4
     },
     {
-      "name": "Ars Technica Security",
+      "name": "Krebs on Security",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "SANS Internet Storm Center",
       "status": "ok",
       "items": 3
-    },
-    {
-      "name": "PortSwigger Research",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "name": "CERT-EU Advisories",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "name": "Google News · CERT-In advisories",
-      "status": "ok",
-      "items": 14
-    },
-    {
-      "name": "Google News · CISA advisories",
-      "status": "ok",
-      "items": 4
-    },
-    {
-      "name": "NCSC Netherlands",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "name": "Google News · phishing & financial fraud",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "name": "CERT Polska",
-      "status": "ok",
-      "items": 19
-    },
-    {
-      "name": "BSI Germany Advisories",
-      "status": "ok",
-      "items": 9
-    },
-    {
-      "name": "Google News · cloud & supply chain",
-      "status": "ok",
-      "items": 4
-    },
-    {
-      "name": "Google News · OT / ICS security",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "name": "Google News · botnets & malware",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "name": "Google News · data exposure & identity",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "name": "Google News · India & banking",
-      "status": "ok",
-      "items": 4
     },
     {
       "name": "HKCERT Security Bulletins",
@@ -124,9 +39,99 @@
       "items": 20
     },
     {
+      "name": "PortSwigger Research",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "name": "The Hacker News",
+      "status": "ok",
+      "items": 48
+    },
+    {
+      "name": "SecurityWeek",
+      "status": "ok",
+      "items": 9
+    },
+    {
+      "name": "Ars Technica Security",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "name": "Canadian Centre for Cyber Security",
+      "status": "ok",
+      "items": 50
+    },
+    {
+      "name": "Google News · CERT-In advisories",
+      "status": "unavailable",
+      "items": 0
+    },
+    {
+      "name": "CERT Polska",
+      "status": "ok",
+      "items": 19
+    },
+    {
+      "name": "Google News · CISA advisories",
+      "status": "ok",
+      "items": 6
+    },
+    {
+      "name": "CERT-EU Advisories",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "Google News · botnets & malware",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "NCSC Netherlands",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "Google News · cloud & supply chain",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "name": "Google News · phishing & financial fraud",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "Google News · data exposure & identity",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google News · OT / ICS security",
+      "status": "unavailable",
+      "items": 0
+    },
+    {
+      "name": "BSI Germany Advisories",
+      "status": "ok",
+      "items": 9
+    },
+    {
+      "name": "Google News · India & banking",
+      "status": "ok",
+      "items": 4
+    },
+    {
       "name": "Google News · incidents",
       "status": "ok",
       "items": 2
+    },
+    {
+      "name": "Zero Day Initiative Advisories",
+      "status": "ok",
+      "items": 0
     },
     {
       "name": "Google News · vulnerabilities",
@@ -134,22 +139,17 @@
       "items": 2
     },
     {
-      "name": "Google News · global incidents",
-      "status": "ok",
-      "items": 14
-    },
-    {
-      "name": "Google News · Africa",
-      "status": "ok",
-      "items": 0
-    },
-    {
       "name": "Google News · US incidents",
       "status": "ok",
       "items": 5
     },
     {
-      "name": "Google News · Latin America",
+      "name": "Google News · Asia Pacific",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "name": "Google News · Africa",
       "status": "ok",
       "items": 0
     },
@@ -159,14 +159,24 @@
       "items": 12
     },
     {
+      "name": "Google News · Latin America",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google News · global incidents",
+      "status": "ok",
+      "items": 13
+    },
+    {
+      "name": "Google News · Australia source search",
+      "status": "unavailable",
+      "items": 0
+    },
+    {
       "name": "Google News · CERT-In source search",
       "status": "ok",
       "items": 4
-    },
-    {
-      "name": "Google News · Canada / Oceania",
-      "status": "ok",
-      "items": 1
     },
     {
       "name": "Google News · EU source search",
@@ -179,27 +189,7 @@
       "items": 0
     },
     {
-      "name": "Google News · Australia source search",
-      "status": "ok",
-      "items": 3
-    },
-    {
-      "name": "Google News · UK source search",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "name": "Zero Day Initiative Advisories",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "name": "Google News · OT / ICS incidents",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "name": "Google News · cloud / identity incidents",
+      "name": "Google News · Canada / Oceania",
       "status": "ok",
       "items": 2
     },
@@ -209,9 +199,14 @@
       "items": 1
     },
     {
-      "name": "Google News · underground credential markets",
+      "name": "Google News · OT / ICS incidents",
       "status": "ok",
-      "items": 2
+      "items": 0
+    },
+    {
+      "name": "Google News · cloud / identity incidents",
+      "status": "unavailable",
+      "items": 0
     },
     {
       "name": "Google News · APT / threat actors",
@@ -219,13 +214,18 @@
       "items": 0
     },
     {
-      "name": "Google News · RCE / CVE vulnerabilities",
+      "name": "Google News · UK source search",
       "status": "ok",
-      "items": 11
+      "items": 0
     },
     {
-      "name": "Google News · Asia Pacific",
-      "status": "ok",
+      "name": "Google News · RCE / CVE vulnerabilities",
+      "status": "unavailable",
+      "items": 0
+    },
+    {
+      "name": "Google News · underground credential markets",
+      "status": "unavailable",
       "items": 0
     }
   ],
@@ -316,21 +316,22 @@
       "affectedOrganization": "HaloPSA"
     },
     {
-      "country": "NG",
-      "countryName": "Nigeria",
-      "lon": 8.68,
-      "lat": 9.08,
-      "title": "AI Cyber War: : Hackers Besiege Nigeria, 15 Countries, Expose 248.8m Records In 2026 - Platform Times",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTkZFLTFlN01oa1NCaFdUVWFTdzBkdkx6NTZNY0VkRU82akdCMnc3ZGVqMXBVekJiT3pRTVFESXpCa1gwSTNSVHdMaTBja2hUdHphMFhVczdhMExwWjc3cEd3TUdEXzVqWmpkem82VzI1TWZHM3pFT1poRXFheFZiR0V4LWVMcldFODlNOFg5RHlLUkdLM0xqRmN3VF9WcmF3U0gwclpLME5vcW1BZFE?oc=5",
-      "source": "Google News · global incidents",
+      "country": "IN",
+      "countryName": "India",
+      "lon": 78.96,
+      "lat": 20.59,
+      "title": "Vulnerability - Indian Computer Emergency Response Team (CERT-In)",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQVc4WGp3aGNpX01HcUNycHFCRmk5X3NnNmFKcFFMQjV6c1FWb0dlOXZ3SHdELWtpRl83XzJjM1JrMVYwaUlGUmE5cXVZYll5c0JwWGlwN1J3OVN2R2xET2J1MWItR0pXY0djdWlRcHY3RjJXbVd3bDQ2UEU2Y3hQNVI0WFZseEU2OVdn?oc=5",
+      "source": "Google News · CERT-In source search",
       "published": null,
-      "feedDate": "2026-12-30T20:56:24Z",
+      "feedDate": "2026-12-30T13:33:28Z",
       "dateConfidence": "feed",
       "categories": [
-        "Cybersecurity"
+        "India & banking",
+        "Vulnerabilities"
       ],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CERT-In"
     },
     {
       "country": "US",
@@ -348,23 +349,6 @@
       ],
       "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "country": "IN",
-      "countryName": "India",
-      "lon": 78.96,
-      "lat": 20.59,
-      "title": "India's CERT-In Issues High-Risk Security Alert for Apple Devices - India News Network",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ19ETTRHNlFVUXVsSHVlVHBiMVNCNXI5TFlGbHVGajVsOUJVOTE5bDhFZXJyMjYyNHpnWjNTTXpfR0FxSnVBaDduWnRMLUt2Q3lzNDIyWnVnTDQxWE9xSFJYZkZHOXlFTFo3cU1sTHppZzdXU1RmMU00WExLOVBTbmpyVjRuNnplX21CWUFjdDh6QmRzNEJUUWNQbjNQSGx0eHU4?oc=5",
-      "source": "Google News · CERT-In advisories",
-      "published": null,
-      "feedDate": "2026-12-30T06:47:45Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking"
-      ],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "CERT-In"
     },
     {
       "country": "US",
@@ -435,40 +419,6 @@
       "affectedOrganization": "CISA"
     },
     {
-      "country": "IN",
-      "countryName": "India",
-      "lon": 78.96,
-      "lat": 20.59,
-      "title": "India’s Cybersecurity Agency Issues High-Severity Warning for Apple Devices - INDIA New England News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObnRpcjc3bm9sOE8wZ3R1dzVrNnNkSHd1Rm1IdlZNMGRiSHVQSE1NR1FUSXc0TnpDVDNqZUNnN2RRd2pseHAwbHdmNENSR3hqb01oWjYyNDBmS1libXB0R1gwX1B3RGZ6eExOUWhIYTRQQ0VCQUd5aHVHNDFXaE84Z2JuVklfVllBbndRc2ZfanA5NjBBY2FyaTN2dHM4QWFHdWdCX1Zn?oc=5",
-      "source": "Google News · CERT-In advisories",
-      "published": null,
-      "feedDate": "2026-12-28T16:04:36Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking"
-      ],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Apple"
-    },
-    {
-      "country": "GB",
-      "countryName": "United Kingdom",
-      "lon": -3.44,
-      "lat": 55.38,
-      "title": "India’s Cybersecurity Agency Issues High-Severity Warning for Apple Devices - INDIA New England News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObnRpcjc3bm9sOE8wZ3R1dzVrNnNkSHd1Rm1IdlZNMGRiSHVQSE1NR1FUSXc0TnpDVDNqZUNnN2RRd2pseHAwbHdmNENSR3hqb01oWjYyNDBmS1libXB0R1gwX1B3RGZ6eExOUWhIYTRQQ0VCQUd5aHVHNDFXaE84Z2JuVklfVllBbndRc2ZfanA5NjBBY2FyaTN2dHM4QWFHdWdCX1Zn?oc=5",
-      "source": "Google News · CERT-In advisories",
-      "published": null,
-      "feedDate": "2026-12-28T16:04:36Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking"
-      ],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Apple"
-    },
-    {
       "country": "FR",
       "countryName": "France",
       "lon": 2.21,
@@ -518,41 +468,6 @@
       ],
       "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "country": "ID",
-      "countryName": "Indonesia",
-      "lon": 113.92,
-      "lat": -0.79,
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "source": "The Hacker News",
-      "published": null,
-      "feedDate": "2026-12-25T18:28:52Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Attacker Abuses University"
-    },
-    {
-      "country": "IN",
-      "countryName": "India",
-      "lon": 78.96,
-      "lat": 20.59,
-      "title": "Vulnerability - Indian Computer Emergency Response Team (CERT-In)",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdThTelliZXFDZTJTTnJ4cW43VzVOYURMLWEzQnZXMW5mdkdJRDRtYXgyOTNqdjlmQ0x6bjFndW82OVV5Ty1rcHFXNkJOU1FkOTJTSjkwYVBrXzltYVotM2MzRV8wc2lSZjFRSmVVMlZLX0ZpVFBjaEhwSWNyOFpXQ2ZxUzl2aHAwdVhJ?oc=5",
-      "source": "Google News · CERT-In source search",
-      "published": null,
-      "feedDate": "2026-12-24T19:36:21Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Vulnerabilities"
-      ],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "CERT-In"
     },
     {
       "country": "AU",
@@ -693,23 +608,6 @@
       "affectedOrganization": "Organization not named in source"
     },
     {
-      "country": "ES",
-      "countryName": "Spain",
-      "lon": -3.75,
-      "lat": 40.46,
-      "title": "Spain's rail operator hit by cyberattack - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNld0RE5kMEpWNlFCOFlMRzZ6SV9SZXhzREoxak9NNldlelplbWd4bE0wNHRidUVITTlrS2c5OTQxY1R3X2V3RnM4aWZVc3ZFZzlWMDRKVEdNMnlLckxDZkljUFpGZVdaeE80d2IwZHk2MzV0eDUwRTh1ZC1XSUFhSTY5eDZjcWNfbEhnYXZB0gGgAUFVX3lxTE9FX3hxbWF0NkhXNHpIUGt5Sk8zSWl6Q0pXM3RGd0JfeEtQaHdwbm5HSF90R3ZtVmwyeVBvcjR1UElaZFJEZFRIamhrdUhIYlFmNWIzbGs2aG1NcktNaC1UN2JMdFZucGxIVnFnejFsS1R2SWRwd2luem11ejBqSlNxSTBzbk54VG5VTXp6YlUtLWlEdzRRTmVEaU9uVENONy0?oc=5",
-      "source": "Google News · global incidents",
-      "published": null,
-      "feedDate": "2026-12-19T14:19:40Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
       "country": "CA",
       "countryName": "Canada",
       "lon": -106.35,
@@ -725,9 +623,59 @@
       ],
       "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "country": "IT",
+      "countryName": "Italy",
+      "lon": 12.57,
+      "lat": 41.87,
+      "title": "Italian luxury fashion houses investigating suspected ransomware attacks - The Record from Recorded Future News",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xdC1qZ2NVMnpGb2JGOFowNUQxaWNpcFZOM0Nab2FTeGFTWm13aEZJMWxrTlJ3UVhTQUpYQXB2S0xYbEd3Tl9VSDF5aWExZTIyQm42Um1HcTkycDllNERqYmVIR1NteGJPWjN6N09R?oc=5",
+      "source": "Google News · incidents",
+      "published": null,
+      "feedDate": "2026-12-17T14:15:38Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Ransomware",
+        "Investigations"
+      ],
+      "attackType": "Ransomware / extortion",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "country": "NZ",
+      "countryName": "New Zealand",
+      "lon": 174.89,
+      "lat": -40.9,
+      "title": "New Zealand cybersecurity breaches: Tracking the hacks - SecurityBrief New Zealand",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT3JtNFlBSlpFS05xRGJ4ZERtZXVxWG82RmpzOGtIMC1kV2NCNGJQSXkyczlxWjZ6QXAzLTlwdU8yZmRfV293eV9jUVFHcXpkUWZHbl9NV1g5aVI0ODMtMW1aUFdiOU14c0p3cGpEWEJmUjhPVmNQNUdfamlFa1NsVjhwQ0IwemFmdEdDZWNiWW0?oc=5",
+      "source": "Google News · Canada / Oceania",
+      "published": null,
+      "feedDate": "2026-12-17T08:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Organization not named in source"
     }
   ],
   "stories": [
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "source": "The Hacker News",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was",
+      "published": null,
+      "feedDate": "2027-01-02T01:52:58Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Malware / credential theft",
+      "affectedOrganization": "iOS / iPhone users"
+    },
     {
       "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
       "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
@@ -742,6 +690,21 @@
       "countries": [],
       "attackType": "Malware / credential theft",
       "affectedOrganization": "iOS / iPhone users"
+    },
+    {
+      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33666",
+      "source": "SANS Internet Storm Center",
+      "summary": "Introduction",
+      "published": null,
+      "feedDate": "2027-01-01T13:20:57Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "countries": [],
+      "attackType": "Malware / credential theft",
+      "affectedOrganization": "Organization not named in source"
     },
     {
       "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
@@ -1022,6 +985,21 @@
       "affectedOrganization": "GitHub"
     },
     {
+      "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix - CyberSecurityNews",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbHk0Qm5Md25hMXNwUURLempSNVVOVDN1VmNzbDN4X2F1bnRnTUQ1Y19pVTZIUXBvUXB2UHF3RHJxTEJtdkxqTnpJTHJnVHo5UmhWUW5fRmhRNUhUX2NoeVJ6bzZmTXVSY0hxN2pNWVdjMWt4SGN2ckdB0gF_QVVfeXFMUGhJRmcySGFlbkdnQXNnZkZRX3luMHZ3VklmcTNrZENYTWtJSVhWSjFpanQzRS11N3BHQXFfVHJsWlZRMHJNSkZsM0w2ZGxZM3VLV1M1OXZOUjFOZHpqNFZ2M204ajdBLURaTHJXSUJiNFF2XzJjSm94VGJkVktnVQ?oc=5",
+      "source": "Google News · CISA advisories",
+      "summary": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix CyberSecurityNews",
+      "published": null,
+      "feedDate": "2026-12-31T11:12:33Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
+    },
+    {
       "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
       "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
       "source": "SecurityWeek",
@@ -1072,9 +1050,9 @@
       "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
       "source": "SecurityWeek",
       "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
-      "published": "2026-12-31T10:11:07Z",
+      "published": null,
       "feedDate": "2026-12-31T10:11:07Z",
-      "dateConfidence": "article",
+      "dateConfidence": "feed",
       "categories": [
         "Cyber fraud"
       ],
@@ -1222,23 +1200,6 @@
       ],
       "countries": [],
       "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "AI Cyber War: : Hackers Besiege Nigeria, 15 Countries, Expose 248.8m Records In 2026 - Platform Times",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTkZFLTFlN01oa1NCaFdUVWFTdzBkdkx6NTZNY0VkRU82akdCMnc3ZGVqMXBVekJiT3pRTVFESXpCa1gwSTNSVHdMaTBja2hUdHphMFhVczdhMExwWjc3cEd3TUdEXzVqWmpkem82VzI1TWZHM3pFT1poRXFheFZiR0V4LWVMcldFODlNOFg5RHlLUkdLM0xqRmN3VF9WcmF3U0gwclpLME5vcW1BZFE?oc=5",
-      "source": "Google News · global incidents",
-      "summary": "AI Cyber War: : Hackers Besiege Nigeria, 15 Countries, Expose 248.8m Records In 2026 Platform Times",
-      "published": null,
-      "feedDate": "2026-12-30T20:56:24Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [
-        "NG"
-      ],
-      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
     },
     {
@@ -1392,6 +1353,21 @@
       "affectedOrganization": "Ubiquiti"
     },
     {
+      "title": "Wasp lists 24 targets as three report incidents without naming the group - Hacked.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWlF3Rno2aUlaUHh5YlVoUEItUTY3eHVYUTdqd01FWGJwR1FVendSSEtZbzhMWTBiaHdQS0lIZlN1MjFJeXlsR3hVTmZGVkhLd1A0NzNtVW5sUVFCNWFSLU1WWUFRUmgtTDhMWWgtOHFXNElELXFvYVd3OEktMkRWcnFGeTlNNlJCRnpJSmRZRQ?oc=5",
+      "source": "Google News · US incidents",
+      "summary": "Wasp lists 24 targets as three report incidents without naming the group Hacked.com",
+      "published": null,
+      "feedDate": "2026-12-30T14:07:19Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
       "title": "Apache Software Foundation discloses breach, resets credentials",
       "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
       "source": "BleepingComputer",
@@ -1405,6 +1381,24 @@
       "countries": [],
       "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Vulnerability - Indian Computer Emergency Response Team (CERT-In)",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQVc4WGp3aGNpX01HcUNycHFCRmk5X3NnNmFKcFFMQjV6c1FWb0dlOXZ3SHdELWtpRl83XzJjM1JrMVYwaUlGUmE5cXVZYll5c0JwWGlwN1J3OVN2R2xET2J1MWItR0pXY0djdWlRcHY3RjJXbVd3bDQ2UEU2Y3hQNVI0WFZseEU2OVdn?oc=5",
+      "source": "Google News · CERT-In source search",
+      "summary": "Vulnerability Indian Computer Emergency Response Team (CERT-In)",
+      "published": null,
+      "feedDate": "2026-12-30T13:33:28Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Vulnerabilities"
+      ],
+      "countries": [
+        "IN"
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CERT-In"
     },
     {
       "title": "Webinar: Why protecting passwords is no longer enough",
@@ -1634,23 +1628,6 @@
       "affectedOrganization": "Organization not named in source"
     },
     {
-      "title": "India's CERT-In Issues High-Risk Security Alert for Apple Devices - India News Network",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ19ETTRHNlFVUXVsSHVlVHBiMVNCNXI5TFlGbHVGajVsOUJVOTE5bDhFZXJyMjYyNHpnWjNTTXpfR0FxSnVBaDduWnRMLUt2Q3lzNDIyWnVnTDQxWE9xSFJYZkZHOXlFTFo3cU1sTHppZzdXU1RmMU00WExLOVBTbmpyVjRuNnplX21CWUFjdDh6QmRzNEJUUWNQbjNQSGx0eHU4?oc=5",
-      "source": "Google News · CERT-In advisories",
-      "summary": "India's CERT-In Issues High-Risk Security Alert for Apple Devices India News Network",
-      "published": null,
-      "feedDate": "2026-12-30T06:47:45Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking"
-      ],
-      "countries": [
-        "IN"
-      ],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "CERT-In"
-    },
-    {
       "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
       "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
       "source": "The Hacker News",
@@ -1695,21 +1672,6 @@
       ],
       "countries": [],
       "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Agentic Offensive Frameworks (AOFs) explained - KELA Cyber",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92Zmc2QlplRkt6T2p0aTBiMnZFM3hHLVUwUHJvTFAxc29Bd1dMQnNZdUhFMTdDZ3lpeFlwOTZIa0NPUHE5d01lNUx5WUxnd2pmNjhHeEJ4ckFYWmhhVzZTeDhGNVU1NG1yTE10VnRiMzdiY295VVFCUlBB?oc=5",
-      "source": "Google News · underground credential markets",
-      "summary": "Agentic Offensive Frameworks (AOFs) explained KELA Cyber",
-      "published": null,
-      "feedDate": "2026-12-29T19:34:15Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
     },
     {
@@ -1914,21 +1876,6 @@
       "affectedOrganization": "GitHub"
     },
     {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code - The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeWpkOUJ0QWVKU0tLNFZqQktfWkxsR0p5TENmUWE3T3NQN05CQnF6SWN4c2xpN0JjVGdBR2ZxNWtyLUZrMEpfeXBUX096Q1VYSjUwYlkwa2Z0LVc5Unk0SkNxMWFKRl9SREpIOTFfLUJBbnFzYm9wVjhkM0Z6TE5TdTQwNA?oc=5",
-      "source": "Google News · RCE / CVE vulnerabilities",
-      "summary": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code The Hacker News",
-      "published": null,
-      "feedDate": "2026-12-29T12:31:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Laravel Livewire"
-    },
-    {
       "title": "[NEU] [UNGEPATCHT] [hoch] Keycloak: Mehrere Schwachstellen",
       "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5583",
       "source": "BSI Germany Advisories",
@@ -2006,20 +1953,19 @@
       "affectedOrganization": "Organization not named in source"
     },
     {
-      "title": "Cybersecurity advisory: CERT-In flags critical security flaws in ServiceNow, Apple Devices and Apache Tomcat - ET Now",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQb1ZoQ3luUjZZZGZvX3VSbUhkaWVsRmdoLWJlUllOM0ZzRUIwTEhoNTVZQjE1X1Z1QjRlS3dHQ29kWHR2Ull3ZnF6c1laNmgtVVlOREt3RE9Ea0FIemRXTVlpZUkzQmE0UXB5clVRc1VZS1hUT2Z4ZnllZkROYm5fN0RDQmNZMERxM2JsajBDYnFsQ0NOanZHYXp3bHZZeXZudnpMdVBPNU1jOW4wTU53dVFrRFNTY21FZkZSc2pJeTBxZEt3RldpdElLOEdGdU5wSkNrcjNsUTdJS3BWanBlaW5fWnRMamNUSDc1RmdvMk9GSE3SAfgBQVVfeXFMTzh1M0lLNjBET0x4NUZOaFo0YVBINmFBZkZtSUVjVVE4Zjh6NFkyTTVrUGZ5eURQenB4YWYxOFdDVGkzLThibWN0Z0RBYl9pdTBlai1tOWtZelVVZ3ZxdGxURmhzRi1VbHBsT2J6SDBYM1ptb0M4N09FdXQ4VDlTUzJGNEo4eHJRdXJhRG9PMm1URHhkN3hXQzluRXF6UFd5a3ZnQ1NQdWt6a045YkdWRzFIOGUweVBMRGtHMC15ZkNrWVdjX3RZeHNWRU1XSTUyTEZJZ0F3NWZSQVQtYTR5OXBvd0JlQl8tT290MjE5ZmRJdGVVWlhRS2s?oc=5",
-      "source": "Google News · CERT-In advisories",
-      "summary": "Cybersecurity advisory: CERT-In flags critical security flaws in ServiceNow, Apple Devices and Apache Tomcat ET Now",
+      "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33658",
+      "source": "SANS Internet Storm Center",
+      "summary": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]",
       "published": null,
-      "feedDate": "2026-12-29T10:57:07Z",
+      "feedDate": "2026-12-29T11:22:43Z",
       "dateConfidence": "feed",
       "categories": [
-        "India & banking",
-        "Vulnerabilities"
+        "Cybersecurity"
       ],
       "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "CERT-In"
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Organization not named in source"
     },
     {
       "title": "Vulnerability in Public Knowledge Project products",
@@ -2037,22 +1983,6 @@
       "affectedOrganization": "Organization not named in source"
     },
     {
-      "title": "CERT-In issues second high-severity warning for Apple devices in a week; flags actively exploited vulnerability - Storyboard18",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVNVRkVETkRXT0ctbnQ3X3hPVGVJWUo3a2N2UWNiOS1ra0Nnb0JWNnZMcHlBek0xcm4yNVU3NzNyT0hvckh5dE93N2F3OWdudmNOSk8xZmpBVzdLSFpTRm5YRHE5Z05ibGNBSDRVcFMzblE0VGY2QmRaZmNyQm53aEZvU1BlNDhINUZsZ0Y4SlNLZFgzOFhpSWs3ZU5IRWpoVG95ZEI3aHZkRWNxb0g5RUlQMjJ4NXPSAbwBQVVfeXFMTkdDc29xTFVEbk1xM3Y0MWlKRWdXSXRCWmoyaVdNdmF0eWxsR05nSXhuWUQzOF8zTnUzQ3RibkZJYTZCcDVaLUlIZ0dWMFR6THp6ZDhTNUt4QWhEZC1uQjlxNVFPdWhBZENzQ1RJajJ5cjhRRFp6N2dLVTR0MUd3R21NQ3d5d0VkNkpKMVhfczN1dWVlOE11dkpLTEd4UkNPYnZmNkExcU1nRDdFb2JyRlNFeWpDblQ1UmF4TTk?oc=5",
-      "source": "Google News · CERT-In advisories",
-      "summary": "CERT-In issues second high-severity warning for Apple devices in a week; flags actively exploited vulnerability Storyboard18",
-      "published": null,
-      "feedDate": "2026-12-29T10:31:02Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "CERT-In"
-    },
-    {
       "title": "7 Cybersecurity Threats Every Internet User Should Watch Out for in 2027 - IT Voice Media",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOclZyTGlrLUl5bHRsWFFwTUFwcHlkUEZib2pzSGx6cU9GVE9IMXJEYnhNNmxRUk9tU1pJZ0drS3VrN29tcGxYR1ZoRV9mYWNqRUt5RWhtSEpMRnRDMTBxNzhmWVBSRnhpbHhiYlRueENhOU5mUk1YaTFNeUpxN3pPLUdlOTlmY2dscmx3VEJ4bGFWVy1vT2tlM2pGQQ?oc=5",
       "source": "Google News · India & banking",
@@ -2066,6 +1996,21 @@
       "countries": [],
       "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks - BleepingComputer",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjJHS0hNR2NNamhEQ0NHcllXd3RVaXhpaFVvUHlLQldMM1ZMQzNQOFhSZzBMTEdmbUpRZHVFTUJTN3lmS25NLWtjc1ZGRlVxWUdVNkxPRkk0aHBuYnUyR0FBZ1d3OTllaWlIMzBSWnNkWTBkS2F4eXVwclNtU1hmWjZIemFSblYydWE2dlFsVUstRmI2WUl0OHpFQzhWczBhSmJJcTJPX2xHVjRz?oc=5",
+      "source": "Google News · CISA advisories",
+      "summary": "CISA confirms SonicWall auth bypass now exploited in attacks BleepingComputer",
+      "published": null,
+      "feedDate": "2026-12-29T09:16:32Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
     },
     {
       "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack - SecurityWeek",
@@ -2099,20 +2044,19 @@
       "affectedOrganization": "Organization not named in source"
     },
     {
-      "title": "CERT-In issues second high-severity alert over active Apple exploit - TechGig",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT1dkTWpQd1RLZmxMX3NqakJORmQ2aEd3cHI3a3Q0Mm03RnVoeE9iZlFOOUtkX3ItOUZsRVk0V2xRWE54ZjVGa19HQW9QU1dndERpTzV3WXV5V2xHS0Q3TFhnWXBNbzdhZUYxclRETDNFMkEyMVd3OXNXZGpJVVNvZFp4dnVhaVhDamNCMkt5V3pKOVRISWw4cWx6emVjWG5qczB4c0JKNW9NbzlHRDhPVVR2alo1azjSAbwBQVVfeXFMTXFMb2dsTTNid1RqUkg5QUYyblBUS3FwTUExaDduMDhsVVVEZlZ1NmhROWQ1N1lnSF9sNnR5ZDQ3UGtLTmdja0NWVTlaYkxOQVVnbFVwdHVvRHgzLTZDYTV5Y3dFQUx1dWE5R09yREtTLTRLQ3Y0ZlRHY2NIVjhVeVpqa1laNUNZMVUtcFhwQXV1Nm8tbXgxZnlRYzVhRUhPZWRRVm8yZXRrUERHZUNaZkMzNUxMNmRVSDhveEY?oc=5",
-      "source": "Google News · CERT-In advisories",
-      "summary": "CERT-In issues second high-severity alert over active Apple exploit TechGig",
+      "title": "Global organizations face rising cyberattacks and tech outages in AI era - TechGig",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMjR2OHFicW1xTklSUDlncDFia3hMWHJoZFp0aW0weElaa3VZTEF6V2lZZXRTUmZ6ZG9nNU5xdFBycjdMbzlNNzFmQ1Jqell5dG14Rm8xSFhoanNmcVlqZXpROUZhd3hCeHVMZ0ZrSG02TzdPNUVoSlA1VW85cFd3dnh4Zm9leW56LWV6d0pkZWtTUXpfSFY3VGxZZFdiRjE2X3RzczRLUmZpQ0RMUV9VaFVGUlFZeUZ3clRBclFn0gHDAUFVX3lxTFBFREFsTklKQ2xleDdOUlVNN2ZvWFlMQzRnUmxGQy04RXN3UW52U1R6ckl0LXhnSURJZEJjVWpPdmpnTjBlUEZZMXhHWFB0Vkp4VGhXT2hua0pTcWpBb3hScldpQWIxYUJUcXJYX2NxeExGS2lIWHB3S1JvMDlobFpCS0RjaGN2dkhQRlN6LXVJUWhRME01eEVpUVpyZ25tTVB3MERWS0pMaWdzMEpwb2dEN3lnX3JqUWFxcnRRa29sYm10Yw?oc=5",
+      "source": "Google News · Asia Pacific",
+      "summary": "Global organizations face rising cyberattacks and tech outages in AI era TechGig",
       "published": null,
-      "feedDate": "2026-12-29T07:05:01Z",
+      "feedDate": "2026-12-29T04:58:30Z",
       "dateConfidence": "feed",
       "categories": [
-        "India & banking",
-        "Vulnerabilities"
+        "Cybersecurity"
       ],
       "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "CERT-In"
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Organization not named in source"
     },
     {
       "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
@@ -2128,21 +2072,6 @@
       "countries": [],
       "attackType": "Vulnerability / security advisory",
       "affectedOrganization": "HaloPSA"
-    },
-    {
-      "title": "CERT-In Issues Second High-Severity Apple Security Warning in a Week - The 420.in",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QbVR2aXg2c3dMMDd0ZEJDWlpYYUw2VVR0RE9zRlpkMEIxQjJmX3E0Vzh0R0lCOFdqbHVEelI2clNiU0FxenV2aE5iYWpjUnlPbE14Zk5mY1AwcUs1LUlVWHlGeXNFZ3RJMW5Xcl9jMEM?oc=5",
-      "source": "Google News · CERT-In advisories",
-      "summary": "CERT-In Issues Second High-Severity Apple Security Warning in a Week The 420.in",
-      "published": null,
-      "feedDate": "2026-12-29T04:14:47Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking"
-      ],
-      "countries": [],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "CERT-In"
     },
     {
       "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
@@ -2311,24 +2240,6 @@
       "affectedOrganization": "Windows"
     },
     {
-      "title": "India’s Cybersecurity Agency Issues High-Severity Warning for Apple Devices - INDIA New England News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObnRpcjc3bm9sOE8wZ3R1dzVrNnNkSHd1Rm1IdlZNMGRiSHVQSE1NR1FUSXc0TnpDVDNqZUNnN2RRd2pseHAwbHdmNENSR3hqb01oWjYyNDBmS1libXB0R1gwX1B3RGZ6eExOUWhIYTRQQ0VCQUd5aHVHNDFXaE84Z2JuVklfVllBbndRc2ZfanA5NjBBY2FyaTN2dHM4QWFHdWdCX1Zn?oc=5",
-      "source": "Google News · CERT-In advisories",
-      "summary": "India’s Cybersecurity Agency Issues High-Severity Warning for Apple Devices INDIA New England News",
-      "published": null,
-      "feedDate": "2026-12-28T16:04:36Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking"
-      ],
-      "countries": [
-        "IN",
-        "GB"
-      ],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Apple"
-    },
-    {
       "title": "Vulnerabilities in Invoice Ninja software",
       "url": "https://cert.pl/en/posts/2026/12/CVE-2026-153756/",
       "source": "CERT Polska",
@@ -2342,21 +2253,6 @@
       "countries": [],
       "attackType": "Vulnerability / security advisory",
       "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Linux TCP RCE Exploit Allows Remote Root Access Without Authentication on Older Servers - CyberSecurityNews",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkSGZiaF9OTGlkeUtwLUwtek5vYlhkb0hLMWs3ZE4tenM4Y1hvWkRaTlhhODFwUXJES0h5LVQ0STlLdW5mbXhfX0RfekVodzlOYm1LN1lNdVFHdGx6V0ZKME9R0gFnQVVfeXFMTlZZaDhoSWdMXzVLZ3lqVmltRVVTcHFGb0hfTTlQTlZuNENhT2dCNmE4cVFsNkRMeFlMQWNGejk5WjZ5Z1luRk5oYndySXJvVjc0bXBGZ1JjQ0E3alktdWo5VjJXNHMwWQ?oc=5",
-      "source": "Google News · RCE / CVE vulnerabilities",
-      "summary": "Linux TCP RCE Exploit Allows Remote Root Access Without Authentication on Older Servers CyberSecurityNews",
-      "published": null,
-      "feedDate": "2026-12-28T12:34:07Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Linux"
     },
     {
       "title": "[NEU] [UNGEPATCHT] [kritisch] Cacti: Schwachstelle ermöglicht Privilegieneskalation und Umgehen von Sicherheitsvorkehrungen",
@@ -2417,69 +2313,6 @@
       "countries": [],
       "attackType": "Vulnerability / security advisory",
       "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Wasp lists 24 targets as three report incidents without naming the group - Hacked.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWlF3Rno2aUlaUHh5YlVoUEItUTY3eHVYUTdqd01FWGJwR1FVendSSEtZbzhMWTBiaHdQS0lIZlN1MjFJeXlsR3hVTmZGVkhLd1A0NzNtVW5sUVFCNWFSLU1WWUFRUmgtTDhMWWgtOHFXNElELXFvYVd3OEktMkRWcnFGeTlNNlJCRnpJSmRZRQ?oc=5",
-      "source": "Google News · US incidents",
-      "summary": "Wasp lists 24 targets as three report incidents without naming the group Hacked.com",
-      "published": null,
-      "feedDate": "2026-12-28T09:01:50Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "CERT-In issues second high-severity Apple warning in a week over actively exploited flaw - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZGRUZHpRdGxWTXZHaXM0b0kyVTJ2X2Y4c0JTNlVVQzd4dE5IRDMxcGFFQU1WeGJXUlViMGZhNldaVmxXdHZYekY4VFdORTY5RFhzazluTl9XMnV5SEs1WG5CaEFlTVdiUEthTk1uX3JZdTBzOW11UEV5LTVadG5aQ0ZKbmtoXzZNYWdFRWdWdzk3STI5SlB5elBoNDVBLXNuampDbk5wWnRVMWRnbS1VMWhvRVQtdGUyVVgwM1RTS0YtcUU3UWxZcmtwVWZTdXpWX3BfbU9nbzUzd2owTjBleVBKaVNCVmR5MlExSWFTOXdsTnFLSW92TjJlbWN1cnU4OGdMZGk0YnTSAY4CQVVfeXFMTTRPN2tpamtpVlY5R1hGUWw5RXBlSFdDNlcyV21BYU9MU01LZ2h3N1lON2xMVkVZNGhweEFMTE1oaUtibFhFOXBPaTk3M1FIUDBXa2JicF9NMGJScXhfZHhiM1ZOYnQwVlFvS1VkTzYyNU9hRUZfWDB6M1dOQTVvb2d1X01hQUVfclFScWhnMHRGNmpGX2Z4RFJrdW94U29OdDgyNDdVZjRvSVBTcmlHdmJ3cWlGVjhNM0x6THM0MHVNMy0ydzRZOE5sRFRwcGswSGprT1NHS194X3FvQTh5Z3Zmd3h3S2RGai13dllQdjk3aEcxS20wVzRLamxqRnlRVjFWMVhiQkFaQkJKNVZR?oc=5",
-      "source": "Google News · CERT-In advisories",
-      "summary": "CERT-In issues second high-severity Apple warning in a week over actively exploited flaw The Economic Times",
-      "published": null,
-      "feedDate": "2026-12-28T08:44:20Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "CERT-In"
-    },
-    {
-      "title": "Apple Flaw Actively Exploited: CERT-In Urges Immediate Update - Rediff MoneyWiz",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPay1aTVk0dVdwa1BZM21LUXhXMzVSNGxiRmF5cURwRXBxNElzdkFac1M4Q0JOdU1jeUNOWmJrd1R2UTBLYkV2a0tVRm5FUmUtQjRDS0tZY25lRVE4U2Q2Tm9fVE9lMnRKSlVKLVk3NVBJTElvOUl5NHpuaGZGUVlMeThwcC0tZlZCSnhXandIOVRISWRKR2h5UzRjNDJCdm42eUhub05rM0ZEZkZiVV9vQVlR0gG3AUFVX3lxTE5zNXJrb3RrSW9SOXZEa3JOWFBxRWZueGVWU3A4TjZJaWlvVVVXMXhvVDdKWl9HM04zV09mR0JValZzUzZHSXF0QnowVm1UNWV5djhRZTB3NFpBOS1DM3BacF9DSkFBTE96cURMTXdzYV9xLVFOV185SWVBMGQ5X0ZiOGFTWUVQQUNwMEFjLW1ndXBmYkFrWUY1OU1GeTFKOE13WC1xMHJaajg4Z3FjZmNkdW5QdGVoaw?oc=5",
-      "source": "Google News · CERT-In advisories",
-      "summary": "Apple Flaw Actively Exploited: CERT-In Urges Immediate Update Rediff MoneyWiz",
-      "published": null,
-      "feedDate": "2026-12-28T08:20:24Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Apple"
-    },
-    {
-      "title": "Apple users on alert as CERT-In flags actively exploited security vulnerability - The Federal",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQkpwU3pnSERhUVpWeUlNdWZ0WWl6MFVhUTVSdnBRZXRmU0M2bTFraF9rcWVleVJxQURudzhaWUJsZzNUNHNVbDcyczZ2V3ZMZzUxZnZsMEFVMm5VRmljQTdzRXN6T3ZUeGdzT2liaEluM09CNmp4TGRvb2RfVVJwMDZacFBfX2FINmFvazNxY1pxRU5tQzFVX3AxWV9scTAxLVJoR2tMNUR6N0tCWWhpcQ?oc=5",
-      "source": "Google News · CERT-In advisories",
-      "summary": "Apple users on alert as CERT-In flags actively exploited security vulnerability The Federal",
-      "published": null,
-      "feedDate": "2026-12-28T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Apple"
     },
     {
       "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
@@ -2574,6 +2407,21 @@
       "affectedOrganization": "Organization not named in source"
     },
     {
+      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+      "url": "https://isc.sans.edu/diary/rss/33656",
+      "source": "SANS Internet Storm Center",
+      "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
+      "published": null,
+      "feedDate": "2026-12-27T09:37:43Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
       "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
       "source": "The Hacker News",
@@ -2623,41 +2471,6 @@
       "countries": [],
       "attackType": "Financial fraud / scam",
       "affectedOrganization": "INTERPOL"
-    },
-    {
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "source": "The Hacker News",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
-      "published": null,
-      "feedDate": "2026-12-25T18:28:52Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [
-        "ID"
-      ],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Attacker Abuses University"
-    },
-    {
-      "title": "Vulnerability - Indian Computer Emergency Response Team (CERT-In)",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdThTelliZXFDZTJTTnJ4cW43VzVOYURMLWEzQnZXMW5mdkdJRDRtYXgyOTNqdjlmQ0x6bjFndW82OVV5Ty1rcHFXNkJOU1FkOTJTSjkwYVBrXzltYVotM2MzRV8wc2lSZjFRSmVVMlZLX0ZpVFBjaEhwSWNyOFpXQ2ZxUzl2aHAwdVhJ?oc=5",
-      "source": "Google News · CERT-In source search",
-      "summary": "Vulnerability Indian Computer Emergency Response Team (CERT-In)",
-      "published": null,
-      "feedDate": "2026-12-24T19:36:21Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Vulnerabilities"
-      ],
-      "countries": [
-        "IN"
-      ],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "CERT-In"
     },
     {
       "title": "Grafana security advisory (AV26-1303)",
@@ -2840,22 +2653,6 @@
       "affectedOrganization": "Organization not named in source"
     },
     {
-      "title": "CERT-In flags high-severity vulnerability in Apple devices - ET CISO",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcnNQTHA4bGNhMkFfRWxfTVRSbTNuTmsybHJWY0x5MEI3ejFRc3NsbEZUbzB1eDlpWk5JbGtvazZDVW5iUWRTdy1wUDdGUUpwTFhwWnAtZDJ1QzlrX2hnUmFMR0hITDF5XzZtMlhYVUxJTjZGVGpIcHVwSDlOVjRYYXc4VkdQYkRncklTUVoxZzF0LUk3VlVEZk5UTm9FcjZ2MDV4a1Z1TEtMN2ptUTcybjcwcE9HUTBScDNNaVFqanhYdUl3eHBPRlhZd3Z5TFNudW5Pdm1xQdIB3AFBVV95cUxPMVJiaUJPQmVnUEVfVE1MOVRJR1NmaDZoM1hyWnlhdG5janRabWlidGs0M0FlREZfRk9DbEQ5RlFncGRaVVRFYlliYWlqcmh6cXBEbU5ZTGpPTXFTOGlqYzJ5QmgyZzFyeDMtQ0hfd2Ntb2FDVVVMT3lVV3VMSnJIdEtvbDdzODZ1cWFWVEYxUE9MRFNvNGlUOHc1NmJjQzB4QWV0YlFMbnRuUklBamJ3MEVLV3JjczVqLUdMdndha1Z4anVBN2xWY2RuOE0yMWtRLWRBaWZWUF8yQ1c3?oc=5",
-      "source": "Google News · CERT-In advisories",
-      "summary": "CERT-In flags high-severity vulnerability in Apple devices ET CISO",
-      "published": null,
-      "feedDate": "2026-12-23T09:35:48Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "CERT-In"
-    },
-    {
       "title": "ServiceNow AI Platform: critical flaw and active attacks - KarloBag.eu",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUzBoRmpxMWdNRG9fWm1HdF9jT0VaYVNlb1JYcExSVVNjRmZTYVItMHQzVDFrWTZXZVRLejQ4QmlnVDdGLXBGdWRJMTc3ZXd2NEFBSVFaWXhGVmZEUjI0YWFweHhoallrTi1LZXdjdzc3S1BESGxXcTEtV3YwUHZvZ19BOG9BZl90SjhzUTFNT3NLQUlsM0dGNDdMamRSWHBONG1zVjJLbFE0WVlpXzQ2UUdJTWcyWHBkS2JVTA?oc=5",
       "source": "Google News · CISA advisories",
@@ -2892,21 +2689,6 @@
       "summary": "Recent Cyber Attacks: Confirmed Incidents (Till Dec 2026) cyfirma",
       "published": null,
       "feedDate": "2026-12-23T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Guide To Cyber Threat Intelligence 2027: Types & Trends - Cyble",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92eXNJZGxyOV9BN1NlVkFqSml5SVFUaDdfWWRhbzRhbmVLYjZ6NWdGanJIS1VSajVOd1FYek9nWmQ3QTZ1QjlsclJlTWt3WFJ4Qm1CckUzQ3RfSmhCZTc5Z2lZc2NWUEtVVll0WUdGNjBJdUwwRGc?oc=5",
-      "source": "Google News · underground credential markets",
-      "summary": "Guide To Cyber Threat Intelligence 2027: Types & Trends Cyble",
-      "published": null,
-      "feedDate": "2026-12-23T05:55:30Z",
       "dateConfidence": "feed",
       "categories": [
         "Cybersecurity"
@@ -3008,22 +2790,6 @@
       "affectedOrganization": "Organization not named in source"
     },
     {
-      "title": "Cybersecurity agency CERT-In warns of multiple high-risk vulnerabilities in Apple products - The Tribune",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMjJxc0pVd2NMX2R1T0liRGxKc1pFT2VjTUNXSlFUSGhMdVNzc3JTZGlBNU5wSnpUdFhnWjlrZFJBNDlWb2lxWkZpZk0wOXFvQk1IdmZtWkVtZXpCbGlIbTl5QUF4TzhuMDhNN29hbDd0d2tKZ3F1aEJrU2NocUp0YThhdmFFT3ZrRXlhTExiQVROeGFqWGhpYVc5dlI5SExFb2JuX2FLdHhtajkzRlZvYmN0RTBsSVZqUXloZm0yV1FjdlVoa3pWM0xaMHdsQnVnZTNQODdYdzZEMDFS0gHgAUFVX3lxTE9oVEdSYzUyU21mdFZRTUx1Ukl5ZDI3cF9DRi1QeTU4aWktTmFrYWRzSWJVYklIUkU0d0NZbjRyNU5yRUZVZUZBMnlSd2k0aUtjRmZ0aVFYVG93SF9tV01QdllnekNiYVR1a1RRUkticEhvMnJBYnJ1RW5LcVJLanpuamg2amNCVENtNjA3REtseEpmZW5VMi1XUFhoUnowS1E4aE94elZVMTFpQlNnR3h5RWFPVmNaM1NSUVcydkdadmx6a3Izbi1GYzRmdXJNTXdpd3d6cnlkR3gwZzRhLThk?oc=5",
-      "source": "Google News · CERT-In advisories",
-      "summary": "Cybersecurity agency CERT-In warns of multiple high-risk vulnerabilities in Apple products The Tribune",
-      "published": null,
-      "feedDate": "2026-12-22T12:32:59Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "CERT-In"
-    },
-    {
       "title": "Vulnerabilities in Sylius software",
       "url": "https://cert.pl/en/posts/2026/12/CVE-2026-144751/",
       "source": "CERT Polska",
@@ -3052,22 +2818,6 @@
       "countries": [],
       "attackType": "Vulnerability / security advisory",
       "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "CERT-In issues high-severity warning over vulnerabilities in Apple devices - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQREhmaGxIaGVSRWhpS3k0bUIxQUZ4NDNyY0RPbXlNRS00UTFMREtCOW1zMXhYbC1XZ3ZKLTd2S2ZKdzl2dUstNzlFMEt1d3hrOTJLU2ZrZzJFQ1lRWExOWmZLUjJKZ0xvTmhDNi1iYnNnQVZfQWJtc2NKNXRPdFZmZ24xMTBEenM1TlpCOTQxNFpBNlp2VThuQzEyUnY2X3llT2h6cEM0bl9Ud1hhMURfLW9aRjgxeVIzNHhNSldoUGo2VzFPSTEzbGJBVnlPdjFCMVlzbjAxcFhQZXdJNUtlSVJSUdIB6AFBVV95cUxQdWFfOUFSQl9udjN6QXRsdXQ1V2ttT0ltN25GamRkUnZINWw3b09oNkNCOS0yeUd3WEctczFfQjh4a2FhVkpNOFI2LUJBQ3dSLVowSTR3bUVIaGJOZDI4Q2hGQnJVdm9iMVV1MU5jR0ZkU1BvRnRsSEQtTlZVZUxRRDkyYjdab0htcUVZZGw3MVhTYzZyQUd5XzVBQzRrQWNqQ1puSVdKNzJYWkZCbVN1U0ZaZm5uaVM1V3B2WnQ4TFJzNDlReXFlTmtnSXZKbGpqNDVpRTA0TUlXTUpQSzFkQlBFVnZsYWZw?oc=5",
-      "source": "Google News · CERT-In advisories",
-      "summary": "CERT-In issues high-severity warning over vulnerabilities in Apple devices Business Standard",
-      "published": null,
-      "feedDate": "2026-12-22T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "CERT-In"
     },
     {
       "title": "Financial scams and how to spot, stop and report them - Bitdefender",
@@ -3100,67 +2850,6 @@
       ],
       "attackType": "Cybersecurity incident",
       "affectedOrganization": "Australia Cyber"
-    },
-    {
-      "title": "Practical cyber security advice - Cyber.gov.au",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZMGtwa0x1MlREOG9wVmdaSTlYYVlUWUh0RlNWR3lBaEs3OEJ2YlFhMC1xdXdPNFppNmE0WHFsd1ctUHJoeVd6X01Rd2hmZ2pZSXlEWWtGaXA4Q2l2SzBuWkZxdkVSYm1xM1Z0cGFlbzZkOEE?oc=5",
-      "source": "Google News · Australia source search",
-      "summary": "Practical cyber security advice Cyber.gov.au",
-      "published": null,
-      "feedDate": "2026-12-22T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Defending against a critical JSON.parse vulnerability in Node.js - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR1k3Yk9ibGxLSlFUWTJzeU5HLUlQbjNIN1RNTjFObDFwcUlyTURZTlJoYlNFOGZpYUZISkZMQ3I3Z3Rkbi1sdl9FbnFWUjZDa0N6SFNCeEhlWUN4NkFGVVZQT3Z4R2VyeWJ0VWV5Zk9lWVZ5VUg3YWNSUlk0ZHgtb2lzcXl2Tjd6dnRMOVI4eWxSamh6SG9HOC1HMUpFckFJOHlpOG1oQzczbTYyVDM4eUk1QVpqWVpx?oc=5",
-      "source": "Google News · RCE / CVE vulnerabilities",
-      "summary": "Defending against a critical JSON.parse vulnerability in Node.js Microsoft",
-      "published": null,
-      "feedDate": "2026-12-22T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Microsoft"
-    },
-    {
-      "title": "Cybersecurity incident response planning: Practitioner guidance - Cyber.gov.au",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPblJZNXk1TGVTdHZwVXREQjI2cUhpT1EtZDMzQW9GOFJqbDJuNTNYMHdSWmdmZzJwUC0zWUl4Y2NmN1JEQlZxUG9BVWVkaWFRSWhjdnBHcXpycGliSzk5UUE3OUI4dFhUbHFTV3o5NUJyeTBfelNaa0RlaEhVUnlXN29mMW9GVXZNZ205Q2FnWHFOYTdkQlRTZTJSYU1OVjhuOTZCNWtYUHRVeDVkTU1VU3dRN0EwWW8xV1RnRFdMZkwtWV9WRHd2d2RzU3J3cUJ2dmtoTVBUd1lTNWdUNGJHWDRQTVBZMllNRTBXSGFmai1fdjhiT3Q4ci1xeHJ3SXZLNnhOcE91d1JnSWc?oc=5",
-      "source": "Google News · Australia source search",
-      "summary": "Cybersecurity incident response planning: Practitioner guidance Cyber.gov.au",
-      "published": null,
-      "feedDate": "2026-12-22T07:27:37Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "CERT-In flags high-risk vulnerabilities across Apple devices and software - ET Edge Insights",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcXBrekZqRXJTR3Yxc2k3ZEQ5T3VoRXk1bUZpSm1lOXNXOUhBSDlhQnBKTGlnZnRHMGpza0JxS3pSYk9kVVNpSG1yQzNJeW1kU21qQUlabUNJSS1YQXdJQy1qS2EwYmhFNkFCU3J3MENRRi1fMVpzMWp2WmVKVGNVVHJmNndDN2pMV0twekpRSVBSZWJCU1R3MUpyOVY0RmFrc0VzUjAtQVF3WGRXQ1ZPeHdILUNQOW1hVXlhOTJseHdyT2dOQmtN?oc=5",
-      "source": "Google News · CERT-In advisories",
-      "summary": "CERT-In flags high-risk vulnerabilities across Apple devices and software ET Edge Insights",
-      "published": null,
-      "feedDate": "2026-12-22T07:07:56Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "India & banking",
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "CERT-In"
     },
     {
       "title": "Security Alert: Alert Regarding Multiple Vulnerabilities (CVE-2026-139968, CVE-2026-144980, CVE-2026-150519, and CVE-2026-154040) in Movable Type",
@@ -3351,21 +3040,6 @@
       "affectedOrganization": "CERT-In"
     },
     {
-      "title": "Critical PHP remote code execution flaws once again put millions of websites at risk - Cybernews",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNThfMjRZR0hPNzFrWDlPRFFSUnNaR0ljT3Y0Z2k1bEVTLXgyWGRVTFd1VU80RDEtYzYxcTBiV2Q2NWxIbzhiamVtR29nZm12bkdDRUdYbm1tNGZEWUtIMUpWOFB5eXV5SWZlbWxYcjRrQmNFMVptdjFpWng3d2ZNYkR0elp0VnY5?oc=5",
-      "source": "Google News · RCE / CVE vulnerabilities",
-      "summary": "Critical PHP remote code execution flaws once again put millions of websites at risk Cybernews",
-      "published": null,
-      "feedDate": "2026-12-21T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
       "title": "ChromeOS Multiple Vulnerabilities",
       "url": "https://www.hkcert.org/security-bulletin/chromeos-multiple-vulnerabilities_20261221",
       "source": "HKCERT Security Bulletins",
@@ -3440,23 +3114,6 @@
       ],
       "countries": [
         "CA"
-      ],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Spain's rail operator hit by cyberattack - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNld0RE5kMEpWNlFCOFlMRzZ6SV9SZXhzREoxak9NNldlelplbWd4bE0wNHRidUVITTlrS2c5OTQxY1R3X2V3RnM4aWZVc3ZFZzlWMDRKVEdNMnlLckxDZkljUFpGZVdaeE80d2IwZHk2MzV0eDUwRTh1ZC1XSUFhSTY5eDZjcWNfbEhnYXZB0gGgAUFVX3lxTE9FX3hxbWF0NkhXNHpIUGt5Sk8zSWl6Q0pXM3RGd0JfeEtQaHdwbm5HSF90R3ZtVmwyeVBvcjR1UElaZFJEZFRIamhrdUhIYlFmNWIzbGs2aG1NcktNaC1UN2JMdFZucGxIVnFnejFsS1R2SWRwd2luem11ejBqSlNxSTBzbk54VG5VTXp6YlUtLWlEdzRRTmVEaU9uVENONy0?oc=5",
-      "source": "Google News · global incidents",
-      "summary": "Spain's rail operator hit by cyberattack Gulf News",
-      "published": null,
-      "feedDate": "2026-12-19T14:19:40Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [
-        "ES"
       ],
       "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
@@ -3660,36 +3317,6 @@
       "affectedOrganization": "Organization not named in source"
     },
     {
-      "title": "CVE-2026-143945: Critical Node.js 26 Vulnerability Enables Unauthenticated Remote Code Execution - SOC Prime",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hSkgyeGZjVG5KZzg3cU45emRQeVNmTHA0SXlDcGtIV3ZITXdTWlphZWJLYUJ4ZmdMcGpiUWx3S3N1Y3ZYcjg0QkdLREZIOFF3c1ZIdFVQT2lJaHB4Rkt5Nw?oc=5",
-      "source": "Google News · RCE / CVE vulnerabilities",
-      "summary": "CVE-2026-143945: Critical Node.js 26 Vulnerability Enables Unauthenticated Remote Code Execution SOC Prime",
-      "published": null,
-      "feedDate": "2026-12-18T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs - The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXpjLVNyTXlYOGlVNzNxazhYZ1VrNjhzbGI4Wk1pYlFuS3BRR2I1WXBIMkQ1Nks3WUJray02LUJOa2t6Mk90c0JiazBLUkVZWXNEd05yRmhXR0VHNEpQanZxMnZRU0hYb0RfTS1raEV1MUViRGlCckQ2N3VyZlBIXw?oc=5",
-      "source": "Google News · RCE / CVE vulnerabilities",
-      "summary": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs The Hacker News",
-      "published": null,
-      "feedDate": "2026-12-18T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
       "title": "Google Chrome Multiple Vulnerabilities",
       "url": "https://www.hkcert.org/security-bulletin/google-chrome-multiple-vulnerabilities_20261218",
       "source": "HKCERT Security Bulletins",
@@ -3808,6 +3435,297 @@
       "countries": [],
       "attackType": "Vulnerability / security advisory",
       "affectedOrganization": "CISA"
+    },
+    {
+      "title": "PHP security advisory (AV26-1278)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/php-security-advisory-av26-1278",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1278 Date: December 17, 2026 As of December 17, 2026, PHP is affected by vulnerabilities in the following product: PHP Prior to 8.2.37 Prior to 8.3.38 Prior to 8.4.29 Prior to 8.5.14 Prior to 8.6.1 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. PHP Security Advisories PHP Security Releases",
+      "published": null,
+      "feedDate": "2026-12-17T16:34:01Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "SonicWall security advisory (AV26-1277)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1277",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1277 Date: December 17, 2026 As of December 16, 2026, SonicWall is affected by vulnerabilities in the following product: Email Security (ES Appliance 5000, 5050, 7000, 7050, 9000, VMWare and Hyper-V) Prior to 10.0.37.8833 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. SonicWall Email Security Capture A",
+      "published": null,
+      "feedDate": "2026-12-17T15:38:39Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Barracuda security advisory (AV26-1275) – Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/barracuda-security-advisory-av26-1275",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial number: AV26-1275 Date: December 17, 2026 As of December 16, 2026, Barracuda is affected by a vulnerability in the following product: Email Security Gateway (ESG) Prior to 9.4.0.033 Barracuda indicates that CVE-2026-151754 is exploited in the wild. Update 1 On December 17, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-151754 to their Known Exploited Vulnerabilities (KEV) Catalog.",
+      "published": null,
+      "feedDate": "2026-12-17T15:15:38Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
+    },
+    {
+      "title": "Italian luxury fashion houses investigating suspected ransomware attacks - The Record from Recorded Future News",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xdC1qZ2NVMnpGb2JGOFowNUQxaWNpcFZOM0Nab2FTeGFTWm13aEZJMWxrTlJ3UVhTQUpYQXB2S0xYbEd3Tl9VSDF5aWExZTIyQm42Um1HcTkycDllNERqYmVIR1NteGJPWjN6N09R?oc=5",
+      "source": "Google News · incidents",
+      "summary": "Italian luxury fashion houses investigating suspected ransomware attacks The Record from Recorded Future News",
+      "published": null,
+      "feedDate": "2026-12-17T14:15:38Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Ransomware",
+        "Investigations"
+      ],
+      "countries": [
+        "IT"
+      ],
+      "attackType": "Ransomware / extortion",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Veeam security advisory (AV26-777) – Update 2",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-777 Date: August 4, 2026 Updated: December 17, 2026 As of August 4, 2026, Veeam is affected by vulnerabilities in the following products: ONE Prior to or equal to 13.1.0.7034 Service Provider Console Prior to 9.3.0.35057 Update 1 Open-source reporting indicates that CVE-2026-58072 and CVE-2026-58073 are being exploited in the wild. Update 2 On December 16, 2026, Cybersecurity and Infrastructure Se",
+      "published": null,
+      "feedDate": "2026-12-17T12:19:47Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Microsoft security advisory – December 2026 monthly rollup (AV26-1243) – Update 2",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial number: AV26-1243 Date: December 8, 2026 Updated: December 16, 2026 As of December 8, 2026, Microsoft is affected by vulnerabilities in the following products: .NET 10.0 .NET 11.0 Azure API Management (APIM) Azure Center for SAP Solutions Azure CycleCloud Azure DevOps Azure Functions Azure Portal Azure SQL Database Azure Storage Blobs client library for .NET Microsoft 365 Apps for Enterprise Microsoft Authenti",
+      "published": null,
+      "feedDate": "2026-12-17T12:15:06Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Microsoft"
+    },
+    {
+      "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-028/",
+      "source": "CERT-EU Advisories",
+      "summary": "On 16 December 2026, Cisco published a security advisory addressing a critical vulnerability affecting Cisco Secure Firewall Adaptive Security Appliance (ASA) and Firewall Threat Defense (FTD) software. The vulnerability could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. According to Cisco, the vulnerability was fixed in the first fixed releases that are listed in the sec",
+      "published": null,
+      "feedDate": "2026-12-17T11:31:02Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking",
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Cisco"
+    },
+    {
+      "title": "New Zealand cybersecurity breaches: Tracking the hacks - SecurityBrief New Zealand",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT3JtNFlBSlpFS05xRGJ4ZERtZXVxWG82RmpzOGtIMC1kV2NCNGJQSXkyczlxWjZ6QXAzLTlwdU8yZmRfV293eV9jUVFHcXpkUWZHbl9NV1g5aVI0ODMtMW1aUFdiOU14c0p3cGpEWEJmUjhPVmNQNUdfamlFa1NsVjhwQ0IwemFmdEdDZWNiWW0?oc=5",
+      "source": "Google News · Canada / Oceania",
+      "summary": "New Zealand cybersecurity breaches: Tracking the hacks SecurityBrief New Zealand",
+      "published": null,
+      "feedDate": "2026-12-17T08:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "countries": [
+        "NZ"
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Cisco Products Multiple Vulnerabilities",
+      "url": "https://www.hkcert.org/security-bulletin/cisco-products-multiple-vulnerabilities_20261217",
+      "source": "HKCERT Security Bulletins",
+      "summary": "Multiple vulnerabilities were identified in Cisco Products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, security restriction bypass and remote code execution on the targeted system. Note: CVE-2026-142119 is being exploited in the wild. ... Impact Denial of Service Remote Code Execution Security Restriction Bypass System / Technologies affected Cisco Secure Fir",
+      "published": null,
+      "feedDate": "2026-12-17T03:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Cisco"
+    },
+    {
+      "title": "F5 BIG-IP Remote Code Execution Vulnerability",
+      "url": "https://www.hkcert.org/security-bulletin/f5-big-ip-remote-code-execution-vulnerability_20261217",
+      "source": "HKCERT Security Bulletins",
+      "summary": "A vulnerability was identified in F5 BIG-IP. A remote attacker could exploit this vulnerability to trigger denial of service condition, remote code execution and data manipulation on the targeted system. Note: CVE-2026-142119 is being exploited in the wild. ... Impact Remote Code Execution System / Technologies affected BIG-IP For affected versions, please refer to the link issued by the vendor: https://my.f5.com/man",
+      "published": null,
+      "feedDate": "2026-12-17T03:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "GitLab Remote Code Execution Vulnerability",
+      "url": "https://www.hkcert.org/security-bulletin/gitlab-remote-code-execution-vulnerability_20261217",
+      "source": "HKCERT Security Bulletins",
+      "summary": "A vulnerability was identified in GitLab. A remote attacker could exploit this vulnerability to trigger remote code execution on the targeted system. Impact Remote Code Execution System / Technologies affected GitLab Community Edition (CE) versions prior to 19.6.4, 19.5.11, 19.4.13 GitLab Enterprise Edition (EE) versions prior to 119.6.4, 19.5.11, 19.4.13 Solutions Before installation of the software, please visit th",
+      "published": null,
+      "feedDate": "2026-12-17T03:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "GitLab"
+    },
+    {
+      "title": "ONLYOFFICE Workspace Remote Code Execution Vulnerability",
+      "url": "https://www.hkcert.org/security-bulletin/onlyoffice-workspace-remote-code-execution-vulnerability_20261217",
+      "source": "HKCERT Security Bulletins",
+      "summary": "A vulnerability was identified in ONLYOFFICE Workspace. A remote attacker could exploit this vulnerability to trigger remote code execution and security restriction bypass on the targeted system. Note: CVE-2026-142119 is being exploited in the wild. ONLYOFFICE Workspace versions 12.... Impact Remote Code Execution System / Technologies affected ONLYOFFICE Workspace versions earlier than 12.9.0 Solutions ONLYOFFICE Wo",
+      "published": null,
+      "feedDate": "2026-12-17T03:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Nokia security advisory (AV26-1274)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/nokia-security-advisory-av26-1274",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial number: AV26-1274 Date: December 16, 2026 As of December 15, 2026, Nokia is affected by vulnerabilities in the following products: Nokia Policy Controller Prior to NPC VNF 23.8 (inclusive) ZTS Prior to 25.3 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. CVE-2025-33021 - An Improper Input Validation Vulnerability in",
+      "published": null,
+      "feedDate": "2026-12-16T20:04:09Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Cisco security advisory (AV26-1273) – Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1273",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial number: AV26-1273 Date: December 16, 2026 As of December 16, 2026, Cisco is affected by a vulnerability in the following product: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software Versions prior to 9.16.4.103, 9.18.4.94, 9.20.4.49, 9.22.3.26, 9.23.1.47 and 9.24.1.26 Cisco Secure Firewall Threat Defense (FTD) Software Versions prior to 7.0.10, 7.2.12, 7.4.8, 7.6.6, 7.7.13, 10.0.2 and 10.1.0 Cisco",
+      "published": null,
+      "feedDate": "2026-12-16T19:44:26Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Cisco"
+    },
+    {
+      "title": "SAP security advisory – November 2026 monthly rollup (AV26-1137) – Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/sap-security-advisory-november-2026-monthly-rollup-av26-1137",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial number: AV26-1137 Date: November 10, 2026 Updated: December 16, 2026 As of November 10, 2026, SAP_SE is affected by vulnerabilities in the following products: SAP NetWeaver AS ABAP (Internet Communication Manager) Versions KRNL64UC 7.53, KERNEL 7.53, 7.54, 7.77, 7.93, 9.16, 9.18, 9.20 SAP Web Dispatcher Versions HDB 2.00, KRNL64UC 7.53, WEBDISP 7.53, 7.54, 7.77, 7.93, 9.16, XS_ADVANCED_RUNTIME 1.00, SAP_EXTEND",
+      "published": null,
+      "feedDate": "2026-12-16T19:30:09Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "SAP"
+    },
+    {
+      "title": "F5 security advisory (AV26-461) - Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-461",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial number: AV26-461 Date: May 13, 2026 Updated: December 16, 2026 On May 13, 2026, F5 published security updates for multiple products. Included were updates for the following: BIG-IP (all modules) – multiple versions BIG-IP APM – multiple versions BIG-IP Advanced WAF/ASM – multiple versions BIG-IP BIG-IP Advanced WAF/ASM and BIG-IP DDoS Hybrid Defender – multiple versions BIG-IP Next CNF – multiple versions BIG-",
+      "published": null,
+      "feedDate": "2026-12-16T19:09:15Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Fortinet security advisory (AV26-1256) – Update 2",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial number: AV26-1256 Date: December 10, 2026 Updated: December 16, 2026 As of December 9, 2026, Fortinet is affected by vulnerabilities in the following products: FortiAnalyzer Version 7.2.0 Version 8.0.0 Prior to or equal to 7.2.12 Prior to or equal to 7.4.11 Prior to or equal to 7.6.7 Prior to or equal to 8.0.3 FortiAnalyzer Cloud Version 7.6.8 Version 8.0.1 Prior to or equal to 7.2.12 Prior to or equal to 7.4.",
+      "published": null,
+      "feedDate": "2026-12-16T18:28:33Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Fortinet"
+    },
+    {
+      "title": "VU#234332: Rowhammer-based fault-injection attacks can expose keys in CRYSTALS-Kyber and CRYSTALS-Dilithium",
+      "url": "https://kb.cert.org/vuls/id/234332",
+      "source": "CERT/CC Vulnerability Notes",
+      "summary": "Overview A Rowhammer-based fault-injection vulnerability exists in the key generation process of CRYSTALS-Kyber (FIPS 203) and CRYSTALS-Dilithium (FIPS 204). An attacker running code (even unprivileged) on the target system can exploit this vulnerability during the secret vector sampling phase of key generation, which could allow them to recover the secret key. Exploitation could compromise the confidentiality and in",
+      "published": null,
+      "feedDate": "2026-12-16T17:32:48.534828Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Drupal Information Disclosure Vulnerability",
+      "url": "https://www.hkcert.org/security-bulletin/drupal-information-disclosure-vulnerability_20261217",
+      "source": "HKCERT Security Bulletins",
+      "summary": "A vulnerability has been identified in Drupal Core. A remote user can exploit this vulnerability to trigger sensitive information disclosure on the targeted system. Note: CVE-2026-154269 is being exploited in the wild. If JSON:API module are installed, the Drupal... Impact Information Disclosure System / Technologies affected Drupal core For affected versions, please refer to the link issued by the vendor: https://ww",
+      "published": null,
+      "feedDate": "2026-12-16T16:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
     }
   ]
 }
