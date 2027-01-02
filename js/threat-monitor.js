@@ -189,7 +189,7 @@
       row.title=[item.source||'Public source',age(item),item.title||''].join(' · ');track.appendChild(row);
     };
     rows.forEach(addRow);rows.forEach(item=>{const before=track.children.length;addRow(item);track.children[before].setAttribute('aria-hidden','true');});
-    track.style.setProperty('--feed-scroll-duration',Math.max(36,rows.length*1.15)+'s');feed.appendChild(track);
+    track.style.setProperty('--feed-scroll-duration',Math.max(180,rows.length*3.2)+'s');feed.appendChild(track);
   }
   function updateStatus(){
     const countries=currentCountries(),cutoff=Date.now()-86400000;
