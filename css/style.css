@@ -3249,3 +3249,119 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
  #domains.experience-scene{padding-inline:9px!important}
  #domains .threat-console{padding:7px!important}
 }
+
+
+/* CWO mobile layout stabilization pass 2 — readable flow, no overlapping cards, calm threat monitor */
+/* Make the collaboration and frontier scenes naturally scrollable on touch screens. */
+@media(max-width:650px){
+ #programs.experience-scene{
+   height:auto!important;min-height:100svh!important;max-height:none!important;
+   overflow-y:auto!important;overflow-x:hidden!important;
+   display:flex!important;flex-direction:column!important;align-items:stretch!important;
+   justify-content:flex-start!important;gap:12px!important;
+   padding:76px 12px 76px!important;
+ }
+ #programs .scene-copy{position:relative!important;inset:auto!important;transform:none!important;width:100%!important;max-width:none!important;margin:0!important}
+ #programs .scene-copy h2{font-size:clamp(26px,7.2vw,34px)!important;line-height:1.04!important;margin:5px 0 8px!important;letter-spacing:-.8px}
+ #programs .scene-copy p{font-size:11px!important;line-height:1.45!important;margin:6px 0!important}
+ #programs .scene-copy .scene-cta{margin-top:8px!important}
+ #programs .domain-orbit-menu{
+   position:relative!important;inset:auto!important;transform:none!important;
+   width:100%!important;max-width:430px!important;height:auto!important;min-height:0!important;
+   margin:0 auto!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+   grid-template-rows:auto auto auto!important;gap:8px!important;align-items:stretch!important;
+ }
+ #programs .orbit-card{
+   position:relative!important;inset:auto!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;
+   transform:none!important;width:auto!important;min-width:0!important;min-height:88px!important;
+   padding:9px 8px!important;border-radius:12px!important;
+ }
+ #programs .orbit-card:hover{transform:none!important}
+ #programs .card-ai{grid-column:1/-1!important;justify-self:stretch!important;width:auto!important;min-height:68px!important}
+ #programs .domain-orbit-core{display:none!important}
+ #programs .orbit-card strong{font-size:10px!important;line-height:1.25!important;overflow-wrap:anywhere}
+ #programs .orbit-card>span:last-child{font-size:8px!important;line-height:1.3!important;overflow-wrap:anywhere}
+ #programs .orbit-card small{font-size:7px!important}
+ #programs .scene-foot{position:relative!important;inset:auto!important;margin-top:4px!important}
+ #network.experience-scene{
+   height:auto!important;min-height:100svh!important;max-height:none!important;
+   overflow-y:auto!important;overflow-x:hidden!important;
+   display:flex!important;flex-direction:column!important;align-items:stretch!important;
+   justify-content:flex-start!important;gap:12px!important;padding:76px 12px 76px!important;
+ }
+ #network .catalog-heading,#network .learning-path-strip,#network .partner-grid,#network .network-links,#network .social-links{
+   position:relative!important;inset:auto!important;width:100%!important;max-width:none!important;min-width:0!important;margin:0!important;
+ }
+ #network .catalog-heading h2{font-size:clamp(24px,7vw,33px)!important;line-height:1.05!important;overflow-wrap:normal}
+ #network .catalog-heading p{font-size:11px!important;line-height:1.45!important}
+ #network .learning-path-strip{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:7px!important}
+ #network .learning-path-strip button{min-width:0!important;min-height:0!important;display:grid!important;grid-template-columns:56px minmax(0,1fr)!important;padding:10px!important;gap:3px 8px!important;text-align:left!important}
+ #network .learning-path-strip button small{grid-row:1/3!important;font-size:7px!important;align-self:center}
+ #network .learning-path-strip button strong{font-size:11px!important;line-height:1.25!important}
+ #network .learning-path-strip button span{font-size:9px!important;line-height:1.35!important;overflow-wrap:anywhere}
+ #network .partner-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important}
+ #network .partner-card{min-width:0!important;min-height:100px!important;padding:8px!important;gap:5px!important;overflow-wrap:anywhere}
+ #network .partner-card img{max-width:100%!important;height:32px!important;object-fit:contain}
+ #network .partner-card strong{font-size:10px!important;line-height:1.25!important}
+ #network .partner-card small{font-size:8px!important;line-height:1.3!important}
+ #network .network-links{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:10px!important;padding:12px!important;border-radius:14px!important}
+ #network .network-links>div:first-child{min-width:0!important}
+ #network .network-links strong{font-size:13px!important}
+ #network .network-links span{font-size:10px!important;line-height:1.45!important}
+ #network .network-link-list{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important}
+ #network .network-link-list button,#network .network-link-list a{min-width:0!important;font-size:8px!important;line-height:1.25!important;padding:8px 5px!important;overflow-wrap:anywhere!important;white-space:normal!important}
+ #network .social-links{display:flex!important;flex-wrap:wrap!important;gap:6px!important}
+ #network .social-links a{font-size:8px!important;padding:7px 9px!important;max-width:100%;overflow-wrap:anywhere}
+ #network .scene-foot{position:relative!important;inset:auto!important;margin-top:2px!important;font-size:7px!important}
+ /* Threat intelligence becomes one continuous document on phones so stories are reachable with page scrolling. */
+ #threat-intelligence.experience-scene{
+   height:auto!important;min-height:100svh!important;max-height:none!important;
+   overflow-y:auto!important;overflow-x:hidden!important;
+   display:flex!important;flex-direction:column!important;align-items:stretch!important;
+   justify-content:flex-start!important;padding:72px 10px 76px!important;gap:10px!important;
+ }
+ #threat-intelligence .threat-intel-shell{
+   display:flex!important;flex:0 0 auto!important;flex-direction:column!important;
+   width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;
+   overflow:visible!important;padding:12px!important;border-radius:14px!important;
+ }
+ #threat-intelligence .intel-header,#threat-intelligence .intel-toolbar,#threat-intelligence .intel-filters,
+ #threat-intelligence .intel-search,#threat-intelligence .intel-summary,#threat-intelligence .intel-footer{
+   position:relative!important;flex:0 0 auto!important;min-width:0!important;
+ }
+ #threat-intelligence .intel-header{padding:2px 0 8px!important}
+ #threat-intelligence .intel-header h2{font-size:clamp(23px,6.5vw,29px)!important;line-height:1.08!important}
+ #threat-intelligence .intel-header p{font-size:10px!important;line-height:1.45!important}
+ #threat-intelligence .intel-toolbar{padding:7px 0!important;flex-wrap:wrap!important}
+ #threat-intelligence .intel-filters{padding:0 0 8px!important;display:flex!important;flex-wrap:wrap!important}
+ #threat-intelligence .intel-filters button{font-size:8px!important;padding:7px 8px!important}
+ #threat-intelligence .intel-search{margin:0 0 8px!important;width:100%!important}
+ #threat-intelligence .intel-summary{padding:0 0 8px!important;flex-wrap:wrap!important}
+ #threat-intelligence #intel-stories,#threat-intelligence .intel-stories{
+   display:block!important;flex:0 0 auto!important;height:auto!important;min-height:0!important;
+   max-height:none!important;overflow:visible!important;overflow-x:hidden!important;
+   padding:0!important;overscroll-behavior:auto!important;
+ }
+ #threat-intelligence #intel-stories .intel-story,#threat-intelligence .intel-story{
+   display:block!important;position:relative!important;min-width:0!important;width:100%!important;
+   height:auto!important;max-height:none!important;overflow-wrap:anywhere!important;padding:12px 0!important;
+ }
+ #threat-intelligence .intel-story h3{font-size:13px!important;line-height:1.35!important;overflow-wrap:anywhere!important}
+ #threat-intelligence .intel-story p{font-size:10px!important;line-height:1.5!important}
+ #threat-intelligence .intel-story-meta{display:flex!important;flex-wrap:wrap!important;gap:5px!important;font-size:8px!important}
+ #threat-intelligence .intel-story-meta time{max-width:100%!important;text-align:left!important}
+ #threat-intelligence .intel-footer{padding:8px 0 0!important}
+ /* Calm the threat monitor: fixed points, no pulsing/oscillation, slow readable report ticker. */
+ #domains .world-attack-points circle{animation:none!important;scale:1!important;opacity:1!important}
+ #domains .world-attack-paths{animation:none!important;stroke-dasharray:none!important}
+ #domains .world-scan-beam{animation:none!important;opacity:.12!important}
+ #domains .attack-feed{max-height:220px!important;min-height:0!important;overflow:hidden!important;mask-image:linear-gradient(180deg,transparent 0,#000 5%,#000 95%,transparent 100%)}
+ #domains .attack-feed-track{animation-duration:var(--feed-scroll-duration,360s)!important;animation-timing-function:linear!important}
+ #domains .attack-feed-row{min-height:32px!important;animation:none!important;transition:none!important}
+}
+@media(max-width:390px){
+ #programs.experience-scene,#network.experience-scene{padding-left:9px!important;padding-right:9px!important}
+ #network .partner-grid{gap:6px!important}
+ #network .partner-card{padding:7px!important}
+ #threat-intelligence .threat-intel-shell{padding:9px!important}
+}
