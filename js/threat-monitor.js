@@ -182,14 +182,9 @@
     });updateStatus();
   }
   function pulseDot(dot,halo,x,y,delay) {
-    // Keep markers anchored to their country; animate only the glow, never their position.
-    window.setTimeout(()=>{if(!dot.isConnected)return;const phase=Math.random()*6.28,start=performance.now();
-      function frame(now){if(!dot.isConnected)return;const t=(now-start)/1000,p=.5+.5*Math.sin(t*1.15+phase);
-        dot.setAttribute('cx',x);dot.setAttribute('cy',y);dot.setAttribute('r',3.5+p*.65);dot.setAttribute('opacity',.78+p*.22);
-        halo.setAttribute('cx',x);halo.setAttribute('cy',y);halo.setAttribute('r',7.5+p*2);halo.setAttribute('opacity',.12+p*.22);
-        requestAnimationFrame(frame);
-      }requestAnimationFrame(frame);
-    },delay);
+    // Stable country pins: no random offset, no radius/position animation, no RAF loop.
+    dot.setAttribute('cx',x);dot.setAttribute('cy',y);dot.setAttribute('r',3.8);dot.setAttribute('opacity',1);
+    halo.setAttribute('cx',x);halo.setAttribute('cy',y);halo.setAttribute('r',8);halo.setAttribute('opacity',.5);
   }
   function severityOf(item){
     const t=[item.title,item.summary,(item.categories||[]).join(' ')].join(' ').toLowerCase();
