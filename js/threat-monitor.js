@@ -78,8 +78,16 @@
   ];
   function orgContext(text, supplied='') {
     const haystack = (String(supplied||'')+' '+String(text||'')).toLowerCase();
-    return orgRegistry.find(org => org.names.some(name => new RegExp('(^|[^a-z0-9])'+name.replace(/[.*+?^${}()|[\]\\]/g,'\\  let projection = null, pathGenerator = null, signals = [], stories = [], mapLoaded = false, refreshing = false;
-').replace(/\\ /g,'\\s+')+'([^a-z0-9]|$)','i').test(haystack))) || null;
+    return orgRegistry.find(org => org.names.some(name => {
+      const needle=name.toLowerCase();
+      let at=haystack.indexOf(needle);
+      while(at!==-1){
+        const before=at===0?'':haystack[at-1], after=haystack[at+needle.length]||'';
+        if(!/[a-z0-9]/.test(before)&&!/[a-z0-9]/.test(after))return true;
+        at=haystack.indexOf(needle,at+1);
+      }
+      return false;
+    })) || null;
   }
   function organizationDetails(item) {
     const text = [item.title,item.summary,item.affectedOrganization].join(' ');
@@ -286,7 +294,7 @@
         const valid=codes.map(v=>String(v).toUpperCase()).find(code=>countryMeta[code]);
         if(valid)return {...story,...s,country:valid,countryBasis:'reported'};
         const org=organizationDetails({...story,...s});
-        return org.hqCountry?{...story,...s,country:org.hq,countryBasis:'company-hq',companyCountry:org.countryName,companyName:org.name,officialDomain:org.officialDomain}: {...story,...s,country:'',countryBasis:'unknown'};
+        return org.hqCountry?{...story,...s,country:org.country,countryBasis:'company-hq',companyCountry:org.countryName,companyName:org.name,officialDomain:org.officialDomain}: {...story,...s,country:'',countryBasis:'unknown'};
       }).filter(s=>countryMeta[String(s.country||'').toUpperCase()]);
       if(!signals.length){
         signals=stories.filter(s=>newestThirty.has(s.url)).flatMap(s=>{
