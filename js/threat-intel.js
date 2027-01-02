@@ -24,7 +24,7 @@
   const countryLabel = codes => {
     const names={US:'United States',IN:'India',GB:'United Kingdom',AU:'Australia',CA:'Canada',DE:'Germany',FR:'France',NL:'Netherlands',PL:'Poland',JP:'Japan',KR:'South Korea',SG:'Singapore',CN:'China',RU:'Russia',UA:'Ukraine',IL:'Israel',IR:'Iran',PK:'Pakistan',NZ:'New Zealand',BR:'Brazil',MX:'Mexico',AR:'Argentina',ZA:'South Africa',NG:'Nigeria',KE:'Kenya',AE:'United Arab Emirates',SA:'Saudi Arabia',PH:'Philippines',ID:'Indonesia',TW:'Taiwan',HK:'Hong Kong',ES:'Spain',IT:'Italy',SE:'Sweden',CH:'Switzerland',BE:'Belgium',AT:'Austria',TR:'Türkiye',VN:'Vietnam',TH:'Thailand',EG:'Egypt'};
     const found=(Array.isArray(codes)?codes:[]).map(code=>names[code]||code).filter(Boolean);
-    return found.length?[...new Set(found)].join(', '):'No victim country identified by source';
+    return found.length?[...new Set(found)].join(', '):'Country not stated in report';
   };
   const severityOf = item => {
     const text=[item.title,item.summary,item.attackType,(item.categories||[]).join(' ')].join(' ').toLowerCase();
@@ -51,7 +51,7 @@
     const term=(searchNode.value||'').trim().toLowerCase();
     const filtered=stories.filter(item=>{
       const categoryMatch=activeFilter==='all'||(item.categories||[]).includes(activeFilter);
-      const searchMatch=!term||[item.title,item.source,item.summary,(item.categories||[]).join(' ')].join(' ').toLowerCase().includes(term);
+      const searchMatch=!term||[item.title,item.source,item.summary,item.attackType,item.affectedOrganization,countryLabel(item.countries),(item.categories||[]).join(' ')].join(' ').toLowerCase().includes(term);
       return categoryMatch&&searchMatch;
     });
     countNode.textContent=filtered.length+(filtered.length===1?' STORY':' STORIES');
@@ -61,7 +61,7 @@
       const date=item.published||item.feedDate||'';
       const dateLabel=item.dateConfidence==='article'?'PUBLISHED':'FEED DATE · NOT ARTICLE-VERIFIED';
       const severity=severityOf(item);
-      const contextTags='<span class="intel-context-tag">'+escapeHTML(item.attackType||'Cybersecurity report')+'</span><span class="intel-context-tag">'+escapeHTML(countryLabel(item.countries))+'</span><span class="intel-context-tag">'+escapeHTML(item.affectedOrganization||'Organization not named in source')+'</span><span class="intel-severity intel-severity-'+severity.toLowerCase()+'">'+severity+'</span>';
+      const contextTags='<span class="intel-context-tag">'+escapeHTML(item.attackType||'Cybersecurity report')+'</span><span class="intel-context-tag">'+escapeHTML(countryLabel(item.countries))+'</span><span class="intel-context-tag">'+escapeHTML(item.affectedOrganization||'Organization not identified in report')+'</span><span class="intel-severity intel-severity-'+severity.toLowerCase()+'">'+severity+'</span>';
       return '<article class="intel-story"><div class="intel-story-meta"><span class="intel-source">'+escapeHTML(item.source||'News source')+'</span><time datetime="'+escapeHTML(date)+'"><strong>'+dateLabel+'</strong> · '+escapeHTML(fullDate(date))+' · '+escapeHTML(ageLabel(date))+'</time></div><h3><a href="'+escapeHTML(item.url)+'" target="_blank" rel="noopener noreferrer">'+escapeHTML(item.title)+'</a></h3><p>'+escapeHTML(item.summary||'Open the original report for details and context.')+'</p><div class="intel-context-tags">'+contextTags+'</div><div class="intel-story-bottom"><div class="intel-tags">'+cats+'</div><a class="intel-read" href="'+escapeHTML(item.url)+'" target="_blank" rel="noopener noreferrer">Read original ↗</a></div></article>';
     }).join('');
   }
@@ -83,7 +83,7 @@
         dateConfidence:item.dateConfidence==='article'?'article':'feed',
         countries:Array.isArray(item.countries)?item.countries.filter(code=>typeof code==='string').slice(0,8):[],
         attackType:typeof item.attackType==='string'?item.attackType:'Cybersecurity report',
-        affectedOrganization:typeof item.affectedOrganization==='string'?item.affectedOrganization:'Organization not named in source',
+        affectedOrganization:typeof item.affectedOrganization==='string'&&item.affectedOrganization.trim()?item.affectedOrganization:'Organization not identified in report',
         categories:Array.isArray(item.categories)?item.categories.filter(cat=>typeof cat==='string').slice(0,3):[]
       }));
       generatedAt=payload.generatedAt||null;sourceHealth=Array.isArray(payload.sourcesChecked)?payload.sourcesChecked:[];lastSuccess=Date.now();
