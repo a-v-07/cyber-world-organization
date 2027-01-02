@@ -3365,3 +3365,93 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
  #network .partner-card{padding:7px!important}
  #threat-intelligence .threat-intel-shell{padding:9px!important}
 }
+
+
+/* CWO attack panel mobile visibility fix — keep the map and report feed reachable by scrolling */
+@media(max-width:650px){
+  /* The current phone scene was viewport-locked, pushing the actual monitor below the fold. */
+  #domains.experience-scene{
+    height:auto!important;
+    min-height:calc(100svh - 60px)!important;
+    max-height:none!important;
+    overflow-y:auto!important;
+    overflow-x:hidden!important;
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:stretch!important;
+    justify-content:flex-start!important;
+    gap:14px!important;
+    padding:76px 12px 78px!important;
+    -webkit-overflow-scrolling:touch;
+    overscroll-behavior-y:contain;
+  }
+  #domains .scene-copy{
+    position:relative!important;
+    inset:auto!important;
+    transform:none!important;
+    width:100%!important;
+    max-width:none!important;
+    margin:0!important;
+  }
+  #domains .scene-copy h2{font-size:clamp(29px,8vw,38px)!important;line-height:1.02!important;margin:8px 0 10px!important}
+  #domains .scene-copy p{font-size:12px!important;line-height:1.5!important;margin:8px 0!important}
+  #domains .scene-copy .scene-cta{margin-top:10px!important}
+  #domains .threat-console{
+    position:relative!important;
+    inset:auto!important;
+    transform:none!important;
+    flex:0 0 auto!important;
+    width:100%!important;
+    max-width:100%!important;
+    min-width:0!important;
+    margin:0!important;
+    padding:10px!important;
+    overflow:visible!important;
+  }
+  #domains .world-map-panel{
+    height:clamp(165px,48vw,205px)!important;
+    min-height:165px!important;
+    max-height:205px!important;
+    margin:8px 0 10px!important;
+  }
+  #domains .attack-feed{
+    height:170px!important;
+    min-height:170px!important;
+    max-height:170px!important;
+    overflow:hidden!important;
+  }
+  #domains .attack-feed-heading{
+    display:flex!important;
+    flex-wrap:wrap!important;
+    align-items:flex-start!important;
+    justify-content:space-between!important;
+    gap:6px!important;
+    font-size:7px!important;
+    line-height:1.4!important;
+  }
+  #domains .attack-feed-live{white-space:normal!important}
+  #domains .attack-feed-table-head,
+  #domains .attack-feed-row{
+    grid-template-columns:minmax(52px,.75fr) minmax(58px,.85fr) minmax(0,1.6fr) minmax(42px,.55fr)!important;
+    gap:4px!important;
+  }
+  #domains .attack-feed-table-head{font-size:6px!important;letter-spacing:0!important}
+  #domains .attack-feed-row{min-height:31px!important;padding:6px 4px!important}
+  #domains .attack-feed-country,
+  #domains .attack-feed-type,
+  #domains .attack-feed-entity,
+  #domains .attack-feed-severity{font-size:7px!important;line-height:1.3!important;overflow-wrap:anywhere!important}
+  #domains .threat-readouts{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important}
+  #domains .threat-readouts>div{min-width:0!important;padding:8px!important}
+  #domains .threat-readouts small{font-size:7px!important;line-height:1.35!important}
+  #domains .threat-readouts strong{font-size:10px!important;overflow-wrap:anywhere!important}
+  #domains .threat-feed-note{font-size:8px!important;line-height:1.45!important}
+  #domains .scene-foot{position:relative!important;inset:auto!important;margin:0!important;padding-bottom:6px!important}
+}
+@media(max-width:390px){
+  #domains.experience-scene{padding-left:9px!important;padding-right:9px!important;gap:12px!important}
+  #domains .world-map-panel{height:165px!important;min-height:165px!important}
+  #domains .attack-feed{height:165px!important;min-height:165px!important;max-height:165px!important}
+  #domains .attack-feed-table-head,
+  #domains .attack-feed-row{grid-template-columns:minmax(45px,.72fr) minmax(50px,.8fr) minmax(0,1.5fr) minmax(37px,.5fr)!important;gap:3px!important}
+}
