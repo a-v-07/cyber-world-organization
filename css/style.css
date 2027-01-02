@@ -3502,3 +3502,56 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
   #domains .attack-feed-row>strong,
   #domains .attack-feed-row>span{font-size:7.5px!important}
 }
+
+
+/* FINAL ATTACK-PANEL FIX — keep country pins still, force the scan sweep visible,
+   and give the fixed scene pager its own clear lane above mobile footer copy. */
+#domains .news-country-dots .news-attack-dot,
+#domains .news-country-dots .news-attack-halo,
+#domains .world-attack-points circle {
+  animation: none !important;
+  transform: none !important;
+  scale: 1 !important;
+}
+#domains .news-country-dots .news-attack-dot {
+  opacity: 1 !important;
+  filter: drop-shadow(0 0 7px rgba(255, 36, 75, .95)) !important;
+}
+#domains .news-country-dots .news-attack-halo {
+  opacity: .48 !important;
+  r: 8px;
+  filter: drop-shadow(0 0 5px rgba(255, 36, 75, .75)) !important;
+}
+#domains .world-scan-beam {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  animation: accurate-scan-sweep 2.7s linear infinite !important;
+  will-change: left, opacity;
+  z-index: 5 !important;
+}
+#domains .world-map-panel.is-rescanning .world-scan-beam {
+  animation-duration: 1.05s !important;
+}
+.scene-navigation {
+  background: rgba(4, 10, 21, .96) !important;
+  border-color: rgba(135, 184, 255, .42) !important;
+  box-shadow: 0 8px 28px rgba(0,0,0,.48), inset 0 1px rgba(255,255,255,.12) !important;
+}
+@media (max-width: 650px) {
+  .scene-navigation {
+    bottom: calc(10px + env(safe-area-inset-bottom)) !important;
+    z-index: 100 !important;
+  }
+  #cwo-useful-footer {
+    padding-bottom: calc(100px + env(safe-area-inset-bottom)) !important;
+  }
+  .scene-foot {
+    bottom: calc(78px + env(safe-area-inset-bottom)) !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #domains .world-scan-beam {
+    animation: accurate-scan-sweep 7s linear infinite !important;
+  }
+}
