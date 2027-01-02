@@ -3123,3 +3123,31 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
 #threat-intelligence .intel-severity-high{color:#ffb36d;border-color:rgba(255,145,54,.35);background:rgba(115,57,15,.16)}
 #threat-intelligence .intel-severity-moderate{color:#f3d26e;border-color:rgba(235,192,55,.3);background:rgba(100,79,13,.13)}
 @media(max-width:600px){#threat-intelligence .intel-coverage{grid-template-columns:repeat(2,minmax(0,1fr));padding:0 12px 10px;gap:6px}#threat-intelligence .intel-coverage>div{padding:9px}#threat-intelligence .intel-coverage>div strong{font-size:11px}#threat-intelligence .intel-coverage>p{font-size:9px}}
+
+
+/* Restore contained Threat Intelligence panel scrolling on desktop and mobile. */
+#threat-intelligence .threat-intel-shell{
+  height:min(82svh,900px)!important;
+  max-height:calc(100svh - 150px)!important;
+  min-height:0!important;
+  display:flex!important;
+  flex-direction:column!important;
+  overflow:hidden!important;
+}
+#threat-intelligence .intel-stories{
+  flex:1 1 auto!important;
+  min-height:0!important;
+  overflow-y:auto!important;
+  overflow-x:hidden!important;
+  overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:thin;
+  scrollbar-color:rgba(91,157,255,.55) rgba(255,255,255,.04);
+}
+@media(max-width:650px){
+  #threat-intelligence .threat-intel-shell{
+    height:min(80svh,900px)!important;
+    max-height:calc(100svh - 145px)!important;
+  }
+  #threat-intelligence .intel-stories{padding:0 12px 14px!important}
+}
