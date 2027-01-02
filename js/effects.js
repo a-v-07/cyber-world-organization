@@ -26,7 +26,8 @@
     }));
   }
   function drawStars() {
-    if (!starContext) return;
+    // Do not spend CPU/GPU time animating a tab the visitor cannot see.
+    if (!starContext || document.hidden) { starFrame = 0; return; }
     starContext.clearRect(0, 0, starWidth, starHeight);
     for (const star of stars) {
       star.phase += star.speed;
@@ -113,6 +114,14 @@
       resizeStars();
       drawStars();
     }, {passive: true});
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) {
+        cancelAnimationFrame(starFrame);
+        starFrame = 0;
+      } else if (!starFrame) {
+        drawStars();
+      }
+    });
   }
 
   // Mobile navigation and reveal-on-scroll.
@@ -1061,6 +1070,7 @@
 
     let animationFrame = 0;
     function animate() {
+      if (document.hidden) { animationFrame = 0; return; }
       animationFrame = requestAnimationFrame(animate);
       const delta = Math.min(clock.getDelta(), .04);
       const blend = reduceMotion ? 1 : 1 - Math.exp(-delta * 3.2);
@@ -1134,6 +1144,16 @@
     }
     updateDestinationLabel(selectedDestination);
     travelTo(selectedDestination, true);
+    // Pause expensive WebGL rendering while this tab is hidden, then resume normally.
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) {
+        cancelAnimationFrame(animationFrame);
+        animationFrame = 0;
+      } else if (!animationFrame) {
+        clock.getDelta();
+        animate();
+      }
+    });
     // Cinematic motion is always enabled by default; there is deliberately no motion toggle.
     animate();
   }
