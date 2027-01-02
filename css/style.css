@@ -3555,3 +3555,24 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
     animation: accurate-scan-sweep 7s linear infinite !important;
   }
 }
+
+
+/* Threat intelligence parity: make the full report count visible without crowding mobile cells. */
+#domains .attack-feed-count {
+  padding: 5px 8px;
+  margin: 5px 0 7px;
+  border: 1px solid rgba(90, 170, 255, .22);
+  border-radius: 6px;
+  background: rgba(12, 35, 66, .58);
+  color: rgba(180, 213, 255, .9);
+  font: 700 8px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .07em;
+  text-align: right;
+}
+@media (max-width: 650px) {
+  #domains .attack-feed-count {
+    font-size: 7px;
+    text-align: left;
+    overflow-wrap: anywhere;
+  }
+}
