@@ -51,8 +51,16 @@
   ];
   function orgContext(text, supplied='') {
     const haystack = (String(supplied||'')+' '+String(text||'')).toLowerCase();
-    return orgRegistry.find(org => org.names.some(name => new RegExp('(^|[^a-z0-9])'+name.replace(/[.*+?^${}()|[\]\\]/g,'\\  let stories = [], activeFilter = 'all', generatedAt = null, isLoading = false, lastSuccess = 0, sourceHealth = [];
-').replace(/\\ /g,'\\s+')+'([^a-z0-9]|$)','i').test(haystack))) || null;
+    return orgRegistry.find(org => org.names.some(name => {
+      const needle=name.toLowerCase();
+      let at=haystack.indexOf(needle);
+      while(at!==-1){
+        const before=at===0?'':haystack[at-1], after=haystack[at+needle.length]||'';
+        if(!/[a-z0-9]/.test(before)&&!/[a-z0-9]/.test(after))return true;
+        at=haystack.indexOf(needle,at+1);
+      }
+      return false;
+    })) || null;
   }
   function organizationDetails(item) {
     const text = [item.title,item.summary,item.affectedOrganization].join(' ');
