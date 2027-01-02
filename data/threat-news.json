@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T23:55:56.266468Z",
-  "nextScheduledUpdate": "2027-01-02T00:00:00Z",
+  "generatedAt": "2027-01-02T00:04:09.646292Z",
+  "nextScheduledUpdate": "2027-01-02T00:30:00Z",
   "updateFrequency": "every 30 minutes; browser checks every 60 seconds",
   "sourcesChecked": [
     {
@@ -9,34 +9,14 @@
       "items": 14
     },
     {
-      "name": "Krebs on Security",
-      "status": "ok",
-      "items": 2
-    },
-    {
       "name": "NCSC UK",
       "status": "ok",
       "items": 0
     },
     {
-      "name": "Canadian Centre for Cyber Security",
+      "name": "Krebs on Security",
       "status": "ok",
-      "items": 50
-    },
-    {
-      "name": "CERT/CC Vulnerability Notes",
-      "status": "ok",
-      "items": 4
-    },
-    {
-      "name": "JPCERT/CC English",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "name": "SANS Internet Storm Center",
-      "status": "ok",
-      "items": 3
+      "items": 2
     },
     {
       "name": "The Hacker News",
@@ -44,7 +24,12 @@
       "items": 48
     },
     {
-      "name": "PortSwigger Research",
+      "name": "Canadian Centre for Cyber Security",
+      "status": "ok",
+      "items": 50
+    },
+    {
+      "name": "JPCERT/CC English",
       "status": "ok",
       "items": 1
     },
@@ -54,9 +39,24 @@
       "items": 9
     },
     {
+      "name": "SANS Internet Storm Center",
+      "status": "unavailable",
+      "items": 0
+    },
+    {
+      "name": "CERT/CC Vulnerability Notes",
+      "status": "ok",
+      "items": 4
+    },
+    {
       "name": "Ars Technica Security",
       "status": "ok",
       "items": 3
+    },
+    {
+      "name": "PortSwigger Research",
+      "status": "ok",
+      "items": 1
     },
     {
       "name": "CERT-EU Advisories",
@@ -69,12 +69,17 @@
       "items": 14
     },
     {
-      "name": "HKCERT Security Bulletins",
+      "name": "Google News · CISA advisories",
       "status": "ok",
-      "items": 20
+      "items": 4
     },
     {
       "name": "NCSC Netherlands",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "Google News · phishing & financial fraud",
       "status": "ok",
       "items": 2
     },
@@ -84,42 +89,12 @@
       "items": 19
     },
     {
-      "name": "Google News · phishing & financial fraud",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "name": "Google News · cloud & supply chain",
-      "status": "ok",
-      "items": 4
-    },
-    {
-      "name": "Google News · CISA advisories",
-      "status": "ok",
-      "items": 4
-    },
-    {
-      "name": "Google News · botnets & malware",
-      "status": "ok",
-      "items": 0
-    },
-    {
       "name": "BSI Germany Advisories",
       "status": "ok",
       "items": 9
     },
     {
-      "name": "Google News · data exposure & identity",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "name": "Google News · incidents",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "name": "Google News · India & banking",
+      "name": "Google News · cloud & supply chain",
       "status": "ok",
       "items": 4
     },
@@ -129,12 +104,52 @@
       "items": 0
     },
     {
-      "name": "Google News · vulnerabilities",
-      "status": "unavailable",
+      "name": "Google News · botnets & malware",
+      "status": "ok",
       "items": 0
     },
     {
+      "name": "Google News · data exposure & identity",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google News · India & banking",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "name": "HKCERT Security Bulletins",
+      "status": "ok",
+      "items": 20
+    },
+    {
+      "name": "Google News · incidents",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "Google News · vulnerabilities",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "Google News · global incidents",
+      "status": "ok",
+      "items": 14
+    },
+    {
       "name": "Google News · Africa",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google News · US incidents",
+      "status": "ok",
+      "items": 5
+    },
+    {
+      "name": "Google News · Latin America",
       "status": "ok",
       "items": 0
     },
@@ -144,44 +159,9 @@
       "items": 12
     },
     {
-      "name": "Google News · US incidents",
-      "status": "ok",
-      "items": 5
-    },
-    {
-      "name": "Google News · global incidents",
-      "status": "ok",
-      "items": 14
-    },
-    {
-      "name": "Google News · Latin America",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "name": "Google News · Middle East",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "name": "Google News · EU source search",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "name": "Google News · Australia source search",
-      "status": "ok",
-      "items": 3
-    },
-    {
       "name": "Google News · CERT-In source search",
       "status": "ok",
       "items": 4
-    },
-    {
-      "name": "Google News · UK source search",
-      "status": "ok",
-      "items": 0
     },
     {
       "name": "Google News · Canada / Oceania",
@@ -189,8 +169,33 @@
       "items": 1
     },
     {
+      "name": "Google News · EU source search",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "name": "Google News · Middle East",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google News · Australia source search",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "name": "Google News · UK source search",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Zero Day Initiative Advisories",
+      "status": "ok",
+      "items": 0
+    },
+    {
       "name": "Google News · OT / ICS incidents",
-      "status": "unavailable",
+      "status": "ok",
       "items": 0
     },
     {
@@ -199,24 +204,19 @@
       "items": 2
     },
     {
-      "name": "Zero Day Initiative Advisories",
-      "status": "ok",
-      "items": 0
-    },
-    {
       "name": "Google News · dark web public reporting",
       "status": "ok",
       "items": 1
     },
     {
-      "name": "Google News · APT / threat actors",
-      "status": "ok",
-      "items": 0
-    },
-    {
       "name": "Google News · underground credential markets",
       "status": "ok",
       "items": 2
+    },
+    {
+      "name": "Google News · APT / threat actors",
+      "status": "ok",
+      "items": 0
     },
     {
       "name": "Google News · RCE / CVE vulnerabilities",
@@ -226,10 +226,27 @@
     {
       "name": "Google News · Asia Pacific",
       "status": "ok",
-      "items": 4
+      "items": 0
     }
   ],
   "mapSignals": [
+    {
+      "country": "US",
+      "countryName": "United States",
+      "lon": -98.58,
+      "lat": 39.83,
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "source": "The Hacker News",
+      "published": null,
+      "feedDate": "2027-01-01T05:47:13Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
+    },
     {
       "country": "US",
       "countryName": "United States",
@@ -246,6 +263,40 @@
       ],
       "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "country": "US",
+      "countryName": "United States",
+      "lon": -98.58,
+      "lat": 39.83,
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "published": null,
+      "feedDate": "2026-12-31T08:48:35Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
+    },
+    {
+      "country": "US",
+      "countryName": "United States",
+      "lon": -98.58,
+      "lat": 39.83,
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "source": "The Hacker News",
+      "published": null,
+      "feedDate": "2026-12-31T02:17:50Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cybersecurity"
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "NSA"
     },
     {
       "country": "RU",
@@ -320,6 +371,23 @@
       "countryName": "United States",
       "lon": -98.58,
       "lat": 39.83,
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "published": null,
+      "feedDate": "2026-12-30T05:18:45Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
+    },
+    {
+      "country": "US",
+      "countryName": "United States",
+      "lon": -98.58,
+      "lat": 39.83,
       "title": "Shawnee, Oklahoma, confirms ransomware attack on city systems - Hacked.com",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1US0d5LThYRmtoNnh5MnFQYXdwcDV0NXFtYzJoeFM1alNzdFdoWGhzMHFyZHFEckxycjJ2eHdmZGpEbG5EenB6dDR1R01iYVZKZmdWU09WeVhpdDJFZkZPRElDQnlaOFI5N2ZhV0lXeXJmV09y?oc=5",
       "source": "Google News · US incidents",
@@ -350,10 +418,44 @@
       "affectedOrganization": "Organization not named in source"
     },
     {
+      "country": "US",
+      "countryName": "United States",
+      "lon": -98.58,
+      "lat": 39.83,
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "source": "The Hacker News",
+      "published": null,
+      "feedDate": "2026-12-29T12:03:05Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
+    },
+    {
       "country": "IN",
       "countryName": "India",
       "lon": 78.96,
       "lat": 20.59,
+      "title": "India’s Cybersecurity Agency Issues High-Severity Warning for Apple Devices - INDIA New England News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObnRpcjc3bm9sOE8wZ3R1dzVrNnNkSHd1Rm1IdlZNMGRiSHVQSE1NR1FUSXc0TnpDVDNqZUNnN2RRd2pseHAwbHdmNENSR3hqb01oWjYyNDBmS1libXB0R1gwX1B3RGZ6eExOUWhIYTRQQ0VCQUd5aHVHNDFXaE84Z2JuVklfVllBbndRc2ZfanA5NjBBY2FyaTN2dHM4QWFHdWdCX1Zn?oc=5",
+      "source": "Google News · CERT-In advisories",
+      "published": null,
+      "feedDate": "2026-12-28T16:04:36Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "India & banking"
+      ],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Apple"
+    },
+    {
+      "country": "GB",
+      "countryName": "United Kingdom",
+      "lon": -3.44,
+      "lat": 55.38,
       "title": "India’s Cybersecurity Agency Issues High-Severity Warning for Apple Devices - INDIA New England News",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObnRpcjc3bm9sOE8wZ3R1dzVrNnNkSHd1Rm1IdlZNMGRiSHVQSE1NR1FUSXc0TnpDVDNqZUNnN2RRd2pseHAwbHdmNENSR3hqb01oWjYyNDBmS1libXB0R1gwX1B3RGZ6eExOUWhIYTRQQ0VCQUd5aHVHNDFXaE84Z2JuVklfVllBbndRc2ZfanA5NjBBY2FyaTN2dHM4QWFHdWdCX1Zn?oc=5",
       "source": "Google News · CERT-In advisories",
@@ -381,7 +483,7 @@
         "Cybersecurity"
       ],
       "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
+      "affectedOrganization": "GitHub"
     },
     {
       "country": "IT",
@@ -642,21 +744,6 @@
       "affectedOrganization": "iOS / iPhone users"
     },
     {
-      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
-      "url": "https://isc.sans.edu/diary/rss/33666",
-      "source": "SANS Internet Storm Center",
-      "summary": "Introduction",
-      "published": null,
-      "feedDate": "2027-01-01T13:20:57Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Malware / credential theft",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
       "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
       "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
       "source": "The Hacker News",
@@ -759,7 +846,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": [],
+      "countries": [
+        "US"
+      ],
       "attackType": "Vulnerability / security advisory",
       "affectedOrganization": "CISA"
     },
@@ -791,7 +880,7 @@
       ],
       "countries": [],
       "attackType": "Ransomware / extortion",
-      "affectedOrganization": "Organization not named in source"
+      "affectedOrganization": "FBI"
     },
     {
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -930,7 +1019,7 @@
       ],
       "countries": [],
       "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
+      "affectedOrganization": "GitHub"
     },
     {
       "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
@@ -1049,7 +1138,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": [],
+      "countries": [
+        "US"
+      ],
       "attackType": "Vulnerability / security advisory",
       "affectedOrganization": "CISA"
     },
@@ -1080,9 +1171,11 @@
       "categories": [
         "Cybersecurity"
       ],
-      "countries": [],
+      "countries": [
+        "US"
+      ],
       "attackType": "Cybersecurity incident",
-      "affectedOrganization": "CISA"
+      "affectedOrganization": "NSA"
     },
     {
       "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
@@ -1568,7 +1661,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": [],
+      "countries": [
+        "US"
+      ],
       "attackType": "Vulnerability / security advisory",
       "affectedOrganization": "CISA"
     },
@@ -1816,7 +1911,7 @@
       ],
       "countries": [],
       "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Laravel Livewire"
+      "affectedOrganization": "GitHub"
     },
     {
       "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code - The Hacker News",
@@ -1874,7 +1969,9 @@
       "categories": [
         "Vulnerabilities"
       ],
-      "countries": [],
+      "countries": [
+        "US"
+      ],
       "attackType": "Vulnerability / security advisory",
       "affectedOrganization": "CISA"
     },
@@ -1906,21 +2003,6 @@
       ],
       "countries": [],
       "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
-      "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33658",
-      "source": "SANS Internet Storm Center",
-      "summary": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]",
-      "published": null,
-      "feedDate": "2026-12-29T11:22:43Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Cybersecurity incident",
       "affectedOrganization": "Organization not named in source"
     },
     {
@@ -2033,21 +2115,6 @@
       "affectedOrganization": "CERT-In"
     },
     {
-      "title": "Global organizations face rising cyberattacks and tech outages in AI era - TechGig",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMjR2OHFicW1xTklSUDlncDFia3hMWHJoZFp0aW0weElaa3VZTEF6V2lZZXRTUmZ6ZG9nNU5xdFBycjdMbzlNNzFmQ1Jqell5dG14Rm8xSFhoanNmcVlqZXpROUZhd3hCeHVMZ0ZrSG02TzdPNUVoSlA1VW85cFd3dnh4Zm9leW56LWV6d0pkZWtTUXpfSFY3VGxZZFdiRjE2X3RzczRLUmZpQ0RMUV9VaFVGUlFZeUZ3clRBclFn0gHDAUFVX3lxTFBFREFsTklKQ2xleDdOUlVNN2ZvWFlMQzRnUmxGQy04RXN3UW52U1R6ckl0LXhnSURJZEJjVWpPdmpnTjBlUEZZMXhHWFB0Vkp4VGhXT2hua0pTcWpBb3hScldpQWIxYUJUcXJYX2NxeExGS2lIWHB3S1JvMDlobFpCS0RjaGN2dkhQRlN6LXVJUWhRME01eEVpUVpyZ25tTVB3MERWS0pMaWdzMEpwb2dEN3lnX3JqUWFxcnRRa29sYm10Yw?oc=5",
-      "source": "Google News · Asia Pacific",
-      "summary": "Global organizations face rising cyberattacks and tech outages in AI era TechGig",
-      "published": null,
-      "feedDate": "2026-12-29T04:58:30Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cybersecurity"
-      ],
-      "countries": [],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
       "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
       "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
       "source": "The Hacker News",
@@ -2150,7 +2217,7 @@
       ],
       "countries": [],
       "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
+      "affectedOrganization": "GitHub"
     },
     {
       "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
@@ -2255,7 +2322,8 @@
         "India & banking"
       ],
       "countries": [
-        "IN"
+        "IN",
+        "GB"
       ],
       "attackType": "Cybersecurity incident",
       "affectedOrganization": "Apple"
@@ -2426,7 +2494,7 @@
       ],
       "countries": [],
       "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
+      "affectedOrganization": "GitHub"
     },
     {
       "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
@@ -2443,7 +2511,7 @@
         "FR"
       ],
       "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
+      "affectedOrganization": "GitHub"
     },
     {
       "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
@@ -2506,21 +2574,6 @@
       "affectedOrganization": "Organization not named in source"
     },
     {
-      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
-      "url": "https://isc.sans.edu/diary/rss/33656",
-      "source": "SANS Internet Storm Center",
-      "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
-      "published": null,
-      "feedDate": "2026-12-27T09:37:43Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Vulnerabilities"
-      ],
-      "countries": [],
-      "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
       "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
       "source": "The Hacker News",
@@ -2569,7 +2622,7 @@
       ],
       "countries": [],
       "attackType": "Financial fraud / scam",
-      "affectedOrganization": "Organization not named in source"
+      "affectedOrganization": "INTERPOL"
     },
     {
       "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
@@ -2649,7 +2702,7 @@
       ],
       "countries": [],
       "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
+      "affectedOrganization": "NCSC"
     },
     {
       "title": "NCSC-2026-0598 [1.00] [M/H] Kwetsbaarheden verholpen in Tanium producten",
@@ -2664,6 +2717,21 @@
       ],
       "countries": [],
       "attackType": "Cybercrime investigation",
+      "affectedOrganization": "NCSC"
+    },
+    {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw - The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHJZM0JZUTdEOG51LVkteVM1R0duTU1yTzJleVEwdWoxMndvNjBRVmpVb1lDTjJ2LWtXTjdDN2U0TDRhcjZiNjRPWThLVUhIUGZHaXp0N3ZkV0ZXT1VlTlQyZTg5X1h3OVBOTy00cWM2c0tvcVRIMVRZSE9ZLUkxQzdRUUQ?oc=5",
+      "source": "Google News · vulnerabilities",
+      "summary": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw The Hacker News",
+      "published": null,
+      "feedDate": "2026-12-24T09:24:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
       "affectedOrganization": "Organization not named in source"
     },
     {
@@ -2788,21 +2856,6 @@
       "affectedOrganization": "CERT-In"
     },
     {
-      "title": "Deleted Isn’t Revoked: December’s Provider Breaches and Customer Credentials - Cloud Security Alliance (CSA)",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX0NKNWlhOWV0bkEyYzBsSU9wYWk0YnRsdVJxN3FTUHRGSDZWQWxSSkpjaXFPYXdRczFDa2EybWc1clo2ckZEMVpfRGs0aWRTOU43NDd1YTVmOG1sTW1RRlR6ZFZhekFWcnZ1bkpfZEhxOVpISjBvRTE3UGw5Tl9uOFp5U2pHRi1XN2g1enZ0a0t1S3cwWVFaLWF4cXZJWXR6SnBKREw2MHF4WXZwUFE?oc=5",
-      "source": "Google News · cloud & supply chain",
-      "summary": "Deleted Isn’t Revoked: December’s Provider Breaches and Customer Credentials Cloud Security Alliance (CSA)",
-      "published": null,
-      "feedDate": "2026-12-23T08:00:00Z",
-      "dateConfidence": "feed",
-      "categories": [
-        "Cyber fraud"
-      ],
-      "countries": [],
-      "attackType": "Cybersecurity incident",
-      "affectedOrganization": "Organization not named in source"
-    },
-    {
       "title": "ServiceNow AI Platform: critical flaw and active attacks - KarloBag.eu",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUzBoRmpxMWdNRG9fWm1HdF9jT0VaYVNlb1JYcExSVVNjRmZTYVItMHQzVDFrWTZXZVRLejQ4QmlnVDdGLXBGdWRJMTc3ZXd2NEFBSVFaWXhGVmZEUjI0YWFweHhoallrTi1LZXdjdzc3S1BESGxXcTEtV3YwUHZvZ19BOG9BZl90SjhzUTFNT3NLQUlsM0dGNDdMamRSWHBONG1zVjJLbFE0WVlpXzQ2UUdJTWcyWHBkS2JVTA?oc=5",
       "source": "Google News · CISA advisories",
@@ -2816,6 +2869,21 @@
       "countries": [],
       "attackType": "Cybersecurity incident",
       "affectedOrganization": "ServiceNow"
+    },
+    {
+      "title": "Deleted Isn’t Revoked: December’s Provider Breaches and Customer Credentials - Cloud Security Alliance (CSA)",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX0NKNWlhOWV0bkEyYzBsSU9wYWk0YnRsdVJxN3FTUHRGSDZWQWxSSkpjaXFPYXdRczFDa2EybWc1clo2ckZEMVpfRGs0aWRTOU43NDd1YTVmOG1sTW1RRlR6ZFZhekFWcnZ1bkpfZEhxOVpISjBvRTE3UGw5Tl9uOFp5U2pHRi1XN2g1enZ0a0t1S3cwWVFaLWF4cXZJWXR6SnBKREw2MHF4WXZwUFE?oc=5",
+      "source": "Google News · cloud & supply chain",
+      "summary": "Deleted Isn’t Revoked: December’s Provider Breaches and Customer Credentials Cloud Security Alliance (CSA)",
+      "published": null,
+      "feedDate": "2026-12-23T08:00:00Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Cyber fraud"
+      ],
+      "countries": [],
+      "attackType": "Cybersecurity incident",
+      "affectedOrganization": "Organization not named in source"
     },
     {
       "title": "Recent Cyber Attacks: Confirmed Incidents (Till Dec 2026) - cyfirma",
@@ -3156,7 +3224,7 @@
       ],
       "countries": [],
       "attackType": "Vulnerability / security advisory",
-      "affectedOrganization": "Organization not named in source"
+      "affectedOrganization": "CERT-EU"
     },
     {
       "title": "ConnectWise security advisory (AV26-1292)",
@@ -3695,6 +3763,51 @@
       "countries": [],
       "attackType": "Vulnerability / security advisory",
       "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Zimbra security advisory (AV26-1282)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/zimbra-security-advisory-av26-1282",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial number: AV26-1282 Date: December 17, 2026 As of December 3, 2026, Zimbra is affected by vulnerabilities in the following product: Zimbra Collaboration Suite (ZCS) Prior to or equal to 10.1.23 (Daffodil) The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. What's New in Zimbra 10.1.23 (Daffodil) Zimbra Blog - All Things Z",
+      "published": null,
+      "feedDate": "2026-12-17T20:14:29Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Apache Software Foundation security advisory (AV26-1280)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/apache-software-foundation-security-advisory-av26-1280",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial number: AV26-1280 Date: December 17, 2026 As of December 17, 2026, Apache Software Foundation is affected by a vulnerability in the following product: Apache Traffic Server Prior to or equal to 10.2.1 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. [SECURITY] Multiple vulnerabilities fixed in Apache Traffic Server 9",
+      "published": null,
+      "feedDate": "2026-12-17T19:27:51Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "Organization not named in source"
+    },
+    {
+      "title": "Drupal security advisory (AV26-1276) – Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1276",
+      "source": "Canadian Centre for Cyber Security",
+      "summary": "Serial Number: AV26-1276 Date: December 17, 2026 As of December 16, 2026, Drupal is affected by a vulnerability in the following product: Drupal core Prior to 10.6.24 Prior to 11.4.15 Prior to 11.5.1 Prior to 12.0.1 Drupal indicates that CVE-2026-154269 is exploited in the wild. Update 1 On December 17, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-154269 to their Known Exploited Vulner",
+      "published": null,
+      "feedDate": "2026-12-17T18:46:57Z",
+      "dateConfidence": "feed",
+      "categories": [
+        "Vulnerabilities"
+      ],
+      "countries": [],
+      "attackType": "Vulnerability / security advisory",
+      "affectedOrganization": "CISA"
     }
   ]
 }
