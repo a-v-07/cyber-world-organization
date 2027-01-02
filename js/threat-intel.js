@@ -8,6 +8,58 @@
   const searchNode = document.getElementById('intel-search');
   if (!scene || !refreshButton || !storiesNode || !searchNode) return;
   let stories = [], activeFilter = 'all', generatedAt = null, isLoading = false, lastSuccess = 0, sourceHealth = [];
+  // Organization context is separate from incident geography. HQ is never presented as attack origin.
+  const orgRegistry = [
+    {names:['Microsoft','Azure','Windows','Microsoft 365'],canonical:'Microsoft',country:'US',countryName:'United States',hq:'Redmond, Washington, United States',domain:'microsoft.com',multi:true},
+    {names:['Google','Alphabet','Gmail','Chrome','Google Cloud'],canonical:'Google / Alphabet',country:'US',countryName:'United States',hq:'Mountain View, California, United States',domain:'about.google',multi:true},
+    {names:['Apple','iPhone','iOS','MacOS'],canonical:'Apple',country:'US',countryName:'United States',hq:'Cupertino, California, United States',domain:'apple.com',multi:true},
+    {names:['Amazon Web Services','AWS','Amazon'],canonical:'Amazon / AWS',country:'US',countryName:'United States',hq:'Seattle, Washington, United States',domain:'aboutamazon.com',multi:true},
+    {names:['Meta','Facebook','Instagram','WhatsApp'],canonical:'Meta',country:'US',countryName:'United States',hq:'Menlo Park, California, United States',domain:'about.meta.com',multi:true},
+    {names:['Cloudflare'],canonical:'Cloudflare',country:'US',countryName:'United States',hq:'San Francisco, California, United States',domain:'cloudflare.com',multi:true},
+    {names:['Cisco'],canonical:'Cisco',country:'US',countryName:'United States',hq:'San Jose, California, United States',domain:'cisco.com',multi:true},
+    {names:['Oracle'],canonical:'Oracle',country:'US',countryName:'United States',hq:'Austin, Texas, United States',domain:'oracle.com',multi:true},
+    {names:['Adobe'],canonical:'Adobe',country:'US',countryName:'United States',hq:'San Jose, California, United States',domain:'adobe.com',multi:true},
+    {names:['Salesforce'],canonical:'Salesforce',country:'US',countryName:'United States',hq:'San Francisco, California, United States',domain:'salesforce.com',multi:true},
+    {names:['CrowdStrike'],canonical:'CrowdStrike',country:'US',countryName:'United States',hq:'Austin, Texas, United States',domain:'crowdstrike.com',multi:true},
+    {names:['Palo Alto Networks'],canonical:'Palo Alto Networks',country:'US',countryName:'United States',hq:'Santa Clara, California, United States',domain:'paloaltonetworks.com',multi:true},
+    {names:['Fortinet'],canonical:'Fortinet',country:'US',countryName:'United States',hq:'Sunnyvale, California, United States',domain:'fortinet.com',multi:true},
+    {names:['Okta'],canonical:'Okta',country:'US',countryName:'United States',hq:'San Francisco, California, United States',domain:'okta.com',multi:true},
+    {names:['Snowflake'],canonical:'Snowflake',country:'US',countryName:'United States',hq:'Bozeman, Montana, United States',domain:'snowflake.com',multi:true},
+    {names:['MGM Resorts'],canonical:'MGM Resorts',country:'US',countryName:'United States',hq:'Las Vegas, Nevada, United States',domain:'mgmresorts.com',multi:true},
+    {names:['Change Healthcare','UnitedHealth Group'],canonical:'UnitedHealth Group / Change Healthcare',country:'US',countryName:'United States',hq:'Minnetonka, Minnesota, United States',domain:'unitedhealthgroup.com',multi:true},
+    {names:['Marriott'],canonical:'Marriott International',country:'US',countryName:'United States',hq:'Bethesda, Maryland, United States',domain:'marriott.com',multi:true},
+    {names:['Toyota'],canonical:'Toyota Motor Corporation',country:'JP',countryName:'Japan',hq:'Toyota City, Aichi, Japan',domain:'global.toyota',multi:true},
+    {names:['Qantas'],canonical:'Qantas',country:'AU',countryName:'Australia',hq:'Mascot, New South Wales, Australia',domain:'qantas.com',multi:true},
+    {names:['British Airways'],canonical:'British Airways',country:'GB',countryName:'United Kingdom',hq:'Harmondsworth, England, United Kingdom',domain:'ba.com',multi:true},
+    {names:['NHS'],canonical:'National Health Service (NHS)',country:'GB',countryName:'United Kingdom',hq:'United Kingdom (public health system; not a single multinational company)',domain:'england.nhs.uk',multi:false},
+    {names:['HaloPSA','Halo2Shell','Halo Service Solutions'],canonical:'Halo Service Solutions / HaloPSA',country:'GB',countryName:'United Kingdom',hq:'Leicester, England, United Kingdom',domain:'halopsa.com',multi:true},
+    {names:['HDFC Bank'],canonical:'HDFC Bank',country:'IN',countryName:'India',hq:'Mumbai, Maharashtra, India',domain:'hdfcbank.com',multi:true},
+    {names:['ICICI Bank'],canonical:'ICICI Bank',country:'IN',countryName:'India',hq:'Mumbai, Maharashtra, India',domain:'icicibank.com',multi:true},
+    {names:['State Bank of India','SBI'],canonical:'State Bank of India',country:'IN',countryName:'India',hq:'Mumbai, Maharashtra, India',domain:'sbi.co.in',multi:true},
+    {names:['Axis Bank'],canonical:'Axis Bank',country:'IN',countryName:'India',hq:'Mumbai, Maharashtra, India',domain:'axisbank.com',multi:true},
+    {names:['Paytm'],canonical:'One 97 Communications / Paytm',country:'IN',countryName:'India',hq:'Noida, Uttar Pradesh, India',domain:'paytm.com',multi:true},
+    {names:['PhonePe'],canonical:'PhonePe',country:'IN',countryName:'India',hq:'Bengaluru, Karnataka, India',domain:'phonepe.com',multi:true},
+    {names:['CERT-In','Indian Computer Emergency Response Team'],canonical:'CERT-In',country:'IN',countryName:'India',hq:'New Delhi, India (government agency)',domain:'cert-in.org.in',multi:false},
+    {names:['CISA','Cybersecurity and Infrastructure Security Agency'],canonical:'CISA',country:'US',countryName:'United States',hq:'Washington, D.C., United States (government agency)',domain:'cisa.gov',multi:false},
+    {names:['NSA','National Security Agency'],canonical:'National Security Agency',country:'US',countryName:'United States',hq:'Fort Meade, Maryland, United States (government agency)',domain:'nsa.gov',multi:false},
+    {names:['ProjectDiscovery'],canonical:'ProjectDiscovery',country:'US',countryName:'United States',hq:'United States (public company profile should be checked for precise address)',domain:'projectdiscovery.io',multi:true},
+    {names:['Ivanti'],canonical:'Ivanti',country:'US',countryName:'United States',hq:'South Jordan, Utah, United States',domain:'ivanti.com',multi:true},
+    {names:['ServiceNow'],canonical:'ServiceNow',country:'US',countryName:'United States',hq:'Santa Clara, California, United States',domain:'servicenow.com',multi:true},
+    {names:['SAP'],canonical:'SAP',country:'DE',countryName:'Germany',hq:'Walldorf, Baden-Württemberg, Germany',domain:'sap.com',multi:true},
+    {names:['Foxit'],canonical:'Foxit',country:'US',countryName:'United States',hq:'Fremont, California, United States',domain:'foxit.com',multi:true},
+    {names:['Zapier'],canonical:'Zapier',country:'US',countryName:'United States',hq:'United States (distributed company; confirm current corporate profile)',domain:'zapier.com',multi:true}
+  ];
+  function orgContext(text, supplied='') {
+    const haystack = (String(supplied||'')+' '+String(text||'')).toLowerCase();
+    return orgRegistry.find(org => org.names.some(name => new RegExp('(^|[^a-z0-9])'+name.replace(/[.*+?^${}()|[\]\\]/g,'\\  let stories = [], activeFilter = 'all', generatedAt = null, isLoading = false, lastSuccess = 0, sourceHealth = [];
+').replace(/\\ /g,'\\s+')+'([^a-z0-9]|$)','i').test(haystack))) || null;
+  }
+  function organizationDetails(item) {
+    const text = [item.title,item.summary,item.affectedOrganization].join(' ');
+    const org = orgContext(text,item.affectedOrganization);
+    if (!org) return {name:item.affectedOrganization||'Organization not identified in report',hqCountry:'',hq:'',officialDomain:'',multinational:null,confidence:'not matched'};
+    return {name:org.canonical,hqCountry:org.countryName,hq:org.hq,officialDomain:org.domain,multinational:org.multi,confidence:'known organization registry; official profile link provided'};
+  }
   const coverageSourcesNode = document.getElementById('intel-coverage-sources');
   const coverageStoriesNode = document.getElementById('intel-coverage-stories');
   const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -61,7 +113,12 @@
       const date=item.published||item.feedDate||'';
       const dateLabel=item.dateConfidence==='article'?'PUBLISHED':'FEED DATE · NOT ARTICLE-VERIFIED';
       const severity=severityOf(item);
-      const contextTags='<span class="intel-context-tag">'+escapeHTML(item.attackType||'Cybersecurity report')+'</span><span class="intel-context-tag">'+escapeHTML(countryLabel(item.countries))+'</span><span class="intel-context-tag">'+escapeHTML(item.affectedOrganization||'Organization not identified in report')+'</span><span class="intel-severity intel-severity-'+severity.toLowerCase()+'">'+severity+'</span>';
+      const org=organizationDetails(item);
+      const articleCountries=countryLabel(item.countries);
+      const locationLabel=articleCountries!=='Country not stated in report'?articleCountries:(org.hqCountry?'Company HQ: '+org.hqCountry+' (not attack origin)':'Country not stated / not verified');
+      const orgLabel=org.confidence!=='not matched'?org.name:(item.affectedOrganization||'Organization not identified in report');
+      const orgDetails=org.confidence!=='not matched'?'<span class="intel-context-tag">HQ: '+escapeHTML(org.hq)+'</span><a class="intel-context-tag intel-official-profile" href="https://'+escapeHTML(org.officialDomain)+'" target="_blank" rel="noopener noreferrer">Official company website ↗</a>':'<span class="intel-context-tag">Company HQ not verified</span>';
+      const contextTags='<span class="intel-context-tag">'+escapeHTML(item.attackType||'Cybersecurity report')+'</span><span class="intel-context-tag">'+escapeHTML(locationLabel)+'</span><span class="intel-context-tag">'+escapeHTML(orgLabel)+'</span>'+orgDetails+'<span class="intel-severity intel-severity-'+severity.toLowerCase()+'">'+severity+'</span>';
       return '<article class="intel-story"><div class="intel-story-meta"><span class="intel-source">'+escapeHTML(item.source||'News source')+'</span><time datetime="'+escapeHTML(date)+'"><strong>'+dateLabel+'</strong> · '+escapeHTML(fullDate(date))+' · '+escapeHTML(ageLabel(date))+'</time></div><h3><a href="'+escapeHTML(item.url)+'" target="_blank" rel="noopener noreferrer">'+escapeHTML(item.title)+'</a></h3><p>'+escapeHTML(item.summary||'Open the original report for details and context.')+'</p><div class="intel-context-tags">'+contextTags+'</div><div class="intel-story-bottom"><div class="intel-tags">'+cats+'</div><a class="intel-read" href="'+escapeHTML(item.url)+'" target="_blank" rel="noopener noreferrer">Read original ↗</a></div></article>';
     }).join('');
   }
