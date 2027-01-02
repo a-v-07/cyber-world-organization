@@ -3576,3 +3576,68 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
     overflow-wrap: anywhere;
   }
 }
+
+
+/* Threat intelligence: use the same continuous page-scroll experience on laptop/desktop as on phones. */
+#threat-intelligence.experience-scene {
+  height:auto!important;
+  min-height:100svh!important;
+  max-height:none!important;
+  overflow-y:auto!important;
+  overflow-x:hidden!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  justify-content:flex-start!important;
+  padding:clamp(88px,9vh,108px) clamp(24px,4vw,64px) 84px!important;
+  gap:14px!important;
+}
+#threat-intelligence .threat-intel-shell {
+  display:flex!important;
+  flex:0 0 auto!important;
+  flex-direction:column!important;
+  width:min(1100px,100%)!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  overflow:visible!important;
+  margin:0 auto!important;
+}
+#threat-intelligence #intel-stories,
+#threat-intelligence .intel-stories {
+  display:block!important;
+  flex:0 0 auto!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  overflow:visible!important;
+  overflow-x:hidden!important;
+  padding:0 22px 18px!important;
+  overscroll-behavior:auto!important;
+}
+#threat-intelligence #intel-stories .intel-story,
+#threat-intelligence .intel-story {
+  display:block!important;
+  position:relative!important;
+  flex:none!important;
+  min-width:0!important;
+  width:100%!important;
+  height:auto!important;
+  max-height:none!important;
+  overflow-wrap:anywhere!important;
+}
+@media(max-width:650px) {
+  #threat-intelligence.experience-scene {
+    padding:72px 10px 76px!important;
+    gap:10px!important;
+  }
+  #threat-intelligence .threat-intel-shell {
+    width:100%!important;
+    padding:12px!important;
+    border-radius:14px!important;
+  }
+  #threat-intelligence #intel-stories,
+  #threat-intelligence .intel-stories {
+    padding:0 12px 14px!important;
+  }
+}
