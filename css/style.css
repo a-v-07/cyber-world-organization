@@ -3188,3 +3188,64 @@ body.cinematic-mode :is(.site-header,.main-nav,.scene-navigation,.home-notice-sh
 /* Make country/organization fields easy to scan on both layouts. */
 #threat-intelligence .intel-context-tags{align-items:stretch}
 #threat-intelligence .intel-context-tag{line-height:1.45;white-space:normal;overflow-wrap:anywhere}
+
+
+/* CWO targeted stability fixes — map containment, static wordmark, compact mobile layout (2027-01-02) */
+/* A scene must not paint or receive input after navigation moves elsewhere. */
+#experience{position:relative;isolation:isolate;overflow:hidden}
+.experience-scene:not(.is-active){visibility:hidden!important;opacity:0!important;pointer-events:none!important}
+.experience-scene:not(.is-active) .threat-console,
+.experience-scene:not(.is-active) .world-map-panel,
+.experience-scene:not(.is-active) .world-map-svg{visibility:hidden!important;pointer-events:none!important}
+#domains .threat-console{position:relative!important;inset:auto!important;transform:none!important;max-width:100%;min-width:0}
+#domains .world-map-panel{position:relative!important;inset:auto!important;max-width:100%;overflow:hidden!important}
+#domains .world-map-svg{position:absolute!important;inset:4% 2%!important;max-width:96%;max-height:92%;pointer-events:none}
+#domains .world-map-panel *{max-width:100%}
+/* Keep the official organisation name stationary; preserve the colour treatment. */
+.site-header.cinematic-header .cwo-header-wordmark,
+.site-header.cinematic-header .cwo-header-wordmark-track,
+.cwo-header-wordmark,.cwo-header-wordmark-track{
+ animation:none!important;transform:none!important;translate:none!important;
+}
+.site-header.cinematic-header .cwo-header-wordmark{overflow:hidden;white-space:nowrap}
+.site-header.cinematic-header .cwo-header-wordmark-track{display:block;width:100%;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:650px){
+ .site-header.cinematic-header{height:60px!important;min-height:60px!important;padding:0 10px!important;gap:7px!important}
+ .site-header.cinematic-header .brand.cwo-main-brand{gap:7px;max-width:calc(100vw - 66px)!important;min-width:0}
+ .site-header.cinematic-header .brand.cwo-main-brand img{width:clamp(96px,30vw,126px)!important;height:auto!important;max-height:38px!important;object-fit:contain}
+ .site-header.cinematic-header .cwo-header-wordmark{font-size:clamp(10px,3vw,12px)!important;line-height:1.05;max-width:calc(100vw - 165px)!important}
+ .site-header.cinematic-header .menu-toggle{padding:7px!important;flex:0 0 auto}
+ .site-header.cinematic-header .header-status{display:none!important}
+ #experience{min-height:calc(100svh - 60px);overflow:hidden}
+ .experience-scene{min-width:0}
+ #domains.experience-scene{height:calc(100svh - 60px)!important;min-height:calc(100svh - 60px)!important;padding:74px 12px 52px!important;gap:12px!important;overflow-x:hidden!important}
+ #domains .scene-copy{width:100%;max-width:100%;margin:0!important}
+ #domains .scene-copy h2{font-size:clamp(25px,7vw,34px)!important;line-height:1.02;letter-spacing:-1px;margin:8px 0!important}
+ #domains .scene-copy p{font-size:11px!important;line-height:1.45!important;margin:8px 0!important}
+ #domains .eyebrow{font-size:8px;letter-spacing:1px}
+ #domains .threat-tags{gap:5px!important;margin:9px 0!important}
+ #domains .threat-tags span{min-height:24px;padding:5px 7px;font-size:7px!important}
+ #domains .scene-copy .scene-cta{margin-top:8px!important;padding:9px 11px!important;font-size:10px!important}
+ #domains .threat-console{width:100%!important;max-width:100%!important;margin:0!important;padding:10px!important;border-radius:12px!important}
+ #domains .console-top{font-size:7px!important}
+ #domains .world-map-panel{height:clamp(125px,21svh,175px)!important;min-height:125px!important;margin:7px 0!important;border-radius:10px!important}
+ #domains .world-map-status{font-size:6px;left:5px;bottom:5px;padding:4px 6px}
+ #domains .attack-feed-heading{font-size:6px!important;letter-spacing:.4px;gap:5px;margin:4px 0!important}
+ #domains .attack-feed{gap:4px!important;max-height:92px;overflow:hidden}
+ #domains .attack-feed-row{grid-template-columns:5px minmax(0,1fr) auto!important;gap:5px!important;padding:5px 6px!important;border-radius:7px!important}
+ #domains .attack-feed-row em{display:none!important}
+ #domains .attack-feed-row code{font-size:7px!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ #domains .attack-feed-row strong{font-size:6px!important}
+ #domains .threat-readouts{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:5px!important;margin-top:6px!important}
+ #domains .threat-readouts>div{padding:6px!important;border-radius:7px!important;min-width:0}
+ #domains .threat-readouts small{font-size:6px!important;letter-spacing:.2px}
+ #domains .threat-readouts strong{font-size:8px!important}
+ #domains .threat-feed-note{font-size:7px!important;line-height:1.3!important;margin:6px 0 0!important}
+ .scene-foot{font-size:7px!important;gap:7px!important}
+}
+@media(max-width:390px){
+ .site-header.cinematic-header .brand.cwo-main-brand img{width:90px!important}
+ .site-header.cinematic-header .cwo-header-wordmark{font-size:9px!important;max-width:calc(100vw - 145px)!important}
+ #domains.experience-scene{padding-inline:9px!important}
+ #domains .threat-console{padding:7px!important}
+}
